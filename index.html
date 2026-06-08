@@ -220,7 +220,8 @@ const FALLBACK_SPRINTS = {
   '901324539845': 'Sprint 3',
   '901325316130': 'Sprint 4',
   '901326731539': 'Sprint 5',
-  '901327168887': 'Sprint 6'
+  '901327168887': 'Sprint 6',
+  '901327484231': 'Sprint 7'
 };
 
 const DEVS = [
@@ -230,20 +231,21 @@ const DEVS = [
 ];
 
 // Aliases: incluye nombres en inglés (S1-S5) + español (S6)
+// Aliases incluyen typos reales de ClickUp: "listo pra revision", "blockeado", "bloqueado - rev -fun"
 const FLOW = [
-  { key: 'pending', label: 'Reabierta / Pendiente', statuses: ['to do','a revisar','pendiente','reabiertas'], color: '#94a3b8' },
+  { key: 'pending', label: 'Reabierta / Pendiente', statuses: ['to do','a revisar','pendiente','reabiertas','blockeado','bloqueado - rev -fun','bloqueado - rev. fun'], color: '#94a3b8' },
   { key: 'dev', label: 'En curso', statuses: ['in progress','en curso'], color: '#3b82f6' },
-  { key: 'review_ready', label: 'Listo en revisión', statuses: ['review','listo para revision'], color: '#a855f7' },
-  { key: 'review', label: 'En revisión', statuses: ['qa','en revision'], color: '#f59e0b' },
+  { key: 'review_ready', label: 'Listo en revisión', statuses: ['review','listo para revision','listo pra revision'], color: '#a855f7' },
+  { key: 'review', label: 'En revisión', statuses: ['qa','en revision','en qa'], color: '#f59e0b' },
   { key: 'qa_ready', label: 'Listo QA', statuses: ['waiting qa','listo para qa'], color: '#22c55e' }
 ];
 const DONE_STATUSES = ['done','closed','automation','terminado','cerrado'];
 
 const STATUS_COLORS = {
-  'to do':'#64748b','a revisar':'#94a3b8','blocked':'#ef4444','pendiente':'#64748b','reabiertas':'#ef4444','bloqueado - rev. fun':'#ef4444',
+  'to do':'#64748b','a revisar':'#94a3b8','blocked':'#ef4444','pendiente':'#64748b','reabiertas':'#ef4444','bloqueado - rev. fun':'#ef4444','bloqueado - rev -fun':'#ef4444','blockeado':'#ef4444',
   'in progress':'#3b82f6','en curso':'#3b82f6',
-  'review':'#a855f7','listo para revision':'#a855f7',
-  'qa':'#f59e0b','en revision':'#f59e0b',
+  'review':'#a855f7','listo para revision':'#a855f7','listo pra revision':'#a855f7',
+  'qa':'#f59e0b','en revision':'#f59e0b','en qa':'#f59e0b',
   'waiting qa':'#22c55e','listo para qa':'#22c55e',
   'done':'#10b981','closed':'#10b981','automation':'#06b6d4','terminado':'#10b981'
 };
@@ -408,14 +410,16 @@ async function fetchAllTasks() {
   const tasks = [];
   for (const listId of Object.keys(SPRINTS)) {
     let page = 0;
-    while (page < 20) {
+    while (page < 50) {
       try {
         const r = await fetch(`${PROXY}/api/tasks?list_id=${listId}&page=${page}&include_closed=true&subtasks=true`);
         const data = await r.json();
         const batch = data.tasks || [];
         if (!batch.length) break;
         for (const t of batch) tasks.push(normalizeTask(t, listId));
-        if (batch.length < 100) break;
+        // ClickUp NO garantiza 100 por página (una página intermedia puede traer menos).
+        // Cortar por batch.length<100 perdía las páginas siguientes. Usar el flag last_page.
+        if (data.last_page === true) break;
         page++;
       } catch (e) { console.error('Error fetching', listId, page, e); break; }
     }
