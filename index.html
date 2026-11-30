@@ -230,13 +230,14 @@ const STAGING_LISTS = {
 };
 
 // ClickUp: los devs que corrigen bugs (30/11: sin Matías Fluctum, que ahora no corrige bugs).
-// Linear: Facundo y Matías Martin trabajan en Linear; se cruzan por frente, igual que el Plan migración.
+// Linear: Facundo y Matías Martin trabajan en Linear. 30/11 (Lorena): se cuenta lo que cada uno tiene ASIGNADO en
+// Linear (campo `a` que manda el worker), no por frente. `linear` = su usuario en Linear.
 const DEVS = [
   { id: 120292638, name: 'Tiago Roccatagliata', color: 'var(--tiago)', hex: '#06b6d4', short: 'TR', fuente: 'clickup' },
-  { id: 82053721,  name: 'Ignacio Martín',      color: 'var(--nacho)', hex: '#f59e0b', short: 'IM', fuente: 'clickup' },
+  { id: 82053721,  name: 'Ignacio Martín',      color: 'var(--nacho)', hex: '#f59e0b', short: 'IM', fuente: 'clickup', linear: 'ignacio.martin' },
   { id: 118015106, name: 'Pablo Muller',        color: '#ec4899',      hex: '#ec4899', short: 'PM', fuente: 'clickup' },
-  { id: 120292766, name: 'Facundo Martin',      color: '#10b981',      hex: '#10b981', short: 'FM', fuente: 'linear', frentes: ['ui', 'mcp'] },
-  { id: 87928772,  name: 'Matías Martin',       color: '#3b82f6',      hex: '#3b82f6', short: 'MM', fuente: 'linear', frentes: ['conc'] },
+  { id: 120292766, name: 'Facundo Martin',      color: '#10b981',      hex: '#10b981', short: 'FM', fuente: 'linear', linear: 'famacartin' },
+  { id: 87928772,  name: 'Matías Martin',       color: '#3b82f6',      hex: '#3b82f6', short: 'MM', fuente: 'linear', linear: 'matiasmartin766' },
   // Matías Fluctum mergea: su tarjeta es PRs abiertos vs mergeados de agrosys.
   { id: 90708484,  name: 'Matías Fluctum',      color: 'var(--mati)',  hex: '#8b5cf6', short: 'MF', fuente: 'merge' }
 ];
@@ -281,8 +282,22 @@ async function fetchLinear() {
     LINEAR = j; LINEAR_ERR = null;
   } catch (e) { LINEAR_ERR = e.message || String(e); }
 }
-// completed = hecho; started = en curso; backlog/unstarted/triage = pendiente; canceled/duplicate no cuentan.
-// i.c = fecha de cierre (completedAt) que manda el worker: sirve para «hechos en la semana».
+// Issues asignados a un usuario de Linear: completed = hecho; started = en curso; backlog/unstarted/triage =
+// pendiente; canceled/duplicate no cuentan. i.c = fecha de cierre real (completedAt): «hechos en la semana».
+function linearDe(usuario, desde, hasta) {
+  const x = { hechos:0, curso:0, pend:0, n:0, semana:0, proyectos:{} };
+  if (!LINEAR || !usuario) return x;
+  for (const p of LINEAR.proyectos) for (const i of p.issues) {
+    if (i.a !== usuario || i.tipo === 'canceled' || i.tipo === 'duplicate') continue;
+    x.n++;
+    if (i.tipo === 'completed') x.hechos++; else if (i.tipo === 'started') x.curso++; else x.pend++;
+    if (i.tipo !== 'completed') x.proyectos[p.proyecto] = (x.proyectos[p.proyecto] || 0) + 1;
+    const c = i.c ? Date.parse(i.c) : 0;
+    if (c && c >= desde && c < (hasta || Infinity)) x.semana++;
+  }
+  return x;
+}
+// (por frente, como el Plan migración; ya no se usa en las tarjetas)
 function linearFrente(key, desde, hasta) {
   const x = { hechos:0, curso:0, pend:0, n:0, semana:0, conFecha:false, issues:[] };
   if (!LINEAR) return x;
@@ -353,8 +368,8 @@ function bugsDe(devId, uni) {
   return uni.filter(t => bugKey(t) && dueno(t).dev === devId);
 }
 // Foto semanal del backlog (KV, clave devs_bugs_cero): la primera lectura de cada semana guarda qué bugs abiertos tenía
-// cada dev (ids). «Sacó» = de esos, los que ya no están en pendiente / reabierta / en curso; «entraron» = los suyos que
-// no estaban en la foto (nuevos o reabiertos en la semana). Al empezar una semana nueva, la anterior se cierra con sus
+// cada dev (ids). «Sacó» = de esos, los que ya no están en pendiente / reabierta / en curso; «entraron» = los que hoy
+// son suyos y el lunes no (nuevos, reabiertos o reasignados a él en la semana). Al empezar una semana nueva, la anterior se cierra con sus
 // números y se le borran los ids (para no pasar los 25 KB del worker).
 let BUGS_SEM = {};
 async function loadBugsSem() {
@@ -375,7 +390,7 @@ function avanceSemana(foto, devId) {
     const t = tasksById[id];
     if (!t || !bugKey(t)) sac++;
   }
-  const entraron = bugsDe(devId, allTasks).filter(t => !(t.id in foto.ids)).length;
+  const entraron = bugsDe(devId, allTasks).filter(t => foto.ids[t.id] !== devId).length;   // nuevos, reabiertos o reasignados a él
   return { sacados: sac, entraron };
 }
 function fotoSemanal(uni) {
@@ -1040,28 +1055,27 @@ function renderKanban() {
         <div class="tot-ps">${chip('Pend', n('pending'), '#94a3b8')}${chip('Reab', n('reab'), '#f97316')}${chip('Curso', n('dev'), '#3b82f6')}</div>
       </div>
       <div class="tot-sub">bugs abiertos a su nombre · meta 0</div>
-      <div class="tot-sem">${av ? `Esta semana: sacó <b style="color:#22c55e">${av.sacados}</b> · entraron <b style="color:#f97316">${av.entraron}</b> · al lunes <b>${ini}</b>, hoy <b>${xs.length}</b>` : 'Esta semana: la comparación con el lunes se ve sin filtros (Insumos y Contable, sin corte ni semana)'}${(() => { const pr = prsDe(d.id); return pr ? `<br>PRs abiertos <b>${pr.n}</b>${pr.aprobado ? ` (${pr.aprobado} aprobados)` : ''}` : ''; })()}</div>
+      <div class="tot-sem">${av ? `Esta semana: sacó <b style="color:#22c55e">${av.sacados}</b> · entraron <b style="color:#f97316">${av.entraron}</b> · al lunes <b>${ini}</b>, hoy <b>${xs.length}</b>` : 'Esta semana: la comparación con el lunes se ve sin filtros (Insumos y Contable, sin corte ni semana)'}${(() => { const pr = prsDe(d.id); return pr ? `<br>PRs abiertos <b>${pr.n}</b>${pr.aprobado ? ` (${pr.aprobado} aprobados)` : ''}` : ''; })()}${(() => { if (!d.linear || !LINEAR) return ''; const l = linearDe(d.linear, lunes); return l.n ? `<br>Linear: <b>${l.curso + l.pend}</b> issues abiertos (${l.curso} en curso, ${l.pend} pendientes)` : ''; })()}</div>
     </div>`;
   }
   for (const d of DEVS_LINEAR) {
-    let cuerpo, abiertos = 0, semana = 0, conFecha = false;
-    if (!LINEAR) cuerpo = `<div class="tot-sub">${LINEAR_ERR ? 'No se pudo leer Linear: ' + escapeHtml(LINEAR_ERR) : 'Esperando datos de Linear…'}</div>`;
-    else cuerpo = d.frentes.map(k => {
-      const x = linearFrente(k, lunes);
-      abiertos += x.curso + x.pend; semana += x.semana; conFecha = conFecha || x.conFecha;
-      const w = v => x.n ? (v * 100 / x.n) : 0;
-      return `<div class="lin-frente">
-        <div class="lf-tit"><span>${PLAN_LINEAR[k].titulo}</span><span>${x.n ? Math.round(x.hechos * 100 / x.n) : 0}%</span></div>
-        <div class="lf-bar"><div style="width:${w(x.hechos)}%;background:#22c55e"></div><div style="width:${w(x.curso)}%;background:#f59e0b"></div><div style="width:${w(x.pend)}%;background:#ef4444"></div></div>
-        <div class="lf-sub"><span>Hechos <b style="color:var(--text)">${x.hechos}</b>/${x.n}</span><span>En curso <b style="color:var(--text)">${x.curso}</b></span><span>Pendientes <b style="color:var(--text)">${x.pend}</b></span></div>
-      </div>`;
-    }).join('');
+    const x = linearDe(d.linear, lunes);
+    const w = v => x.n ? (v * 100 / x.n) : 0;
+    const proys = Object.entries(x.proyectos).sort((a, b) => b[1] - a[1]).slice(0, 4)
+      .map(([nom, n]) => `<span>${escapeHtml(nom)} <b style="color:var(--text)">${n}</b></span>`).join('');
+    const cuerpo = !LINEAR
+      ? `<div class="tot-sub">${LINEAR_ERR ? 'No se pudo leer Linear: ' + escapeHtml(LINEAR_ERR) : 'Esperando datos de Linear…'}</div>`
+      : `<div class="lin-frente">
+          <div class="lf-tit"><span>Sus issues en Linear</span><span>${x.n ? Math.round(x.hechos * 100 / x.n) : 0}% hechos</span></div>
+          <div class="lf-bar"><div style="width:${w(x.hechos)}%;background:#22c55e"></div><div style="width:${w(x.curso)}%;background:#f59e0b"></div><div style="width:${w(x.pend)}%;background:#ef4444"></div></div>
+          <div class="lf-sub"><span>Hechos <b style="color:var(--text)">${x.hechos}</b>/${x.n}</span><span>En curso <b style="color:var(--text)">${x.curso}</b></span><span>Pendientes <b style="color:var(--text)">${x.pend}</b></span></div>
+        </div>${proys ? `<div class="tot-sub">Abiertos por proyecto: ${proys}</div>` : ''}`;
     html += `<div class="tot-card" style="cursor:default">
       <div class="tot-label"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:${d.color}"></span>${d.name} <span class="src-pill">Linear</span></div>
-      <div class="tot-row"><div class="tot-value" style="color:${d.color}">${LINEAR ? abiertos : '—'}</div>
-        <div class="tot-sub" style="margin:0">issues abiertos de sus frentes</div></div>
+      <div class="tot-row"><div class="tot-value" style="color:${d.color}">${LINEAR ? x.curso + x.pend : '—'}</div>
+        <div class="tot-sub" style="margin:0">issues abiertos asignados a él en Linear (${d.linear})</div></div>
       ${cuerpo}
-      ${LINEAR && conFecha ? `<div class="tot-sem">Esta semana: terminó <b>${semana}</b> issues</div>` : ''}
+      ${LINEAR ? `<div class="tot-sem">Esta semana: terminó <b>${x.semana}</b> issues</div>` : ''}
       ${(() => { const pr = prsDe(d.id); return pr && pr.n ? `<div class="tot-sem">PRs abiertos en agrosys <b>${pr.n}</b>${pr.draft ? ` (${pr.draft} draft)` : ''}</div>` : ''; })()}
     </div>`;
   }
@@ -1201,7 +1215,7 @@ function renderBugsSemanal() {
   }
   const fotos = BUGS_SEM;
   let h = `<h2 style="margin-bottom:6px">Avance semanal — Bugs cero</h2>
-    <div style="font-size:12px; color:var(--text-muted); margin-bottom:12px">Por dev: <b style="color:#22c55e">−sacados</b> (bugs suyos del lunes que pasaron a revisión, QA o terminadas) y <b style="color:#f97316">+entraron</b> (nuevos o reabiertos en la semana) · entre paréntesis, su backlog al lunes · se mide desde el 30/11/2026 · Linear: issues terminados en la semana.</div>
+    <div style="font-size:12px; color:var(--text-muted); margin-bottom:12px">Por dev: <b style="color:#22c55e">−sacados</b> (bugs suyos del lunes que pasaron a revisión, QA o terminadas) y <b style="color:#f97316">+entraron</b> (nuevos, reabiertos o reasignados a él en la semana) · entre paréntesis, su backlog al lunes · se mide desde el 30/11/2026 · Linear: issues asignados a él que terminó en la semana (fecha de cierre real en Linear).</div>
     <div style="background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:6px 10px; margin-bottom:24px; overflow-x:auto">
     <table class="sem-table"><tr><th>Dev</th>${semanas.map(s => `<th>${s.label}${s.actual ? ' (actual)' : ''}</th>`).join('')}</tr>`;
   for (const d of DEVS_CU) {
@@ -1216,8 +1230,7 @@ function renderBugsSemanal() {
   for (const d of DEVS_LINEAR) {
     h += `<tr><td><span style="color:${d.color}">●</span> ${d.name} <span class="src-pill">Linear</span></td>` + semanas.map(s => {
       if (!LINEAR) return '<td>—</td>';
-      const xs = d.frentes.map(k => linearFrente(k, s.desde, s.hasta));
-      return xs.some(x => x.conFecha) ? `<td><b>${xs.reduce((a, x) => a + x.semana, 0)}</b></td>` : '<td>—</td>';
+      return `<td><b>${linearDe(d.linear, s.desde, s.hasta).semana}</b></td>`;
     }).join('') + '</tr>';
   }
   h += `<tr><td><b>Backlog total al lunes</b></td>` + semanas.map(s => `<td>${fotos[s.wk] ? fotos[s.wk].total : '—'}</td>`).join('') + '</tr>';
