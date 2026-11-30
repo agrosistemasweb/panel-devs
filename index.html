@@ -1176,7 +1176,7 @@ function renderWeekly() {
       <div class="sub">al lunes ${fotoIni(foto, d.id)} − sacó ${x.sacados.length} − pasaron a otro ${x.aOtro.length} + entraron ${x.entraron.length} = hoy ${bugsDe(d.id, allTasks).length} bugs (subtareas)</div>`; })()}
     </div>`;
   }
-  for (const d of DEVS_LINEAR) {
+  for (const d of DEVS.filter(x => x.linear)) {   // también Ignacio, que tiene issues en Linear
     const x = linearDe(d.linear, lunes);
     html += `<div class="kpi">
       <div class="label">${d.name} <span class="src-pill">Linear</span></div>
@@ -1198,7 +1198,7 @@ function renderWeekly() {
         ${en.length ? en.map(filaTarea).join('') : '<div style="font-size:11px; color:var(--text-muted)">Ninguno</div>'}
       </div></div>`;
   }
-  for (const d of DEVS_LINEAR) {
+  for (const d of DEVS.filter(x => x.linear)) {   // también Ignacio, que tiene issues en Linear
     const xs = [];
     if (LINEAR) for (const p of LINEAR.proyectos) for (const i of p.issues)
       if (i.a === d.linear && i.c && Date.parse(i.c) >= lunes) xs.push(i);
@@ -1240,7 +1240,7 @@ function renderBugsSemanal() {
       return `<td>${av ? `<b style="color:#22c55e">−${av.sacados}</b>${av.aOtro != null ? ` <span style="color:var(--text-muted)">−${av.aOtro}</span>` : ''} <b style="color:#f97316">+${av.entraron}</b>` : '—'}${ini}</td>`;
     }).join('') + '</tr>';
   }
-  for (const d of DEVS_LINEAR) {
+  for (const d of DEVS.filter(x => x.linear)) {   // también Ignacio, que tiene issues en Linear
     h += `<tr><td><span style="color:${d.color}">●</span> ${d.name} <span class="src-pill">Linear</span></td>` + semanas.map(s => {
       if (!LINEAR) return '<td>—</td>';
       return `<td><b>${linearDe(d.linear, s.desde, s.hasta).semana}</b></td>`;
