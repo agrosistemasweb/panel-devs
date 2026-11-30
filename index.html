@@ -315,11 +315,42 @@ function bugKey(t) {
 }
 // Universo del contador: todas las tarjetas del módulo elegido (también las terminadas, para el %).
 function bugsUniverse() {
-  return allTasks.filter(t => currentSprint === 'all' || t.list_id === currentSprint);
+  return allTasks.filter(t => {
+    if (currentSprint !== 'all' && t.list_id !== currentSprint) return false;
+    if (currentCutoff && t.date_created && t.date_created > currentCutoff) return false;
+    if (selectedWeek !== null && !(t.date_updated >= selectedWeek && t.date_updated < selectedWeek + 7*86400000)) return false;
+    return true;
+  });
+}
+function sinFiltros() { return currentSprint === 'all' && !currentCutoff && selectedWeek === null; }
+// Último merge a staging (promoción), del resumen que publica el centinela.
+function ultimaPromocion() {
+  const p = PRS && (PRS.promociones || [])[0];
+  if (!p) return '';
+  const f = new Date(p.fecha);
+  return `último merge a staging <b style="color:var(--text)">${f.toLocaleDateString('es-AR', {day:'2-digit', month:'2-digit'})} ${f.toLocaleTimeString('es-AR', {hour:'2-digit', minute:'2-digit'})}</b> (#${p.n}${p.prs ? `, ${p.prs} PRs` : ''})`;
 }
 // Bugs abiertos de un dev: tareas y subtareas asignadas a él en pendiente / reabierta / en curso.
+// 30/11 (Lorena: «todos están asignados»): una subtarea sin asignado propio es del asignado de su PADRE (el punto es
+// de un mismo dev). Si el padre está con QA (Lorena / Laura), el bug todavía no pasó al dev: se cuenta como «En QA».
+const QA_IDS = [174607180, 118075668];
+function asignadosDe(t) {
+  if (t.assignees.length || !t.parent) return t.assignees;
+  const pa = tasksById[t.parent];
+  return pa ? pa.assignees : [];
+}
+// Dueño de un bug: { dev } si es de un dev de ClickUp, si no { cat: 'qa' | 'fluctum' | 'otros' | 'nadie' }.
+function dueno(t) {
+  const a = asignadosDe(t);
+  const d = DEVS_CU.find(x => a.includes(x.id));
+  if (d) return { dev: d.id };
+  if (!a.length) return { cat: 'nadie' };
+  if (a.some(x => QA_IDS.includes(x))) return { cat: 'qa' };
+  if (DEV_MERGE && a.includes(DEV_MERGE.id)) return { cat: 'fluctum' };
+  return { cat: 'otros' };
+}
 function bugsDe(devId, uni) {
-  return uni.filter(t => bugKey(t) && t.assignees.includes(devId));
+  return uni.filter(t => bugKey(t) && dueno(t).dev === devId);
 }
 // Foto semanal del backlog (KV, clave devs_bugs_cero): la primera lectura de cada semana guarda qué bugs abiertos tenía
 // cada dev (ids). «Sacó» = de esos, los que ya no están en pendiente / reabierta / en curso; «entraron» = los suyos que
@@ -357,7 +388,7 @@ function fotoSemanal(uni) {
     delete f.ids;
   }
   const ids = {};
-  for (const t of uni) if (bugKey(t)) ids[t.id] = (DEVS_CU.find(d => t.assignees.includes(d.id)) || { id: 0 }).id;
+  for (const t of uni) if (bugKey(t)) ids[t.id] = dueno(t).dev || 0;
   const foto = { ts: Date.now(), total: Object.keys(ids).length, devs: {}, ids };
   for (const d of DEVS_CU) foto.devs[d.id] = bugsDe(d.id, uni).length;
   if (PRS) foto.prs = PRS.total;
@@ -510,24 +541,34 @@ async function discoverSprints() {
   return JSON.parse(JSON.stringify(STAGING_LISTS));
 }
 
+// 30/11: páginas en tandas de 6 en paralelo (en serie, en frío, eran ~17 s: 12 páginas por lista a ~1,4 s cada una).
+const PAGE_CHUNK = 6;
+async function fetchPage(listId, page) {
+  for (let i = 1; i <= 4; i++) {        // reintento ante 429 / caída momentánea del worker
+    try {
+      const r = await fetch(`${PROXY}/api/tasks?list_id=${listId}&page=${page}&include_closed=true&subtasks=true`);
+      if (r.ok) return await r.json();
+    } catch (e) { console.warn('fetch', listId, page, e); }
+    await new Promise(res => setTimeout(res, 1500 * i));
+  }
+  throw new Error(`No se pudo leer la lista ${listId} (página ${page})`);
+}
 async function fetchList(listId) {
   const tasks = [];
-  let page = 0;
+  const first = await fetchPage(listId, 0);
+  for (const t of (first.tasks || [])) tasks.push(normalizeTask(t, listId));
+  if (!(first.tasks || []).length || first.last_page === true) return tasks;
+  let page = 1;
   while (page < 60) {
-    let data = null;
-    for (let i = 1; i <= 4; i++) {        // reintento ante 429 / caída momentánea del worker
-      try {
-        const r = await fetch(`${PROXY}/api/tasks?list_id=${listId}&page=${page}&include_closed=true&subtasks=true`);
-        if (r.ok) { data = await r.json(); break; }
-      } catch (e) { console.warn('fetch', listId, page, e); }
-      await new Promise(res => setTimeout(res, 1500 * i));
+    const lote = [];
+    for (let i = 0; i < PAGE_CHUNK && page < 60; i++, page++) lote.push(page);
+    const res = await Promise.all(lote.map(pg => fetchPage(listId, pg)));
+    let fin = false;
+    for (const d of res) {             // ClickUp NO garantiza 100 por página: cortar por last_page
+      for (const t of (d.tasks || [])) tasks.push(normalizeTask(t, listId));
+      if (!(d.tasks || []).length || d.last_page === true) fin = true;
     }
-    if (!data) throw new Error(`No se pudo leer la lista ${listId} (página ${page})`);
-    const batch = data.tasks || [];
-    for (const t of batch) tasks.push(normalizeTask(t, listId));
-    // ClickUp NO garantiza 100 por página: cortar por last_page.
-    if (!batch.length || data.last_page === true) break;
-    page++;
+    if (fin) break;
   }
   return tasks;
 }
@@ -736,7 +777,7 @@ function renderTotalizers() {
   const pct = uni.length ? Math.floor((uni.length - tot.total) * 100 / uni.length) : 100;
   const mods = Object.values(SPRINTS).filter(m => currentSprint === 'all' || m.id === currentSprint)
     .map(m => `${m.name.split(' ')[0]} <b style="color:var(--text)">${porMod(m.id)}</b>`).join(' · ');
-  const foto = currentSprint === 'all' ? BUGS_SEM[weekKeyOf(new Date())] : null;
+  const foto = sinFiltros() ? BUGS_SEM[weekKeyOf(new Date())] : null;
   const delta = foto ? tot.total - foto.total : null;
   const buckets = [
     { key:'bugs', label:'Bugs cero', color: tot.total ? '#ef4444' : '#22c55e',
@@ -756,7 +797,7 @@ function renderTotalizers() {
           <div class="tot-value" style="color:#8b5cf6">${PRS ? PRS.total : '—'}</div>
           <div class="tot-ps">${PRS ? `<span><span class="lbl">Aprob.</span> <b>${(PRS.revision || {}).aprobado || 0}</b></span><span><span class="lbl">Draft</span> <b>${PRS.draft}</b></span>` : ''}</div>
         </div>
-        <div class="tot-sub">${PRS ? `mergeados esta semana <b style="color:var(--text)">${mer}</b> · +30 días <b style="color:var(--text)">${PRS.edad.mas30}</b> · leído ${new Date(PRS.ts).toLocaleTimeString('es-AR', {hour:'2-digit', minute:'2-digit'})}` : 'sin datos del centinela'}</div>
+        <div class="tot-sub">${PRS ? `mergeados a development esta semana <b style="color:var(--text)">${mer}</b> · ${ultimaPromocion()} · leído ${new Date(PRS.ts).toLocaleTimeString('es-AR', {hour:'2-digit', minute:'2-digit'})}` : 'sin datos del centinela'}</div>
       </div>`;
       continue;
     }
@@ -930,7 +971,7 @@ function renderDrill(tasks) {
   const groupsByDev = { _un: [] };
   for (const d of DEVS_CU) groupsByDev[d.id] = [];
   for (const t of pool) {
-    const d = DEVS_CU.find(x => t.assignees.includes(x.id));
+    const d = DEVS_CU.find(x => x.id === dueno(t).dev);
     if (d) groupsByDev[d.id].push(t); else groupsByDev._un.push(t);
   }
 
@@ -968,24 +1009,6 @@ function renderDrill(tasks) {
   }
   html += `</div>`;
 
-  // Sin asignar al final si las hay
-  if (groupsByDev._un.length) {
-    html += `<div style="background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:14px 16px; margin-top:16px;">
-      <div style="font-size:13px; font-weight:600; margin-bottom:10px;">Sin dev asignado (sin asignar o a nombre de otros) <span style="color:var(--text-muted); font-weight:400; margin-left:6px">${groupsByDev._un.length}</span></div>`;
-    for (const t of groupsByDev._un) {
-      const sc = STATUS_COLORS[t.status] || '#64748b';
-      const days = t.date_updated ? Math.floor((Date.now() - t.date_updated)/86400000) : '?';
-      const asg = (t.assignee_names||[]).join(', ') || '(sin asignar)';
-      html += `<div class="task-row" style="background:var(--surface2); border-radius:6px; margin-bottom:4px;" onclick="openTask('${t.id}')">
-        <span class="sprint-pill">${t.sprint_short}</span>
-        <span style="font-size:9px; padding:1px 5px; border-radius:3px; background:${sc}22; color:${sc}; font-weight:600; text-transform:uppercase;">${t.status}</span>
-        <span class="task-name" title="${escapeHtml(t.name)}">${escapeHtml(t.name)}</span>
-        <span style="font-size:10px; color:var(--text-muted);">${escapeHtml(asg)}</span>
-        <span class="task-days">${days}d</span>
-      </div>`;
-    }
-    html += `</div>`;
-  }
   return html;
 }
 
@@ -1002,7 +1025,7 @@ function renderKanban() {
   // de la semana; Facundo y Matías Martin, sus frentes de Linear (mismas reglas que el Plan migración).
   const uni = bugsUniverse();
   const lunes = startOfWeek(new Date()).getTime();
-  const foto = currentSprint === 'all' ? BUGS_SEM[weekKeyOf(new Date())] : null;
+  const foto = sinFiltros() ? BUGS_SEM[weekKeyOf(new Date())] : null;
   const chip = (lbl, n, color) => `<span><span class="lbl" style="color:${color}">${lbl}</span> <b>${n}</b></span>`;
   let html = '<div class="kpis" style="grid-template-columns:repeat(auto-fill,minmax(240px,1fr))">';
   for (const d of DEVS_CU) {
@@ -1017,17 +1040,9 @@ function renderKanban() {
         <div class="tot-ps">${chip('Pend', n('pending'), '#94a3b8')}${chip('Reab', n('reab'), '#f97316')}${chip('Curso', n('dev'), '#3b82f6')}</div>
       </div>
       <div class="tot-sub">bugs abiertos a su nombre · meta 0</div>
-      <div class="tot-sem">${av ? `Esta semana: sacó <b style="color:#22c55e">${av.sacados}</b> · entraron <b style="color:#f97316">${av.entraron}</b> · al lunes <b>${ini}</b>, hoy <b>${xs.length}</b>` : 'Esta semana: sin foto del lunes (sólo con «Insumos y Contable»)'}${(() => { const pr = prsDe(d.id); return pr ? `<br>PRs abiertos <b>${pr.n}</b>${pr.aprobado ? ` (${pr.aprobado} aprobados)` : ''}` : ''; })()}</div>
+      <div class="tot-sem">${av ? `Esta semana: sacó <b style="color:#22c55e">${av.sacados}</b> · entraron <b style="color:#f97316">${av.entraron}</b> · al lunes <b>${ini}</b>, hoy <b>${xs.length}</b>` : 'Esta semana: la comparación con el lunes se ve sin filtros (Insumos y Contable, sin corte ni semana)'}${(() => { const pr = prsDe(d.id); return pr ? `<br>PRs abiertos <b>${pr.n}</b>${pr.aprobado ? ` (${pr.aprobado} aprobados)` : ''}` : ''; })()}</div>
     </div>`;
   }
-  const sinDev = uni.filter(t => bugKey(t) && !DEVS_CU.some(d => t.assignees.includes(d.id)));
-  const sinNadie = sinDev.filter(t => !t.assignees.length).length;
-  html += `<div class="tot-card" onclick="toggleDrill('bugs')">
-      <div class="tot-label"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#ef4444"></span>Sin dev asignado <span class="src-pill">ClickUp</span></div>
-      <div class="tot-row"><div class="tot-value" style="color:${sinDev.length ? '#ef4444' : '#22c55e'}">${sinDev.length}</div>
-        <div class="tot-ps">${chip('Nadie', sinNadie, '#94a3b8')}${chip('Otros', sinDev.length - sinNadie, '#94a3b8')}</div></div>
-      <div class="tot-sub">hay que asignarlas a un dev (Otros = QA u otra persona)</div>
-    </div>`;
   for (const d of DEVS_LINEAR) {
     let cuerpo, abiertos = 0, semana = 0, conFecha = false;
     if (!LINEAR) cuerpo = `<div class="tot-sub">${LINEAR_ERR ? 'No se pudo leer Linear: ' + escapeHtml(LINEAR_ERR) : 'Esperando datos de Linear…'}</div>`;
@@ -1059,9 +1074,9 @@ function renderKanban() {
       <div class="tot-label"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:${DEV_MERGE.color}"></span>${DEV_MERGE.name} <span class="src-pill">Merge</span></div>
       <div class="tot-row">
         <div class="tot-value" style="color:${DEV_MERGE.color}">${PRS ? PRS.total : '—'}</div>
-        <div class="tot-ps">${PRS ? `<span><span class="lbl">Merge sem.</span> <b>${m[wk] || 0}</b></span><span><span class="lbl">Sem. ant.</span> <b>${m[ant] || 0}</b></span>` : ''}</div>
+        <div class="tot-ps">${PRS ? `<span><span class="lbl">Merge sem.</span> <b>${m[wk] || 0}</b></span><span><span class="lbl">Sem. ant.</span> <b>${m[ant] || 0}</b></span><span><span class="lbl">A staging sem.</span> <b>${(PRS.promociones || []).filter(x => weekKeyOf(new Date(x.fecha)) === wk).length}</b></span>` : ''}</div>
       </div>
-      <div class="tot-sub">PRs abiertos en agrosys vs mergeados${PRS ? ` · aprobados sin mergear <b style="color:var(--text)">${(PRS.revision || {}).aprobado || 0}</b>` : ''}</div>
+      <div class="tot-sub">PRs abiertos en agrosys vs mergeados a development${PRS ? ` · aprobados sin mergear <b style="color:var(--text)">${(PRS.revision || {}).aprobado || 0}</b><br>${ultimaPromocion()}` : ''}</div>
       ${foto && foto.prs != null && PRS ? `<div class="tot-sem">Al lunes había <b>${foto.prs}</b> abiertos, hoy <b>${PRS.total}</b></div>` : ''}
     </div>`;
   }
@@ -1207,6 +1222,7 @@ function renderBugsSemanal() {
   }
   h += `<tr><td><b>Backlog total al lunes</b></td>` + semanas.map(s => `<td>${fotos[s.wk] ? fotos[s.wk].total : '—'}</td>`).join('') + '</tr>';
   h += `<tr><td><span style="color:#8b5cf6">●</span> PRs mergeados <span class="src-pill">Matías Fluctum</span></td>` + semanas.map(s => `<td><b>${PRS ? ((PRS.mergeados || {})[s.wk] || 0) : '—'}</b></td>`).join('') + '</tr>';
+  h += `<tr><td><span style="color:#8b5cf6">●</span> Merges a staging (promociones)</td>` + semanas.map(s => { if (!PRS) return '<td>—</td>'; const xs = (PRS.promociones || []).filter(x => weekKeyOf(new Date(x.fecha)) === s.wk); return `<td><b>${xs.length}</b>${xs.length ? ` <span style="color:var(--text-muted)">(${xs.reduce((a, x) => a + (x.prs || 0), 0)} PRs)</span>` : ''}</td>`; }).join('') + '</tr>';
   h += `<tr><td>PRs abiertos al lunes</td>` + semanas.map(s => `<td>${fotos[s.wk] && fotos[s.wk].prs != null ? fotos[s.wk].prs : '—'}</td>`).join('') + '</tr>';
   return h + '</table></div>';
 }
@@ -1426,17 +1442,40 @@ function rebuildSprintFilter() {
   }
 }
 
+// 30/11: primera pintura al instante con la última lectura guardada en este navegador; ClickUp se lee detrás.
+const CACHE_TAREAS = 'panelDevs.tareas.v1';
+function leerCacheTareas() {
+  try { const c = JSON.parse(localStorage.getItem(CACHE_TAREAS) || 'null'); return c && c.tasks ? c : null; }
+  catch (e) { return null; }
+}
+function guardarCacheTareas() {
+  try { localStorage.setItem(CACHE_TAREAS, JSON.stringify({ ts: Date.now(), tasks: allTasks })); }
+  catch (e) { console.warn('cache tareas', e); }
+}
+
 async function init() {
-  document.getElementById('content').innerHTML = '<div class="loading"><div class="spinner"></div>Cargando datos de ClickUp…</div>';
+  const cache = !allTasks.length && leerCacheTareas();
+  if (cache) {
+    SPRINTS = await discoverSprints(); rebuildSprintFilter();
+    allTasks = cache.tasks; tasksById = {};
+    for (const t of allTasks) tasksById[t.id] = t;
+    await Promise.all([loadHist(), fetchPrs(), loadBugsSem()]);
+    document.getElementById('lastUpdated').textContent = `Datos de las ${new Date(cache.ts).toLocaleTimeString('es-AR')} · actualizando desde ClickUp…`;
+    document.getElementById('weekLabel').textContent = weekLabel(new Date());
+    render();
+  }
+  if (!allTasks.length) document.getElementById('content').innerHTML = '<div class="loading"><div class="spinner"></div>Cargando datos de ClickUp…</div>';
   await loadHist();
   SPRINTS = await discoverSprints();
   rebuildSprintFilter();
   const lin = Promise.all([fetchLinear(), fetchPrs(), loadBugsSem()]);
   try { allTasks = await fetchAllTasks(); }
   catch (e) {
+    if (allTasks.length) { document.getElementById('lastUpdated').textContent += ` · ⚠ ${e.message}`; return; }
     document.getElementById('content').innerHTML = `<div class="empty">⚠ ${escapeHtml(e.message)}. Probá «Actualizar» en un momento.</div>`;
     return;
   }
+  guardarCacheTareas();
   await lin;
   tasksById = {};
   for (const t of allTasks) tasksById[t.id] = t;
