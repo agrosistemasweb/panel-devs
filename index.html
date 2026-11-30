@@ -99,7 +99,7 @@ body { font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif
 
 .weekly-detail { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:14px; }
 @media (max-width:1200px) { .weekly-detail { grid-template-columns:1fr; } }
-.weekly-dev { background:var(--surface2); border:1px solid var(--border); border-radius:10px; padding:12px; }
+.weekly-dev { background:var(--surface2); border:1px solid var(--border); border-radius:10px; padding:12px; min-width:0; }
 .weekly-dev-header { font-size:13px; font-weight:600; margin-bottom:8px; display:flex; align-items:center; gap:8px; }
 .weekly-events { display:flex; flex-direction:column; gap:5px; max-height:320px; overflow-y:auto; }
 .weekly-event { padding:6px 8px; background:var(--bg); border-radius:5px; font-size:11px; display:flex; gap:6px; align-items:center; cursor:pointer; }
@@ -165,7 +165,6 @@ body { font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif
     <span class="last-updated" id="lastUpdated">—</span>
     <button class="btn" id="exportCsvBtn">Exportar CSV</button>
     <button class="btn" id="exportPdfBtn">Exportar PDF</button>
-    <button class="btn" id="resetHistBtn" title="Borra el historial local de asignaciones por dev">Reset historial</button>
     <button class="btn" id="refreshBtn">Actualizar</button>
   </div>
 </div>
@@ -760,7 +759,7 @@ function render() {
   const c = document.getElementById('content');
   if (currentTab === 'kanban') c.innerHTML = renderKanban();
   else if (currentTab === 'weekly') c.innerHTML = renderWeekly();
-  else if (currentTab === 'history') c.innerHTML = renderBugsSemanal() + renderHistory();
+  else if (currentTab === 'history') c.innerHTML = renderBugsSemanal();
 }
 
 // ============================================================
@@ -1137,74 +1136,79 @@ function renderKanban() {
   return html;
 }
 
+// 30/11 (Lorena: «todo lo que no nos dé un dato real, sacarlo»). Antes «Esta semana» contaba las tareas del dev que
+// cualquiera tocó en la semana (date_updated), y eso no es avance del dev. Ahora:
+//   ClickUp: «sacó» = bugs de su backlog del lunes (foto exacta) que hoy ya no están en pendiente / reabierta / en curso;
+//            «entraron» = bugs que hoy son suyos y el lunes no (nuevos, reabiertos o reasignados).
+//   Linear:  issues asignados a él con fecha de cierre real (completedAt) en la semana.
+function filaTarea(t) {
+  const c = STATUS_COLORS[t.status] || '#64748b';
+  return `<div class="weekly-event" onclick="openTask('${t.id}')">
+    <span class="ev-status" style="background:${c}22; color:${c}">${t.status}</span>
+    <span class="sprint-pill">${t.sprint_short}</span>
+    <span class="task-name" style="flex:1; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;" title="${escapeHtml(t.name)}">${escapeHtml(t.name)}</span>
+  </div>`;
+}
 function renderWeekly() {
   const wk = weekKeyOf(new Date());
-  const anchor = STATE.anchor_ms;
-  const anchorDate = anchor ? new Date(anchor) : null;
-
-  // KPIs: por cada dev, traer tareas trackeadas esta semana + las que llegaron a Listo QA / Terminado
-  let html = '';
-  html += `<div style="background:var(--surface); border:1px solid var(--border); border-radius:10px; padding:10px 14px; margin-bottom:14px; font-size:12px; color:var(--text-muted);">
-    📌 Tracking activo desde <b style="color:var(--text)">${anchorDate ? anchorDate.toLocaleString('es-AR') : '—'}</b>.
-    Solo se contabilizan tareas de Insumos y Contable (STAGING) asignadas a Tiago, Ignacio y Pablo con movimiento esta semana (a partir del anchor). Facundo y Matías Martin trabajan en Linear: ver «Estado actual» e «Histórico semanal».
+  const foto = BUGS_SEM[wk];
+  const lunes = startOfWeek(new Date()).getTime();
+  let html = `<div style="background:var(--surface); border:1px solid var(--border); border-radius:10px; padding:10px 14px; margin-bottom:14px; font-size:12px; color:var(--text-muted);">
+    📌 Semana <b style="color:var(--text)">${weekLabel(new Date())}</b> · ClickUp (Insumos y Contable, STAGING): se compara el backlog de bugs de cada dev con la foto del lunes
+    ${foto ? `(tomada el <b style="color:var(--text)">${new Date(foto.ts).toLocaleString('es-AR')}</b>)` : '(todavía no hay foto de esta semana)'} ·
+    Linear: issues asignados a cada uno con fecha de cierre en la semana.
   </div>`;
-
-  html += `<div class="kpis">`;
+  if (!foto || !foto.ids) return html + '<div class="empty">Sin foto del lunes: se toma la primera vez que se abre el panel en la semana.</div>';
+  const sacadas = devId => Object.entries(foto.ids).filter(([id, dev]) => dev === devId && (!tasksById[id] || !bugKey(tasksById[id])))
+    .map(([id]) => tasksById[id]).filter(Boolean);
+  const entraron = devId => bugsDe(devId, allTasks).filter(t => foto.ids[t.id] !== devId);
+  html += `<div class="kpis" style="grid-template-columns:repeat(auto-fill,minmax(230px,1fr))">`;
   for (const d of DEVS_CU) {
-    const tracked = trackedThisWeek(d.id);
-    const inQA = tracked.filter(x => QA_STATUSES.has(x.task.status));
     html += `<div class="kpi">
-      <div class="label">${d.name}</div>
-      <div class="value" style="color:${d.color}">${tracked.length}</div>
-      <div class="sub">${inQA.length} llegaron a Listo QA / Terminado</div>
+      <div class="label">${d.name} <span class="src-pill">ClickUp</span></div>
+      <div class="value"><span style="color:#22c55e">−${sacadas(d.id).length}</span> <span style="color:#f97316; font-size:20px">+${entraron(d.id).length}</span></div>
+      <div class="sub">al lunes ${foto.devs[d.id] != null ? foto.devs[d.id] : '—'} · hoy ${bugsDe(d.id, allTasks).length} bugs abiertos</div>
     </div>`;
   }
-  html += `</div>`;
-
-  html += `<div class="weekly-detail">`;
-  for (const d of DEVS_CU) {
-    const tracked = trackedThisWeek(d.id).sort((a,b) => (b.entry.first_seen_ms||0) - (a.entry.first_seen_ms||0));
-    const inQA = tracked.filter(x => QA_STATUSES.has(x.task.status));
-    const inProgress = tracked.filter(x => !QA_STATUSES.has(x.task.status));
-    html += `<div class="weekly-dev">
-      <div class="weekly-dev-header">
-        <div class="dev-avatar" style="width:24px;height:24px;font-size:10px;background:${d.color}">${d.short}</div>${d.name}
-        <span style="color:var(--text-muted); font-size:11px; margin-left:auto">${tracked.length} asignadas</span>
-      </div>
-      <div class="weekly-events">`;
-    if (tracked.length === 0) html += `<div class="empty" style="padding:20px 0">Sin asignaciones esta semana</div>`;
-    if (inQA.length > 0) {
-      html += `<div style="font-size:10px; text-transform:uppercase; color:#22c55e; font-weight:600; margin:4px 0;">✓ Llegaron a Listo QA / Terminado (${inQA.length})</div>`;
-      for (const x of inQA) {
-        const t = x.task;
-        const c = STATUS_COLORS[t.status] || '#22c55e';
-        html += `<div class="weekly-event" onclick="openTask('${t.id}')">
-          <span class="ev-status" style="background:${c}22; color:${c}">${t.status}</span>
-          <span class="sprint-pill">${t.sprint_short}</span>
-          <span class="task-name" style="flex:1; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;" title="${escapeHtml(t.name)}">${escapeHtml(t.name)}</span>
-        </div>`;
-      }
-    }
-    if (inProgress.length > 0) {
-      html += `<div style="font-size:10px; text-transform:uppercase; color:var(--text-muted); font-weight:600; margin:8px 0 4px;">En progreso (${inProgress.length})</div>`;
-      for (const x of inProgress) {
-        const t = x.task;
-        const c = STATUS_COLORS[t.status] || '#64748b';
-        html += `<div class="weekly-event" onclick="openTask('${t.id}')">
-          <span class="ev-status" style="background:${c}22; color:${c}">${t.status}</span>
-          <span class="sprint-pill">${t.sprint_short}</span>
-          <span class="task-name" style="flex:1; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;" title="${escapeHtml(t.name)}">${escapeHtml(t.name)}</span>
-        </div>`;
-      }
-    }
-    html += `</div></div>`;
+  for (const d of DEVS_LINEAR) {
+    const x = linearDe(d.linear, lunes);
+    html += `<div class="kpi">
+      <div class="label">${d.name} <span class="src-pill">Linear</span></div>
+      <div class="value" style="color:#22c55e">${LINEAR ? x.semana : '—'}</div>
+      <div class="sub">issues cerrados esta semana · abiertos hoy ${LINEAR ? x.curso + x.pend : '—'}</div>
+    </div>`;
   }
-  html += `</div>`;
-  return html;
+  html += `</div><div class="weekly-detail">`;
+  for (const d of DEVS_CU) {
+    const sa = sacadas(d.id), en = entraron(d.id);
+    html += `<div class="weekly-dev">
+      <div class="weekly-dev-header"><div class="dev-avatar" style="width:24px;height:24px;font-size:10px;background:${d.color}">${d.short}</div>${d.name}</div>
+      <div class="weekly-events">
+        <div style="font-size:10px; text-transform:uppercase; color:#22c55e; font-weight:600; margin:4px 0;">✓ Sacó del backlog (${sa.length}) — estado de hoy</div>
+        ${sa.length ? sa.map(filaTarea).join('') : '<div style="font-size:11px; color:var(--text-muted)">Ninguno todavía</div>'}
+        <div style="font-size:10px; text-transform:uppercase; color:#f97316; font-weight:600; margin:8px 0 4px;">+ Entraron (${en.length}) — nuevos, reabiertos o reasignados</div>
+        ${en.length ? en.map(filaTarea).join('') : '<div style="font-size:11px; color:var(--text-muted)">Ninguno</div>'}
+      </div></div>`;
+  }
+  for (const d of DEVS_LINEAR) {
+    const xs = [];
+    if (LINEAR) for (const p of LINEAR.proyectos) for (const i of p.issues)
+      if (i.a === d.linear && i.c && Date.parse(i.c) >= lunes) xs.push(i);
+    html += `<div class="weekly-dev">
+      <div class="weekly-dev-header"><div class="dev-avatar" style="width:24px;height:24px;font-size:10px;background:${d.color}">${d.short}</div>${d.name} <span class="src-pill">Linear</span></div>
+      <div class="weekly-events">
+        <div style="font-size:10px; text-transform:uppercase; color:#22c55e; font-weight:600; margin:4px 0;">✓ Cerró esta semana (${xs.length})</div>
+        ${xs.length ? xs.map(i => `<a class="weekly-event" href="${escapeHtml(i.u)}" target="_blank" style="color:var(--text); text-decoration:none">
+          <span class="ev-status" style="background:#22c55e22; color:#22c55e">${escapeHtml(i.st)}</span>
+          <span class="sprint-pill">${escapeHtml(i.id)}</span>
+          <span class="task-name" style="flex:1; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;" title="${escapeHtml(i.t)}">${escapeHtml(i.t)}</span></a>`).join('')
+          : `<div style="font-size:11px; color:var(--text-muted)">${LINEAR ? 'Ninguno todavía' : 'Esperando datos de Linear…'}</div>`}
+      </div></div>`;
+  }
+  return html + `</div>`;
 }
 
-// 30/11: avance semanal de Bugs cero por dev. Sacados = tarjetas suyas que salieron de pendiente/reabierta/en curso y
-// se movieron esa semana; «al lunes» = foto del backlog guardada en KV la primera vez que se abrió el panel esa semana.
+// 30/11: avance semanal de Bugs cero por dev, con la foto exacta del lunes (KV devs_bugs_cero): sacados y entraron.
 function renderBugsSemanal() {
   const uni = bugsUniverse();
   const hoy = new Date(), semanas = [];
@@ -1235,119 +1239,13 @@ function renderBugsSemanal() {
   }
   h += `<tr><td><b>Backlog total al lunes</b></td>` + semanas.map(s => `<td>${fotos[s.wk] ? fotos[s.wk].total : '—'}</td>`).join('') + '</tr>';
   h += `<tr><td><span style="color:#8b5cf6">●</span> PRs mergeados <span class="src-pill">Matías Fluctum</span></td>` + semanas.map(s => `<td><b>${PRS ? ((PRS.mergeados || {})[s.wk] || 0) : '—'}</b></td>`).join('') + '</tr>';
-  h += `<tr><td><span style="color:#8b5cf6">●</span> Merges a staging (promociones)</td>` + semanas.map(s => { if (!PRS) return '<td>—</td>'; const xs = (PRS.promociones || []).filter(x => weekKeyOf(new Date(x.fecha)) === s.wk); return `<td><b>${xs.length}</b>${xs.length ? ` <span style="color:var(--text-muted)">(${xs.reduce((a, x) => a + (x.prs || 0), 0)} PRs)</span>` : ''}</td>`; }).join('') + '</tr>';
+  h += `<tr><td><span style="color:#8b5cf6">●</span> Merges a staging (promociones)</td>` + semanas.map(s => { if (!PRS) return '<td>—</td>'; const xs = (PRS.promociones || []).filter(x => weekKeyOf(new Date(x.fecha)) === s.wk); return `<td><b>${xs.length}</b>${xs.length && xs.every(x => x.prs) ? ` <span style="color:var(--text-muted)">(${xs.reduce((a, x) => a + x.prs, 0)} PRs)</span>` : ''}</td>`; }).join('') + '</tr>';
   h += `<tr><td>PRs abiertos al lunes</td>` + semanas.map(s => `<td>${fotos[s.wk] && fotos[s.wk].prs != null ? fotos[s.wk].prs : '—'}</td>`).join('') + '</tr>';
   return h + '</table></div>';
 }
 
-function renderHistory() {
-  const today = new Date();
-  const weeks = [];
-  for (let i = 7; i >= 0; i--) {
-    const d = new Date(today); d.setDate(d.getDate() - i*7);
-    const s = startOfWeek(d);
-    weeks.push({ start: s.getTime(), label: weekLabel(s), current: i===0 });
-  }
-  const tasks = filteredTasks();
-
-  const dataByWeek = weeks.map(w => {
-    const end = w.start + 7*86400000;
-    const perDev = {};
-    for (const d of DEVS_CU) {
-      const dt = tasksForDev(d.id, tasks);
-      const moved = dt.filter(t => t.date_updated >= w.start && t.date_updated < end);
-      const done = dt.filter(t => {
-        const close = t.date_closed || t.date_done;
-        return close && close >= w.start && close < end;
-      });
-      perDev[d.id] = { moved: moved.length, done: done.length };
-    }
-    return { ...w, perDev };
-  });
-
-  let max = 1;
-  for (const wd of dataByWeek) for (const d of DEVS_CU) max = Math.max(max, wd.perDev[d.id].moved);
-
-  let html = `<div class="weekly-section">
-    <h2>Histórico semanal — tareas movidas (date_updated)</h2>
-    <div class="chart-legend">`;
-  for (const d of DEVS_CU) html += `<div class="legend-item"><span class="legend-dot" style="background:${d.color}"></span>${d.name}</div>`;
-  html += `</div><div class="chart-wrap"><div class="chart">`;
-  for (const wd of dataByWeek) {
-    const isSel = selectedWeek === wd.start;
-    html += `<div class="week-col" onclick="selectWeek(${wd.start})" style="cursor:pointer; ${isSel?'background:var(--surface2); border-radius:8px;':''}"><div class="week-bars">`;
-    for (const d of DEVS_CU) {
-      const v = wd.perDev[d.id].moved;
-      const h = (v/max) * 150;
-      html += `<div class="week-bar" style="height:${h}px; background:${d.color}" title="${d.name}: ${v} movidas, ${wd.perDev[d.id].done} done"></div>`;
-    }
-    html += `</div><div class="week-label ${wd.current?'current':''}" style="${isSel?'color:var(--accent); font-weight:700':''}">${wd.label}</div></div>`;
-  }
-  html += `</div></div>`;
-
-  html += `<h2 style="margin-top:24px">Movimientos / Finalizadas por semana</h2>
-    <div style="font-size:11px; color:var(--text-muted); margin-bottom:6px;">Cada celda: <b>movidas</b> / <b style="color:var(--success)">done</b></div>
-    <div style="overflow-x:auto; margin-top:10px;">
-    <table style="width:100%; border-collapse:collapse; font-size:13px;">
-    <thead><tr style="background:var(--surface2)">
-      <th style="text-align:left; padding:8px 10px; border-bottom:1px solid var(--border)">Semana</th>`;
-  for (const d of DEVS_CU) html += `<th style="text-align:center; padding:8px 10px; border-bottom:1px solid var(--border); color:${d.color}">${d.short}</th>`;
-  html += `<th style="text-align:center; padding:8px 10px; border-bottom:1px solid var(--border)">Total</th></tr></thead><tbody>`;
-  for (const wd of [...dataByWeek].reverse()) {
-    let totalM = 0, totalD = 0;
-    const isSel = selectedWeek === wd.start;
-    html += `<tr onclick="selectWeek(${wd.start})" style="cursor:pointer; ${isSel?'background:var(--surface2)':''}"><td style="padding:8px 10px; border-bottom:1px solid var(--border); ${wd.current?'color:var(--accent); font-weight:600':''} ${isSel?'color:var(--accent); font-weight:700':''}">${wd.label}${wd.current?' (actual)':''}</td>`;
-    for (const d of DEVS_CU) {
-      const m = wd.perDev[d.id].moved;
-      const v = wd.perDev[d.id].done;
-      totalM += m; totalD += v;
-      html += `<td style="text-align:center; padding:8px 10px; border-bottom:1px solid var(--border)"><b>${m}</b> <span style="color:var(--text-muted)">/</span> <b style="color:var(--success)">${v}</b></td>`;
-    }
-    html += `<td style="text-align:center; padding:8px 10px; border-bottom:1px solid var(--border); font-weight:600"><b>${totalM}</b> <span style="color:var(--text-muted)">/</span> <b style="color:var(--success)">${totalD}</b></td></tr>`;
-  }
-  html += `</tbody></table></div></div>`;
-
-  // Detalle de la semana seleccionada
-  if (selectedWeek !== null) {
-    const wd = dataByWeek.find(w => w.start === selectedWeek);
-    if (wd) {
-      const end = wd.start + 7*86400000;
-      html += `<div class="weekly-section" style="margin-top:20px">
-        <div style="display:flex; align-items:center; gap:10px; margin-bottom:14px;">
-          <h2 style="font-size:15px; margin:0;">Detalle semana ${wd.label}${wd.current?' (actual)':''}</h2>
-          <button class="btn" style="margin-left:auto" onclick="selectWeek(null)">✕ Limpiar selección</button>
-        </div>
-        <div class="weekly-detail">`;
-      for (const d of DEVS_CU) {
-        const dt = tasksForDev(d.id, tasks).filter(t => t.date_updated >= wd.start && t.date_updated < end).sort((a,b)=>b.date_updated-a.date_updated);
-        const doneInWeek = dt.filter(t => {
-          const close = t.date_closed || t.date_done;
-          return close && close >= wd.start && close < end;
-        }).length;
-        html += `<div class="weekly-dev">
-          <div class="weekly-dev-header">
-            <div class="dev-avatar" style="width:24px;height:24px;font-size:10px;background:${d.color}">${d.short}</div>${d.name}
-            <span style="color:var(--text-muted); font-size:11px; margin-left:auto">${dt.length} mov · ${doneInWeek} done</span>
-          </div>
-          <div class="weekly-events">`;
-        if (!dt.length) html += `<div class="empty" style="padding:20px 0">Sin movimientos</div>`;
-        for (const t of dt) {
-          const c = STATUS_COLORS[t.status] || '#64748b';
-          const parentInfo = t.parent && tasksById[t.parent] ? ` · ↑ ${escapeHtml(tasksById[t.parent].name.slice(0,40))}` : '';
-          html += `<div class="weekly-event" onclick="openTask('${t.id}')">
-            <span class="ev-status" style="background:${c}22; color:${c}">${t.status}</span>
-            <span class="sprint-pill">${t.sprint_short}</span>
-            <span class="task-name" style="flex:1; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;" title="${escapeHtml(t.name)}${parentInfo}">${escapeHtml(t.name)}${parentInfo}</span>
-          </div>`;
-        }
-        html += `</div></div>`;
-      }
-      html += `</div></div>`;
-    }
-  }
-
-  return html;
-}
+// 30/11: se sacó el gráfico «tareas movidas (date_updated)»: sólo veía la ÚLTIMA actualización de cada tarea y no era
+// un dato real del avance por semana. Queda la tabla exacta de renderBugsSemanal().
 
 function selectWeek(start) {
   selectedWeek = (selectedWeek === start) ? null : start;
@@ -1417,13 +1315,6 @@ document.querySelectorAll('.tab').forEach(b => b.addEventListener('click', () =>
 document.getElementById('sprintFilter').addEventListener('change', e => { currentSprint = e.target.value; render(); });
 document.getElementById('viewFilter').addEventListener('change', e => { currentView = e.target.value; render(); });
 document.getElementById('refreshBtn').addEventListener('click', () => init());
-document.getElementById('resetHistBtn').addEventListener('click', async () => {
-  if (confirm('¿Reiniciar el tracking? Borra los snapshots semanales y vuelve a empezar a medir desde HOY en adelante.')) {
-    STATE = { anchor_ms: Date.now(), weeks: {}, task_developer: {} };
-    await saveHist();
-    render();
-  }
-});
 document.getElementById('exportCsvBtn').addEventListener('click', exportCsv);
 document.getElementById('exportPdfBtn').addEventListener('click', exportPdf);
 
@@ -1496,8 +1387,7 @@ async function init() {
   if (fotoSemanal(allTasks)) saveBugsSem();
   const anchorTxt = STATE.anchor_ms ? new Date(STATE.anchor_ms).toLocaleDateString('es-AR') : '—';
   const wk = weekKeyOf(new Date());
-  const tracked = Object.keys(STATE.weeks[wk] || {}).length;
-  document.getElementById('lastUpdated').textContent = 'Actualizado ' + new Date().toLocaleTimeString('es-AR') + ` · ${allTasks.length} tareas · anchor ${anchorTxt} · ${tracked} trackeadas`;
+  document.getElementById('lastUpdated').textContent = 'Actualizado ' + new Date().toLocaleTimeString('es-AR') + ` · ${allTasks.length} tareas`;
   document.getElementById('weekLabel').textContent = weekLabel(new Date());
   render();
 }
