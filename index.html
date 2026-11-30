@@ -1066,7 +1066,9 @@ function renderKanban() {
         <div class="tot-value" style="color:${total ? d.color : '#22c55e'}">${total}</div>
         <div class="tot-ps">${chip('Pend', n('pending'), '#94a3b8')}${chip('Reab', n('reab'), '#f97316')}${chip('Curso', n('dev'), '#3b82f6')}${linAb ? chip('Linear', linAb, '#10b981') : ''}</div>
       </div>
-      <div class="tot-sub">${linAb ? `${xs.length} bugs (subtareas) en ClickUp + ${linAb} issues abiertos en Linear · meta 0` : 'bugs (subtareas) asignados a él · meta 0'}</div>
+      <div class="tot-sub">${linAb ? `${xs.length} bugs (subtareas) en ClickUp + ${linAb} issues abiertos en Linear · meta 0`
+        : d.linear && !LINEAR ? `${xs.length} bugs en ClickUp + Linear: ${LINEAR_ERR ? '⚠ no se pudo leer (' + escapeHtml(LINEAR_ERR) + ')' : 'cargando…'}`
+        : 'bugs (subtareas) asignados a él · meta 0'}</div>
       <div class="tot-sem">${av ? `Esta semana: al lunes <b>${ini}</b> · sacó <b style="color:#22c55e">${av.sacados}</b> · pasaron a otro <b>${av.aOtro}</b> · entraron <b style="color:#f97316">${av.entraron}</b> · hoy <b>${xs.length}</b>` : 'Esta semana: la comparación con el lunes se ve sin filtros (Insumos y Contable, sin corte ni semana)'}${(() => { const pr = prsDe(d.id); return pr ? `<br>PRs abiertos <b>${pr.n}</b>${pr.aprobado ? ` (${pr.aprobado} aprobados)` : ''}` : ''; })()}${lin && linAb ? `<br>Linear: ${lin.curso} en curso, ${lin.pend} pendientes · cerró <b>${lin.semana}</b> esta semana` : ''}</div>
     </div>`;
   }
@@ -1366,7 +1368,16 @@ function guardarCacheTareas() {
   catch (e) { console.warn('cache tareas', e); }
 }
 
+// 30/11: Linear se pide al arrancar y el panel se redibuja apenas llega, sin esperar a ClickUp (si no, la tarjeta de
+// Ignacio mostraba sólo ClickUp hasta que terminaba la lectura completa).
+let LINEAR_PROM = null;
+function pedirLinear() {
+  if (!LINEAR_PROM) LINEAR_PROM = fetchLinear().then(() => { LINEAR_PROM = null; if (allTasks.length) render(); });
+  return LINEAR_PROM;
+}
+
 async function init() {
+  pedirLinear();
   const cache = !allTasks.length && leerCacheTareas();
   if (cache) {
     SPRINTS = await discoverSprints(); rebuildSprintFilter();
@@ -1381,7 +1392,7 @@ async function init() {
   await loadHist();
   SPRINTS = await discoverSprints();
   rebuildSprintFilter();
-  const lin = Promise.all([fetchLinear(), fetchPrs(), loadBugsSem()]);
+  const lin = Promise.all([pedirLinear(), fetchPrs(), loadBugsSem()]);
   try { allTasks = await fetchAllTasks(); }
   catch (e) {
     if (allTasks.length) { document.getElementById('lastUpdated').textContent += ` · ⚠ ${e.message}`; return; }
