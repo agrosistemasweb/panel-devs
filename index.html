@@ -270,7 +270,7 @@ const PLAN_LINEAR = {
   ui:   { titulo:'UI unificada (migrada)', es:(p, i) => /^Diseño · /.test(p.proyecto) },
   mcp:  { titulo:'MCP (MVP)',              es:(p, i) => p.proyecto === 'MCP' },
   conc: { titulo:'Conciliación y lectura de comprobantes',
-          es:(p, i) => !/^Diseño · /.test(p.proyecto) && /concilia|carga comprobantes|lectura de comprobantes|comprobantes por imagen/i.test(i.t) }
+          es:(p, i) => !/^Diseño · /.test(p.proyecto) && /concilia|carga comprobantes|lectura de comprobantes|comprobantes por imagen|carga por imagen/i.test(i.t) }
 };
 let LINEAR = null, LINEAR_ERR = null;
 async function fetchLinear() {
