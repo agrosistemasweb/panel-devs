@@ -380,16 +380,26 @@ function fotoIni(f, devId) {
   return f.devs[devId] != null ? f.devs[devId] : null;
 }
 function fotoTotal(f) { return f.ids ? Object.keys(f.ids).filter(esHija).length : f.total; }
-function avanceSemana(foto, devId) {
-  if (!foto || !foto.ids) return null;
-  let sac = 0;
+// Avance de la semana de un dev contra la foto del lunes. Siempre cierra: hoy = lunes − sacó − pasaron a otro + entraron.
+//   sacó          = bugs suyos del lunes que hoy ya no están en pendiente / reabierta / en curso
+//   pasaron a otro = bugs suyos del lunes que siguen abiertos pero hoy son de otra persona (o salieron de STAGING)
+//   entraron      = bugs que hoy son suyos y el lunes no (nuevos, reabiertos o reasignados a él)
+function detalleSemana(foto, devId) {
+  const sacados = [], aOtro = [];
   for (const [id, dev] of Object.entries(foto.ids)) {
     if (dev !== devId || !esHija(id)) continue;
     const t = tasksById[id];
-    if (!t || !bugKey(t)) sac++;
+    if (!t) aOtro.push({ id, name:'(ya no está en STAGING)', status:'', sprint_short:'', fuera:true });
+    else if (!bugKey(t)) sacados.push(t);
+    else if (dueno(t).dev !== devId) aOtro.push(t);
   }
-  const entraron = bugsDe(devId, allTasks).filter(t => foto.ids[t.id] !== devId).length;   // nuevos, reabiertos o reasignados a él
-  return { sacados: sac, entraron };
+  const entraron = bugsDe(devId, allTasks).filter(t => foto.ids[t.id] !== devId);
+  return { sacados, aOtro, entraron };
+}
+function avanceSemana(foto, devId) {
+  if (!foto || !foto.ids) return null;
+  const x = detalleSemana(foto, devId);
+  return { sacados: x.sacados.length, aOtro: x.aOtro.length, entraron: x.entraron.length };
 }
 function fotoSemanal(uni) {
   const wk = weekKeyOf(new Date());
@@ -1054,7 +1064,7 @@ function renderKanban() {
         <div class="tot-ps">${chip('Pend', n('pending'), '#94a3b8')}${chip('Reab', n('reab'), '#f97316')}${chip('Curso', n('dev'), '#3b82f6')}${linAb ? chip('Linear', linAb, '#10b981') : ''}</div>
       </div>
       <div class="tot-sub">${linAb ? `${xs.length} bugs (subtareas) en ClickUp + ${linAb} issues abiertos en Linear · meta 0` : 'bugs (subtareas) asignados a él · meta 0'}</div>
-      <div class="tot-sem">${av ? `Esta semana: sacó <b style="color:#22c55e">${av.sacados}</b> · entraron <b style="color:#f97316">${av.entraron}</b> · al lunes <b>${ini}</b>, hoy <b>${xs.length}</b>` : 'Esta semana: la comparación con el lunes se ve sin filtros (Insumos y Contable, sin corte ni semana)'}${(() => { const pr = prsDe(d.id); return pr ? `<br>PRs abiertos <b>${pr.n}</b>${pr.aprobado ? ` (${pr.aprobado} aprobados)` : ''}` : ''; })()}${lin && linAb ? `<br>Linear: ${lin.curso} en curso, ${lin.pend} pendientes · cerró <b>${lin.semana}</b> esta semana` : ''}</div>
+      <div class="tot-sem">${av ? `Esta semana: al lunes <b>${ini}</b> · sacó <b style="color:#22c55e">${av.sacados}</b> · pasaron a otro <b>${av.aOtro}</b> · entraron <b style="color:#f97316">${av.entraron}</b> · hoy <b>${xs.length}</b>` : 'Esta semana: la comparación con el lunes se ve sin filtros (Insumos y Contable, sin corte ni semana)'}${(() => { const pr = prsDe(d.id); return pr ? `<br>PRs abiertos <b>${pr.n}</b>${pr.aprobado ? ` (${pr.aprobado} aprobados)` : ''}` : ''; })()}${lin && linAb ? `<br>Linear: ${lin.curso} en curso, ${lin.pend} pendientes · cerró <b>${lin.semana}</b> esta semana` : ''}</div>
     </div>`;
   }
   for (const d of DEVS_LINEAR) {
@@ -1155,15 +1165,12 @@ function renderWeekly() {
     Linear: issues asignados a cada uno con fecha de cierre en la semana.
   </div>`;
   if (!foto || !foto.ids) return html + '<div class="empty">Sin foto del lunes: se toma la primera vez que se abre el panel en la semana.</div>';
-  const sacadas = devId => Object.entries(foto.ids).filter(([id, dev]) => dev === devId && esHija(id) && (!tasksById[id] || !bugKey(tasksById[id])))
-    .map(([id]) => tasksById[id]).filter(Boolean);
-  const entraron = devId => bugsDe(devId, allTasks).filter(t => foto.ids[t.id] !== devId);
   html += `<div class="kpis" style="grid-template-columns:repeat(auto-fill,minmax(230px,1fr))">`;
   for (const d of DEVS_CU) {
     html += `<div class="kpi">
       <div class="label">${d.name} <span class="src-pill">ClickUp</span></div>
-      <div class="value"><span style="color:#22c55e">−${sacadas(d.id).length}</span> <span style="color:#f97316; font-size:20px">+${entraron(d.id).length}</span></div>
-      <div class="sub">al lunes ${fotoIni(foto, d.id)} · hoy ${bugsDe(d.id, allTasks).length} bugs (subtareas) abiertos</div>
+      ${(() => { const x = detalleSemana(foto, d.id); return `<div class="value"><span style="color:#22c55e">−${x.sacados.length}</span> <span style="font-size:20px; color:var(--text-muted)">−${x.aOtro.length}</span> <span style="color:#f97316; font-size:20px">+${x.entraron.length}</span></div>
+      <div class="sub">al lunes ${fotoIni(foto, d.id)} − sacó ${x.sacados.length} − pasaron a otro ${x.aOtro.length} + entraron ${x.entraron.length} = hoy ${bugsDe(d.id, allTasks).length} bugs (subtareas)</div>`; })()}
     </div>`;
   }
   for (const d of DEVS_LINEAR) {
@@ -1176,12 +1183,14 @@ function renderWeekly() {
   }
   html += `</div><div class="weekly-detail">`;
   for (const d of DEVS_CU) {
-    const sa = sacadas(d.id), en = entraron(d.id);
+    const x = detalleSemana(foto, d.id), sa = x.sacados, en = x.entraron, ot = x.aOtro;
     html += `<div class="weekly-dev">
       <div class="weekly-dev-header"><div class="dev-avatar" style="width:24px;height:24px;font-size:10px;background:${d.color}">${d.short}</div>${d.name}</div>
       <div class="weekly-events">
         <div style="font-size:10px; text-transform:uppercase; color:#22c55e; font-weight:600; margin:4px 0;">✓ Sacó del backlog (${sa.length}) — estado de hoy</div>
         ${sa.length ? sa.map(filaTarea).join('') : '<div style="font-size:11px; color:var(--text-muted)">Ninguno todavía</div>'}
+        <div style="font-size:10px; text-transform:uppercase; color:var(--text-muted); font-weight:600; margin:8px 0 4px;">→ Pasaron a otro (${ot.length}) — siguen abiertos, hoy los tiene otra persona</div>
+        ${ot.length ? ot.map(t => t.fuera ? `<div class="weekly-event"><span class="task-name">${t.id} · ya no está en STAGING</span></div>` : filaTarea(t) + `<div style="font-size:10px; color:var(--text-muted); margin:-3px 0 4px 8px">ahora: ${escapeHtml((t.assignee_names || []).join(', ') || 'sin asignar')}</div>`).join('') : '<div style="font-size:11px; color:var(--text-muted)">Ninguno</div>'}
         <div style="font-size:10px; text-transform:uppercase; color:#f97316; font-weight:600; margin:8px 0 4px;">+ Entraron (${en.length}) — nuevos, reabiertos o reasignados</div>
         ${en.length ? en.map(filaTarea).join('') : '<div style="font-size:11px; color:var(--text-muted)">Ninguno</div>'}
       </div></div>`;
@@ -1215,7 +1224,7 @@ function renderBugsSemanal() {
   }
   const fotos = BUGS_SEM;
   let h = `<h2 style="margin-bottom:6px">Avance semanal — Bugs cero</h2>
-    <div style="font-size:12px; color:var(--text-muted); margin-bottom:12px">Por dev: <b style="color:#22c55e">−sacados</b> (bugs suyos del lunes que pasaron a revisión, QA o terminadas) y <b style="color:#f97316">+entraron</b> (nuevos, reabiertos o reasignados a él en la semana) · entre paréntesis, su backlog al lunes · se mide desde el 30/11/2026 · Linear: issues asignados a él que terminó en la semana (fecha de cierre real en Linear).</div>
+    <div style="font-size:12px; color:var(--text-muted); margin-bottom:12px">Por dev: <b style="color:#22c55e">−sacó</b> (bugs suyos del lunes que pasaron a revisión, QA o terminadas), <span style="color:var(--text-muted)">−pasaron a otro</span> (siguen abiertos pero hoy son de otra persona) y <b style="color:#f97316">+entraron</b> (nuevos, reabiertos o reasignados a él en la semana) · entre paréntesis, su backlog al lunes · se mide desde el 30/11/2026 · Linear: issues asignados a él que terminó en la semana (fecha de cierre real en Linear).</div>
     <div style="background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:6px 10px; margin-bottom:24px; overflow-x:auto">
     <table class="sem-table"><tr><th>Dev</th>${semanas.map(s => `<th>${s.label}${s.actual ? ' (actual)' : ''}</th>`).join('')}</tr>`;
   for (const d of DEVS_CU) {
@@ -1225,7 +1234,7 @@ function renderBugsSemanal() {
       const av = f.ids ? avanceSemana(f, d.id) : (f.cierre || {})[d.id];
       const fi = fotoIni(f, d.id);
       const ini = fi != null ? ` <span style="color:var(--text-muted)">(${fi})</span>` : '';
-      return `<td>${av ? `<b style="color:#22c55e">−${av.sacados}</b> <b style="color:#f97316">+${av.entraron}</b>` : '—'}${ini}</td>`;
+      return `<td>${av ? `<b style="color:#22c55e">−${av.sacados}</b>${av.aOtro != null ? ` <span style="color:var(--text-muted)">−${av.aOtro}</span>` : ''} <b style="color:#f97316">+${av.entraron}</b>` : '—'}${ini}</td>`;
     }).join('') + '</tr>';
   }
   for (const d of DEVS_LINEAR) {
