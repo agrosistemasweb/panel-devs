@@ -382,15 +382,18 @@ function fotoIni(f, devId) {
 function fotoTotal(f) { return f.ids ? Object.keys(f.ids).filter(esHija).length : f.total; }
 // Avance de la semana de un dev contra la foto del lunes. Siempre cierra: hoy = lunes − sacó − pasaron a otro + entraron.
 //   sacó          = bugs suyos del lunes que hoy ya no están en pendiente / reabierta / en curso
-//   pasaron a otro = bugs suyos del lunes que siguen abiertos pero hoy son de otra persona (o salieron de STAGING)
+//   pasaron a otro = bugs suyos del lunes que hoy son de otra persona, pasaron a bug heredado (VB6) o bloqueado por QA,
+//                    o salieron de STAGING
 //   entraron      = bugs que hoy son suyos y el lunes no (nuevos, reabiertos o reasignados a él)
+// Salen del backlog pero no porque el dev los corrigió: bug heredado (VB6, lo corrige legacy) o bloqueado por QA.
+const NO_ES_DEL_DEV = new Set(['bloqueada vb6', 'bloqueado vb6', 'bloqueado el qa']);
 function detalleSemana(foto, devId) {
   const sacados = [], aOtro = [];
   for (const [id, dev] of Object.entries(foto.ids)) {
     if (dev !== devId || !esHija(id)) continue;
     const t = tasksById[id];
     if (!t) aOtro.push({ id, name:'(ya no está en STAGING)', status:'', sprint_short:'', fuera:true });
-    else if (!bugKey(t)) sacados.push(t);
+    else if (!bugKey(t)) (NO_ES_DEL_DEV.has(t.status) ? aOtro : sacados).push(t);
     else if (dueno(t).dev !== devId) aOtro.push(t);
   }
   const entraron = bugsDe(devId, allTasks).filter(t => foto.ids[t.id] !== devId);
@@ -1189,8 +1192,8 @@ function renderWeekly() {
       <div class="weekly-events">
         <div style="font-size:10px; text-transform:uppercase; color:#22c55e; font-weight:600; margin:4px 0;">✓ Sacó del backlog (${sa.length}) — estado de hoy</div>
         ${sa.length ? sa.map(filaTarea).join('') : '<div style="font-size:11px; color:var(--text-muted)">Ninguno todavía</div>'}
-        <div style="font-size:10px; text-transform:uppercase; color:var(--text-muted); font-weight:600; margin:8px 0 4px;">→ Pasaron a otro (${ot.length}) — siguen abiertos, hoy los tiene otra persona</div>
-        ${ot.length ? ot.map(t => t.fuera ? `<div class="weekly-event"><span class="task-name">${t.id} · ya no está en STAGING</span></div>` : filaTarea(t) + `<div style="font-size:10px; color:var(--text-muted); margin:-3px 0 4px 8px">ahora: ${escapeHtml((t.assignee_names || []).join(', ') || 'sin asignar')}</div>`).join('') : '<div style="font-size:11px; color:var(--text-muted)">Ninguno</div>'}
+        <div style="font-size:10px; text-transform:uppercase; color:var(--text-muted); font-weight:600; margin:8px 0 4px;">→ Pasaron a otro (${ot.length}) — otra persona, bug heredado (VB6) o bloqueado por QA</div>
+        ${ot.length ? ot.map(t => t.fuera ? `<div class="weekly-event"><span class="task-name">${t.id} · ya no está en STAGING</span></div>` : filaTarea(t) + `<div style="font-size:10px; color:var(--text-muted); margin:-3px 0 4px 8px">${NO_ES_DEL_DEV.has(t.status) ? (t.status.includes('vb6') ? 'bug heredado (VB6): lo corrige legacy' : 'bloqueado por QA') : 'ahora: ' + escapeHtml((t.assignee_names || []).join(', ') || 'sin asignar')}</div>`).join('') : '<div style="font-size:11px; color:var(--text-muted)">Ninguno</div>'}
         <div style="font-size:10px; text-transform:uppercase; color:#f97316; font-weight:600; margin:8px 0 4px;">+ Entraron (${en.length}) — nuevos, reabiertos o reasignados</div>
         ${en.length ? en.map(filaTarea).join('') : '<div style="font-size:11px; color:var(--text-muted)">Ninguno</div>'}
       </div></div>`;
@@ -1224,7 +1227,7 @@ function renderBugsSemanal() {
   }
   const fotos = BUGS_SEM;
   let h = `<h2 style="margin-bottom:6px">Avance semanal — Bugs cero</h2>
-    <div style="font-size:12px; color:var(--text-muted); margin-bottom:12px">Por dev: <b style="color:#22c55e">−sacó</b> (bugs suyos del lunes que pasaron a revisión, QA o terminadas), <span style="color:var(--text-muted)">−pasaron a otro</span> (siguen abiertos pero hoy son de otra persona) y <b style="color:#f97316">+entraron</b> (nuevos, reabiertos o reasignados a él en la semana) · entre paréntesis, su backlog al lunes · se mide desde el 30/11/2026 · Linear: issues asignados a él que terminó en la semana (fecha de cierre real en Linear).</div>
+    <div style="font-size:12px; color:var(--text-muted); margin-bottom:12px">Por dev: <b style="color:#22c55e">−sacó</b> (bugs suyos del lunes que pasaron a revisión, QA o terminadas), <span style="color:var(--text-muted)">−pasaron a otro</span> (hoy son de otra persona, bug heredado VB6 o bloqueado por QA) y <b style="color:#f97316">+entraron</b> (nuevos, reabiertos o reasignados a él en la semana) · entre paréntesis, su backlog al lunes · se mide desde el 30/11/2026 · Linear: issues asignados a él que terminó en la semana (fecha de cierre real en Linear).</div>
     <div style="background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:6px 10px; margin-bottom:24px; overflow-x:auto">
     <table class="sem-table"><tr><th>Dev</th>${semanas.map(s => `<th>${s.label}${s.actual ? ' (actual)' : ''}</th>`).join('')}</tr>`;
   for (const d of DEVS_CU) {
