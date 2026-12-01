@@ -188,17 +188,19 @@ body { font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif
     <option value="all">Todas</option>
   </select>
 
-  <label style="margin-left:14px;">📅 Corte hasta:</label>
-  <input type="date" id="cutoffInput" class="filter-select" style="padding:5px 10px;">
-  <button class="btn btn-quick" data-cutoff="today">Hoy</button>
-  <button class="btn btn-quick" data-cutoff="7">Hace 7 días</button>
-  <button class="btn btn-quick" data-cutoff="30">Hace 30 días</button>
-  <button class="btn btn-quick active" data-cutoff="none">Sin corte</button>
+  <label style="margin-left:14px;" title="Qué sacó / entró cada dev, Linear cerrados y PRs mergeados en ese período">📅 Período:</label>
+  <button class="btn btn-quick" data-periodo="hoy" title="Desde las 8 hs de hoy (foto del informe diario)">Hoy</button>
+  <button class="btn btn-quick active" data-periodo="semana">Esta semana</button>
+  <button class="btn btn-quick" data-periodo="semana_ant">Semana pasada</button>
+  <button class="btn btn-quick" data-periodo="mes">Este mes</button>
+  <button class="btn btn-quick" data-periodo="d30">Últimos 30 días</button>
+  <label style="margin-left:8px;">Desde</label><input type="date" id="perDesde" class="filter-select" style="padding:5px 10px;">
+  <label>Hasta</label><input type="date" id="perHasta" class="filter-select" style="padding:5px 10px;">
 </div>
 
 <div class="tabs">
   <button class="tab active" data-tab="kanban">Estado actual</button>
-  <button class="tab" data-tab="weekly">Esta semana</button>
+  <button class="tab" data-tab="weekly">Período</button>
   <button class="tab" data-tab="history">Histórico semanal</button>
 </div>
 
@@ -358,6 +360,79 @@ function dueno(t) {
 function bugsDe(devId, uni) {
   return uni.filter(t => t.parent && bugKey(t) && dueno(t).dev === devId);
 }
+// ===== Período (01/12, Lorena: «ver cuántos sacaron por dev la semana pasada o todo el mes») =====
+// ClickUp: se suman los registros diarios del informe de las 16 hs (KV devs_bugs_dia: por día y dev [al inicio, sacó,
+// pasaron a otro, entraron, abiertos]) y, si el período llega a hoy, el tramo en vivo desde la última foto. ClickUp no
+// guarda el historial de estados con el plan actual: antes del 30/11 no hay datos («sin datos»).
+// Linear: fecha de cierre real de cada issue. PRs: fecha de merge real (centinela, mergeados_dia por autor).
+const fmtD = ms => new Date(ms).toLocaleDateString('es-AR', { day:'2-digit', month:'2-digit' });
+const fmtDH = ms => new Date(ms).toLocaleString('es-AR', { day:'2-digit', month:'2-digit', hour:'2-digit', minute:'2-digit' });
+function periodoDe(clave, desdeStr, hastaStr) {
+  const hoy = new Date(), fin = Date.now(), lunes = startOfWeek(hoy).getTime();
+  if (clave === 'hoy') {   // jornada: desde las 8 hs (la foto de las 8 la guarda el informe diario)
+    const d = new Date(hoy); d.setHours(hoy.getHours() < 8 ? 0 : 8, 0, 0, 0);
+    return { clave, desde: d.getTime(), hasta: fin, label: 'Hoy (desde las 8 hs)' };
+  }
+  if (clave === 'semana_ant') return { clave, desde: lunes - 7 * 864e5, hasta: lunes, label: 'Semana pasada' };
+  if (clave === 'mes') return { clave, desde: new Date(hoy.getFullYear(), hoy.getMonth(), 1).getTime(), hasta: fin, label: 'Este mes' };
+  if (clave === 'd30') return { clave, desde: fin - 30 * 864e5, hasta: fin, label: 'Últimos 30 días' };
+  if (clave === 'rango') {
+    const d = desdeStr ? new Date(desdeStr + 'T00:00:00').getTime() : lunes;
+    const h = hastaStr ? Math.min(new Date(hastaStr + 'T00:00:00').getTime() + 864e5, fin) : fin;
+    return { clave, desde: d, hasta: h, label: `Del ${fmtD(d)} al ${fmtD(h - 1)}` };
+  }
+  return { clave: 'semana', desde: lunes, hasta: fin, label: 'Esta semana' };
+}
+let PERIODO = periodoDe('semana');
+let DIA = {};
+async function loadDia() {
+  try { const r = await fetch(`${PROXY}/api/state/devs_bugs_dia`); DIA = (await r.json()) || {}; } catch (e) { DIA = {}; }
+}
+function baseViva() {
+  if (DIA.ultima && DIA.ultima.ids) return DIA.ultima;
+  const f = BUGS_SEM[weekKeyOf(new Date())];
+  return f && f.ids ? f : null;
+}
+// Avance de un dev en [desde, hasta): { sac, otro, ent, ini, hoy, cubre (inicio real de los datos), det (listas del
+// tramo en vivo) } o null si no hay datos.
+function avanceCU(devId, desde, hasta) {
+  const segs = [];
+  for (const e of Object.values(DIA.dias || {}))
+    if (e.hasta > desde && e.hasta <= hasta && e.devs && e.devs[devId]) segs.push({ desde: e.desde, v: e.devs[devId] });
+  let det = null;
+  const base = baseViva();
+  if (base && hasta >= Date.now() - 60000) {
+    det = detalleSemana(base, devId);
+    segs.push({ desde: base.ts, v: [fotoIni(base, devId), det.sacados.length, det.aOtro.length, det.entraron.length, bugsDe(devId, allTasks).length] });
+  }
+  if (!segs.length) return null;
+  segs.sort((a, b) => a.desde - b.desde);
+  const r = { sac: 0, otro: 0, ent: 0, ini: segs[0].v[0], hoy: segs[segs.length - 1].v[4], cubre: segs[0].desde, det, baseTs: base && base.ts };
+  for (const x of segs) { r.sac += x.v[1]; r.otro += x.v[2]; r.ent += x.v[3]; }
+  return r;
+}
+// Aclaración cuando los datos no empiezan justo en el período
+function notaCubre(r, desde) {
+  if (!r) return '';
+  if (r.cubre > desde + 864e5) return ` <span style="color:var(--text-muted)">(datos desde ${fmtDH(r.cubre)})</span>`;
+  if (r.cubre < desde - 36e5) return ` <span style="color:var(--text-muted)">(desde la foto del ${fmtDH(r.cubre)})</span>`;
+  return '';
+}
+// PRs mergeados a development en el período (de un dev, o de todos con devId null)
+function prsMergeados(devId, desde, hasta) {
+  if (!PRS || !PRS.mergeados_dia) return null;
+  let n = 0;
+  for (const [dia, aut] of Object.entries(PRS.mergeados_dia)) {
+    const t = new Date(dia + 'T00:00:00').getTime();
+    if (t >= hasta || t + 864e5 <= desde) continue;
+    for (const [login, c] of Object.entries(aut)) if (devId == null || GITHUB_DEV[login] === devId) n += c;
+  }
+  return n;
+}
+function promocionesEn(desde, hasta) {
+  return PRS ? (PRS.promociones || []).filter(x => { const t = Date.parse(x.fecha); return t >= desde && t < hasta; }) : [];
+}
+
 // Foto semanal del backlog (KV, clave devs_bugs_cero): la primera lectura de cada semana guarda qué bugs abiertos tenía
 // cada dev (ids). «Sacó» = de esos, los que ya no están en pendiente / reabierta / en curso; «entraron» = los que hoy
 // son suyos y el lunes no (nuevos, reabiertos o reasignados a él en la semana). Al empezar una semana nueva, la anterior se cierra con sus
@@ -807,7 +882,13 @@ function renderTotalizers() {
   const buckets = [
     { key:'bugs', label:'Bugs cero', color: tot.total ? '#ef4444' : '#22c55e',
       sub:`Subtareas (hijas) · meta 0 · ${pct}% resuelto (de ${uni.length})`
-        + (foto ? `<br>Al lunes <b style="color:var(--text)">${fTot}</b> → hoy ${tot.total} (<b style="color:${delta <= 0 ? '#22c55e' : '#ef4444'}">${delta > 0 ? '+' : ''}${delta}</b> esta semana)` : '') },
+        + (() => {
+          if (currentSprint !== 'all') return '';
+          const avs = DEVS_CU.map(d => avanceCU(d.id, PERIODO.desde, PERIODO.hasta)).filter(Boolean);
+          if (!avs.length) return `<br>${PERIODO.label}: sin datos de ClickUp (se registra desde el 30/11)`;
+          const cubre = Math.min(...avs.map(x => x.cubre));
+          return `<br>${PERIODO.label}: los devs sacaron <b style="color:#22c55e">${avs.reduce((a, x) => a + x.sac, 0)}</b> · entraron <b style="color:#f97316">${avs.reduce((a, x) => a + x.ent, 0)}</b>${notaCubre({ cubre }, PERIODO.desde)}`;
+        })() },
     { key:'pending', label:'Pendientes', color:'#94a3b8', sub:'incluye bloqueadas' },
     { key:'reab', label:'Reabiertas', color:'#f97316', sub:'devueltas al dev' },
     { key:'dev', label:'En curso', color:'#3b82f6', sub:'el dev las está corrigiendo' }
@@ -822,7 +903,7 @@ function renderTotalizers() {
           <div class="tot-value" style="color:#8b5cf6">${PRS ? PRS.total : '—'}</div>
           <div class="tot-ps">${PRS ? `<span><span class="lbl">Aprob.</span> <b>${(PRS.revision || {}).aprobado || 0}</b></span><span><span class="lbl">Draft</span> <b>${PRS.draft}</b></span>` : ''}</div>
         </div>
-        <div class="tot-sub">${PRS ? `mergeados a development esta semana <b style="color:var(--text)">${mer}</b> · ${ultimaPromocion()} · leído ${new Date(PRS.ts).toLocaleTimeString('es-AR', {hour:'2-digit', minute:'2-digit'})}` : 'sin datos del centinela'}</div>
+        <div class="tot-sub">${PRS ? `mergeados a development (${PERIODO.label.toLowerCase()}) <b style="color:var(--text)">${(() => { const n = prsMergeados(null, PERIODO.desde, PERIODO.hasta); return n == null ? mer : n; })()}</b> · ${ultimaPromocion()} · leído ${new Date(PRS.ts).toLocaleTimeString('es-AR', {hour:'2-digit', minute:'2-digit'})}` : 'sin datos del centinela'}</div>
       </div>`;
       continue;
     }
@@ -1069,7 +1150,15 @@ function renderKanban() {
       <div class="tot-sub">${linAb ? `${xs.length} bugs (subtareas) en ClickUp + ${linAb} issues abiertos en Linear · meta 0`
         : d.linear && !LINEAR ? `${xs.length} bugs en ClickUp + Linear: ${LINEAR_ERR ? '⚠ no se pudo leer (' + escapeHtml(LINEAR_ERR) + ')' : 'cargando…'}`
         : 'bugs (subtareas) asignados a él · meta 0'}</div>
-      <div class="tot-sem">${av ? `Esta semana: al lunes <b>${ini}</b> · sacó <b style="color:#22c55e">${av.sacados}</b> · pasaron a otro <b>${av.aOtro}</b> · entraron <b style="color:#f97316">${av.entraron}</b> · hoy <b>${xs.length}</b>` : 'Esta semana: la comparación con el lunes se ve sin filtros (Insumos y Contable, sin corte ni semana)'}${(() => { const pr = prsDe(d.id); return pr ? `<br>PRs abiertos <b>${pr.n}</b>${pr.aprobado ? ` (${pr.aprobado} aprobados)` : ''}` : ''; })()}${lin && linAb ? `<br>Linear: ${lin.curso} en curso, ${lin.pend} pendientes · cerró <b>${lin.semana}</b> esta semana` : ''}</div>
+      <div class="tot-sem">${(() => {
+        const a = avanceCU(d.id, PERIODO.desde, PERIODO.hasta);
+        const mg = prsMergeados(d.id, PERIODO.desde, PERIODO.hasta), pr = prsDe(d.id);
+        const lp = lin ? linearDe(d.linear, PERIODO.desde, PERIODO.hasta).semana : null;
+        return `<b>${PERIODO.label}</b>: ` + (a ? `sacó <b style="color:#22c55e">${a.sac}</b> · pasaron a otro <b>${a.otro}</b> · entraron <b style="color:#f97316">${a.ent}</b>${notaCubre(a, PERIODO.desde)}` : 'sin datos de ClickUp (se registra desde el 30/11)')
+          + (mg != null ? ` · PRs mergeados <b>${mg}</b>` : '') + (lp != null && linAb ? ` · Linear cerró <b>${lp}</b>` : '')
+          + (pr ? `<br>PRs abiertos hoy <b>${pr.n}</b>${pr.aprobado ? ` (${pr.aprobado} aprobados)` : ''}` : '')
+          + (lin && linAb ? `<br>Linear hoy: ${lin.curso} en curso, ${lin.pend} pendientes` : '');
+      })()}</div>
     </div>`;
   }
   for (const d of DEVS_LINEAR) {
@@ -1089,7 +1178,7 @@ function renderKanban() {
       <div class="tot-row"><div class="tot-value" style="color:${d.color}">${LINEAR ? x.curso + x.pend : '—'}</div>
         <div class="tot-sub" style="margin:0">issues abiertos asignados a él en Linear (${d.linear})</div></div>
       ${cuerpo}
-      ${LINEAR ? `<div class="tot-sem">Esta semana: terminó <b>${x.semana}</b> issues</div>` : ''}
+      ${LINEAR ? `<div class="tot-sem"><b>${PERIODO.label}</b>: terminó <b>${linearDe(d.linear, PERIODO.desde, PERIODO.hasta).semana}</b> issues${(() => { const mg = prsMergeados(d.id, PERIODO.desde, PERIODO.hasta); return mg ? ` · PRs mergeados <b>${mg}</b>` : ''; })()}</div>` : ''}
       ${(() => { const pr = prsDe(d.id); return pr && pr.n ? `<div class="tot-sem">PRs abiertos en agrosys <b>${pr.n}</b>${pr.draft ? ` (${pr.draft} draft)` : ''}</div>` : ''; })()}
     </div>`;
   }
@@ -1102,9 +1191,9 @@ function renderKanban() {
       <div class="tot-label"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:${DEV_MERGE.color}"></span>${DEV_MERGE.name} <span class="src-pill">Merge</span></div>
       <div class="tot-row">
         <div class="tot-value" style="color:${DEV_MERGE.color}">${PRS ? PRS.total : '—'}</div>
-        <div class="tot-ps">${PRS ? `<span><span class="lbl">Merge sem.</span> <b>${m[wk] || 0}</b></span><span><span class="lbl">Sem. ant.</span> <b>${m[ant] || 0}</b></span><span><span class="lbl">A staging sem.</span> <b>${(PRS.promociones || []).filter(x => weekKeyOf(new Date(x.fecha)) === wk).length}</b></span>` : ''}</div>
+        <div class="tot-ps">${PRS ? `<span><span class="lbl">Mergeados</span> <b>${prsMergeados(null, PERIODO.desde, PERIODO.hasta) ?? (m[wk] || 0)}</b></span><span><span class="lbl">A staging</span> <b>${promocionesEn(PERIODO.desde, PERIODO.hasta).length}</b></span>` : ''}</div>
       </div>
-      <div class="tot-sub">PRs abiertos en agrosys vs mergeados a development${PRS ? ` · aprobados sin mergear <b style="color:var(--text)">${(PRS.revision || {}).aprobado || 0}</b><br>${ultimaPromocion()}` : ''}</div>
+      <div class="tot-sub">PRs abiertos en agrosys vs mergeados a development (${PERIODO.label.toLowerCase()})${PRS ? ` · aprobados sin mergear <b style="color:var(--text)">${(PRS.revision || {}).aprobado || 0}</b><br>${ultimaPromocion()}` : ''}</div>
       ${foto && foto.prs != null && PRS ? `<div class="tot-sem">Al lunes había <b>${foto.prs}</b> abiertos, hoy <b>${PRS.total}</b></div>` : ''}
     </div>`;
   }
@@ -1161,34 +1250,39 @@ function filaTarea(t) {
   </div>`;
 }
 function renderWeekly() {
-  const wk = weekKeyOf(new Date());
-  const foto = BUGS_SEM[wk];
-  const lunes = startOfWeek(new Date()).getTime();
+  const P = PERIODO;
+  const base = baseViva();
   let html = `<div style="background:var(--surface); border:1px solid var(--border); border-radius:10px; padding:10px 14px; margin-bottom:14px; font-size:12px; color:var(--text-muted);">
-    📌 Semana <b style="color:var(--text)">${weekLabel(new Date())}</b> · ClickUp (Insumos y Contable, STAGING): se compara el backlog de bugs de cada dev con la foto del lunes
-    ${foto ? `(tomada el <b style="color:var(--text)">${new Date(foto.ts).toLocaleString('es-AR')}</b>)` : '(todavía no hay foto de esta semana)'} ·
-    Linear: issues asignados a cada uno con fecha de cierre en la semana.
+    📌 <b style="color:var(--text)">${P.label}</b> (${fmtD(P.desde)} – ${fmtD(P.hasta - 1)}) · ClickUp (Insumos y Contable, STAGING): bugs que cada dev sacó, que pasaron a otro y que le entraron,
+    con los registros diarios de las 16 hs${base ? ` y en vivo desde la foto del ${fmtDH(base.ts)}` : ''} (antes del 30/11 no hay datos) ·
+    Linear: issues cerrados en el período (fecha real) · PRs: mergeados en el período (fecha real).
   </div>`;
-  if (!foto || !foto.ids) return html + '<div class="empty">Sin foto del lunes: se toma la primera vez que se abre el panel en la semana.</div>';
   html += `<div class="kpis" style="grid-template-columns:repeat(auto-fill,minmax(230px,1fr))">`;
   for (const d of DEVS_CU) {
+    const a = avanceCU(d.id, P.desde, P.hasta), mg = prsMergeados(d.id, P.desde, P.hasta);
     html += `<div class="kpi">
       <div class="label">${d.name} <span class="src-pill">ClickUp</span></div>
-      ${(() => { const x = detalleSemana(foto, d.id); return `<div class="value"><span style="color:#22c55e">−${x.sacados.length}</span> <span style="font-size:20px; color:var(--text-muted)">−${x.aOtro.length}</span> <span style="color:#f97316; font-size:20px">+${x.entraron.length}</span></div>
-      <div class="sub">al lunes ${fotoIni(foto, d.id)} − sacó ${x.sacados.length} − pasaron a otro ${x.aOtro.length} + entraron ${x.entraron.length} = hoy ${bugsDe(d.id, allTasks).length} bugs (subtareas)</div>`; })()}
+      ${a ? `<div class="value"><span style="color:#22c55e">−${a.sac}</span> <span style="font-size:20px; color:var(--text-muted)">−${a.otro}</span> <span style="color:#f97316; font-size:20px">+${a.ent}</span></div>
+      <div class="sub">${a.ini} − sacó ${a.sac} − pasaron a otro ${a.otro} + entraron ${a.ent} = ${a.ini - a.sac - a.otro + a.ent} bugs${notaCubre(a, P.desde)}${mg != null ? ` · PRs mergeados ${mg}` : ''}</div>`
+        : `<div class="value" style="color:var(--text-muted); font-size:18px">sin datos</div><div class="sub">ClickUp se registra desde el 30/11${mg != null ? ` · PRs mergeados ${mg}` : ''}</div>`}
     </div>`;
   }
   for (const d of DEVS.filter(x => x.linear)) {   // también Ignacio, que tiene issues en Linear
-    const x = linearDe(d.linear, lunes);
+    const x = linearDe(d.linear, P.desde, P.hasta);
     html += `<div class="kpi">
       <div class="label">${d.name} <span class="src-pill">Linear</span></div>
       <div class="value" style="color:#22c55e">${LINEAR ? x.semana : '—'}</div>
-      <div class="sub">issues cerrados esta semana · abiertos hoy ${LINEAR ? x.curso + x.pend : '—'}</div>
+      <div class="sub">issues cerrados en el período · abiertos hoy ${LINEAR ? x.curso + x.pend : '—'}</div>
     </div>`;
   }
-  html += `</div><div class="weekly-detail">`;
-  for (const d of DEVS_CU) {
-    const x = detalleSemana(foto, d.id), sa = x.sacados, en = x.entraron, ot = x.aOtro;
+  html += `</div>`;
+  // Detalle de tareas: sólo del tramo en vivo (desde la última foto), que es lo que se puede listar
+  const vivo = base && P.hasta >= Date.now() - 60000;
+  html += vivo ? `<div style="font-size:12px; color:var(--text-muted); margin:6px 0 10px">Detalle de tareas desde la foto del <b style="color:var(--text)">${fmtDH(base.ts)}</b> hasta ahora:</div>`
+               : `<div class="empty" style="padding:14px">El detalle de tareas se ve cuando el período llega a hoy. Para períodos pasados se muestran los totales.</div>`;
+  html += `<div class="weekly-detail">`;
+  for (const d of (vivo ? DEVS_CU : [])) {
+    const x = detalleSemana(base, d.id), sa = x.sacados, en = x.entraron, ot = x.aOtro;
     html += `<div class="weekly-dev">
       <div class="weekly-dev-header"><div class="dev-avatar" style="width:24px;height:24px;font-size:10px;background:${d.color}">${d.short}</div>${d.name}</div>
       <div class="weekly-events">
@@ -1203,11 +1297,11 @@ function renderWeekly() {
   for (const d of DEVS.filter(x => x.linear)) {   // también Ignacio, que tiene issues en Linear
     const xs = [];
     if (LINEAR) for (const p of LINEAR.proyectos) for (const i of p.issues)
-      if (i.a === d.linear && i.c && Date.parse(i.c) >= lunes) xs.push(i);
+      if (i.a === d.linear && i.c && Date.parse(i.c) >= P.desde && Date.parse(i.c) < P.hasta) xs.push(i);
     html += `<div class="weekly-dev">
       <div class="weekly-dev-header"><div class="dev-avatar" style="width:24px;height:24px;font-size:10px;background:${d.color}">${d.short}</div>${d.name} <span class="src-pill">Linear</span></div>
       <div class="weekly-events">
-        <div style="font-size:10px; text-transform:uppercase; color:#22c55e; font-weight:600; margin:4px 0;">✓ Cerró esta semana (${xs.length})</div>
+        <div style="font-size:10px; text-transform:uppercase; color:#22c55e; font-weight:600; margin:4px 0;">✓ Cerró en el período (${xs.length})</div>
         ${xs.length ? xs.map(i => `<a class="weekly-event" href="${escapeHtml(i.u)}" target="_blank" style="color:var(--text); text-decoration:none">
           <span class="ev-status" style="background:#22c55e22; color:#22c55e">${escapeHtml(i.st)}</span>
           <span class="sprint-pill">${escapeHtml(i.id)}</span>
@@ -1229,17 +1323,20 @@ function renderBugsSemanal() {
   }
   const fotos = BUGS_SEM;
   let h = `<h2 style="margin-bottom:6px">Avance semanal — Bugs cero</h2>
-    <div style="font-size:12px; color:var(--text-muted); margin-bottom:12px">Por dev: <b style="color:#22c55e">−sacó</b> (bugs suyos del lunes que pasaron a revisión, QA o terminadas), <span style="color:var(--text-muted)">−pasaron a otro</span> (hoy son de otra persona, bug heredado VB6 o bloqueado por QA) y <b style="color:#f97316">+entraron</b> (nuevos, reabiertos o reasignados a él en la semana) · entre paréntesis, su backlog al lunes · se mide desde el 30/11/2026 · Linear: issues asignados a él que terminó en la semana (fecha de cierre real en Linear).</div>
+    <div style="font-size:12px; color:var(--text-muted); margin-bottom:12px">Por dev: <b style="color:#22c55e">−sacó</b> (bugs suyos del lunes que pasaron a revisión, QA o terminadas), <span style="color:var(--text-muted)">−pasaron a otro</span> (hoy son de otra persona, bug heredado VB6 o bloqueado por QA) y <b style="color:#f97316">+entraron</b> (nuevos, reabiertos o reasignados a él en la semana) · entre paréntesis, su backlog al inicio · ClickUp se registra desde el 30/11/2026 (antes no hay historial de estados) · PRs mergeados por dev: fecha de merge real en GitHub · Linear: issues asignados a él que terminó en la semana (fecha de cierre real en Linear).</div>
     <div style="background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:6px 10px; margin-bottom:24px; overflow-x:auto">
     <table class="sem-table"><tr><th>Dev</th>${semanas.map(s => `<th>${s.label}${s.actual ? ' (actual)' : ''}</th>`).join('')}</tr>`;
   for (const d of DEVS_CU) {
     h += `<tr><td><span style="color:${d.color}">●</span> ${d.name}</td>` + semanas.map(s => {
-      const f = fotos[s.wk];
-      if (!f) return '<td>—</td>';
-      const av = f.ids ? avanceSemana(f, d.id) : (f.cierre || {})[d.id];
-      const fi = fotoIni(f, d.id);
-      const ini = fi != null ? ` <span style="color:var(--text-muted)">(${fi})</span>` : '';
-      return `<td>${av ? `<b style="color:#22c55e">−${av.sacados}</b>${av.aOtro != null ? ` <span style="color:var(--text-muted)">−${av.aOtro}</span>` : ''} <b style="color:#f97316">+${av.entraron}</b>` : '—'}${ini}</td>`;
+      const a = avanceCU(d.id, s.desde, Math.min(s.hasta, Date.now() + 1));
+      return a ? `<td><b style="color:#22c55e">−${a.sac}</b> <span style="color:var(--text-muted)">−${a.otro}</span> <b style="color:#f97316">+${a.ent}</b> <span style="color:var(--text-muted)">(${a.ini})</span></td>` : '<td>—</td>';
+    }).join('') + '</tr>';
+  }
+  for (const d of DEVS.filter(x => x.fuente === 'clickup' || x.linear)) {
+    if (!Object.keys(GITHUB_DEV).some(k => GITHUB_DEV[k] === d.id)) continue;
+    h += `<tr><td><span style="color:${d.color}">●</span> ${d.name} <span class="src-pill">PRs mergeados</span></td>` + semanas.map(s => {
+      const n = prsMergeados(d.id, s.desde, s.hasta);
+      return `<td>${n == null ? '—' : `<b>${n}</b>`}</td>`;
     }).join('') + '</tr>';
   }
   for (const d of DEVS.filter(x => x.linear)) {   // también Ignacio, que tiene issues en Linear
@@ -1332,18 +1429,17 @@ document.getElementById('exportPdfBtn').addEventListener('click', exportPdf);
 document.querySelectorAll('.btn-quick').forEach(b => b.addEventListener('click', () => {
   document.querySelectorAll('.btn-quick').forEach(x => x.classList.remove('active'));
   b.classList.add('active');
-  const v = b.dataset.cutoff;
-  const today = new Date(); today.setHours(23,59,59,999);
-  if (v === 'none') { currentCutoff = null; document.getElementById('cutoffInput').value = ''; }
-  else if (v === 'today') { currentCutoff = today.getTime(); document.getElementById('cutoffInput').value = today.toISOString().slice(0,10); }
-  else { const d = new Date(); d.setDate(d.getDate() - parseInt(v)); d.setHours(23,59,59,999); currentCutoff = d.getTime(); document.getElementById('cutoffInput').value = d.toISOString().slice(0,10); }
+  document.getElementById('perDesde').value = ''; document.getElementById('perHasta').value = '';
+  PERIODO = periodoDe(b.dataset.periodo);
   render();
 }));
-document.getElementById('cutoffInput').addEventListener('change', e => {
-  if (!e.target.value) { currentCutoff = null; document.querySelectorAll('.btn-quick').forEach(x => x.classList.remove('active')); document.querySelector('[data-cutoff="none"]').classList.add('active'); }
-  else { const d = new Date(e.target.value); d.setHours(23,59,59,999); currentCutoff = d.getTime(); document.querySelectorAll('.btn-quick').forEach(x => x.classList.remove('active')); }
+['perDesde', 'perHasta'].forEach(id => document.getElementById(id).addEventListener('change', () => {
+  const de = document.getElementById('perDesde').value, ha = document.getElementById('perHasta').value;
+  if (!de && !ha) { document.querySelector('[data-periodo="semana"]').click(); return; }
+  document.querySelectorAll('.btn-quick').forEach(x => x.classList.remove('active'));
+  PERIODO = periodoDe('rango', de, ha);
   render();
-});
+}));
 document.getElementById('modalClose').addEventListener('click', closeModal);
 document.getElementById('modalOverlay').addEventListener('click', e => { if (e.target.id==='modalOverlay') closeModal(); });
 
@@ -1378,12 +1474,13 @@ function pedirLinear() {
 
 async function init() {
   pedirLinear();
+  PERIODO = PERIODO.clave === 'rango' ? PERIODO : periodoDe(PERIODO.clave);   // «hasta» = ahora en cada refresco
   const cache = !allTasks.length && leerCacheTareas();
   if (cache) {
     SPRINTS = await discoverSprints(); rebuildSprintFilter();
     allTasks = cache.tasks; tasksById = {};
     for (const t of allTasks) tasksById[t.id] = t;
-    await Promise.all([loadHist(), fetchPrs(), loadBugsSem()]);
+    await Promise.all([loadHist(), fetchPrs(), loadBugsSem(), loadDia()]);
     document.getElementById('lastUpdated').textContent = `Datos de las ${new Date(cache.ts).toLocaleTimeString('es-AR')} · actualizando desde ClickUp…`;
     document.getElementById('weekLabel').textContent = weekLabel(new Date());
     render();
@@ -1392,7 +1489,7 @@ async function init() {
   await loadHist();
   SPRINTS = await discoverSprints();
   rebuildSprintFilter();
-  const lin = Promise.all([pedirLinear(), fetchPrs(), loadBugsSem()]);
+  const lin = Promise.all([pedirLinear(), fetchPrs(), loadBugsSem(), loadDia()]);
   try { allTasks = await fetchAllTasks(); }
   catch (e) {
     if (allTasks.length) { document.getElementById('lastUpdated').textContent += ` · ⚠ ${e.message}`; return; }
