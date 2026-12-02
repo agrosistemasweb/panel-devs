@@ -179,7 +179,7 @@ body { font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif
 <div class="filters">
   <label>Módulo:</label>
   <select class="filter-select" id="sprintFilter">
-    <option value="all">Insumos y Contable</option>
+    <option value="all">Insumos, Contable y NyC</option>
   </select>
 
   <label style="margin-left:14px;">Vista:</label>
@@ -194,6 +194,7 @@ body { font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif
   <button class="btn btn-quick" data-periodo="semana_ant">Semana pasada</button>
   <button class="btn btn-quick" data-periodo="mes">Este mes</button>
   <button class="btn btn-quick" data-periodo="d30">Últimos 30 días</button>
+  <button class="btn btn-quick" data-periodo="todo" title="Sin recortar por fecha: todo lo registrado">Sin filtro</button>
   <label style="margin-left:8px;">Desde</label><input type="date" id="perDesde" class="filter-select" style="padding:5px 10px;">
   <label>Hasta</label><input type="date" id="perHasta" class="filter-select" style="padding:5px 10px;">
 </div>
@@ -227,7 +228,9 @@ const PROXY = 'https://panel-bugs-proxy.lorena-ruiz-e63.workers.dev';
 // y Contable: el mismo universo que «Bugs a cero» del Plan migración de panel-celulas (tareas + subtareas).
 const STAGING_LISTS = {
   '1400450000005520': { id:'1400450000005520', name:'Insumos · STAGING', short:'INS' },
-  '1400450000005541': { id:'1400450000005541', name:'Contable · STAGING', short:'CON' }
+  '1400450000005541': { id:'1400450000005541', name:'Contable · STAGING', short:'CON' },
+  // 01/12 (Lorena): Negocios y Cupos — lo trabaja sólo Ignacio
+  '1400450000020528': { id:'1400450000020528', name:'Negocios y Cupos · STAGING', short:'NYC' }
 };
 
 // ClickUp: los devs que corrigen bugs (30/11: sin Matías Fluctum, que ahora no corrige bugs).
@@ -317,11 +320,14 @@ function linearFrente(key, desde, hasta) {
 // Aliases incluyen typos reales de ClickUp: "listo pra revision", "blockeado", "bloqueado - rev -fun"
 // 30/11: mismos estados que los buckets de panel-celulas. Bugs cero = pending + reab + dev.
 const FLOW = [
-  { key: 'pending', label: 'Pendiente', statuses: ['to do','a revisar','pendiente','blockeado','blockeada','bloqueado','bloqueada','bloqueado - rev-fun','bloqueado - rev -fun','bloqueado - rev. fun','blocked'], color: '#94a3b8' },
+  // 02/12 (Lorena): Bugs cero = SÓLO pendiente/to do + reabierta + en curso. Cualquier otro estado no cuenta, aunque esté asignado al dev.
+  { key: 'pending', label: 'Pendiente', statuses: ['to do','pendiente'], color: '#94a3b8' },
   { key: 'reab', label: 'Reabierta', statuses: ['reabiertas','reabierta','reopened'], color: '#f97316' },
   { key: 'dev', label: 'En curso', statuses: ['in progress','en curso'], color: '#3b82f6' },
   // «bloqueada vb6» (30/11): es un bug heredado: no es del dev web, lo corrige un dev de legacy en VB6. No suma en Bugs cero.
   { key: 'legacy', label: 'Bug heredado (VB6)', statuses: ['bloqueada vb6','bloqueado vb6'], color: '#64748b' },
+  // 02/12: bloqueadas y «a revisar» salen de Bugs cero (antes se sumaban a Pendiente).
+  { key: 'blocked', label: 'Bloqueada / a revisar', statuses: ['a revisar','blockeado','blockeada','bloqueado','bloqueada','bloqueado - rev-fun','bloqueado - rev -fun','bloqueado - rev. fun','blocked'], color: '#ef4444' },
   { key: 'review_ready', label: 'Listo en revisión', statuses: ['review','listo para revision','listo pra revision','listo revision'], color: '#a855f7' },
   { key: 'review', label: 'En revisión', statuses: ['qa','en revision'], color: '#f59e0b' },
   { key: 'qa_ready', label: 'Listo QA / En QA', statuses: ['waiting qa','listo para qa','en qa','bloqueado el qa'], color: '#22c55e' }   // «bloqueado el qa»: no es bug, QA no lo puede probar hasta que se arregle otro
@@ -357,6 +363,9 @@ function dueno(t) {
   const d = DEVS_CU.find(x => t.assignees.includes(x.id));
   return d ? { dev: d.id } : {};
 }
+// 02/12 (Lorena): la suma de los totalizadores = la suma por dev, y viceversa. Sólo cuenta un bug con dueño dev
+// (las hijas de padres «en qa» están con QA, sin asignar o asignadas a Lorena: todavía no son del dev).
+function bugCero(t) { return t.parent && bugKey(t) && dueno(t).dev ? bugKey(t) : null; }
 function bugsDe(devId, uni) {
   return uni.filter(t => t.parent && bugKey(t) && dueno(t).dev === devId);
 }
@@ -375,6 +384,7 @@ function periodoDe(clave, desdeStr, hastaStr) {
   }
   if (clave === 'semana_ant') return { clave, desde: lunes - 7 * 864e5, hasta: lunes, label: 'Semana pasada' };
   if (clave === 'mes') return { clave, desde: new Date(hoy.getFullYear(), hoy.getMonth(), 1).getTime(), hasta: fin, label: 'Este mes' };
+  if (clave === 'todo') return { clave, desde: 0, hasta: fin, label: 'Todo lo registrado' };
   if (clave === 'd30') return { clave, desde: fin - 30 * 864e5, hasta: fin, label: 'Últimos 30 días' };
   if (clave === 'rango') {
     const d = desdeStr ? new Date(desdeStr + 'T00:00:00').getTime() : lunes;
@@ -403,7 +413,7 @@ function avanceCU(devId, desde, hasta) {
   const base = baseViva();
   if (base && hasta >= Date.now() - 60000) {
     det = detalleSemana(base, devId);
-    segs.push({ desde: base.ts, v: [fotoIni(base, devId), det.sacados.length, det.aOtro.length, det.entraron.length, bugsDe(devId, allTasks).length] });
+    segs.push({ desde: base.ts, v: [fotoIni(base, devId), det.sacados.length, det.aOtro.length, det.entraron.length, det.hoy] });
   }
   if (!segs.length) return null;
   segs.sort((a, b) => a.desde - b.desde);
@@ -461,7 +471,8 @@ function fotoTotal(f) { return f.ids ? Object.keys(f.ids).filter(esHija).length 
 //                    o salieron de STAGING
 //   entraron      = bugs que hoy son suyos y el lunes no (nuevos, reabiertos o reasignados a él)
 // Salen del backlog pero no porque el dev los corrigió: bug heredado (VB6, lo corrige legacy) o bloqueado por QA.
-const NO_ES_DEL_DEV = new Set(['bloqueada vb6', 'bloqueado vb6', 'bloqueado el qa']);
+const NO_ES_DEL_DEV = new Set(['bloqueada vb6', 'bloqueado vb6', 'bloqueado el qa',
+  'a revisar','blockeado','blockeada','bloqueado','bloqueada','bloqueado - rev-fun','bloqueado - rev -fun','bloqueado - rev. fun','blocked']);
 function detalleSemana(foto, devId) {
   const sacados = [], aOtro = [];
   for (const [id, dev] of Object.entries(foto.ids)) {
@@ -471,8 +482,11 @@ function detalleSemana(foto, devId) {
     else if (!bugKey(t)) (NO_ES_DEL_DEV.has(t.status) ? aOtro : sacados).push(t);
     else if (dueno(t).dev !== devId) aOtro.push(t);
   }
-  const entraron = bugsDe(devId, allTasks).filter(t => foto.ids[t.id] !== devId);
-  return { sacados, aOtro, entraron };
+  // sólo las listas que la foto ya tenía (la del 30/11 no tenía Negocios y Cupos: sus bugs no «entraron», no se contaban)
+  const listas = new Set(foto.listas || ['1400450000005520', '1400450000005541']);
+  const enListas = bugsDe(devId, allTasks).filter(t => listas.has(t.list_id));
+  const entraron = enListas.filter(t => foto.ids[t.id] !== devId);
+  return { sacados, aOtro, entraron, hoy: enListas.length };
 }
 function avanceSemana(foto, devId) {
   if (!foto || !foto.ids) return null;
@@ -490,7 +504,7 @@ function fotoSemanal(uni) {
   }
   const ids = {};
   for (const t of uni) if (t.parent && bugKey(t)) ids[t.id] = dueno(t).dev || 0;
-  const foto = { ts: Date.now(), total: Object.keys(ids).length, devs: {}, ids };
+  const foto = { ts: Date.now(), total: Object.keys(ids).length, devs: {}, ids, listas: Object.keys(SPRINTS) };
   for (const d of DEVS_CU) foto.devs[d.id] = bugsDe(d.id, uni).length;
   foto.soloHijas = true;
   if (PRS) foto.prs = PRS.total;
@@ -866,16 +880,17 @@ function renderTotalizers() {
   } else if (wkBanner) {
     wkBanner.style.display = 'none';
   }
-  // 30/11 (Lorena): arriba sólo BUGS CERO = Pendiente (incluye bloqueadas) + Reabierta + En curso, sobre todo
-  // Insumos y Contable en STAGING (cualquier asignado), igual que el Plan migración de panel-celulas.
+  // 02/12 (Lorena): BUGS CERO = Pendiente (to do / pendiente) + Reabierta + En curso de las hijas con dueño dev,
+  // en Insumos, Contable y NyC STAGING: la suma de los devs da el totalizador, y viceversa.
   const uni = bugsUniverse();
   const cuenta = k => {
-    const xs = uni.filter(t => k === 'bugs' ? bugKey(t) : bugKey(t) === k);
-    const ins = xs.filter(t => t.list_id === '1400450000005520').length;
-    return { ins, con: xs.length - ins, total: xs.length };
+    const xs = uni.filter(t => k === 'bugs' ? bugCero(t) : bugCero(t) === k);
+    const de = id => xs.filter(t => t.list_id === id).length;
+    return { ins: de('1400450000005520'), con: de('1400450000005541'), nyc: de('1400450000020528'), total: xs.length };
   };
   const tot = cuenta('bugs');
-  const pct = uni.length ? Math.floor((uni.length - tot.total) * 100 / uni.length) : 100;
+  tot.cu = tot.total;
+  const pct = uni.length ? Math.floor((uni.length - tot.cu) * 100 / uni.length) : 100;
   const foto = sinFiltros() ? BUGS_SEM[weekKeyOf(new Date())] : null;
   const fTot = foto ? fotoTotal(foto) : null;
   const delta = foto ? tot.total - fTot : null;
@@ -889,7 +904,7 @@ function renderTotalizers() {
           const cubre = Math.min(...avs.map(x => x.cubre));
           return `<br>${PERIODO.label}: los devs sacaron <b style="color:#22c55e">${avs.reduce((a, x) => a + x.sac, 0)}</b> · entraron <b style="color:#f97316">${avs.reduce((a, x) => a + x.ent, 0)}</b>${notaCubre({ cubre }, PERIODO.desde)}`;
         })() },
-    { key:'pending', label:'Pendientes', color:'#94a3b8', sub:'incluye bloqueadas' },
+    { key:'pending', label:'Pendientes', color:'#94a3b8', sub:'to do / pendiente (sin bloqueadas)' },
     { key:'reab', label:'Reabiertas', color:'#f97316', sub:'devueltas al dev' },
     { key:'dev', label:'En curso', color:'#3b82f6', sub:'el dev las está corrigiendo' }
   ];
@@ -916,6 +931,7 @@ function renderTotalizers() {
         <div class="tot-ps">
           <span><span class="lbl">INS</span> <b>${c.ins}</b></span>
           <span><span class="lbl">CON</span> <b>${c.con}</b></span>
+          <span><span class="lbl">NYC</span> <b>${c.nyc}</b></span>
         </div>
       </div>
       <div class="tot-sub">${b.sub}</div>
@@ -925,7 +941,7 @@ function renderTotalizers() {
 
   // Barra: lo que falta (pendiente / reabierta / en curso) contra lo ya resuelto o en revisión/QA
   const segs = buckets.slice(1).map(b => ({ color:b.color, label:b.label, count:cuenta(b.key).total }));
-  segs.push({ color:'#22c55e', label:'Resueltas o en revisión / QA', count: uni.length - tot.total });
+  segs.push({ color:'#22c55e', label:'Resto (resueltas, revisión / QA, bloqueadas o sin dev)', count: uni.length - tot.cu });
   const pb = document.getElementById('progressBar');
   if (uni.length > 0) {
     pb.style.display = 'flex';
@@ -1064,14 +1080,14 @@ function renderBlocked(tasks) {
 function renderDrill(tasks) {
   const BUCKET_INFO = {
     bugs: { label:'Bugs cero (pendientes + reabiertas + en curso)', color:'#ef4444' },
-    pending: { label:'Pendientes (incluye bloqueadas)', color:'#94a3b8' },
+    pending: { label:'Pendientes (to do / pendiente)', color:'#94a3b8' },
     reab: { label:'Reabiertas', color:'#f97316' },
     dev: { label:'En curso', color:'#3b82f6' }
   };
   const info = BUCKET_INFO[currentDrillBucket] || { label:currentDrillBucket, color:'#e4e6ef' };
 
   // Pool: todas las tarjetas del bucket (tareas y subtareas), agrupadas por su propio asignado.
-  const pool = bugsUniverse().filter(t => currentDrillBucket === 'bugs' ? bugKey(t) : bugKey(t) === currentDrillBucket);
+  const pool = bugsUniverse().filter(t => currentDrillBucket === 'bugs' ? bugCero(t) : bugCero(t) === currentDrillBucket);
   const groupsByDev = { _un: [] };
   for (const d of DEVS_CU) groupsByDev[d.id] = [];
   for (const t of pool) {
@@ -1137,17 +1153,18 @@ function renderKanban() {
     const n = k => xs.filter(t => bugKey(t) === k).length;
     const av = foto ? avanceSemana(foto, d.id) : null;
     const ini = foto ? fotoIni(foto, d.id) : null;
-    // 30/11 (Lorena): si además tiene issues en Linear (Ignacio), el total suma los dos.
+    // 02/12 (Lorena): el número grande = Pend + Reab + Curso de ClickUp, igual que Bugs cero (la suma de los devs
+    // da el totalizador). Linear de Ignacio se muestra aparte y no suma.
     const lin = d.linear && LINEAR ? linearDe(d.linear, lunes) : null;
     const linAb = lin ? lin.curso + lin.pend : 0;
-    const total = xs.length + linAb;
+    const total = xs.length;
     html += `<div class="tot-card" onclick="toggleDrill('bugs')">
       <div class="tot-label"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:${d.color}"></span>${d.name} <span class="src-pill">ClickUp</span>${linAb ? ' <span class="src-pill">Linear</span>' : ''}</div>
       <div class="tot-row">
         <div class="tot-value" style="color:${total ? d.color : '#22c55e'}">${total}</div>
         <div class="tot-ps">${chip('Pend', n('pending'), '#94a3b8')}${chip('Reab', n('reab'), '#f97316')}${chip('Curso', n('dev'), '#3b82f6')}${linAb ? chip('Linear', linAb, '#10b981') : ''}</div>
       </div>
-      <div class="tot-sub">${linAb ? `${xs.length} bugs (subtareas) en ClickUp + ${linAb} issues abiertos en Linear · meta 0`
+      <div class="tot-sub">${linAb ? `${xs.length} bugs (subtareas) en ClickUp · meta 0 · aparte, ${linAb} issues abiertos en Linear (no suman)`
         : d.linear && !LINEAR ? `${xs.length} bugs en ClickUp + Linear: ${LINEAR_ERR ? '⚠ no se pudo leer (' + escapeHtml(LINEAR_ERR) + ')' : 'cargando…'}`
         : 'bugs (subtareas) asignados a él · meta 0'}</div>
       <div class="tot-sem">${(() => {
@@ -1253,7 +1270,7 @@ function renderWeekly() {
   const P = PERIODO;
   const base = baseViva();
   let html = `<div style="background:var(--surface); border:1px solid var(--border); border-radius:10px; padding:10px 14px; margin-bottom:14px; font-size:12px; color:var(--text-muted);">
-    📌 <b style="color:var(--text)">${P.label}</b> (${fmtD(P.desde)} – ${fmtD(P.hasta - 1)}) · ClickUp (Insumos y Contable, STAGING): bugs que cada dev sacó, que pasaron a otro y que le entraron,
+    📌 <b style="color:var(--text)">${P.label}</b> (${fmtD(P.desde)} – ${fmtD(P.hasta - 1)}) · ClickUp (Insumos, Contable y Negocios y Cupos, STAGING): bugs que cada dev sacó, que pasaron a otro y que le entraron,
     con los registros diarios de las 16 hs${base ? ` y en vivo desde la foto del ${fmtDH(base.ts)}` : ''} (antes del 30/11 no hay datos) ·
     Linear: issues cerrados en el período (fecha real) · PRs: mergeados en el período (fecha real).
   </div>`;
@@ -1445,7 +1462,7 @@ document.getElementById('modalOverlay').addEventListener('click', e => { if (e.t
 
 function rebuildSprintFilter() {
   const sel = document.getElementById('sprintFilter');
-  sel.innerHTML = '<option value="all">Insumos y Contable</option>';
+  sel.innerHTML = '<option value="all">Insumos, Contable y NyC</option>';
   for (const [id, s] of Object.entries(SPRINTS)) {
     const opt = document.createElement('option');
     opt.value = id; opt.textContent = `${s.short} — ${s.name}`;
