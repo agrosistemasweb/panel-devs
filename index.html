@@ -137,6 +137,33 @@ body { font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif
 .tot-card .tot-ps { display:flex; flex-direction:column; gap:4px; min-width:88px; }
 .tot-card .tot-ps span { background:var(--bg); border:1px solid var(--border); border-radius:6px; padding:4px 10px; font-size:12px; font-weight:600; display:flex; justify-content:space-between; align-items:center; }
 .tot-card .tot-ps .lbl { color:var(--text-muted); font-weight:600; }
+.etapa { margin:16px 24px 0; background:#12151d; border:1px solid var(--border); border-radius:16px; padding:18px 22px; display:flex; flex-direction:column; gap:14px; }
+.etapa-top { display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:10px; }
+.etapa-kicker { font-size:12px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:#E8B54A; }
+.etapa h2 { margin:4px 0 0; font-size:24px; font-weight:700; }
+.etapa-bars { display:grid; grid-template-columns:repeat(5, minmax(0,1fr)); gap:6px; }
+.etapa-bars .eb { display:flex; flex-direction:column; gap:6px; font-size:12px; color:var(--text-muted); }
+.ob-bar { height:6px; border-radius:3px; background:var(--surface2); overflow:hidden; }
+.ob-bar > div { height:100%; }
+.obj-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(230px, 1fr)); gap:14px; padding:14px 24px 0; }
+.obj-card { background:var(--surface); border:2px solid var(--border); border-radius:16px; display:flex; flex-direction:column; transition:all .15s; }
+.obj-card.active { border-color:var(--text); box-shadow:0 8px 24px rgba(0,0,0,.35); }
+.obj-main { all:unset; box-sizing:border-box; cursor:pointer; display:flex; flex-direction:column; gap:12px; padding:18px 18px 10px; border-radius:14px; }
+.obj-main:focus-visible { outline:3px solid #60a5fa; outline-offset:2px; }
+.obj-main:hover .ob-title { text-decoration:underline; }
+.ob-head { display:flex; align-items:center; justify-content:space-between; gap:8px; }
+.ob-kicker { font-size:11px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--text-muted); }
+.ob-status { font-size:11px; font-weight:700; border-radius:999px; padding:3px 9px; white-space:nowrap; }
+.ob-title { font-size:15px; font-weight:600; line-height:1.3; }
+.ob-big { display:flex; align-items:baseline; gap:8px; }
+.ob-big b { font-size:46px; font-weight:800; line-height:1; }
+.ob-big span { font-size:13px; color:var(--text-muted); }
+.ob-chips { display:flex; gap:6px; flex-wrap:wrap; padding:0 18px; }
+.ob-chips .chip { font-size:12px; font-weight:600; color:var(--text); background:var(--surface2); border:1px solid var(--border); border-radius:6px; padding:3px 8px; }
+.ob-chips button.chip { cursor:pointer; font-family:inherit; }
+.ob-chips button.chip:hover, .ob-chips button.chip.active { border-color:var(--text); }
+.ob-foot { font-size:12px; line-height:1.45; color:var(--text-muted); padding:10px 18px 16px; }
+.ob-foot b { color:var(--text); }
 .progress-bar { display:flex; height:10px; border-radius:5px; overflow:hidden; margin:16px 24px 0; background:var(--surface2); border:1px solid var(--border); }
 .tot-card .tot-sub { font-size:11px; color:var(--text-muted); margin-top:8px; }
 .tot-card .tot-sem { font-size:12px; margin-top:8px; padding-top:8px; border-top:1px dashed var(--border); color:var(--text-muted); }
@@ -173,13 +200,14 @@ body { font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif
 <div id="weekBanner" style="display:none; padding:10px 24px; background:var(--surface2); border-bottom:1px solid var(--border); font-size:13px; align-items:center; gap:8px;"></div>
 
 <!-- Totalizadores grandes ancho completo -->
-<div class="totalizers" id="totalizers"></div>
+<div id="objetivos"></div>
+<div class="totalizers" id="totalizers" style="display:none"></div>
 <div class="progress-bar" id="progressBar"></div>
 
 <div class="filters">
   <label>Módulo:</label>
   <select class="filter-select" id="sprintFilter">
-    <option value="all">Insumos, Contable y NyC</option>
+    <option value="all">Todos los módulos</option>
   </select>
 
   <label style="margin-left:14px;">Vista:</label>
@@ -230,7 +258,11 @@ const STAGING_LISTS = {
   '1400450000005520': { id:'1400450000005520', name:'Insumos · STAGING', short:'INS' },
   '1400450000005541': { id:'1400450000005541', name:'Contable · STAGING', short:'CON' },
   // 01/12 (Lorena): Negocios y Cupos — lo trabaja sólo Ignacio
-  '1400450000020528': { id:'1400450000020528', name:'Negocios y Cupos · STAGING', short:'NYC' }
+  '1400450000020528': { id:'1400450000020528', name:'Negocios y Cupos · STAGING', short:'NYC' },
+  // 03/12 (Lorena): Bugs cero es de TODOS los módulos (mismas listas STAGING que panel-celulas).
+  '901326848059':     { id:'901326848059',     name:'Granos · STAGING',            short:'GRA' },
+  '1400450000005524': { id:'1400450000005524', name:'Sueldos · STAGING',           short:'SUE' },
+  '1400450000005501': { id:'1400450000005501', name:'Fletes · STAGING',            short:'FLE' }
 };
 
 // ClickUp: los devs que corrigen bugs (30/11: sin Matías Fluctum, que ahora no corrige bugs).
@@ -243,7 +275,7 @@ const DEVS = [
   { id: 120292766, name: 'Facundo Martin',      color: '#10b981',      hex: '#10b981', short: 'FM', fuente: 'linear', linear: 'famacartin' },
   { id: 87928772,  name: 'Matías Martin',       color: '#3b82f6',      hex: '#3b82f6', short: 'MM', fuente: 'linear', linear: 'matiasmartin766' },
   // Matías Fluctum mergea: su tarjeta es PRs abiertos vs mergeados de agrosys.
-  { id: 90708484,  name: 'Matías Fluctum',      color: 'var(--mati)',  hex: '#8b5cf6', short: 'MF', fuente: 'merge' }
+  { id: 90708484,  name: 'Matías Gumma (Fluctum)',      color: 'var(--mati)',  hex: '#8b5cf6', short: 'MF', fuente: 'merge' }
 ];
 const DEV_MERGE = DEVS.find(d => d.fuente === 'merge');
 // Autor del PR en GitHub -> dev
@@ -366,6 +398,17 @@ function dueno(t) {
 // 02/12 (Lorena): la suma de los totalizadores = la suma por dev, y viceversa. Sólo cuenta un bug con dueño dev
 // (las hijas de padres «en qa» están con QA, sin asignar o asignadas a Lorena: todavía no son del dev).
 function bugCero(t) { return t.parent && bugKey(t) && dueno(t).dev ? bugKey(t) : null; }
+// 03/12 (Lorena): Facundo, Matías Martin y Matías Gumma (Fluctum) pueden tener bugs asignados en ClickUp: se muestran
+// en SU tarjeta, uno por uno, pero NO suman a Bugs cero (que es sólo de Tiago, Ignacio y Pablo).
+function bugsAparte(devId, uni) { return uni.filter(t => t.parent && bugKey(t) && t.assignees.includes(devId)); }
+function lineaBugsAparte(devId, uni) {
+  const xs = bugsAparte(devId, uni);
+  if (!xs.length) return `<div class="tot-sem">ClickUp: <b>0</b> bugs asignados</div>`;
+  const n = k => xs.filter(t => bugKey(t) === k).length;
+  const mods = {};
+  for (const t of xs) { const m = (STAGING_LISTS[t.list_id] || {}).short || '?'; mods[m] = (mods[m] || 0) + 1; }
+  return `<div class="tot-sem">ClickUp: <b>${xs.length}</b> bugs asignados (no suman a Bugs cero) · Pend ${n('pending')} · Reab ${n('reab')} · Curso ${n('dev')}<br>${Object.entries(mods).map(([m, c]) => `${m} ${c}`).join(' · ')}</div>`;
+}
 function bugsDe(devId, uni) {
   return uni.filter(t => t.parent && bugKey(t) && dueno(t).dev === devId);
 }
@@ -881,12 +924,13 @@ function renderTotalizers() {
     wkBanner.style.display = 'none';
   }
   // 02/12 (Lorena): BUGS CERO = Pendiente (to do / pendiente) + Reabierta + En curso de las hijas con dueño dev,
-  // en Insumos, Contable y NyC STAGING: la suma de los devs da el totalizador, y viceversa.
+  // en los 6 módulos STAGING (03/12): la suma de los devs da el totalizador, y viceversa.
   const uni = bugsUniverse();
   const cuenta = k => {
     const xs = uni.filter(t => k === 'bugs' ? bugCero(t) : bugCero(t) === k);
-    const de = id => xs.filter(t => t.list_id === id).length;
-    return { ins: de('1400450000005520'), con: de('1400450000005541'), nyc: de('1400450000020528'), total: xs.length };
+    const por = {};
+    for (const l of Object.values(STAGING_LISTS)) por[l.short] = xs.filter(t => t.list_id === l.id).length;
+    return { por, total: xs.length };
   };
   const tot = cuenta('bugs');
   tot.cu = tot.total;
@@ -908,36 +952,7 @@ function renderTotalizers() {
     { key:'reab', label:'Reabiertas', color:'#f97316', sub:'devueltas al dev' },
     { key:'dev', label:'En curso', color:'#3b82f6', sub:'el dev las está corrigiendo' }
   ];
-  let html = '';
-  for (const b of buckets.concat([{ key:'prs' }])) {
-    if (b.key === 'prs') {
-      const mer = PRS ? ((PRS.mergeados || {})[weekKeyOf(new Date())] || 0) : 0;
-      html += `<div class="tot-card" style="cursor:default">
-        <div class="tot-label"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#8b5cf6"></span>PRs abiertos · agrosys</div>
-        <div class="tot-row">
-          <div class="tot-value" style="color:#8b5cf6">${PRS ? PRS.total : '—'}</div>
-          <div class="tot-ps">${PRS ? `<span><span class="lbl">Aprob.</span> <b>${(PRS.revision || {}).aprobado || 0}</b></span><span><span class="lbl">Draft</span> <b>${PRS.draft}</b></span>` : ''}</div>
-        </div>
-        <div class="tot-sub">${PRS ? `mergeados a development (${PERIODO.label.toLowerCase()}) <b style="color:var(--text)">${(() => { const n = prsMergeados(null, PERIODO.desde, PERIODO.hasta); return n == null ? mer : n; })()}</b> · ${ultimaPromocion()} · leído ${new Date(PRS.ts).toLocaleTimeString('es-AR', {hour:'2-digit', minute:'2-digit'})}` : 'sin datos del centinela'}</div>
-      </div>`;
-      continue;
-    }
-    const c = b.key === 'bugs' ? tot : cuenta(b.key);
-    const isActive = currentDrillBucket === b.key;
-    html += `<div class="tot-card ${isActive?'active':''}" onclick="toggleDrill('${b.key}')">
-      <div class="tot-label"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:${b.color}"></span>${b.label}</div>
-      <div class="tot-row">
-        <div class="tot-value" style="color:${b.color}">${c.total}</div>
-        <div class="tot-ps">
-          <span><span class="lbl">INS</span> <b>${c.ins}</b></span>
-          <span><span class="lbl">CON</span> <b>${c.con}</b></span>
-          <span><span class="lbl">NYC</span> <b>${c.nyc}</b></span>
-        </div>
-      </div>
-      <div class="tot-sub">${b.sub}</div>
-    </div>`;
-  }
-  document.getElementById('totalizers').innerHTML = html;
+  document.getElementById('objetivos').innerHTML = renderObjetivos(tot, pct, buckets, cuenta);
 
   // Barra: lo que falta (pendiente / reabierta / en curso) contra lo ya resuelto o en revisión/QA
   const segs = buckets.slice(1).map(b => ({ color:b.color, label:b.label, count:cuenta(b.key).total }));
@@ -947,6 +962,140 @@ function renderTotalizers() {
     pb.style.display = 'flex';
     pb.innerHTML = segs.map(s => s.count>0 ? `<div class="progress-seg" style="width:${(s.count/uni.length*100)}%; background:${s.color}" title="${s.label}: ${s.count}">${s.count}</div>` : '').join('');
   } else { pb.style.display = 'none'; }
+}
+
+// ============================================================
+// OBJETIVOS — Plan migración de panel-celulas (03/12, Lorena): «listos para migrar clientes el 11/12».
+// Mismos frentes, fechas y reglas de Linear que la pestaña Plan migración; Bugs cero con el criterio de este
+// panel (suma por dev). Cada objetivo dice de dónde sale: ClickUp, Linear o GitHub.
+// ============================================================
+const PLAN_OBJ = [
+  { key:'bugs', titulo:'Bugs en cero',                           corto:'Bugs en cero', meta:'Meta 0',    fuente:'ClickUp · staging', fecha:'2026-12-01' },
+  { key:'conc', titulo:'Conciliación y lectura de comprobantes', corto:'Conciliación', meta:'Meta 100%', fuente:'Linear',            fecha:'2026-12-04' },
+  { key:'mcp',  titulo:'MCP (MVP)',                              corto:'MCP',          meta:'Meta 100%', fuente:'Linear',            fecha:'2026-12-04' },
+  { key:'prs',  titulo:'PRs abiertos en agrosys',                corto:'PRs en cero',  meta:'Meta 0',    fuente:'GitHub',            fecha:null },
+  { key:'ui',   titulo:'UI unificada (migrada)',                 corto:'UI migrada',   meta:'Meta 100%', fuente:'Linear',            fecha:'2026-11-27' }
+];
+const PLAN_FECHA = '2026-12-11';
+const OBJ_SEM = { verde:'#22c55e', amarillo:'#f59e0b', rojo:'#ef4444', azul:'#60a5fa' };
+function diasHasta(iso) {
+  const hoy = new Date(); hoy.setHours(0, 0, 0, 0);
+  return Math.round((new Date(iso + 'T00:00:00') - hoy) / 86400000);
+}
+function objEstado(fecha, cumplido) {
+  if (cumplido) return { txt:'Cumplido', c:OBJ_SEM.verde };
+  if (!fecha) return { txt:'Abierto', c:OBJ_SEM.rojo };
+  const d = diasHasta(fecha), [, m, dd] = fecha.split('-'), f = `${+dd}/${+m}`;
+  if (d < 0) return { txt:`Vencido ${f}`, c:OBJ_SEM.rojo };
+  if (d === 0) return { txt:'Vence hoy', c:OBJ_SEM.rojo };
+  return { txt:`Faltan ${d} día${d === 1 ? '' : 's'}`, c: d <= 3 ? OBJ_SEM.amarillo : OBJ_SEM.azul };
+}
+// Dueño de un issue de Linear: el dev del panel con ese usuario, o el usuario tal cual.
+function devDeLinear(u) { const d = DEVS.find(x => x.linear && x.linear === u); return d ? d.name : (u || 'Sin asignar'); }
+function objetivosDatos(tot, pct) {
+  const out = {};
+  out.bugs = { big: tot.total, unit:'abiertos', pct, done: tot.total === 0, color: tot.total ? OBJ_SEM.rojo : OBJ_SEM.verde };
+  // Linear (UI, MCP, Conciliación): hechos sobre el total sin canceled / duplicate, como el Plan migración
+  for (const k of ['ui', 'mcp', 'conc']) {
+    if (!LINEAR) { out[k] = { espera:true }; continue; }
+    const x = linearFrente(k, 0, Infinity);
+    const abiertos = x.curso + x.pend;
+    const p = x.n ? Math.round(x.hechos * 100 / x.n) : 0;
+    out[k] = { big: x.n ? p + '%' : '—', unit:'hecho', pct:p, done: x.n > 0 && abiertos === 0, n:x.n, hechos:x.hechos,
+               curso:x.curso, pend:x.pend, abiertos, color: p === 100 ? OBJ_SEM.verde : p >= 70 ? OBJ_SEM.amarillo : OBJ_SEM.rojo };
+  }
+  if (PRS) {
+    const n = prsMergeados(null, PERIODO.desde, PERIODO.hasta);
+    const mer = n == null ? ((PRS.mergeados || {})[weekKeyOf(new Date())] || 0) : n;
+    out.prs = { big: PRS.total, unit:'abiertos', pct: 0, done: PRS.total === 0, aprob:(PRS.revision || {}).aprobado || 0,
+                draft: PRS.draft, mer, color: PRS.total ? OBJ_SEM.rojo : OBJ_SEM.verde };
+  } else out.prs = { espera:true };
+  return out;
+}
+function renderObjetivos(tot, pct, buckets, cuenta) {
+  const D = objetivosDatos(tot, pct);
+  const hechos = PLAN_OBJ.filter(o => D[o.key].done).length;
+  const faltan = diasHasta(PLAN_FECHA);
+  const barW = o => { const x = D[o.key]; return x.espera ? 0 : x.done ? 100 : x.pct; };
+  let h = `<section class="etapa" aria-labelledby="etapaTit">
+    <div class="etapa-top">
+      <div><div class="etapa-kicker">Plan migración · listos para migrar clientes el 11/12${faltan >= 0 ? ` · faltan ${faltan} días` : ''}</div>
+      <h2 id="etapaTit">${hechos} de ${PLAN_OBJ.length} objetivos cumplidos</h2></div>
+      <span style="font-size:13px; color:var(--text-muted)">Tocá un objetivo para ver quién lo tiene</span>
+    </div>
+    <div class="etapa-bars">${PLAN_OBJ.map(o => `<div class="eb"><div class="ob-bar"><div style="width:${barW(o)}%; background:${D[o.key].color || 'var(--border)'}"></div></div>${o.corto}</div>`).join('')}</div>
+  </section><section class="obj-grid" aria-label="Objetivos">`;
+  for (const o of PLAN_OBJ) {
+    const x = D[o.key], est = x.espera ? { txt:'Cargando…', c:'#8b8fa3' } : objEstado(o.fecha, x.done);
+    const act = currentDrillBucket === o.key || (o.key === 'bugs' && ['pending', 'reab', 'dev'].includes(currentDrillBucket));
+    let chips = '', foot = '';
+    if (x.espera) foot = o.key === 'prs' ? 'Sin datos del centinela de PRs.' : (LINEAR_ERR ? `No se pudo leer Linear: ${escapeHtml(LINEAR_ERR)}` : 'Esperando datos de Linear…');
+    else if (o.key === 'bugs') {
+      chips = Object.entries(tot.por).map(([m, n]) => `<span class="chip">${m} ${n}</span>`).join('')
+        + buckets.slice(1).map(b => `<button type="button" class="chip${currentDrillBucket === b.key ? ' active' : ''}" onclick="toggleDrill('${b.key}')" style="color:${b.color}">${b.label} ${cuenta(b.key).total}</button>`).join('');
+      foot = buckets[0].sub;
+    } else if (o.key === 'prs') {
+      chips = `<span class="chip">Aprobados ${x.aprob}</span><span class="chip">Draft ${x.draft}</span>`;
+      foot = `Mergeados a development (${PERIODO.label.toLowerCase()}) <b>${x.mer}</b> · ${ultimaPromocion()}`;
+    } else {
+      chips = `<span class="chip">Hechos ${x.hechos}/${x.n}</span><span class="chip">En curso ${x.curso}</span><span class="chip">Pendientes ${x.pend}</span>`;
+      foot = `${PLAN_LINEAR[o.key].titulo} · ${x.abiertos ? `quedan <b>${x.abiertos}</b> abiertos` : 'no queda nada abierto'}`;
+    }
+    h += `<div class="obj-card${act ? ' active' : ''}">
+      <button type="button" class="obj-main" onclick="toggleDrill('${o.key}')" aria-pressed="${act}">
+        <span class="ob-head"><span class="ob-kicker">${o.meta} · <span class="src-pill">${o.fuente}</span></span><span class="ob-status" style="color:${est.c}; background:${est.c}22">${est.txt}</span></span>
+        <span class="ob-title">${o.titulo}</span>
+        <span class="ob-big"><b style="color:${x.color || '#8b8fa3'}">${x.espera ? '—' : x.big}</b><span>${x.espera ? '' : x.unit}</span></span>
+        <span class="ob-bar" style="display:block"><div style="width:${barW(o)}%; background:${x.color || 'var(--border)'}"></div></span>
+      </button>
+      ${chips ? `<div class="ob-chips">${chips}</div>` : ''}
+      <div class="ob-foot">${foot}</div>
+    </div>`;
+  }
+  return h + '</section>';
+}
+// Drill de un objetivo que no es Bugs cero: quién lo tiene. La suma de las personas = el total del objetivo.
+function renderObjDrill(key) {
+  const o = PLAN_OBJ.find(x => x.key === key);
+  const filas = [];
+  let total = 0, unidad = '';
+  if (key === 'prs') {
+    unidad = 'PRs abiertos';
+    if (PRS) {
+      total = PRS.total;
+      const por = {};
+      for (const [login, a] of Object.entries(PRS.autores || {})) {
+        const d = DEVS.find(x => x.id === GITHUB_DEV[login]);
+        const q = d ? d.name : login;
+        const y = por[q] || (por[q] = { n:0, aprobado:0, draft:0 });
+        y.n += a.n; y.aprobado += a.aprobado; y.draft += a.draft;
+      }
+      for (const [q, y] of Object.entries(por)) filas.push({ quien:q, n:y.n, det:`${y.aprobado} aprobados · ${y.draft} draft` });
+    }
+  } else {
+    unidad = 'issues abiertos';
+    const x = linearFrente(key, 0, Infinity), por = {};
+    for (const i of x.issues) {
+      if (i.tipo === 'completed') continue;
+      const q = devDeLinear(i.a);
+      (por[q] = por[q] || []).push(i);
+    }
+    total = x.curso + x.pend;
+    for (const [q, xs] of Object.entries(por)) filas.push({ quien:q, n:xs.length,
+      det: xs.map(i => `<a href="${escapeHtml(i.u || '#')}" target="_blank" rel="noopener" style="color:var(--text)">${escapeHtml(i.id)} ${escapeHtml(i.t)}</a> · ${escapeHtml(i.st)}`).join('<br>') });
+  }
+  filas.sort((a, b) => b.n - a.n);
+  const suma = filas.reduce((a, f) => a + f.n, 0);
+  let h = `<div style="display:flex; align-items:center; gap:10px; margin-bottom:16px; flex-wrap:wrap">
+    <h2 style="font-size:18px; margin:0">${o.titulo}: quién lo tiene <span class="src-pill">${o.fuente}</span></h2>
+    <span style="font-size:13px; color:var(--text-muted)">${filas.length > 1 ? filas.map(f => f.n).join(' + ') + ' = ' : ''}${suma} ${unidad}${suma !== total ? ` <b style="color:#ef4444">(el total dice ${total})</b>` : ''}</span>
+    <button class="btn" style="margin-left:auto" onclick="toggleDrill(null)">✕ Ver a todo el equipo</button>
+  </div>`;
+  if (!filas.length) return h + `<div class="empty">No queda nada abierto.</div>`;
+  h += `<div class="devs-grid">` + filas.map(f => `<div class="dev-card"><div class="dev-header">
+      <div class="dev-name">${escapeHtml(f.quien)}</div><div class="dev-total">${f.n}</div></div>
+      <div style="padding:10px 14px; font-size:12px; line-height:1.6; color:var(--text-muted)">${f.det}</div></div>`).join('') + `</div>`;
+  return h;
 }
 
 // ============================================================
@@ -1140,8 +1289,9 @@ function toggleDrill(bucket) {
 function renderKanban() {
   const tasks = filteredTasks();
   // Si hay drill activo, mostrar detalle en lugar de kanban completo
+  if (currentDrillBucket && PLAN_OBJ.some(o => o.key === currentDrillBucket && o.key !== 'bugs')) return renderObjDrill(currentDrillBucket);
   if (currentDrillBucket) return renderDrill(tasks);
-  // 30/11: por dev, sus bugs abiertos (tareas y subtareas asignadas a él en Insumos y Contable STAGING) y el avance
+  // 30/11: por dev, sus bugs abiertos (tareas y subtareas asignadas a él en los 6 módulos STAGING) y el avance
   // de la semana; Facundo y Matías Martin, sus frentes de Linear (mismas reglas que el Plan migración).
   const uni = bugsUniverse();
   const lunes = startOfWeek(new Date()).getTime();
@@ -1197,6 +1347,7 @@ function renderKanban() {
       ${cuerpo}
       ${LINEAR ? `<div class="tot-sem"><b>${PERIODO.label}</b>: terminó <b>${linearDe(d.linear, PERIODO.desde, PERIODO.hasta).semana}</b> issues${(() => { const mg = prsMergeados(d.id, PERIODO.desde, PERIODO.hasta); return mg ? ` · PRs mergeados <b>${mg}</b>` : ''; })()}</div>` : ''}
       ${(() => { const pr = prsDe(d.id); return pr && pr.n ? `<div class="tot-sem">PRs abiertos en agrosys <b>${pr.n}</b>${pr.draft ? ` (${pr.draft} draft)` : ''}</div>` : ''; })()}
+      ${lineaBugsAparte(d.id, uni)}
     </div>`;
   }
   // Matías Fluctum: PRs abiertos vs mergeados (es quien mergea)
@@ -1212,6 +1363,7 @@ function renderKanban() {
       </div>
       <div class="tot-sub">PRs abiertos en agrosys vs mergeados a development (${PERIODO.label.toLowerCase()})${PRS ? ` · aprobados sin mergear <b style="color:var(--text)">${(PRS.revision || {}).aprobado || 0}</b><br>${ultimaPromocion()}` : ''}</div>
       ${foto && foto.prs != null && PRS ? `<div class="tot-sem">Al lunes había <b>${foto.prs}</b> abiertos, hoy <b>${PRS.total}</b></div>` : ''}
+      ${lineaBugsAparte(DEV_MERGE.id, uni)}
     </div>`;
   }
   html += '</div>';
@@ -1270,7 +1422,7 @@ function renderWeekly() {
   const P = PERIODO;
   const base = baseViva();
   let html = `<div style="background:var(--surface); border:1px solid var(--border); border-radius:10px; padding:10px 14px; margin-bottom:14px; font-size:12px; color:var(--text-muted);">
-    📌 <b style="color:var(--text)">${P.label}</b> (${fmtD(P.desde)} – ${fmtD(P.hasta - 1)}) · ClickUp (Insumos, Contable y Negocios y Cupos, STAGING): bugs que cada dev sacó, que pasaron a otro y que le entraron,
+    📌 <b style="color:var(--text)">${P.label}</b> (${fmtD(P.desde)} – ${fmtD(P.hasta - 1)}) · ClickUp (los 6 módulos en STAGING): bugs que cada dev sacó, que pasaron a otro y que le entraron,
     con los registros diarios de las 16 hs${base ? ` y en vivo desde la foto del ${fmtDH(base.ts)}` : ''} (antes del 30/11 no hay datos) ·
     Linear: issues cerrados en el período (fecha real) · PRs: mergeados en el período (fecha real).
   </div>`;
@@ -1462,7 +1614,7 @@ document.getElementById('modalOverlay').addEventListener('click', e => { if (e.t
 
 function rebuildSprintFilter() {
   const sel = document.getElementById('sprintFilter');
-  sel.innerHTML = '<option value="all">Insumos, Contable y NyC</option>';
+  sel.innerHTML = '<option value="all">Todos los módulos</option>';
   for (const [id, s] of Object.entries(SPRINTS)) {
     const opt = document.createElement('option');
     opt.value = id; opt.textContent = `${s.short} — ${s.name}`;
