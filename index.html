@@ -977,6 +977,7 @@ const PLAN_OBJ = [
   { key:'ui',   titulo:'UI unificada (migrada)',                 corto:'UI migrada',   meta:'Meta 100%', fuente:'Linear',            fecha:'2026-11-27' }
 ];
 const PLAN_FECHA = '2026-12-11';
+const BUGS_VERDE = 5;   // Bugs en cero: verde con menos de 5 abiertos
 const OBJ_SEM = { verde:'#22c55e', amarillo:'#f59e0b', rojo:'#ef4444', azul:'#60a5fa' };
 function diasHasta(iso) {
   const hoy = new Date(); hoy.setHours(0, 0, 0, 0);
@@ -994,7 +995,8 @@ function objEstado(fecha, cumplido) {
 function devDeLinear(u) { const d = DEVS.find(x => x.linear && x.linear === u); return d ? d.name : (u || 'Sin asignar'); }
 function objetivosDatos(tot, pct) {
   const out = {};
-  out.bugs = { big: tot.total, unit:'abiertos', pct, done: tot.total === 0, color: tot.total ? OBJ_SEM.rojo : OBJ_SEM.verde };
+  // 03/12 (Lorena): con menos de 5 bugs abiertos (≈99% resuelto) el objetivo ya está en verde y cuenta como cumplido.
+  out.bugs = { big: tot.total, unit:'abiertos', pct, done: tot.total < BUGS_VERDE, color: tot.total < BUGS_VERDE ? OBJ_SEM.verde : OBJ_SEM.rojo };
   // Linear (UI, MCP, Conciliación): hechos sobre el total sin canceled / duplicate, como el Plan migración
   for (const k of ['ui', 'mcp', 'conc']) {
     if (!LINEAR) { out[k] = { espera:true }; continue; }
@@ -1016,7 +1018,7 @@ function renderObjetivos(tot, pct, buckets, cuenta) {
   const D = objetivosDatos(tot, pct);
   const hechos = PLAN_OBJ.filter(o => D[o.key].done).length;
   const faltan = diasHasta(PLAN_FECHA);
-  const barW = o => { const x = D[o.key]; return x.espera ? 0 : x.done ? 100 : x.pct; };
+  const barW = o => { const x = D[o.key]; return x.espera ? 0 : o.key === 'bugs' ? x.pct : x.done ? 100 : x.pct; };
   let h = `<section class="etapa" aria-labelledby="etapaTit">
     <div class="etapa-top">
       <div><div class="etapa-kicker">Plan migración · listos para migrar clientes el 11/12${faltan >= 0 ? ` · faltan ${faltan} días` : ''}</div>
@@ -1026,7 +1028,10 @@ function renderObjetivos(tot, pct, buckets, cuenta) {
     <div class="etapa-bars">${PLAN_OBJ.map(o => `<div class="eb"><div class="ob-bar"><div style="width:${barW(o)}%; background:${D[o.key].color || 'var(--border)'}"></div></div>${o.corto}</div>`).join('')}</div>
   </section><section class="obj-grid" aria-label="Objetivos">`;
   for (const o of PLAN_OBJ) {
-    const x = D[o.key], est = x.espera ? { txt:'Cargando…', c:'#8b8fa3' } : objEstado(o.fecha, x.done);
+    const x = D[o.key];
+    const est = x.espera ? { txt:'Cargando…', c:'#8b8fa3' }
+      : (o.key === 'bugs' && x.done && x.big > 0) ? { txt:`Verde · menos de ${BUGS_VERDE}`, c:OBJ_SEM.verde }
+      : objEstado(o.fecha, x.done);
     const act = currentDrillBucket === o.key || (o.key === 'bugs' && ['pending', 'reab', 'dev'].includes(currentDrillBucket));
     let chips = '', foot = '';
     if (x.espera) foot = o.key === 'prs' ? 'Sin datos del centinela de PRs.' : (LINEAR_ERR ? `No se pudo leer Linear: ${escapeHtml(LINEAR_ERR)}` : 'Esperando datos de Linear…');
