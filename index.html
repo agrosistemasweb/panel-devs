@@ -979,6 +979,13 @@ const PLAN_OBJ = [
 const PLAN_FECHA = '2026-12-11';
 const BUGS_VERDE = 5;   // Bugs en cero: verde con menos de 5 abiertos
 const OBJ_SEM = { verde:'#22c55e', amarillo:'#f59e0b', rojo:'#ef4444', azul:'#60a5fa' };
+// Misma escala de colores que panel-celulas (avanceColor): >90% verde, >60% neutro, >30% amarillo, si no rojo.
+function avanceColor(pct) {
+  if (pct > 90) return OBJ_SEM.verde;
+  if (pct > 60) return '#e4e6ef';
+  if (pct > 30) return OBJ_SEM.amarillo;
+  return OBJ_SEM.rojo;
+}
 function diasHasta(iso) {
   const hoy = new Date(); hoy.setHours(0, 0, 0, 0);
   return Math.round((new Date(iso + 'T00:00:00') - hoy) / 86400000);
@@ -996,7 +1003,7 @@ function devDeLinear(u) { const d = DEVS.find(x => x.linear && x.linear === u); 
 function objetivosDatos(tot, pct) {
   const out = {};
   // 03/12 (Lorena): con menos de 5 bugs abiertos (≈99% resuelto) el objetivo ya está en verde y cuenta como cumplido.
-  out.bugs = { big: tot.total, unit:'abiertos', pct, done: tot.total < BUGS_VERDE, color: tot.total < BUGS_VERDE ? OBJ_SEM.verde : OBJ_SEM.rojo };
+  out.bugs = { big: tot.total, unit:'abiertos', pct, done: tot.total < BUGS_VERDE, color: tot.total < BUGS_VERDE ? OBJ_SEM.verde : avanceColor(pct) };
   // Linear (UI, MCP, Conciliación): hechos sobre el total sin canceled / duplicate, como el Plan migración
   for (const k of ['ui', 'mcp', 'conc']) {
     if (!LINEAR) { out[k] = { espera:true }; continue; }
@@ -1004,7 +1011,7 @@ function objetivosDatos(tot, pct) {
     const abiertos = x.curso + x.pend;
     const p = x.n ? Math.round(x.hechos * 100 / x.n) : 0;
     out[k] = { big: x.n ? p + '%' : '—', unit:'hecho', pct:p, done: x.n > 0 && abiertos === 0, n:x.n, hechos:x.hechos,
-               curso:x.curso, pend:x.pend, abiertos, color: p === 100 ? OBJ_SEM.verde : p >= 70 ? OBJ_SEM.amarillo : OBJ_SEM.rojo };
+               curso:x.curso, pend:x.pend, abiertos, color: avanceColor(p) };
   }
   if (PRS) {
     const n = prsMergeados(null, PERIODO.desde, PERIODO.hasta);
