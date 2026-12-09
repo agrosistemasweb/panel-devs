@@ -377,7 +377,8 @@ function bugKey(t) {
 let CON_HIJAS = new Set();
 function marcarHijas() { CON_HIJAS = new Set(allTasks.filter(t => t.parent).map(t => t.parent)); }
 // 09/12 (Lorena): mientras el padre está «en qa» la prueba no terminó: sus hijas no suman a nadie (aunque tengan
-// asignado). Al terminar la prueba del padre se asignan todas al dev que corresponde y recién ahí cuentan.
+// asignado). Al terminar la prueba, padre e hijas pasan a «reabierta» y se asignan al dev: ahí cuentan las hijas
+// (el padre nunca, salvo que no tenga hijas).
 function esBug(t) {
   if (t.parent) return (tasksById[t.parent] || {}).status !== 'en qa';
   return !CON_HIJAS.has(t.id);
