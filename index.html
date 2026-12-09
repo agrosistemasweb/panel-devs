@@ -376,17 +376,10 @@ function bugKey(t) {
 // Contable de Ignacio en curso sin subtareas). Sólo el padre que tiene hijas queda afuera.
 let CON_HIJAS = new Set();
 function marcarHijas() { CON_HIJAS = new Set(allTasks.filter(t => t.parent).map(t => t.parent)); }
-// 09/12 (Lorena): mientras el padre está «en qa» la prueba no terminó: sus hijas no suman a nadie (aunque tengan
-// asignado). Al terminar la prueba, padre e hijas pasan a «reabierta» y se asignan al dev: ahí cuentan las hijas
-// (el padre nunca, salvo que no tenga hijas).
-// 09/12 (Lorena): si la tarea tiene asignada a una QA (Lorena, Laura Mignanelli) la sigue probando: no suma a nadie,
-// aunque también tenga un dev asignado.
-const QA_IDS = [174607180, 118075668];
-function esBug(t) {
-  if (t.assignees.some(a => QA_IDS.includes(a))) return false;
-  if (t.parent) return (tasksById[t.parent] || {}).status !== 'en qa';
-  return !CON_HIJAS.has(t.id);
-}
+// 09/12 (Lorena): regla única: si tiene un dev asignado y está en pendiente / to do / reabierta / en curso, suma a
+// ese dev (aunque también tenga una QA asignada). Las tareas sólo de QA (Lorena, Laura) o sin asignar no suman a nadie
+// porque no tienen dev. El padre con hijas no cuenta nunca; la tarea sin hijas es un bug en sí misma.
+function esBug(t) { return !!t.parent || !CON_HIJAS.has(t.id); }
 function bugsUniverse() {
   return allTasks.filter(t => {
     if (!esBug(t)) return false;
