@@ -376,7 +376,12 @@ function bugKey(t) {
 // Contable de Ignacio en curso sin subtareas). Sólo el padre que tiene hijas queda afuera.
 let CON_HIJAS = new Set();
 function marcarHijas() { CON_HIJAS = new Set(allTasks.filter(t => t.parent).map(t => t.parent)); }
-function esBug(t) { return !!t.parent || !CON_HIJAS.has(t.id); }
+// 09/12 (Lorena): mientras el padre está «en qa» la prueba no terminó: sus hijas no suman a nadie (aunque tengan
+// asignado). Al terminar la prueba del padre se asignan todas al dev que corresponde y recién ahí cuentan.
+function esBug(t) {
+  if (t.parent) return (tasksById[t.parent] || {}).status !== 'en qa';
+  return !CON_HIJAS.has(t.id);
+}
 function bugsUniverse() {
   return allTasks.filter(t => {
     if (!esBug(t)) return false;
@@ -403,8 +408,8 @@ function dueno(t) {
 // 02/12 (Lorena): la suma de los totalizadores = la suma por dev, y viceversa. Sólo cuenta un bug con dueño dev
 // (las hijas de padres «en qa» están con QA, sin asignar o asignadas a Lorena: todavía no son del dev).
 function bugCero(t) { return esBug(t) && bugKey(t) && dueno(t).dev ? bugKey(t) : null; }
-// 03/12 (Lorena): Facundo, Matías Martin y Matías Gumma (Fluctum) pueden tener bugs asignados en ClickUp: se muestran
-// en SU tarjeta, uno por uno, pero NO suman a Bugs cero (que es sólo de Tiago, Ignacio y Pablo).
+// 03/12 (Lorena): Facundo, Matías Martin y Matías Gumma (Fluctum) pueden tener bugs asignados en ClickUp: NO suman a
+// Bugs cero (que es sólo de Tiago, Ignacio y Pablo). 09/12: sí suman en el número individual de su tarjeta.
 function bugsAparte(devId, uni) { return uni.filter(t => esBug(t) && bugKey(t) && t.assignees.includes(devId)); }
 function lineaBugsAparte(devId, uni) {
   const xs = bugsAparte(devId, uni);
@@ -412,7 +417,7 @@ function lineaBugsAparte(devId, uni) {
   const n = k => xs.filter(t => bugKey(t) === k).length;
   const mods = {};
   for (const t of xs) { const m = (STAGING_LISTS[t.list_id] || {}).short || '?'; mods[m] = (mods[m] || 0) + 1; }
-  return `<div class="tot-sem">ClickUp: <b>${xs.length}</b> bugs asignados (no suman a Bugs cero) · Pend ${n('pending')} · Reab ${n('reab')} · Curso ${n('dev')}<br>${Object.entries(mods).map(([m, c]) => `${m} ${c}`).join(' · ')}</div>`;
+  return `<div class="tot-sem">ClickUp: <b>${xs.length}</b> bugs asignados (suman a su individual, no a Bugs cero) · Pend ${n('pending')} · Reab ${n('reab')} · Curso ${n('dev')}<br>${Object.entries(mods).map(([m, c]) => `${m} ${c}`).join(' · ')}</div>`;
 }
 function bugsDe(devId, uni) {
   return uni.filter(t => esBug(t) && bugKey(t) && dueno(t).dev === devId);
@@ -1359,8 +1364,8 @@ function renderKanban() {
         </div>${proys ? `<div class="tot-sub">Abiertos por proyecto: ${proys}</div>` : ''}`;
     html += `<div class="tot-card" style="cursor:default">
       <div class="tot-label"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:${d.color}"></span>${d.name} <span class="src-pill">Linear</span></div>
-      <div class="tot-row"><div class="tot-value" style="color:${d.color}">${LINEAR ? x.curso + x.pend : '—'}</div>
-        <div class="tot-sub" style="margin:0">issues abiertos asignados a él en Linear (${d.linear})</div></div>
+      <div class="tot-row"><div class="tot-value" style="color:${d.color}">${LINEAR ? x.curso + x.pend + bugsAparte(d.id, uni).length : '—'}</div>
+        <div class="tot-sub" style="margin:0">abiertos: ${LINEAR ? x.curso + x.pend : '—'} issues en Linear (${d.linear}) + ${bugsAparte(d.id, uni).length} bugs en ClickUp</div></div>
       ${cuerpo}
       ${LINEAR ? `<div class="tot-sem"><b>${PERIODO.label}</b>: terminó <b>${linearDe(d.linear, PERIODO.desde, PERIODO.hasta).semana}</b> issues${(() => { const mg = prsMergeados(d.id, PERIODO.desde, PERIODO.hasta); return mg ? ` · PRs mergeados <b>${mg}</b>` : ''; })()}</div>` : ''}
       ${(() => { const pr = prsDe(d.id); return pr && pr.n ? `<div class="tot-sem">PRs abiertos en agrosys <b>${pr.n}</b>${pr.draft ? ` (${pr.draft} draft)` : ''}</div>` : ''; })()}
@@ -1376,7 +1381,7 @@ function renderKanban() {
       <div class="tot-label"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:${DEV_MERGE.color}"></span>${DEV_MERGE.name} <span class="src-pill">Merge</span></div>
       <div class="tot-row">
         <div class="tot-value" style="color:${DEV_MERGE.color}">${PRS ? PRS.total : '—'}</div>
-        <div class="tot-ps">${PRS ? `<span><span class="lbl">Mergeados</span> <b>${prsMergeados(null, PERIODO.desde, PERIODO.hasta) ?? (m[wk] || 0)}</b></span><span><span class="lbl">A staging</span> <b>${promocionesEn(PERIODO.desde, PERIODO.hasta).length}</b></span>` : ''}</div>
+        <div class="tot-ps">${PRS ? `<span><span class="lbl">Mergeados</span> <b>${prsMergeados(null, PERIODO.desde, PERIODO.hasta) ?? (m[wk] || 0)}</b></span><span><span class="lbl">A staging</span> <b>${promocionesEn(PERIODO.desde, PERIODO.hasta).length}</b></span>` : ''}<span><span class="lbl">Bugs ClickUp</span> <b>${bugsAparte(DEV_MERGE.id, uni).length}</b></span></div>
       </div>
       <div class="tot-sub">PRs abiertos en agrosys vs mergeados a development (${PERIODO.label.toLowerCase()})${PRS ? ` · aprobados sin mergear <b style="color:var(--text)">${(PRS.revision || {}).aprobado || 0}</b><br>${ultimaPromocion()}` : ''}</div>
       ${foto && foto.prs != null && PRS ? `<div class="tot-sem">Al lunes había <b>${foto.prs}</b> abiertos, hoy <b>${PRS.total}</b></div>` : ''}
