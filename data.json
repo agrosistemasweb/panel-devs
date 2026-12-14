@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T19:51:14+00:00",
+ "actualizado": "2026-12-14T20:05:26+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
   "total": 239,
@@ -890,9 +890,9 @@
    "ini": "TR",
    "total": 15,
    "bugs": 10,
-   "prs": 14,
+   "prs": 13,
    "borradores": 4,
-   "mergeados": 27,
+   "mergeados": 28,
    "grupos": [
     {
      "madre": "PMC-2521",
@@ -958,12 +958,12 @@
   }
  ],
  "prs": {
-  "abiertos": 196,
+  "abiertos": 195,
   "borradores": 34,
-  "sin_revisar": 83,
+  "sin_revisar": 82,
   "con_comentarios": 55,
   "aprobados": 58,
-  "mergeados_7d": 247,
+  "mergeados_7d": 248,
   "a_staging_7d": 6
  },
  "qa": [
