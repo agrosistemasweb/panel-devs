@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-14T06:10:14+00:00",
+ "actualizado": "2026-12-14T12:06:17+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
-  "total": 245,
+  "total": 247,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 158
+    "n": 160
    },
    {
     "nombre": "Contable",
@@ -278,7 +278,7 @@
    "bugs": 13,
    "prs": 1,
    "borradores": 0,
-   "mergeados": 47,
+   "mergeados": 49,
    "grupos": [
     {
      "madre": "PMC-2354",
@@ -971,8 +971,8 @@
   "sin_revisar": 57,
   "con_comentarios": 64,
   "aprobados": 53,
-  "mergeados_7d": 223,
-  "a_staging_7d": 5
+  "mergeados_7d": 225,
+  "a_staging_7d": 6
  },
  "qa": [
   {
