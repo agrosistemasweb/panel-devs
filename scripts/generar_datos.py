@@ -1,0 +1,225 @@
+"""Genera data.json para el panel de devs: sólo números e IDs de tickets, nunca títulos.
+
+Lee LINEAR_API_KEY (sólo lectura) y AGROSYS_TOKEN (lectura del repo agrosistemasweb/agrosys).
+"""
+
+import json
+import os
+import sys
+import urllib.request
+from collections import Counter, defaultdict
+from datetime import datetime, timedelta, timezone
+
+DEVS = [
+    {"nombre": "Facundo Martín", "ini": "FM", "linear": "famacartin", "github": "facumartinn"},
+    {"nombre": "Ignacio Martín", "ini": "IM", "linear": "ignacio.martin", "github": "igMartin"},
+    {"nombre": "Matías Gummá", "ini": "MG", "linear": "matiasgumma", "github": "matigumma"},
+    {"nombre": "Matías Martín", "ini": "MM", "linear": "matiasmartin766", "github": "matiasmartin4"},
+    {"nombre": "Pablo Muller", "ini": "PM", "linear": "pablo.muller", "github": "pmuller2010"},
+    {"nombre": "Tiago Roccatagliata", "ini": "TR", "linear": "tiago.roccatagliata", "github": "TiagoRoccatagliata"},
+]
+QA = [{"nombre": "Laura Mignanelli", "ini": "LM", "linear": "laura.mignanelli"}]
+ETIQUETA_DE = {"sin usuario: tiago roccatagliata": "tiago.roccatagliata"}
+
+EQUIPOS = ["AS", "PMC"]
+ESTADOS_DEV = {"pendiente", "reabierta", "en curso", "blockeada", "todo", "in progress"}
+ESTADOS_QA = {"listo para qa": "listo", "en qa": "en_qa"}
+MODULOS = {
+    "Granos": "Granos",
+    "Contable (piloto ClickUp)": "Contable",
+    "Insumos (piloto ClickUp)": "Insumos",
+    "Fletes (piloto ClickUp)": "Fletes",
+    "Sueldos (piloto ClickUp)": "Sueldos",
+}
+REPO = "agrosistemasweb/agrosys"
+
+
+def post(url, token, query, variables, auth_prefix=""):
+    body = json.dumps({"query": query, "variables": variables}).encode()
+    req = urllib.request.Request(url, data=body, headers={
+        "Authorization": auth_prefix + token,
+        "Content-Type": "application/json",
+        "User-Agent": "panel-devs",
+    })
+    with urllib.request.urlopen(req, timeout=60) as r:
+        datos = json.load(r)
+    if datos.get("errors"):
+        raise RuntimeError(datos["errors"][0].get("message"))
+    return datos["data"]
+
+
+Q_LINEAR = """
+query($equipos: [String!], $despues: String) {
+  organization { urlKey }
+  issues(first: 200, after: $despues, filter: {
+    team: { key: { in: $equipos } },
+    state: { type: { nin: ["completed", "canceled"] } }
+  }) {
+    pageInfo { hasNextPage endCursor }
+    nodes {
+      identifier
+      state { name }
+      assignee { displayName }
+      project { name }
+      team { key }
+      labels { nodes { name } }
+      parent { identifier }
+      children(first: 1) { nodes { id } }
+    }
+  }
+}"""
+
+
+def issues_linear(clave):
+    todos, despues, url_key = [], None, None
+    while True:
+        d = post("https://api.linear.app/graphql", clave, Q_LINEAR, {"equipos": EQUIPOS, "despues": despues})
+        url_key = d["organization"]["urlKey"]
+        todos += d["issues"]["nodes"]
+        if not d["issues"]["pageInfo"]["hasNextPage"]:
+            return todos, url_key
+        despues = d["issues"]["pageInfo"]["endCursor"]
+
+
+def dueno(issue):
+    for etiqueta in issue["labels"]["nodes"]:
+        if etiqueta["name"].lower() in ETIQUETA_DE:
+            return ETIQUETA_DE[etiqueta["name"].lower()]
+    return (issue.get("assignee") or {}).get("displayName")
+
+
+def es_madre(issue):
+    return bool(issue["children"]["nodes"])
+
+
+Q_PRS = """
+query($q: String!, $despues: String) {
+  search(query: $q, type: ISSUE, first: 100, after: $despues) {
+    issueCount
+    pageInfo { hasNextPage endCursor }
+    nodes {
+      ... on PullRequest {
+        number isDraft baseRefName reviewDecision
+        author { login }
+        reviews(first: 30) { nodes { author { login } } }
+        comments(first: 30) { nodes { author { login } } }
+      }
+    }
+  }
+}"""
+
+
+def buscar_prs(token, consulta):
+    todos, despues = [], None
+    while True:
+        d = post("https://api.github.com/graphql", token, Q_PRS, {"q": consulta, "despues": despues}, "bearer ")
+        todos += d["search"]["nodes"]
+        if not d["search"]["pageInfo"]["hasNextPage"]:
+            return todos
+        despues = d["search"]["pageInfo"]["endCursor"]
+
+
+def estado_revision(pr):
+    if pr.get("reviewDecision") == "APPROVED":
+        return "aprobados"
+    autor = (pr.get("author") or {}).get("login")
+    otros = [n for n in pr["reviews"]["nodes"] + pr["comments"]["nodes"]
+             if (n.get("author") or {}).get("login") not in (autor, None)]
+    return "con_comentarios" if otros else "sin_revisar"
+
+
+def generar(clave_linear, token_github, ahora):
+    issues, url_key = issues_linear(clave_linear)
+    bugs_modulo, bugs_otros = Counter(), Counter()
+    por_dev = {d["linear"]: {"total": 0, "bugs": 0, "grupos": defaultdict(list)} for d in DEVS}
+    por_qa = {q["linear"]: Counter() for q in QA}
+
+    for i in issues:
+        if es_madre(i):
+            continue
+        estado = i["state"]["name"].lower()
+        proyecto = (i.get("project") or {}).get("name")
+        es_bug = i["team"]["key"] == "PMC" and proyecto in MODULOS
+        quien = dueno(i)
+        if estado in ESTADOS_DEV:
+            if i["team"]["key"] == "PMC":
+                if es_bug:
+                    bugs_modulo[MODULOS[proyecto]] += 1
+                else:
+                    bugs_otros[proyecto or "Sin proyecto"] += 1
+            if quien in por_dev:
+                d = por_dev[quien]
+                d["total"] += 1
+                d["bugs"] += es_bug
+                d["grupos"][(i.get("parent") or {}).get("identifier")].append(i["identifier"])
+        elif estado in ESTADOS_QA and quien in por_qa:
+            por_qa[quien][ESTADOS_QA[estado]] += 1
+
+    abiertos = buscar_prs(token_github, f"repo:{REPO} is:pr is:open")
+    desde = (ahora - timedelta(days=7)).strftime("%Y-%m-%d")
+    mergeados = buscar_prs(token_github, f"repo:{REPO} is:pr is:merged merged:>={desde}")
+
+    prs_autor, borradores_autor, revision = Counter(), Counter(), Counter()
+    for pr in abiertos:
+        autor = (pr.get("author") or {}).get("login")
+        if pr["isDraft"]:
+            borradores_autor[autor] += 1
+            continue
+        prs_autor[autor] += 1
+        revision[estado_revision(pr)] += 1
+    mergeados_autor = Counter((pr.get("author") or {}).get("login") for pr in mergeados)
+
+    devs = []
+    for d in DEVS:
+        x = por_dev[d["linear"]]
+        grupos = sorted(x["grupos"].items(), key=lambda g: (g[0] is None, -len(g[1]), g[0] or ""))
+        devs.append({
+            "nombre": d["nombre"],
+            "ini": d["ini"],
+            "total": x["total"],
+            "bugs": x["bugs"],
+            "prs": prs_autor[d["github"]],
+            "borradores": borradores_autor[d["github"]],
+            "mergeados": mergeados_autor[d["github"]],
+            "grupos": [{"madre": madre, "tickets": sorted(ids)} for madre, ids in grupos],
+        })
+
+    otros = bugs_otros.most_common()
+    return {
+        "actualizado": ahora.isoformat(timespec="seconds"),
+        "linear": f"https://linear.app/{url_key}/issue/",
+        "bugs": {
+            "total": sum(bugs_modulo.values()),
+            "modulos": [{"nombre": m, "n": bugs_modulo[m]} for m in MODULOS.values()],
+            "otros": [{"nombre": n, "n": c} for n, c in otros],
+        },
+        "devs": devs,
+        "prs": {
+            "abiertos": sum(prs_autor.values()),
+            "borradores": sum(borradores_autor.values()),
+            "sin_revisar": revision["sin_revisar"],
+            "con_comentarios": revision["con_comentarios"],
+            "aprobados": revision["aprobados"],
+            "mergeados_7d": len(mergeados),
+            "a_staging_7d": sum(pr.get("baseRefName") == "staging" for pr in mergeados),
+        },
+        "qa": [{"nombre": q["nombre"], "ini": q["ini"],
+                "listo": por_qa[q["linear"]]["listo"], "en_qa": por_qa[q["linear"]]["en_qa"]} for q in QA],
+    }
+
+
+def main():
+    clave, token = os.environ.get("LINEAR_API_KEY"), os.environ.get("AGROSYS_TOKEN")
+    if not clave or not token:
+        sys.exit("Faltan LINEAR_API_KEY o AGROSYS_TOKEN")
+    datos = generar(clave, token, datetime.now(timezone.utc))
+    destino = sys.argv[1] if len(sys.argv) > 1 else "data.json"
+    with open(destino, "w", encoding="utf-8") as f:
+        json.dump(datos, f, ensure_ascii=False, indent=1)
+        f.write("\n")
+    print(f"{destino}: {datos['bugs']['total']} bugs, {sum(d['total'] for d in datos['devs'])} tickets de devs, "
+          f"{datos['prs']['abiertos']} PRs abiertos")
+
+
+if __name__ == "__main__":
+    main()
