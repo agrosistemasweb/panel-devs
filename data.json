@@ -1,20 +1,20 @@
 {
- "actualizado": "2026-12-14T20:44:07+00:00",
+ "actualizado": "2026-12-14T21:18:28+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
-  "total": 173,
+  "total": 157,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 153
+    "n": 140
    },
    {
     "nombre": "Contable",
-    "n": 11
+    "n": 9
    },
    {
     "nombre": "Insumos",
-    "n": 7
+    "n": 6
    },
    {
     "nombre": "Fletes",
@@ -376,8 +376,8 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 203,
-   "bugs": 173,
+   "total": 187,
+   "bugs": 157,
    "prs": 119,
    "borradores": 0,
    "mergeados": 102,
@@ -396,24 +396,7 @@
       "PMC-3505",
       "PMC-3506",
       "PMC-3507",
-      "PMC-3512",
       "PMC-3564"
-     ]
-    },
-    {
-     "madre": "PMC-1745",
-     "tickets": [
-      "PMC-3426",
-      "PMC-3427",
-      "PMC-3428",
-      "PMC-3429",
-      "PMC-3430",
-      "PMC-3431",
-      "PMC-3432",
-      "PMC-3433",
-      "PMC-3434",
-      "PMC-3435",
-      "PMC-3579"
      ]
     },
     {
@@ -447,6 +430,19 @@
      ]
     },
     {
+     "madre": "PMC-1745",
+     "tickets": [
+      "PMC-3426",
+      "PMC-3427",
+      "PMC-3430",
+      "PMC-3431",
+      "PMC-3432",
+      "PMC-3433",
+      "PMC-3435",
+      "PMC-3579"
+     ]
+    },
+    {
      "madre": "PMC-1750",
      "tickets": [
       "PMC-3451",
@@ -457,19 +453,6 @@
       "PMC-3459",
       "PMC-3474",
       "PMC-3572"
-     ]
-    },
-    {
-     "madre": "PMC-1772",
-     "tickets": [
-      "PMC-3522",
-      "PMC-3523",
-      "PMC-3524",
-      "PMC-3525",
-      "PMC-3526",
-      "PMC-3527",
-      "PMC-3528",
-      "PMC-3529"
      ]
     },
     {
@@ -485,15 +468,15 @@
      ]
     },
     {
-     "madre": "PMC-2353",
+     "madre": "PMC-1772",
      "tickets": [
-      "PMC-3375",
-      "PMC-3376",
-      "PMC-3377",
-      "PMC-3378",
-      "PMC-3379",
-      "PMC-3380",
-      "PMC-3381"
+      "PMC-3522",
+      "PMC-3523",
+      "PMC-3524",
+      "PMC-3525",
+      "PMC-3526",
+      "PMC-3527",
+      "PMC-3528"
      ]
     },
     {
@@ -519,13 +502,14 @@
      ]
     },
     {
-     "madre": "PMC-1749",
+     "madre": "PMC-2353",
      "tickets": [
-      "PMC-3418",
-      "PMC-3419",
-      "PMC-3420",
-      "PMC-3421",
-      "PMC-3422"
+      "PMC-3375",
+      "PMC-3376",
+      "PMC-3377",
+      "PMC-3378",
+      "PMC-3379",
+      "PMC-3381"
      ]
     },
     {
@@ -579,6 +563,15 @@
      ]
     },
     {
+     "madre": "PMC-1749",
+     "tickets": [
+      "PMC-3418",
+      "PMC-3419",
+      "PMC-3420",
+      "PMC-3421"
+     ]
+    },
+    {
      "madre": "PMC-1764",
      "tickets": [
       "PMC-3423",
@@ -629,13 +622,6 @@
      ]
     },
     {
-     "madre": "PMC-1744",
-     "tickets": [
-      "PMC-3401",
-      "PMC-3402"
-     ]
-    },
-    {
      "madre": "PMC-1746",
      "tickets": [
       "PMC-3403",
@@ -668,13 +654,6 @@
      "tickets": [
       "PMC-3599",
       "PMC-3600"
-     ]
-    },
-    {
-     "madre": "PMC-444",
-     "tickets": [
-      "PMC-3593",
-      "PMC-3594"
      ]
     },
     {
@@ -738,10 +717,15 @@
      ]
     },
     {
+     "madre": "PMC-444",
+     "tickets": [
+      "PMC-3593"
+     ]
+    },
+    {
      "madre": null,
      "tickets": [
       "PMC-1437",
-      "PMC-1439",
       "PMC-2146",
       "PMC-2201",
       "PMC-2219",
@@ -764,8 +748,6 @@
       "PMC-2470",
       "PMC-2471",
       "PMC-2472",
-      "PMC-2519",
-      "PMC-2522",
       "PMC-2523",
       "PMC-2526",
       "PMC-2527",
@@ -773,16 +755,13 @@
       "PMC-2530",
       "PMC-2531",
       "PMC-2532",
-      "PMC-2566",
       "PMC-2584",
-      "PMC-2598",
       "PMC-2601",
       "PMC-2602",
       "PMC-3565",
       "PMC-3566",
       "PMC-3567",
-      "PMC-3597",
-      "PMC-463"
+      "PMC-3597"
      ]
     }
    ]
@@ -823,9 +802,9 @@
  "prs": {
   "abiertos": 205,
   "borradores": 34,
-  "sin_revisar": 91,
+  "sin_revisar": 90,
   "con_comentarios": 55,
-  "aprobados": 59,
+  "aprobados": 60,
   "mergeados_7d": 248,
   "a_staging_7d": 6
  },
@@ -833,7 +812,7 @@
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 270,
+   "listo": 279,
    "en_qa": 89
   }
  ]
