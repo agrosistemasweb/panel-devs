@@ -1,20 +1,20 @@
 {
- "actualizado": "2026-12-14T20:17:05+00:00",
+ "actualizado": "2026-12-14T20:44:07+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
-  "total": 198,
+  "total": 173,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 163
+    "n": 153
    },
    {
     "nombre": "Contable",
-    "n": 21
+    "n": 11
    },
    {
     "nombre": "Insumos",
-    "n": 12
+    "n": 7
    },
    {
     "nombre": "Fletes",
@@ -39,6 +39,10 @@
     "n": 24
    },
    {
+    "nombre": "Generales Agrosys",
+    "n": 15
+   },
+   {
     "nombre": "Deploy",
     "n": 12
    },
@@ -61,7 +65,7 @@
    "nombre": "Facundo Martín",
    "ini": "FM",
    "total": 99,
-   "bugs": 6,
+   "bugs": 0,
    "prs": 61,
    "borradores": 2,
    "mergeados": 32,
@@ -211,7 +215,7 @@
    "nombre": "Ignacio Martín",
    "ini": "IM",
    "total": 26,
-   "bugs": 4,
+   "bugs": 0,
    "prs": 9,
    "borradores": 19,
    "mergeados": 28,
@@ -273,7 +277,7 @@
    "nombre": "Matías Gummá",
    "ini": "MG",
    "total": 21,
-   "bugs": 4,
+   "bugs": 0,
    "prs": 0,
    "borradores": 0,
    "mergeados": 54,
@@ -372,9 +376,9 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 213,
-   "bugs": 183,
-   "prs": 109,
+   "total": 203,
+   "bugs": 173,
+   "prs": 119,
    "borradores": 0,
    "mergeados": 102,
    "grupos": [
@@ -426,21 +430,6 @@
       "PMC-3472",
       "PMC-3473",
       "PMC-3573"
-     ]
-    },
-    {
-     "madre": "PMC-1795",
-     "tickets": [
-      "PMC-3513",
-      "PMC-3514",
-      "PMC-3515",
-      "PMC-3516",
-      "PMC-3517",
-      "PMC-3518",
-      "PMC-3519",
-      "PMC-3520",
-      "PMC-3521",
-      "PMC-3583"
      ]
     },
     {
@@ -802,7 +791,7 @@
    "nombre": "Tiago Roccatagliata",
    "ini": "TR",
    "total": 6,
-   "bugs": 1,
+   "bugs": 0,
    "prs": 13,
    "borradores": 4,
    "mergeados": 28,
@@ -832,9 +821,9 @@
   }
  ],
  "prs": {
-  "abiertos": 195,
+  "abiertos": 205,
   "borradores": 34,
-  "sin_revisar": 81,
+  "sin_revisar": 91,
   "con_comentarios": 55,
   "aprobados": 59,
   "mergeados_7d": 248,
