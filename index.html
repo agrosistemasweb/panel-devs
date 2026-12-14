@@ -1,1705 +1,398 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Panel Devs - Bugs cero</title>
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%236366f1'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' fill='white' font-family='sans-serif' font-size='34' font-weight='bold'%3EPD%3C/text%3E%3C/svg%3E">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seguimiento de devs</title>
+<link rel="icon" href="logo.png">
 <style>
-:root {
-  --bg:#0f1117; --surface:#1a1d27; --surface2:#242736; --border:#2e3244;
-  --text:#e4e6ef; --text-muted:#8b8fa3;
-  --accent:#6366f1; --accent-hover:#818cf8;
-  --success:#22c55e; --warning:#f59e0b; --danger:#ef4444; --info:#3b82f6;
-  --mati:#8b5cf6; --tiago:#06b6d4; --nacho:#f59e0b;
+:root{
+  --ease-out:cubic-bezier(0.23,1,0.32,1);
+  --t1:#1C1C1E;--t2:#6E6E73;--t3:#8E8E93;--line:#3C3C431F;
+  --rojo:#FF3B30;--verde:#248A3D;--cols:1fr 110px 150px 130px 150px 170px;
 }
-* { margin:0; padding:0; box-sizing:border-box; }
-body { font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif; background:var(--bg); color:var(--text); min-height:100vh; }
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(180deg,#FAFAFC 0%,#F5F5F7 35%,#F0F0F3 100%);background-attachment:fixed;color:var(--t1);
+  font-family:-apple-system,BlinkMacSystemFont,"SF Pro",system-ui,sans-serif;-webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums}
+.pagina{max-width:1344px;margin:0 auto;padding:56px 24px 72px;display:flex;flex-direction:column;gap:28px}
+.card{background:rgba(255,255,255,.82);border:1px solid rgba(255,255,255,.9);border-radius:24px;box-shadow:0 8px 30px rgba(0,0,0,.06);
+  backdrop-filter:blur(16px) saturate(160%);-webkit-backdrop-filter:blur(16px) saturate(160%)}
 
-.header { background:var(--surface); border-bottom:1px solid var(--border); padding:16px 24px; display:flex; align-items:center; justify-content:space-between; position:sticky; top:0; z-index:100; }
-.header h1 { font-size:20px; font-weight:600; display:flex; align-items:center; gap:10px; }
-.header h1 .badge { background:var(--accent); color:white; font-size:12px; padding:2px 10px; border-radius:12px; font-weight:500; }
-.header-actions { display:flex; gap:10px; align-items:center; }
-.btn { background:var(--surface2); border:1px solid var(--border); color:var(--text); padding:8px 16px; border-radius:8px; cursor:pointer; font-size:13px; transition:all .2s; }
-.btn:hover { background:var(--border); }
-.btn.active { background:var(--accent); border-color:var(--accent); color:white; }
-.last-updated { font-size:12px; color:var(--text-muted); }
+.entra{opacity:0;transform:translateY(8px);transition:opacity 280ms var(--ease-out),transform 280ms var(--ease-out)}
+.listo .entra{opacity:1;transform:none}
+.listo .entra:nth-child(2){transition-delay:50ms}
+.listo .entra:nth-child(3){transition-delay:100ms}
+.listo .entra:nth-child(4){transition-delay:150ms}
+.listo .entra:nth-child(n+5){transition-delay:200ms}
+.quieto .entra,.quieto .barra div{opacity:1;transform:none;transition:none}
 
-.filters { padding:12px 24px; display:flex; gap:10px; flex-wrap:wrap; align-items:center; border-bottom:1px solid var(--border); }
-.filters label { font-size:12px; color:var(--text-muted); font-weight:500; }
-.filter-select { background:var(--surface2); border:1px solid var(--border); color:var(--text); padding:6px 12px; border-radius:6px; font-size:13px; outline:none; }
+.enc{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;padding:0 4px 8px}
+.marca{display:flex;align-items:center;gap:8px;color:var(--t2);font-size:15px;font-weight:590}
+.marca img{width:22px;height:18px;object-fit:contain}
+h1{margin:4px 0 0;font-size:44px;line-height:52px;font-weight:700;letter-spacing:-.02em}
+.acciones{display:flex;gap:10px;align-items:center}
+.estado{display:flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:#fff;border:1px solid #E5E5EA;font-size:14px;font-weight:510;white-space:nowrap}
+.estado .punto{width:8px;height:8px;border-radius:50%;background:#34C759;transition:background-color 200ms ease}
+.estado.viejo .punto{background:#FF9F0A}
+.estado.esperando .punto{background:#C7C7CC}
+.estado .sub{color:var(--t2);font-weight:400}
+.estado .txt{transition:opacity 200ms ease,filter 200ms ease}
+.cambiando{opacity:0;filter:blur(2px)}
+.boton{display:flex;align-items:center;gap:6px;padding:8px 16px;border:0;border-radius:999px;background:var(--t1);color:#fff;
+  font-family:inherit;font-size:14px;font-weight:590;line-height:18px;cursor:pointer;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,.18);
+  transition:transform 160ms var(--ease-out),background-color 200ms ease,box-shadow 160ms var(--ease-out)}
+.boton:active{transform:scale(.97);box-shadow:0 2px 6px rgba(0,0,0,.12)}
+.boton.trabajando{background:#3A3A3C;color:rgba(255,255,255,.7)}
+.boton.trabajando svg{animation:girar 700ms linear infinite}
+@keyframes girar{to{transform:rotate(360deg)}}
 
-.tabs { display:flex; gap:4px; padding:12px 24px 0; border-bottom:1px solid var(--border); }
-.tab { padding:10px 18px; background:transparent; border:none; color:var(--text-muted); cursor:pointer; font-size:13px; font-weight:500; border-bottom:2px solid transparent; transition:all .2s; }
-.tab:hover { color:var(--text); }
-.tab.active { color:var(--accent); border-bottom-color:var(--accent); }
+.etq{font-size:15px;font-weight:590;display:flex;gap:8px;align-items:center}
+.obj{font-size:12px;font-weight:590;color:var(--rojo);background:#FF3B301A;padding:2px 8px;border-radius:999px}
+.grande{font-size:72px;line-height:76px;font-weight:700;letter-spacing:-.02em}
+.rojo{color:var(--rojo)}
+.cero{color:var(--verde)}
+.nota{color:var(--t2);font-size:13px;line-height:18px}
+.bugs{padding:24px 28px;display:flex;flex-direction:column;gap:18px}
+.bugs .fila{display:flex;align-items:flex-end;gap:40px;flex-wrap:wrap}
+.mods{flex:1;display:flex;justify-content:space-between;gap:24px;min-width:320px}
+.mod b{display:block;font-size:34px;line-height:40px;font-weight:700}
+.mod>span{color:var(--t2);font-size:14px}
+.bugs .nota{border-top:1px solid var(--line);padding-top:14px}
 
-.content { padding:20px 24px; }
+h2{margin:0;padding:0 20px;font-size:24px;line-height:30px;font-weight:700;letter-spacing:-.01em}
+h2 .sub{color:var(--t2);font-weight:400}
+.seccion{display:flex;flex-direction:column;gap:10px}
+.lista{overflow:hidden}
+.cols,.dev,.pie{display:grid;grid-template-columns:var(--cols);align-items:center;padding:14px 24px;column-gap:8px}
+.cols{color:var(--t2);font-size:13px;font-weight:590;border-bottom:1px solid var(--line)}
+.cols div:not(:first-child),.n{text-align:right}
+.item{border-bottom:1px solid var(--line)}
+.dev{width:100%;border:0;background:transparent;font:inherit;color:inherit;text-align:left;cursor:pointer;transition:background-color 150ms ease}
+@media (hover:hover) and (pointer:fine){.dev:hover{background:rgba(118,118,128,.06)}}
+.dev:focus-visible,.madre:focus-visible,.boton:focus-visible,.hijo:focus-visible,.mas:focus-visible{outline:2px solid #0A84FF;outline-offset:-2px;border-radius:12px}
+.quien{display:flex;align-items:center;gap:12px;font-size:17px;font-weight:590}
+.chev{width:14px;height:14px;flex-shrink:0;color:var(--t3);transition:transform 240ms var(--ease-out)}
+.abierto>.dev .chev{transform:rotate(90deg);color:#3A3A3C}
+.avatar{width:40px;height:40px;border-radius:50%;background:rgba(118,118,128,.16);display:grid;place-items:center;color:#3A3A3C;font-size:15px;font-weight:590;flex-shrink:0}
+.n{font-size:17px}
+.n.total{font-size:34px;line-height:42px;font-weight:700;letter-spacing:-.01em}
+.n .borr{display:block;color:var(--t3);font-size:12px;line-height:14px}
+.vacio-n{color:var(--t3)}
+.merge{color:var(--verde)}
+.sin{color:var(--t3);font-size:15px;text-align:right}
+.valor{display:inline-block;transition:opacity 220ms ease,filter 220ms ease,transform 220ms var(--ease-out)}
+.valor.cambiando{transform:translateY(-3px)}
 
-.kpis { display:grid; grid-template-columns:repeat(3, 1fr); gap:12px; margin-bottom:24px; }
-@media (max-width:1100px) { .kpis { grid-template-columns:1fr; } }
-.kpi { background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:14px 16px; }
-.kpi .label { font-size:11px; color:var(--text-muted); text-transform:uppercase; letter-spacing:.5px; margin-bottom:6px; }
-.kpi .value { font-size:26px; font-weight:700; }
-.kpi .sub { font-size:11px; color:var(--text-muted); margin-top:4px; }
+.det{display:grid;grid-template-rows:0fr;transition:grid-template-rows 180ms var(--ease-out)}
+.abierto .det{grid-template-rows:1fr;transition-duration:260ms}
+.det>div{overflow:hidden;min-height:0}
+.det .dentro{padding:2px 24px 16px 92px;background:rgba(118,118,128,.04)}
+.abierto>.dev{background:rgba(118,118,128,.04)}
+.madre{display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:12px;font-size:15px;font-weight:590;border:0;background:transparent;width:100%;font-family:inherit;color:inherit;cursor:pointer;text-align:left;transition:background-color 150ms ease}
+@media (hover:hover) and (pointer:fine){.madre:hover{background:rgba(255,255,255,.7)}}
+.madre .tit{flex:1}
+.madre .cant{text-align:right;color:var(--t2);font-weight:510}
+.madre.abierta{background:rgba(255,255,255,.75)}
+.madre .chev{transition:transform 220ms var(--ease-out)}
+.madre.abierta .chev{transform:rotate(90deg);color:#3A3A3C}
+.ir{color:var(--t3);font-size:13px;font-weight:400;text-decoration:none;padding:2px 6px;border-radius:6px}
+@media (hover:hover) and (pointer:fine){.ir:hover{color:var(--t1);background:rgba(118,118,128,.1)}}
+.hijos{display:grid;grid-template-rows:0fr;transition:grid-template-rows 160ms var(--ease-out)}
+.hijos.abiertos{grid-template-rows:1fr;transition-duration:240ms}
+.hijos>div{overflow:hidden;min-height:0}
+.chips{display:flex;flex-wrap:wrap;gap:6px;padding:6px 14px 10px 38px}
+.hijo{font-size:13px;color:#3A3A3C;text-decoration:none;padding:4px 10px;border-radius:999px;background:rgba(118,118,128,.1);
+  opacity:0;transform:translateY(6px);transition:opacity 200ms var(--ease-out),transform 200ms var(--ease-out),background-color 150ms ease}
+@media (hover:hover) and (pointer:fine){.hijo:hover{background:rgba(118,118,128,.2)}}
+.abiertos .hijo{opacity:1;transform:none}
+.abiertos .hijo:nth-child(2){transition-delay:30ms}
+.abiertos .hijo:nth-child(3){transition-delay:60ms}
+.abiertos .hijo:nth-child(4){transition-delay:90ms}
+.abiertos .hijo:nth-child(5){transition-delay:120ms}
+.abiertos .hijo:nth-child(n+6){transition-delay:150ms}
+.mas{font-size:13px;font-weight:590;color:var(--t1);background:transparent;border:0;cursor:pointer;padding:4px 10px;font-family:inherit}
+.pie{background:rgba(118,118,128,.06);font-size:17px;font-weight:590}
+.pie div:not(:first-child){text-align:right}
+.pie .tot{font-size:26px;line-height:32px;font-weight:700}
 
-.devs-grid { display:grid; grid-template-columns:repeat(3, 1fr); gap:16px; }
-@media (max-width:1200px) { .devs-grid { grid-template-columns:1fr; } }
+.prs{padding:24px 28px;display:flex;gap:48px;align-items:center;flex-wrap:wrap}
+.prs .izq{min-width:220px}
+.comp{flex:1;min-width:320px;display:flex;flex-direction:column;gap:14px}
+.barra{display:flex;gap:3px;height:14px;border-radius:999px;overflow:hidden;background:rgba(118,118,128,.12)}
+.barra div{height:100%;transform-origin:left;transform:scaleX(0);transition:transform 600ms var(--ease-out)}
+.listo .barra div{transform:scaleX(1)}
+.leyenda{display:flex;gap:16px}
+.leyenda>div{flex:1}
+.leyenda b{display:block;font-size:34px;line-height:42px;font-weight:700}
+.leyenda>div>span{color:var(--t2);font-size:14px}
+.flujo{display:flex;align-items:baseline;gap:8px;padding:0 20px;color:var(--t2);font-size:15px}
+.flujo b{color:var(--verde);font-size:22px;font-weight:700}
+.qa{display:flex;align-items:center;gap:14px;padding:16px 24px}
+.qa .nom{flex:1;font-size:17px;font-weight:590}
+.qa .nom span{display:block;color:var(--t2);font-size:13px;font-weight:400}
+.qa .n{font-size:28px;font-weight:700}
+.como{padding:0 20px;max-width:1100px}
+.error{padding:16px 24px;color:var(--rojo);font-size:15px}
 
-.dev-card { background:var(--surface); border:1px solid var(--border); border-radius:14px; overflow:hidden; }
-.dev-header { padding:14px 16px; border-bottom:1px solid var(--border); display:flex; align-items:center; gap:10px; }
-.dev-avatar { width:36px; height:36px; border-radius:50%; display:flex; align-items:center; justify-content:center; color:white; font-weight:700; font-size:14px; }
-.dev-name { font-size:15px; font-weight:600; flex:1; }
-.dev-total { font-size:12px; color:var(--text-muted); display:flex; gap:6px; align-items:center; }
-.ps-chip { display:inline-flex; gap:4px; align-items:center; font-size:10px; padding:2px 6px; border-radius:4px; background:var(--bg); border:1px solid var(--border); font-weight:600; }
-.ps-chip .lbl { color:var(--text-muted); font-size:9px; }
-.ps-inline { display:inline-flex; gap:4px; margin-left:6px; }
-.ps-mini { font-size:10px; color:var(--text-muted); padding:1px 5px; border-radius:3px; background:var(--bg); font-weight:600; }
-.ps-mini b { color:var(--text); }
-
-.dev-flow { padding:10px; display:flex; flex-direction:column; gap:8px; }
-.flow-step { background:var(--surface2); border:1px solid var(--border); border-radius:8px; padding:10px 12px; }
-.flow-step-header { display:flex; justify-content:space-between; align-items:center; margin-bottom:6px; cursor:pointer; user-select:none; }
-.flow-step-name { font-size:12px; font-weight:600; text-transform:uppercase; letter-spacing:.3px; color:var(--text-muted); display:flex; align-items:center; gap:6px; }
-.flow-step-count { font-size:14px; font-weight:700; color:var(--text); background:var(--bg); padding:2px 10px; border-radius:10px; }
-.status-dot { width:8px; height:8px; border-radius:50%; }
-.flow-tasks { display:none; flex-direction:column; gap:4px; margin-top:6px; }
-.flow-tasks.open { display:flex; }
-
-.task-group { background:var(--bg); border-radius:6px; overflow:hidden; }
-.task-row { padding:6px 8px; font-size:12px; cursor:pointer; display:flex; gap:6px; align-items:center; transition:background .15s; }
-.task-row:hover { background:var(--border); }
-.task-row .sprint-pill { font-size:9px; padding:1px 5px; border-radius:3px; background:var(--surface2); color:var(--text-muted); text-transform:uppercase; }
-.task-row .task-name { flex:1; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
-.task-row .task-days { font-size:10px; color:var(--text-muted); }
-.task-parent { font-weight:600; }
-.task-parent .toggle { font-size:10px; color:var(--text-muted); width:12px; }
-.subtask-list { display:none; flex-direction:column; padding-left:18px; border-left:2px solid var(--surface2); margin-left:6px; }
-.subtask-list.open { display:flex; }
-.subtask-row { padding:5px 8px; font-size:11.5px; cursor:pointer; display:flex; gap:6px; align-items:center; }
-.subtask-row:hover { background:var(--border); }
-.subtask-row .status-pill { font-size:9px; padding:1px 4px; border-radius:3px; text-transform:uppercase; font-weight:600; }
-.assignee-mini { display:inline-flex; align-items:center; gap:3px; font-size:10px; }
-.assignee-mini .dot { width:8px; height:8px; border-radius:50%; }
-
-/* Weekly chart */
-.weekly-section { background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:16px; margin-top:20px; }
-.weekly-section h2 { font-size:15px; font-weight:600; margin-bottom:14px; }
-.chart-wrap { overflow-x:auto; }
-.chart { display:flex; gap:12px; align-items:flex-end; min-height:200px; padding:10px 0; }
-.week-col { display:flex; flex-direction:column; align-items:center; gap:4px; min-width:80px; }
-.week-bars { display:flex; gap:3px; align-items:flex-end; height:160px; }
-.week-bar { width:14px; border-radius:3px 3px 0 0; transition:opacity .2s; cursor:pointer; min-height:2px; }
-.week-bar:hover { opacity:.7; }
-.week-label { font-size:10px; color:var(--text-muted); text-align:center; }
-.week-label.current { color:var(--accent); font-weight:600; }
-.chart-legend { display:flex; gap:14px; margin-bottom:10px; flex-wrap:wrap; }
-.legend-item { display:flex; align-items:center; gap:6px; font-size:12px; color:var(--text-muted); }
-.legend-dot { width:10px; height:10px; border-radius:2px; }
-
-.weekly-detail { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:14px; }
-@media (max-width:1200px) { .weekly-detail { grid-template-columns:1fr; } }
-.weekly-dev { background:var(--surface2); border:1px solid var(--border); border-radius:10px; padding:12px; min-width:0; }
-.weekly-dev-header { font-size:13px; font-weight:600; margin-bottom:8px; display:flex; align-items:center; gap:8px; }
-.weekly-events { display:flex; flex-direction:column; gap:5px; max-height:320px; overflow-y:auto; }
-.weekly-event { padding:6px 8px; background:var(--bg); border-radius:5px; font-size:11px; display:flex; gap:6px; align-items:center; cursor:pointer; }
-.weekly-event:hover { background:var(--border); }
-.ev-status { padding:1px 6px; border-radius:3px; font-size:9px; font-weight:600; text-transform:uppercase; white-space:nowrap; }
-
-.empty { padding:30px 20px; text-align:center; color:var(--text-muted); font-size:13px; }
-.loading { display:flex; flex-direction:column; align-items:center; justify-content:center; padding:80px 20px; color:var(--text-muted); }
-.spinner { width:40px; height:40px; border:3px solid var(--border); border-top-color:var(--accent); border-radius:50%; animation:spin .8s linear infinite; margin-bottom:16px; }
-@keyframes spin { to { transform:rotate(360deg); } }
-
-.modal-overlay { display:none; position:fixed; inset:0; background:rgba(0,0,0,.7); z-index:1000; justify-content:center; align-items:flex-start; padding:40px 20px; overflow-y:auto; }
-.modal-overlay.active { display:flex; }
-.modal { background:var(--surface); border:1px solid var(--border); border-radius:16px; width:100%; max-width:720px; max-height:85vh; overflow-y:auto; }
-.modal-header { padding:18px 22px; border-bottom:1px solid var(--border); display:flex; justify-content:space-between; align-items:flex-start; }
-.modal-header h2 { font-size:16px; font-weight:600; line-height:1.4; flex:1; padding-right:16px; }
-.modal-close { background:none; border:none; color:var(--text-muted); font-size:24px; cursor:pointer; padding:4px; line-height:1; }
-.modal-body { padding:18px 22px; }
-.modal-meta { display:grid; grid-template-columns:repeat(auto-fill,minmax(160px,1fr)); gap:12px; margin-bottom:16px; }
-.meta-label { font-size:11px; color:var(--text-muted); text-transform:uppercase; letter-spacing:.5px; margin-bottom:3px; }
-.meta-value { font-size:13px; }
-.modal-link { display:inline-block; margin-top:8px; color:var(--accent); text-decoration:none; font-size:13px; }
-.modal-link:hover { text-decoration:underline; }
-
-/* Big totalizers (estilo panel-modulo-contable) */
-.totalizers { display:grid; grid-template-columns:repeat(5, 1fr); gap:10px; padding:16px 24px 0; }
-@media (max-width:1100px) { .totalizers { grid-template-columns:repeat(2, 1fr); } }
-@media (max-width:900px) { .totalizers { grid-template-columns:repeat(2, 1fr); } }
-.tot-card { background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:14px 16px; cursor:pointer; transition:all .15s; }
-.tot-card:hover { border-color:var(--accent); transform:translateY(-1px); }
-.tot-card.active { border-color:var(--accent); box-shadow:0 0 0 2px var(--accent); }
-.tot-card .tot-label { font-size:11px; color:var(--text-muted); text-transform:uppercase; letter-spacing:.5px; margin-bottom:10px; display:flex; align-items:center; gap:6px; }
-.tot-card .tot-row { display:flex; align-items:center; justify-content:space-between; gap:10px; }
-.tot-card .tot-value { font-size:34px; font-weight:800; line-height:1; }
-.tot-card .tot-ps { display:flex; flex-direction:column; gap:4px; min-width:88px; }
-.tot-card .tot-ps span { background:var(--bg); border:1px solid var(--border); border-radius:6px; padding:4px 10px; font-size:12px; font-weight:600; display:flex; justify-content:space-between; align-items:center; }
-.tot-card .tot-ps .lbl { color:var(--text-muted); font-weight:600; }
-.etapa { margin:16px 24px 0; background:#12151d; border:1px solid var(--border); border-radius:16px; padding:18px 22px; display:flex; flex-direction:column; gap:14px; }
-.etapa-top { display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:10px; }
-.etapa-kicker { font-size:12px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:#E8B54A; }
-.etapa h2 { margin:4px 0 0; font-size:24px; font-weight:700; }
-.etapa-bars { display:grid; grid-template-columns:repeat(5, minmax(0,1fr)); gap:6px; }
-.etapa-bars .eb { display:flex; flex-direction:column; gap:6px; font-size:12px; color:var(--text-muted); }
-.ob-bar { height:6px; border-radius:3px; background:var(--surface2); overflow:hidden; }
-.ob-bar > div { height:100%; }
-.obj-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(230px, 1fr)); gap:14px; padding:14px 24px 0; }
-.obj-card { background:var(--surface); border:2px solid var(--border); border-radius:16px; display:flex; flex-direction:column; transition:all .15s; }
-.obj-card.active { border-color:var(--text); box-shadow:0 8px 24px rgba(0,0,0,.35); }
-.obj-main { all:unset; box-sizing:border-box; cursor:pointer; display:flex; flex-direction:column; gap:12px; padding:18px 18px 10px; border-radius:14px; }
-.obj-main:focus-visible { outline:3px solid #60a5fa; outline-offset:2px; }
-.obj-main:hover .ob-title { text-decoration:underline; }
-.ob-head { display:flex; align-items:center; justify-content:space-between; gap:8px; }
-.ob-kicker { font-size:11px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--text-muted); }
-.ob-status { font-size:11px; font-weight:700; border-radius:999px; padding:3px 9px; white-space:nowrap; }
-.ob-title { font-size:15px; font-weight:600; line-height:1.3; }
-.ob-big { display:flex; align-items:baseline; gap:8px; }
-.ob-big b { font-size:46px; font-weight:800; line-height:1; }
-.ob-big span { font-size:13px; color:var(--text-muted); }
-.ob-chips { display:flex; gap:6px; flex-wrap:wrap; padding:0 18px; }
-.ob-chips .chip { font-size:12px; font-weight:600; color:var(--text); background:var(--surface2); border:1px solid var(--border); border-radius:6px; padding:3px 8px; }
-.ob-chips button.chip { cursor:pointer; font-family:inherit; }
-.ob-chips button.chip:hover, .ob-chips button.chip.active { border-color:var(--text); }
-.ob-foot { font-size:12px; line-height:1.45; color:var(--text-muted); padding:10px 18px 16px; }
-.ob-foot b { color:var(--text); }
-.progress-bar { display:flex; height:10px; border-radius:5px; overflow:hidden; margin:16px 24px 0; background:var(--surface2); border:1px solid var(--border); }
-.tot-card .tot-sub { font-size:11px; color:var(--text-muted); margin-top:8px; }
-.tot-card .tot-sem { font-size:12px; margin-top:8px; padding-top:8px; border-top:1px dashed var(--border); color:var(--text-muted); }
-.tot-card .tot-sem b { color:var(--text); }
-.lin-frente { background:var(--bg); border:1px solid var(--border); border-radius:8px; padding:8px 10px; margin-top:8px; font-size:12px; }
-.lin-frente .lf-tit { display:flex; justify-content:space-between; font-weight:600; margin-bottom:6px; }
-.lin-frente .lf-bar { display:flex; height:6px; border-radius:3px; overflow:hidden; background:var(--surface2); margin-bottom:6px; }
-.lin-frente .lf-sub { display:flex; gap:10px; color:var(--text-muted); flex-wrap:wrap; }
-.src-pill { font-size:9px; padding:1px 6px; border-radius:8px; background:var(--surface2); color:var(--text-muted); font-weight:600; text-transform:uppercase; letter-spacing:.4px; }
-.sem-table { width:100%; border-collapse:collapse; font-size:12px; }
-.sem-table th, .sem-table td { padding:7px 10px; border-bottom:1px solid var(--border); text-align:center; }
-.sem-table th:first-child, .sem-table td:first-child { text-align:left; }
-.progress-seg { display:flex; align-items:center; justify-content:center; font-size:10px; font-weight:600; color:white; transition:width .3s; }
-
-/* Quick date buttons en filtros */
-.filters .btn-quick { padding:5px 10px; font-size:12px; }
-.filters .btn-quick.active { background:var(--accent); border-color:var(--accent); color:white; }
-.filters input[type="date"] { font-family:inherit; }
+@media (max-width:860px){
+  :root{--cols:1fr 70px 90px 80px}
+  .col-merge,.col-obj{display:none}
+  .pagina{padding:32px 14px 56px}
+  h1{font-size:32px;line-height:38px}
+  .avatar{display:none}
+  .det .dentro{padding-left:24px}
+}
+@media (prefers-reduced-motion:reduce){
+  .entra,.hijo{transform:none!important}
+  .chev,.valor{transition:opacity 150ms ease!important}
+  .det,.hijos{transition:none!important}
+  .barra div{transition:none!important}
+  .boton.trabajando svg{animation:none}
+  .boton:active{transform:none}
+}
 </style>
 </head>
 <body>
-
-<div class="header">
-  <h1>Panel Devs <span class="badge" id="weekLabel">Sem actual</span></h1>
-  <div class="header-actions">
-    <span class="last-updated" id="lastUpdated">—</span>
-    <button class="btn" id="exportCsvBtn">Exportar CSV</button>
-    <button class="btn" id="exportPdfBtn">Exportar PDF</button>
-    <button class="btn" id="refreshBtn">Actualizar</button>
-  </div>
-</div>
-
-<!-- Banner cuando hay semana seleccionada -->
-<div id="weekBanner" style="display:none; padding:10px 24px; background:var(--surface2); border-bottom:1px solid var(--border); font-size:13px; align-items:center; gap:8px;"></div>
-
-<!-- Totalizadores grandes ancho completo -->
-<div id="objetivos"></div>
-<div class="totalizers" id="totalizers" style="display:none"></div>
-<div class="progress-bar" id="progressBar"></div>
-
-<div class="filters">
-  <label>Módulo:</label>
-  <select class="filter-select" id="sprintFilter">
-    <option value="all">Todos los módulos</option>
-  </select>
-
-  <label style="margin-left:14px;">Vista:</label>
-  <select class="filter-select" id="viewFilter">
-    <option value="active">Activas (sin done/closed)</option>
-    <option value="all">Todas</option>
-  </select>
-
-  <label style="margin-left:14px;" title="Qué sacó / entró cada dev, Linear cerrados y PRs mergeados en ese período">📅 Período:</label>
-  <button class="btn btn-quick" data-periodo="hoy" title="Desde las 8 hs de hoy (foto del informe diario)">Hoy</button>
-  <button class="btn btn-quick active" data-periodo="semana">Esta semana</button>
-  <button class="btn btn-quick" data-periodo="semana_ant">Semana pasada</button>
-  <button class="btn btn-quick" data-periodo="mes">Este mes</button>
-  <button class="btn btn-quick" data-periodo="d30">Últimos 30 días</button>
-  <button class="btn btn-quick" data-periodo="todo" title="Sin recortar por fecha: todo lo registrado">Sin filtro</button>
-  <label style="margin-left:8px;">Desde</label><input type="date" id="perDesde" class="filter-select" style="padding:5px 10px;">
-  <label>Hasta</label><input type="date" id="perHasta" class="filter-select" style="padding:5px 10px;">
-</div>
-
-<div class="tabs">
-  <button class="tab active" data-tab="kanban">Estado actual</button>
-  <button class="tab" data-tab="weekly">Período</button>
-  <button class="tab" data-tab="history">Histórico semanal</button>
-</div>
-
-<div class="content" id="content">
-  <div class="loading"><div class="spinner"></div>Cargando datos de ClickUp…</div>
-</div>
-
-<div class="modal-overlay" id="modalOverlay">
-  <div class="modal">
-    <div class="modal-header">
-      <h2 id="modalTitle">—</h2>
-      <button class="modal-close" id="modalClose">&times;</button>
+<main class="pagina" id="pagina">
+  <header class="enc entra">
+    <div>
+      <div class="marca"><img src="logo.png" alt="">Agrosistemas · Desarrollo</div>
+      <h1>Seguimiento de devs</h1>
     </div>
-    <div class="modal-body" id="modalBody"></div>
-  </div>
-</div>
+    <div class="acciones">
+      <div class="estado esperando" id="estado"><span class="punto"></span><span class="txt" id="estadoTxt">Cargando…</span></div>
+      <a class="boton" id="actualizar" href="https://github.com/agrosistemasweb/panel-devs/actions/workflows/datos.yml" target="_blank" rel="noopener">
+        <svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.64-6.36" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M21 4v5h-5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span id="botonTxt">Actualizar ahora</span>
+      </a>
+    </div>
+  </header>
+  <div id="contenido" style="display:contents"></div>
+</main>
+
+<template id="chev"><svg class="chev" viewBox="0 0 14 14" aria-hidden="true"><path d="M5 3l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></template>
 
 <script>
-// ============================================================
-// CONFIG
-// ============================================================
-const PROXY = 'https://panel-bugs-proxy.lorena-ruiz-e63.workers.dev';
-// 30/11/2026 (Lorena): objetivo BUGS CERO, avance semanal por dev. El panel lee las listas de STAGING de Insumos
-// y Contable: el mismo universo que «Bugs a cero» del Plan migración de panel-celulas (tareas + subtareas).
-const STAGING_LISTS = {
-  '1400450000005520': { id:'1400450000005520', name:'Insumos · STAGING', short:'INS' },
-  '1400450000005541': { id:'1400450000005541', name:'Contable · STAGING', short:'CON' },
-  // 01/12 (Lorena): Negocios y Cupos — lo trabaja sólo Ignacio
-  '1400450000020528': { id:'1400450000020528', name:'Negocios y Cupos · STAGING', short:'NYC' },
-  // 03/12 (Lorena): Bugs cero es de TODOS los módulos (mismas listas STAGING que panel-celulas).
-  '901326848059':     { id:'901326848059',     name:'Granos · STAGING',            short:'GRA' },
-  '1400450000005524': { id:'1400450000005524', name:'Sueldos · STAGING',           short:'SUE' },
-  '1400450000005501': { id:'1400450000005501', name:'Fletes · STAGING',            short:'FLE' }
-};
+const VISIBLES = 12;
+const $ = s => document.querySelector(s);
+const chev = () => $('#chev').content.firstElementChild.cloneNode(true);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let DATOS = null;
+const abiertos = new Set();
 
-// ClickUp: los devs que corrigen bugs (30/11: sin Matías Fluctum, que ahora no corrige bugs).
-// Linear: Facundo y Matías Martin trabajan en Linear. 30/11 (Lorena): se cuenta lo que cada uno tiene ASIGNADO en
-// Linear (campo `a` que manda el worker), no por frente. `linear` = su usuario en Linear.
-const DEVS = [
-  { id: 120292638, name: 'Tiago Roccatagliata', color: 'var(--tiago)', hex: '#06b6d4', short: 'TR', fuente: 'clickup' },
-  { id: 82053721,  name: 'Ignacio Martín',      color: 'var(--nacho)', hex: '#f59e0b', short: 'IM', fuente: 'clickup', linear: 'ignacio.martin' },
-  { id: 118015106, name: 'Pablo Muller',        color: '#ec4899',      hex: '#ec4899', short: 'PM', fuente: 'clickup' },
-  { id: 120292766, name: 'Facundo Martin',      color: '#10b981',      hex: '#10b981', short: 'FM', fuente: 'linear', linear: 'famacartin' },
-  { id: 87928772,  name: 'Matías Martin',       color: '#3b82f6',      hex: '#3b82f6', short: 'MM', fuente: 'linear', linear: 'matiasmartin766' },
-  // Matías Fluctum mergea: su tarjeta es PRs abiertos vs mergeados de agrosys.
-  { id: 90708484,  name: 'Matías Gumma (Fluctum)',      color: 'var(--mati)',  hex: '#8b5cf6', short: 'MF', fuente: 'merge' }
-];
-const DEV_MERGE = DEVS.find(d => d.fuente === 'merge');
-// Autor del PR en GitHub -> dev
-const GITHUB_DEV = { TiagoRoccatagliata: 120292638, igMartin: 82053721, pmuller2010: 118015106, facumartinn: 120292766, matiasmartin4: 87928772 };   // 03/12: matiasmartin4 = Matías Martin
-
-// PRs abiertos de agrosys (repo privado): el centinela de QA publica cada 10 min un resumen SÓLO con cantidades en el
-// KV del worker (clave prs_abiertos_agrosys). Ver deploy-qa/centinela_deploy.py en agrosys-qa.
-let PRS = null;
-async function fetchPrs() {
-  try {
-    const r = await fetch(`${PROXY}/api/state/prs_abiertos_agrosys`, { signal: AbortSignal.timeout(20000) });
-    const j = await r.json();
-    PRS = j && j.ts ? j : null;
-  } catch (e) { PRS = null; }
-}
-function prsDe(devId) {
-  if (!PRS) return null;
-  const x = { n:0, aprobado:0, draft:0 };
-  for (const [login, a] of Object.entries(PRS.autores || {})) if (GITHUB_DEV[login] === devId) {
-    x.n += a.n; x.aprobado += a.aprobado; x.draft += a.draft;
-  }
-  return x;
-}
-const DEVS_CU = DEVS.filter(d => d.fuente === 'clickup');
-const DEVS_LINEAR = DEVS.filter(d => d.fuente === 'linear');
-
-// Linear: mismas reglas que PLAN_LINEAR de panel-celulas (pestaña Plan migración).
-const PLAN_LINEAR = {
-  ui:   { titulo:'UI unificada (migrada)', es:(p, i) => /^Diseño · /.test(p.proyecto) },
-  mcp:  { titulo:'MCP (MVP)',              es:(p, i) => p.proyecto === 'MCP' },
-  conc: { titulo:'Conciliación y lectura de comprobantes',
-          es:(p, i) => !/^Diseño · /.test(p.proyecto) && /concilia|carga comprobantes|lectura de comprobantes|comprobantes por imagen|carga por imagen/i.test(i.t) }
-};
-let LINEAR = null, LINEAR_ERR = null;
-async function fetchLinear() {
-  try {
-    const r = await fetch(`${PROXY}/api/linear/estado`, { signal: AbortSignal.timeout(30000) });
-    const j = await r.json();
-    if (!r.ok || j.error) throw new Error(j.error || ('HTTP ' + r.status));
-    LINEAR = j; LINEAR_ERR = null;
-  } catch (e) { LINEAR_ERR = e.message || String(e); }
-}
-// Issues asignados a un usuario de Linear: completed = hecho; started = en curso; backlog/unstarted/triage =
-// pendiente; canceled/duplicate no cuentan. i.c = fecha de cierre real (completedAt): «hechos en la semana».
-function linearDe(usuario, desde, hasta) {
-  const x = { hechos:0, curso:0, pend:0, n:0, semana:0, proyectos:{} };
-  if (!LINEAR || !usuario) return x;
-  for (const p of LINEAR.proyectos) for (const i of p.issues) {
-    if (i.a !== usuario || i.tipo === 'canceled' || i.tipo === 'duplicate') continue;
-    x.n++;
-    if (i.tipo === 'completed') x.hechos++; else if (i.tipo === 'started') x.curso++; else x.pend++;
-    if (i.tipo !== 'completed') x.proyectos[p.proyecto] = (x.proyectos[p.proyecto] || 0) + 1;
-    const c = i.c ? Date.parse(i.c) : 0;
-    if (c && c >= desde && c < (hasta || Infinity)) x.semana++;
-  }
-  return x;
-}
-// (por frente, como el Plan migración; ya no se usa en las tarjetas)
-function linearFrente(key, desde, hasta) {
-  const x = { hechos:0, curso:0, pend:0, n:0, semana:0, conFecha:false, issues:[] };
-  if (!LINEAR) return x;
-  for (const p of LINEAR.proyectos) for (const i of p.issues) {
-    if (!PLAN_LINEAR[key].es(p, i) || i.tipo === 'canceled' || i.tipo === 'duplicate') continue;
-    x.n++; x.issues.push(i);
-    if (i.tipo === 'completed') x.hechos++; else if (i.tipo === 'started') x.curso++; else x.pend++;
-    if ('c' in i) x.conFecha = true;
-    const c = i.c ? Date.parse(i.c) : 0;
-    if (c && c >= desde && c < (hasta || Infinity)) x.semana++;
-  }
-  return x;
+async function traer() {
+  const r = await fetch(`data.json?t=${Date.now()}`, { cache: 'no-store' });
+  if (!r.ok) throw new Error('HTTP ' + r.status);
+  return r.json();
 }
 
-// Aliases: incluye nombres en inglés (S1-S5) + español (S6)
-// Aliases incluyen typos reales de ClickUp: "listo pra revision", "blockeado", "bloqueado - rev -fun"
-// 30/11: mismos estados que los buckets de panel-celulas. Bugs cero = pending + reab + dev.
-const FLOW = [
-  // 02/12 (Lorena): Bugs cero = SÓLO pendiente/to do + reabierta + en curso. Cualquier otro estado no cuenta, aunque esté asignado al dev.
-  { key: 'pending', label: 'Pendiente', statuses: ['to do','pendiente'], color: '#94a3b8' },
-  { key: 'reab', label: 'Reabierta', statuses: ['reabiertas','reabierta','reopened'], color: '#f97316' },
-  { key: 'dev', label: 'En curso', statuses: ['in progress','en curso'], color: '#3b82f6' },
-  // «bloqueada vb6» (30/11): es un bug heredado: no es del dev web, lo corrige un dev de legacy en VB6. No suma en Bugs cero.
-  { key: 'legacy', label: 'Bug heredado (VB6)', statuses: ['bloqueada vb6','bloqueado vb6'], color: '#64748b' },
-  // 02/12: bloqueadas y «a revisar» salen de Bugs cero (antes se sumaban a Pendiente).
-  { key: 'blocked', label: 'Bloqueada / a revisar', statuses: ['a revisar','blockeado','blockeada','bloqueado','bloqueada','bloqueado - rev-fun','bloqueado - rev -fun','bloqueado - rev. fun','blocked'], color: '#ef4444' },
-  { key: 'review_ready', label: 'Listo en revisión', statuses: ['review','listo para revision','listo pra revision','listo revision'], color: '#a855f7' },
-  { key: 'review', label: 'En revisión', statuses: ['qa','en revision'], color: '#f59e0b' },
-  { key: 'qa_ready', label: 'Listo QA / En QA', statuses: ['waiting qa','listo para qa','en qa','bloqueado el qa'], color: '#22c55e' }   // «bloqueado el qa»: no es bug, QA no lo puede probar hasta que se arregle otro
-];
-const BUGS_KEYS = ['pending', 'reab', 'dev'];
-function bugKey(t) {
-  for (const k of BUGS_KEYS) if (FLOW.find(f => f.key === k).statuses.includes(t.status)) return k;
-  return null;
-}
-// Universo del contador: todas las tarjetas del módulo elegido (también las terminadas, para el %).
-// 30/11 (Lorena): los bugs son las SUBTAREAS (hijas). El padre no cuenta en ningún totalizador ni asignación,
-// aunque esté asignado a un dev.
-// 09/12 (Lorena): una tarea SIN hijas no es padre: es un bug en sí misma y cuenta por su asignado (p. ej. las de
-// Contable de Ignacio en curso sin subtareas). Sólo el padre que tiene hijas queda afuera.
-let CON_HIJAS = new Set();
-function marcarHijas() { CON_HIJAS = new Set(allTasks.filter(t => t.parent).map(t => t.parent)); }
-// 09/12 (Lorena): regla única: si tiene un dev asignado y está en pendiente / to do / reabierta / en curso, suma a
-// ese dev (aunque también tenga una QA asignada). Las tareas sólo de QA (Lorena, Laura) o sin asignar no suman a nadie
-// porque no tienen dev. El padre con hijas no cuenta nunca; la tarea sin hijas es un bug en sí misma.
-function esBug(t) { return !!t.parent || !CON_HIJAS.has(t.id); }
-function bugsUniverse() {
-  return allTasks.filter(t => {
-    if (!esBug(t)) return false;
-    if (currentSprint !== 'all' && t.list_id !== currentSprint) return false;
-    if (currentCutoff && t.date_created && t.date_created > currentCutoff) return false;
-    if (selectedWeek !== null && !(t.date_updated >= selectedWeek && t.date_updated < selectedWeek + 7*86400000)) return false;
-    return true;
-  });
-}
-function sinFiltros() { return currentSprint === 'all' && !currentCutoff && selectedWeek === null; }
-// Último merge a staging (promoción), del resumen que publica el centinela.
-function ultimaPromocion() {
-  const p = PRS && (PRS.promociones || [])[0];
-  if (!p) return '';
-  const f = new Date(p.fecha);
-  return `último merge a staging <b style="color:var(--text)">${f.toLocaleDateString('es-AR', {day:'2-digit', month:'2-digit'})} ${f.toLocaleTimeString('es-AR', {hour:'2-digit', minute:'2-digit'})}</b> (#${p.n}${p.prs ? `, ${p.prs} PRs` : ''})`;
-}
-// Bugs abiertos de un dev: tareas y subtareas asignadas a él en pendiente / reabierta / en curso.
-// Dueño de un bug (subtarea): su propio asignado. No se hereda del padre (30/11, Lorena).
-function dueno(t) {
-  const d = DEVS_CU.find(x => t.assignees.includes(x.id));
-  return d ? { dev: d.id } : {};
-}
-// 02/12 (Lorena): la suma de los totalizadores = la suma por dev, y viceversa. Sólo cuenta un bug con dueño dev
-// (las hijas de padres «en qa» están con QA, sin asignar o asignadas a Lorena: todavía no son del dev).
-function bugCero(t) { return esBug(t) && bugKey(t) && dueno(t).dev ? bugKey(t) : null; }
-// 03/12 (Lorena): Facundo, Matías Martin y Matías Gumma (Fluctum) pueden tener bugs asignados en ClickUp: NO suman a
-// Bugs cero (que es sólo de Tiago, Ignacio y Pablo). 09/12: sí suman en el número individual de su tarjeta.
-function bugsAparte(devId, uni) { return uni.filter(t => esBug(t) && bugKey(t) && t.assignees.includes(devId)); }
-function lineaBugsAparte(devId, uni) {
-  const xs = bugsAparte(devId, uni);
-  if (!xs.length) return `<div class="tot-sem">ClickUp: <b>0</b> bugs asignados</div>`;
-  const n = k => xs.filter(t => bugKey(t) === k).length;
-  const mods = {};
-  for (const t of xs) { const m = (STAGING_LISTS[t.list_id] || {}).short || '?'; mods[m] = (mods[m] || 0) + 1; }
-  return `<div class="tot-sem">ClickUp: <b>${xs.length}</b> bugs asignados (suman a su individual, no a Bugs cero) · Pend ${n('pending')} · Reab ${n('reab')} · Curso ${n('dev')}<br>${Object.entries(mods).map(([m, c]) => `${m} ${c}`).join(' · ')}</div>`;
-}
-function bugsDe(devId, uni) {
-  return uni.filter(t => esBug(t) && bugKey(t) && dueno(t).dev === devId);
-}
-// ===== Período (01/12, Lorena: «ver cuántos sacaron por dev la semana pasada o todo el mes») =====
-// ClickUp: se suman los registros diarios del informe de las 16 hs (KV devs_bugs_dia: por día y dev [al inicio, sacó,
-// pasaron a otro, entraron, abiertos]) y, si el período llega a hoy, el tramo en vivo desde la última foto. ClickUp no
-// guarda el historial de estados con el plan actual: antes del 30/11 no hay datos («sin datos»).
-// Linear: fecha de cierre real de cada issue. PRs: fecha de merge real (centinela, mergeados_dia por autor).
-const fmtD = ms => new Date(ms).toLocaleDateString('es-AR', { day:'2-digit', month:'2-digit' });
-const fmtDH = ms => new Date(ms).toLocaleString('es-AR', { day:'2-digit', month:'2-digit', hour:'2-digit', minute:'2-digit' });
-function periodoDe(clave, desdeStr, hastaStr) {
-  const hoy = new Date(), fin = Date.now(), lunes = startOfWeek(hoy).getTime();
-  if (clave === 'hoy') {   // jornada: desde las 8 hs (la foto de las 8 la guarda el informe diario)
-    const d = new Date(hoy); d.setHours(hoy.getHours() < 8 ? 0 : 8, 0, 0, 0);
-    return { clave, desde: d.getTime(), hasta: fin, label: 'Hoy (desde las 8 hs)' };
-  }
-  if (clave === 'semana_ant') return { clave, desde: lunes - 7 * 864e5, hasta: lunes, label: 'Semana pasada' };
-  if (clave === 'mes') return { clave, desde: new Date(hoy.getFullYear(), hoy.getMonth(), 1).getTime(), hasta: fin, label: 'Este mes' };
-  if (clave === 'todo') return { clave, desde: 0, hasta: fin, label: 'Todo lo registrado' };
-  if (clave === 'd30') return { clave, desde: fin - 30 * 864e5, hasta: fin, label: 'Últimos 30 días' };
-  if (clave === 'rango') {
-    const d = desdeStr ? new Date(desdeStr + 'T00:00:00').getTime() : lunes;
-    const h = hastaStr ? Math.min(new Date(hastaStr + 'T00:00:00').getTime() + 864e5, fin) : fin;
-    return { clave, desde: d, hasta: h, label: `Del ${fmtD(d)} al ${fmtD(h - 1)}` };
-  }
-  return { clave: 'semana', desde: lunes, hasta: fin, label: 'Esta semana' };
-}
-let PERIODO = periodoDe('semana');
-let DIA = {};
-async function loadDia() {
-  try { const r = await fetch(`${PROXY}/api/state/devs_bugs_dia`); DIA = (await r.json()) || {}; } catch (e) { DIA = {}; }
-}
-function baseViva() {
-  if (DIA.ultima && DIA.ultima.ids) return DIA.ultima;
-  const f = BUGS_SEM[weekKeyOf(new Date())];
-  return f && f.ids ? f : null;
-}
-// Avance de un dev en [desde, hasta): { sac, otro, ent, ini, hoy, cubre (inicio real de los datos), det (listas del
-// tramo en vivo) } o null si no hay datos.
-function avanceCU(devId, desde, hasta) {
-  const segs = [];
-  for (const e of Object.values(DIA.dias || {}))
-    if (e.hasta > desde && e.hasta <= hasta && e.devs && e.devs[devId]) segs.push({ desde: e.desde, v: e.devs[devId] });
-  let det = null;
-  const base = baseViva();
-  if (base && hasta >= Date.now() - 60000) {
-    det = detalleSemana(base, devId);
-    segs.push({ desde: base.ts, v: [fotoIni(base, devId), det.sacados.length, det.aOtro.length, det.entraron.length, det.hoy] });
-  }
-  if (!segs.length) return null;
-  segs.sort((a, b) => a.desde - b.desde);
-  const r = { sac: 0, otro: 0, ent: 0, ini: segs[0].v[0], hoy: segs[segs.length - 1].v[4], cubre: segs[0].desde, det, baseTs: base && base.ts };
-  for (const x of segs) { r.sac += x.v[1]; r.otro += x.v[2]; r.ent += x.v[3]; }
-  return r;
-}
-// Aclaración cuando los datos no empiezan justo en el período
-function notaCubre(r, desde) {
-  if (!r) return '';
-  if (r.cubre > desde + 864e5) return ` <span style="color:var(--text-muted)">(datos desde ${fmtDH(r.cubre)})</span>`;
-  if (r.cubre < desde - 36e5) return ` <span style="color:var(--text-muted)">(desde la foto del ${fmtDH(r.cubre)})</span>`;
-  return '';
-}
-// PRs mergeados a development en el período (de un dev, o de todos con devId null)
-function prsMergeados(devId, desde, hasta) {
-  if (!PRS || !PRS.mergeados_dia) return null;
-  let n = 0;
-  for (const [dia, aut] of Object.entries(PRS.mergeados_dia)) {
-    const t = new Date(dia + 'T00:00:00').getTime();
-    if (t >= hasta || t + 864e5 <= desde) continue;
-    for (const [login, c] of Object.entries(aut)) if (devId == null || GITHUB_DEV[login] === devId) n += c;
-  }
-  return n;
-}
-function promocionesEn(desde, hasta) {
-  return PRS ? (PRS.promociones || []).filter(x => { const t = Date.parse(x.fecha); return t >= desde && t < hasta; }) : [];
+function hace(iso) {
+  const f = new Date(iso), min = Math.round((Date.now() - f) / 60000);
+  const hora = f.toLocaleTimeString('es-AR', { hour: '2-digit', minute: '2-digit', hour12: false });
+  const hoy = new Date().toDateString() === f.toDateString();
+  if (min < 2) return 'Actualizado recién';
+  return `Actualizado ${hoy ? 'hoy' : f.toLocaleDateString('es-AR', { day: '2-digit', month: '2-digit' })} ${hora}`;
 }
 
-// Foto semanal del backlog (KV, clave devs_bugs_cero): la primera lectura de cada semana guarda qué bugs abiertos tenía
-// cada dev (ids). «Sacó» = de esos, los que ya no están en pendiente / reabierta / en curso; «entraron» = los que hoy
-// son suyos y el lunes no (nuevos, reabiertos o reasignados a él en la semana). Al empezar una semana nueva, la anterior se cierra con sus
-// números y se le borran los ids (para no pasar los 25 KB del worker).
-let BUGS_SEM = {};
-async function loadBugsSem() {
-  try { const r = await fetch(`${PROXY}/api/state/devs_bugs_cero`); BUGS_SEM = (await r.json()) || {}; }
-  catch (e) { BUGS_SEM = {}; }
-}
-async function saveBugsSem() {
-  try {
-    await fetch(`${PROXY}/api/state/devs_bugs_cero`, { method:'POST', headers:{'Content-Type':'application/json'},
-                                                       body: JSON.stringify(BUGS_SEM) });
-  } catch (e) { console.warn('No se pudo guardar devs_bugs_cero:', e); }
-}
-// ids de la foto que son subtareas (la foto del 30/11 se tomó con padres e hijas: se filtra al leerla)
-function esHija(id) { const t = tasksById[id]; return t ? esBug(t) : true; }
-function fotoIni(f, devId) {
-  if (f.ids) return Object.entries(f.ids).filter(([id, dev]) => dev === devId && esHija(id)).length;
-  return f.devs[devId] != null ? f.devs[devId] : null;
-}
-function fotoTotal(f) { return f.ids ? Object.keys(f.ids).filter(esHija).length : f.total; }
-// Avance de la semana de un dev contra la foto del lunes. Siempre cierra: hoy = lunes − sacó − pasaron a otro + entraron.
-//   sacó          = bugs suyos del lunes que hoy ya no están en pendiente / reabierta / en curso
-//   pasaron a otro = bugs suyos del lunes que hoy son de otra persona, pasaron a bug heredado (VB6) o bloqueado por QA,
-//                    o salieron de STAGING
-//   entraron      = bugs que hoy son suyos y el lunes no (nuevos, reabiertos o reasignados a él)
-// Salen del backlog pero no porque el dev los corrigió: bug heredado (VB6, lo corrige legacy) o bloqueado por QA.
-const NO_ES_DEL_DEV = new Set(['bloqueada vb6', 'bloqueado vb6', 'bloqueado el qa',
-  'a revisar','blockeado','blockeada','bloqueado','bloqueada','bloqueado - rev-fun','bloqueado - rev -fun','bloqueado - rev. fun','blocked']);
-function detalleSemana(foto, devId) {
-  const sacados = [], aOtro = [];
-  for (const [id, dev] of Object.entries(foto.ids)) {
-    if (dev !== devId || !esHija(id)) continue;
-    const t = tasksById[id];
-    if (!t) aOtro.push({ id, name:'(ya no está en STAGING)', status:'', sprint_short:'', fuera:true });
-    else if (!bugKey(t)) (NO_ES_DEL_DEV.has(t.status) ? aOtro : sacados).push(t);
-    else if (dueno(t).dev !== devId) aOtro.push(t);
-  }
-  // sólo las listas que la foto ya tenía (la del 30/11 no tenía Negocios y Cupos: sus bugs no «entraron», no se contaban)
-  const listas = new Set(foto.listas || ['1400450000005520', '1400450000005541']);
-  const enListas = bugsDe(devId, allTasks).filter(t => listas.has(t.list_id));
-  const entraron = enListas.filter(t => foto.ids[t.id] !== devId);
-  return { sacados, aOtro, entraron, hoy: enListas.length };
-}
-function avanceSemana(foto, devId) {
-  if (!foto || !foto.ids) return null;
-  const x = detalleSemana(foto, devId);
-  return { sacados: x.sacados.length, aOtro: x.aOtro.length, entraron: x.entraron.length };
-}
-function fotoSemanal(uni) {
-  const wk = weekKeyOf(new Date());
-  if (BUGS_SEM[wk]) return false;
-  for (const [k, f] of Object.entries(BUGS_SEM)) {
-    if (!f.ids) continue;
-    f.cierre = {};
-    for (const d of DEVS_CU) f.cierre[d.id] = avanceSemana(f, d.id);
-    delete f.ids;
-  }
-  const ids = {};
-  for (const t of uni) if (esBug(t) && bugKey(t)) ids[t.id] = dueno(t).dev || 0;
-  const foto = { ts: Date.now(), total: Object.keys(ids).length, devs: {}, ids, listas: Object.keys(SPRINTS) };
-  for (const d of DEVS_CU) foto.devs[d.id] = bugsDe(d.id, uni).length;
-  foto.soloHijas = true;
-  if (PRS) foto.prs = PRS.total;
-  BUGS_SEM[wk] = foto;
-  const keep = Object.keys(BUGS_SEM).sort().slice(-12);
-  BUGS_SEM = Object.fromEntries(keep.map(k => [k, BUGS_SEM[k]]));
-  return true;
-}
-const DONE_STATUSES = ['done','closed','automation','terminado','cerrado'];
-
-const STATUS_COLORS = {
-  'to do':'#64748b','a revisar':'#94a3b8','blocked':'#ef4444','pendiente':'#64748b','reabiertas':'#ef4444','reabierta':'#f97316','blockeada':'#ef4444','bloqueada vb6':'#ef4444','listo revision':'#a855f7','bloqueado - rev. fun':'#ef4444','bloqueado - rev -fun':'#ef4444','blockeado':'#ef4444',
-  'in progress':'#3b82f6','en curso':'#3b82f6',
-  'review':'#a855f7','listo para revision':'#a855f7','listo pra revision':'#a855f7',
-  'qa':'#f59e0b','en revision':'#f59e0b','en qa':'#f59e0b',
-  'waiting qa':'#22c55e','listo para qa':'#22c55e',
-  'done':'#10b981','closed':'#10b981','automation':'#06b6d4','terminado':'#10b981'
-};
-
-// Normaliza: lowercase + colapsa espacios múltiples (ClickUp S6 tiene "listo  para qa" con doble espacio)
-function normStatus(s) {
-  return String(s||'').toLowerCase().replace(/\s+/g,' ').trim();
+function pintarEstado() {
+  const e = $('#estado'), t = $('#estadoTxt');
+  const viejo = Date.now() - new Date(DATOS.actualizado) > 75 * 60000;
+  e.classList.remove('esperando');
+  e.classList.toggle('viejo', viejo);
+  t.innerHTML = `${hace(DATOS.actualizado)} <span class="sub">· cada 30 min</span>`;
 }
 
-// ============================================================
-// STATE
-// ============================================================
-let SPRINTS = {}; // { list_id: { id, name, short } }
-let allTasks = [];
-let tasksById = {};
-// Estado persistido en Cloudflare KV
-// {
-//   anchor_ms: timestamp de cuando se activó el tracking (medimos a partir de aquí),
-//   weeks: { "2026-05-25": { task_id: { devs:[...], first_seen_ms, last_status } }, ... }
-// }
-// task_developer: { task_id: dev_id } — dev que estuvo asignado mientras la tarea
-// estaba en "en curso". Fuente de verdad para atribuir tareas que después pasan
-// a revisión/QA y se reasignan. Persiste en KV; solo se actualiza cuando la tarea
-// está en estado "en curso" con un dev asignado.
-let STATE = { anchor_ms: null, weeks: {}, task_developer: {} };
-const IN_PROGRESS_STATUSES = new Set(['in progress','en curso']);
-
-function weekKeyOf(d) {
-  const s = startOfWeek(d);
-  return `${s.getFullYear()}-${String(s.getMonth()+1).padStart(2,'0')}-${String(s.getDate()).padStart(2,'0')}`;
+function numero(n, k, clase = '') {
+  return `<span class="valor ${clase}" data-k="${k}">${n}</span>`;
 }
 
-async function loadHist() {
-  try {
-    const r = await fetch(`${PROXY}/api/state/devs_weekly_hist`);
-    const data = await r.json();
-    if (data && typeof data === 'object') {
-      STATE = { anchor_ms: data.anchor_ms || null, weeks: data.weeks || {}, task_developer: data.task_developer || {} };
-    }
-  } catch (e) { console.warn('No se pudo cargar histórico KV:', e); }
-  // Si nunca se inicializó, anchor = ahora
-  if (!STATE.anchor_ms) {
-    STATE.anchor_ms = Date.now();
-    await saveHist();
-  }
-}
-async function saveHist() {
-  // 30/11: el worker rechaza más de 25 KB y el histórico ya los pasaba (semanas de junio): sólo las últimas 8 semanas.
-  const corte = weekKeyOf(new Date(Date.now() - 56 * 86400000));
-  const keep = Object.keys(STATE.weeks || {}).filter(k => k >= corte);
-  STATE.weeks = Object.fromEntries(keep.map(k => [k, STATE.weeks[k]]));
-  try {
-    await fetch(`${PROXY}/api/state/devs_weekly_hist`, {
-      method:'POST',
-      headers:{'Content-Type':'application/json'},
-      body: JSON.stringify(STATE)
-    });
-  } catch (e) { console.warn('No se pudo guardar histórico KV:', e); }
-}
-
-// Snapshot: registra tareas relacionadas a los devs de ClickUp (DEVS_CU) con date_updated en la semana actual y >= anchor
-// Dos fuentes válidas:
-//   1) Asignado actualmente al dev
-//   2) Tarea en Listo QA/Terminado donde el dev está en watchers Y ningún otro dev del set está asignado
-//      (típico: el dev hizo el PR, se quitó del asignado, quedó como seguidor)
-function snapshotThisWeek(tasks) {
-  const anchor = STATE.anchor_ms || Date.now();
-  const wk = weekKeyOf(new Date());
-  if (!STATE.weeks[wk]) STATE.weeks[wk] = {};
-  if (!STATE.task_developer) STATE.task_developer = {};
-  let changed = false;
-  for (const t of tasks) {
-    const upd = t.date_updated || 0;
-    if (upd < anchor) continue;
-
-    // task_developer: capturar dev asignado mientras la tarea está en "en curso".
-    // Esa atribución queda fija; cuando la tarea avance a revisión/QA, no se sobrescribe.
-    if (IN_PROGRESS_STATUSES.has(t.status)) {
-      const devAssigned = t.assignees.find(a => DEV_IDS.includes(a));
-      if (devAssigned && STATE.task_developer[t.id] !== devAssigned) {
-        STATE.task_developer[t.id] = devAssigned;
-        changed = true;
-      }
-    }
-
-    const wkOfTask = weekKeyOf(new Date(upd));
-    if (wkOfTask !== wk) continue;
-
-    const devsHere = new Set(t.assignees.filter(a => DEV_IDS.includes(a)));
-    // Watchers en estado post-trabajo
-    if (QA_STATUSES.has(t.status)) {
-      const otherDevAssigned = t.assignees.some(a => DEV_IDS.includes(a));
-      if (!otherDevAssigned) {
-        for (const w of (t.watchers || [])) {
-          if (DEV_IDS.includes(w)) devsHere.add(w);
-        }
-      }
-    }
-    if (!devsHere.size) continue;
-
-    const prev = STATE.weeks[wk][t.id];
-    const prevDevs = prev?.devs || [];
-    const merged = Array.from(new Set([...prevDevs, ...devsHere]));
-    if (!prev || merged.length !== prevDevs.length || prev.last_status !== t.status) {
-      STATE.weeks[wk][t.id] = {
-        devs: merged,
-        first_seen_ms: prev?.first_seen_ms || Date.now(),
-        last_status: t.status
-      };
-      changed = true;
-    }
-  }
-  if (changed) saveHist();
-}
-
-// Helpers para vistas
-function trackedThisWeek(devId) {
-  const wk = weekKeyOf(new Date());
-  const entries = STATE.weeks[wk] || {};
-  const ids = Object.keys(entries).filter(id => (entries[id].devs || []).includes(devId));
-  return ids.map(id => ({ task: tasksById[id], entry: entries[id] })).filter(x => x.task);
-}
-const QA_STATUSES = new Set(['listo para qa','waiting qa','terminado','done','cerrado','closed']);
-let currentTab = 'kanban';
-let currentSprint = 'all';
-let currentView = 'active';
-let currentCutoff = null;
-let currentDrillBucket = null;
-let selectedWeek = null; // start ms de la semana seleccionada en el historico
-
-// ============================================================
-// FETCH
-// ============================================================
-async function discoverSprints() {
-  return JSON.parse(JSON.stringify(STAGING_LISTS));
-}
-
-// 30/11: páginas en tandas de 6 en paralelo (en serie, en frío, eran ~17 s: 12 páginas por lista a ~1,4 s cada una).
-const PAGE_CHUNK = 6;
-async function fetchPage(listId, page) {
-  for (let i = 1; i <= 4; i++) {        // reintento ante 429 / caída momentánea del worker
-    try {
-      const r = await fetch(`${PROXY}/api/tasks?list_id=${listId}&page=${page}&include_closed=true&subtasks=true`);
-      if (r.ok) return await r.json();
-    } catch (e) { console.warn('fetch', listId, page, e); }
-    await new Promise(res => setTimeout(res, 1500 * i));
-  }
-  throw new Error(`No se pudo leer la lista ${listId} (página ${page})`);
-}
-async function fetchList(listId) {
-  const tasks = [];
-  const first = await fetchPage(listId, 0);
-  for (const t of (first.tasks || [])) tasks.push(normalizeTask(t, listId));
-  if (!(first.tasks || []).length || first.last_page === true) return tasks;
-  let page = 1;
-  while (page < 60) {
-    const lote = [];
-    for (let i = 0; i < PAGE_CHUNK && page < 60; i++, page++) lote.push(page);
-    const res = await Promise.all(lote.map(pg => fetchPage(listId, pg)));
-    let fin = false;
-    for (const d of res) {             // ClickUp NO garantiza 100 por página: cortar por last_page
-      for (const t of (d.tasks || [])) tasks.push(normalizeTask(t, listId));
-      if (!(d.tasks || []).length || d.last_page === true) fin = true;
-    }
-    if (fin) break;
-  }
-  return tasks;
-}
-async function fetchAllTasks() {
-  const res = await Promise.all(Object.keys(SPRINTS).map(fetchList));
-  return res.flat();
-}
-
-// Custom Field "Desarrollador" en ClickUp (dropdown). Cuando esta seleccionado,
-// es la autoridad absoluta sobre quien desarrollo la tarea (cubre handoff a QA
-// y casos donde un no-dev desarrolla pero un dev aprueba el PR).
-const DEVELOPER_FIELD_ID = '0699a940-1f60-4063-b264-abd27cb5aac3';
-const DEVELOPER_OPTION_TO_DEV = {
-  'Matias': 90708484,
-  'Tiago': 120292638,
-  'Ignacio': 82053721
-};
-
-function extractDeveloper(t) {
-  const cf = (t.custom_fields || []).find(f => f.id === DEVELOPER_FIELD_ID);
-  if (!cf) return null;
-  const val = cf.value;
-  if (val === null || val === undefined) return null;
-  const opts = cf.type_config?.options || [];
-  // value puede venir como orderindex (int) o como option id (string)
-  let opt = null;
-  if (typeof val === 'number') opt = opts.find(o => o.orderindex === val);
-  else if (typeof val === 'string') opt = opts.find(o => o.id === val);
-  if (!opt) return null;
-  return DEVELOPER_OPTION_TO_DEV[opt.name] || null;
-}
-
-function normalizeTask(t, listId) {
-  return {
-    id: t.id,
-    name: t.name,
-    status: normStatus(t.status?.status),
-    assignees: (t.assignees || []).map(a => a.id),
-    assignee_names: (t.assignees || []).map(a => a.username),
-    watchers: (t.watchers || []).map(w => w.id),
-    list_id: listId,
-    sprint_short: SPRINTS[listId]?.short || '?',
-    sprint_name: SPRINTS[listId]?.name || '?',
-    date_created: parseInt(t.date_created || 0),
-    date_updated: parseInt(t.date_updated || 0),
-    date_closed: parseInt(t.date_closed || 0),
-    date_done: parseInt(t.date_done || 0),
-    url: t.url || `https://app.clickup.com/t/${t.id}`,
-    parent: t.parent || null,
-    developer_id: extractDeveloper(t)
-  };
-}
-
-// ============================================================
-// WEEK HELPERS
-// ============================================================
-function startOfWeek(d) {
-  const dt = new Date(d);
-  const day = dt.getDay();
-  const diff = (day === 0 ? -6 : 1 - day);
-  dt.setDate(dt.getDate() + diff);
-  dt.setHours(0,0,0,0);
-  return dt;
-}
-function weekLabel(d) {
-  const s = startOfWeek(d);
-  const e = new Date(s); e.setDate(e.getDate()+6);
-  const fmt = x => `${String(x.getDate()).padStart(2,'0')}/${String(x.getMonth()+1).padStart(2,'0')}`;
-  return `${fmt(s)}–${fmt(e)}`;
-}
-
-// ============================================================
-// FILTER + AGRUPADO PADRE/SUBTAREAS
-// ============================================================
-function filteredTasks() {
-  return allTasks.filter(t => {
-    if (currentSprint !== 'all' && t.list_id !== currentSprint) return false;
-    if (currentView === 'active' && DONE_STATUSES.includes(t.status)) return false;
-    if (currentCutoff && t.date_created && t.date_created > currentCutoff) return false;
-    if (selectedWeek !== null) {
-      const end = selectedWeek + 7*86400000;
-      if (!(t.date_updated >= selectedWeek && t.date_updated < end)) return false;
-    }
-    return true;
-  });
-}
-
-// IDs de todos los devs trackeados
-const DEV_IDS = DEVS_CU.map(d => d.id);
-
-const WATCHER_OK_STATUSES = new Set(['listo para qa','waiting qa','terminado','done','cerrado','closed']);
-
-// Conteo del kanban: assignees actuales + task_developer como autoridad cuando
-// la tarea está en QA/done y nadie del set figura. task_developer registra al
-// dev que tuvo la tarea en "en curso", que es quien la desarrolló (no el revisor).
-function devParents(devId, tasks) {
-  const td = (STATE && STATE.task_developer) || {};
-  return (tasks || filteredTasks()).filter(t => {
-    if (t.parent) return false;
-    // Custom Field "Desarrollador" es autoridad absoluta si esta seteado
-    if (t.developer_id) return t.developer_id === devId;
-    if (t.assignees.includes(devId)) return true;
-    if (WATCHER_OK_STATUSES.has(t.status)) {
-      const otherDevAssigned = t.assignees.some(a => DEV_IDS.includes(a) && a !== devId);
-      if (otherDevAssigned) return false;
-      if (td[t.id] === devId) return true;
-    }
-    return false;
-  });
-}
-
-// Versión extendida: incluye watchers POST-TRABAJO + histórico de asignaciones (para "Esta semana")
-function devParentsExtended(devId, tasks) {
-  return (tasks || filteredTasks()).filter(t => {
-    if (t.parent) return false;
-    if (t.assignees.includes(devId)) return true;
-    if ((HIST[t.id] || []).includes(devId)) return true;
-    if (WATCHER_OK_STATUSES.has(t.status)) {
-      const otherDevAssigned = t.assignees.some(a => DEV_IDS.includes(a) && a !== devId);
-      if (!otherDevAssigned && (t.watchers || []).includes(devId)) return true;
-    }
-    return false;
-  });
-}
-
-// Subtareas que viven DENTRO de los padres del dev (sin importar quién la tenga asignada)
-// Respeta el filtro de vista (Activas/Todas) sobre la subtarea
-function devSubs(parents, tasks) {
-  const pids = new Set(parents.map(p => p.id));
-  const pool = tasks || filteredTasks();
-  return pool.filter(t => t.parent && pids.has(t.parent));
-}
-
-// Cuenta P/S dado un set de padres
-function countPS(parents, tasks) {
-  const subs = devSubs(parents, tasks);
-  return { p: parents.length, s: subs.length, total: parents.length + subs.length, subs };
-}
-function psBadge(parents, tasks) {
-  const c = countPS(parents, tasks);
-  return `<span class="ps-inline"><span class="ps-mini"><span style="color:var(--text-muted)">P</span> <b>${c.p}</b></span><span class="ps-mini"><span style="color:var(--text-muted)">S</span> <b>${c.s}</b></span></span>`;
-}
-
-// Compatibilidad: si en algún lado llaman tasksForDev (esta semana / histórico)
-function tasksForDev(devId, tasks) {
-  return (tasks || filteredTasks()).filter(t => t.assignees.includes(devId));
-}
-
-// Universo "trabajado" por el dev: assignees actuales ∪ watchers/seguidores.
-// Útil para "esta semana": si el dev movió una tarea aunque ya no esté asignado,
-// queda como watcher y se cuenta.
-function tasksTouchedByDev(devId, tasks) {
-  return (tasks || filteredTasks()).filter(t => t.assignees.includes(devId) || (t.watchers||[]).includes(devId));
-}
-
-// Construye nodos { task, subtasks } a partir de SOLO padres (descartando cualquier
-// subtarea que se haya colado). Las subtareas del padre se traen de allTasks
-// respetando vista activa.
-function buildTree(parentsOnly) {
-  const nodes = [];
-  for (const t of parentsOnly) {
-    if (t.parent) continue; // safety: nunca aceptar subtareas
-    const subs = allTasks.filter(x => x.parent === t.id && (currentView !== 'active' || !DONE_STATUSES.includes(x.status)));
-    nodes.push({ task: t, subtasks: subs });
-  }
-  return nodes;
-}
-
-// ============================================================
-// RENDER
-// ============================================================
 function render() {
-  renderTotalizers();
-  const c = document.getElementById('content');
-  if (currentTab === 'kanban') c.innerHTML = renderKanban();
-  else if (currentTab === 'weekly') c.innerHTML = renderWeekly();
-  else if (currentTab === 'history') c.innerHTML = renderBugsSemanal();
-}
-
-// ============================================================
-// TOTALIZADORES GRANDES (estilo panel-modulo-contable)
-// ============================================================
-function renderTotalizers() {
-  const tasks = filteredTasks();
-  // Banner si hay semana seleccionada
-  const wkBanner = document.getElementById('weekBanner');
-  if (selectedWeek !== null && wkBanner) {
-    const s = new Date(selectedWeek);
-    const e = new Date(selectedWeek + 6*86400000);
-    const fmt = x => `${String(x.getDate()).padStart(2,'0')}/${String(x.getMonth()+1).padStart(2,'0')}`;
-    wkBanner.style.display = 'flex';
-    wkBanner.innerHTML = `📅 Mostrando tareas movidas en semana <b>${fmt(s)}–${fmt(e)}</b> · totalizadores y kanban filtrados <button class="btn" style="margin-left:auto" onclick="selectWeek(null)">✕ Limpiar</button>`;
-  } else if (wkBanner) {
-    wkBanner.style.display = 'none';
-  }
-  // 02/12 (Lorena): BUGS CERO = Pendiente (to do / pendiente) + Reabierta + En curso de las hijas con dueño dev,
-  // en los 6 módulos STAGING (03/12): la suma de los devs da el totalizador, y viceversa.
-  const uni = bugsUniverse();
-  const cuenta = k => {
-    const xs = uni.filter(t => k === 'bugs' ? bugCero(t) : bugCero(t) === k);
-    const por = {};
-    for (const l of Object.values(STAGING_LISTS)) por[l.short] = xs.filter(t => t.list_id === l.id).length;
-    return { por, total: xs.length };
-  };
-  const tot = cuenta('bugs');
-  tot.cu = tot.total;
-  const pct = uni.length ? Math.floor((uni.length - tot.cu) * 100 / uni.length) : 100;
-  const foto = sinFiltros() ? BUGS_SEM[weekKeyOf(new Date())] : null;
-  const fTot = foto ? fotoTotal(foto) : null;
-  const delta = foto ? tot.total - fTot : null;
-  const buckets = [
-    { key:'bugs', label:'Bugs cero', color: tot.total ? '#ef4444' : '#22c55e',
-      sub:`Subtareas (hijas) · meta 0 · ${pct}% resuelto (de ${uni.length})`
-        + (() => {
-          if (currentSprint !== 'all') return '';
-          const avs = DEVS_CU.map(d => avanceCU(d.id, PERIODO.desde, PERIODO.hasta)).filter(Boolean);
-          if (!avs.length) return `<br>${PERIODO.label}: sin datos de ClickUp (se registra desde el 30/11)`;
-          const cubre = Math.min(...avs.map(x => x.cubre));
-          return `<br>${PERIODO.label}: los devs sacaron <b style="color:#22c55e">${avs.reduce((a, x) => a + x.sac, 0)}</b> · entraron <b style="color:#f97316">${avs.reduce((a, x) => a + x.ent, 0)}</b>${notaCubre({ cubre }, PERIODO.desde)}`;
-        })() },
-    { key:'pending', label:'Pendientes', color:'#94a3b8', sub:'to do / pendiente (sin bloqueadas)' },
-    { key:'reab', label:'Reabiertas', color:'#f97316', sub:'devueltas al dev' },
-    { key:'dev', label:'En curso', color:'#3b82f6', sub:'el dev las está corrigiendo' }
-  ];
-  document.getElementById('objetivos').innerHTML = renderObjetivos(tot, pct, buckets, cuenta);
-
-  // Barra: lo que falta (pendiente / reabierta / en curso) contra lo ya resuelto o en revisión/QA
-  const segs = buckets.slice(1).map(b => ({ color:b.color, label:b.label, count:cuenta(b.key).total }));
-  segs.push({ color:'#22c55e', label:'Resto (resueltas, revisión / QA, bloqueadas o sin dev)', count: uni.length - tot.cu });
-  const pb = document.getElementById('progressBar');
-  if (uni.length > 0) {
-    pb.style.display = 'flex';
-    pb.innerHTML = segs.map(s => s.count>0 ? `<div class="progress-seg" style="width:${(s.count/uni.length*100)}%; background:${s.color}" title="${s.label}: ${s.count}">${s.count}</div>` : '').join('');
-  } else { pb.style.display = 'none'; }
-}
-
-// ============================================================
-// OBJETIVOS — Plan migración de panel-celulas (03/12, Lorena): «listos para migrar clientes el 11/12».
-// Mismos frentes, fechas y reglas de Linear que la pestaña Plan migración; Bugs cero con el criterio de este
-// panel (suma por dev). Cada objetivo dice de dónde sale: ClickUp, Linear o GitHub.
-// ============================================================
-const PLAN_OBJ = [
-  { key:'bugs', titulo:'Bugs en cero',                           corto:'Bugs en cero', meta:'Meta 0',    fuente:'ClickUp · staging', fecha:'2026-12-01' },
-  { key:'conc', titulo:'Conciliación y lectura de comprobantes', corto:'Conciliación', meta:'Meta 100%', fuente:'Linear',            fecha:'2026-12-04' },
-  { key:'mcp',  titulo:'MCP (MVP)',                              corto:'MCP',          meta:'Meta 100%', fuente:'Linear',            fecha:'2026-12-04' },
-  { key:'prs',  titulo:'PRs abiertos en agrosys',                corto:'PRs en cero',  meta:'Meta 0',    fuente:'GitHub',            fecha:null },
-  { key:'ui',   titulo:'UI unificada (migrada)',                 corto:'UI migrada',   meta:'Meta 100%', fuente:'Linear',            fecha:'2026-11-27' }
-];
-const PLAN_FECHA = '2026-12-11';
-const BUGS_VERDE = 5;   // Bugs en cero: verde con menos de 5 abiertos
-const OBJ_SEM = { verde:'#22c55e', amarillo:'#f59e0b', rojo:'#ef4444', azul:'#60a5fa' };
-// Misma escala de colores que panel-celulas (avanceColor): >90% verde, >60% neutro, >30% amarillo, si no rojo.
-function avanceColor(pct) {
-  if (pct > 90) return OBJ_SEM.verde;
-  if (pct > 60) return '#e4e6ef';
-  if (pct > 30) return OBJ_SEM.amarillo;
-  return OBJ_SEM.rojo;
-}
-function diasHasta(iso) {
-  const hoy = new Date(); hoy.setHours(0, 0, 0, 0);
-  return Math.round((new Date(iso + 'T00:00:00') - hoy) / 86400000);
-}
-function objEstado(fecha, cumplido) {
-  if (cumplido) return { txt:'Cumplido', c:OBJ_SEM.verde };
-  if (!fecha) return { txt:'Abierto', c:OBJ_SEM.rojo };
-  const d = diasHasta(fecha), [, m, dd] = fecha.split('-'), f = `${+dd}/${+m}`;
-  if (d < 0) return { txt:`Vencido ${f}`, c:OBJ_SEM.rojo };
-  if (d === 0) return { txt:'Vence hoy', c:OBJ_SEM.rojo };
-  return { txt:`Faltan ${d} día${d === 1 ? '' : 's'}`, c: d <= 3 ? OBJ_SEM.amarillo : OBJ_SEM.azul };
-}
-// Dueño de un issue de Linear: el dev del panel con ese usuario, o el usuario tal cual.
-function devDeLinear(u) { const d = DEVS.find(x => x.linear && x.linear === u); return d ? d.name : (u || 'Sin asignar'); }
-function objetivosDatos(tot, pct) {
-  const out = {};
-  // 03/12 (Lorena): con menos de 5 bugs abiertos (≈99% resuelto) el objetivo ya está en verde y cuenta como cumplido.
-  out.bugs = { big: tot.total, unit:'abiertos', pct, done: tot.total < BUGS_VERDE, color: tot.total < BUGS_VERDE ? OBJ_SEM.verde : avanceColor(pct) };
-  // Linear (UI, MCP, Conciliación): hechos sobre el total sin canceled / duplicate, como el Plan migración
-  for (const k of ['ui', 'mcp', 'conc']) {
-    if (!LINEAR) { out[k] = { espera:true }; continue; }
-    const x = linearFrente(k, 0, Infinity);
-    const abiertos = x.curso + x.pend;
-    const p = x.n ? Math.round(x.hechos * 100 / x.n) : 0;
-    out[k] = { big: x.n ? p + '%' : '—', unit:'hecho', pct:p, done: x.n > 0 && abiertos === 0, n:x.n, hechos:x.hechos,
-               curso:x.curso, pend:x.pend, abiertos, color: avanceColor(p) };
-  }
-  if (PRS) {
-    const n = prsMergeados(null, PERIODO.desde, PERIODO.hasta);
-    const mer = n == null ? ((PRS.mergeados || {})[weekKeyOf(new Date())] || 0) : n;
-    out.prs = { big: PRS.total, unit:'abiertos', pct: 0, done: PRS.total === 0, aprob:(PRS.revision || {}).aprobado || 0,
-                draft: PRS.draft, mer, color: PRS.total ? OBJ_SEM.rojo : OBJ_SEM.verde };
-  } else out.prs = { espera:true };
-  return out;
-}
-function renderObjetivos(tot, pct, buckets, cuenta) {
-  const D = objetivosDatos(tot, pct);
-  const hechos = PLAN_OBJ.filter(o => D[o.key].done).length;
-  const faltan = diasHasta(PLAN_FECHA);
-  const barW = o => { const x = D[o.key]; return x.espera ? 0 : o.key === 'bugs' ? x.pct : x.done ? 100 : x.pct; };
-  let h = `<section class="etapa" aria-labelledby="etapaTit">
-    <div class="etapa-top">
-      <div><div class="etapa-kicker">Plan migración · listos para migrar clientes el 11/12${faltan >= 0 ? ` · faltan ${faltan} días` : ''}</div>
-      <h2 id="etapaTit">${hechos} de ${PLAN_OBJ.length} objetivos cumplidos</h2></div>
-      <span style="font-size:13px; color:var(--text-muted)">Tocá un objetivo para ver quién lo tiene</span>
+  const d = DATOS;
+  const tot = k => d.devs.reduce((s, x) => s + x[k], 0);
+  const otros = d.bugs.otros.map(o => `${esc(o.nombre)} ${o.n}`).join(' · ');
+  const p = d.prs, sum = p.sin_revisar + p.con_comentarios + p.aprobados || 1;
+  $('#contenido').innerHTML = `
+  <section class="card bugs entra">
+    <div class="fila">
+      <div><div class="etq">Bugs de Agrosys <span class="obj">Objetivo 0</span></div>
+        <div class="grande ${d.bugs.total ? 'rojo' : 'cero'}">${numero(d.bugs.total, 'bugs')}</div></div>
+      <div class="mods">${d.bugs.modulos.map(m => `<div class="mod"><b>${numero(m.n, 'mod-' + m.nombre)}</b><span>${esc(m.nombre)}</span></div>`).join('')}</div>
     </div>
-    <div class="etapa-bars">${PLAN_OBJ.map(o => `<div class="eb"><div class="ob-bar"><div style="width:${barW(o)}%; background:${D[o.key].color || 'var(--border)'}"></div></div>${o.corto}</div>`).join('')}</div>
-  </section><section class="obj-grid" aria-label="Objetivos">`;
-  for (const o of PLAN_OBJ) {
-    const x = D[o.key];
-    const est = x.espera ? { txt:'Cargando…', c:'#8b8fa3' }
-      : (o.key === 'bugs' && x.done && x.big > 0) ? { txt:`Verde · menos de ${BUGS_VERDE}`, c:OBJ_SEM.verde }
-      : objEstado(o.fecha, x.done);
-    const act = currentDrillBucket === o.key || (o.key === 'bugs' && ['pending', 'reab', 'dev'].includes(currentDrillBucket));
-    let chips = '', foot = '';
-    if (x.espera) foot = o.key === 'prs' ? 'Sin datos del centinela de PRs.' : (LINEAR_ERR ? `No se pudo leer Linear: ${escapeHtml(LINEAR_ERR)}` : 'Esperando datos de Linear…');
-    else if (o.key === 'bugs') {
-      chips = Object.entries(tot.por).map(([m, n]) => `<span class="chip">${m} ${n}</span>`).join('')
-        + buckets.slice(1).map(b => `<button type="button" class="chip${currentDrillBucket === b.key ? ' active' : ''}" onclick="toggleDrill('${b.key}')" style="color:${b.color}">${b.label} ${cuenta(b.key).total}</button>`).join('');
-      foot = buckets[0].sub;
-    } else if (o.key === 'prs') {
-      chips = `<span class="chip">Aprobados ${x.aprob}</span><span class="chip">Draft ${x.draft}</span>`;
-      foot = `Mergeados a development (${PERIODO.label.toLowerCase()}) <b>${x.mer}</b> · ${ultimaPromocion()}`;
-    } else {
-      chips = `<span class="chip">Hechos ${x.hechos}/${x.n}</span><span class="chip">En curso ${x.curso}</span><span class="chip">Pendientes ${x.pend}</span>`;
-      foot = `${PLAN_LINEAR[o.key].titulo} · ${x.abiertos ? `quedan <b>${x.abiertos}</b> abiertos` : 'no queda nada abierto'}`;
-    }
-    h += `<div class="obj-card${act ? ' active' : ''}">
-      <button type="button" class="obj-main" onclick="toggleDrill('${o.key}')" aria-pressed="${act}">
-        <span class="ob-head"><span class="ob-kicker">${o.meta} · <span class="src-pill">${o.fuente}</span></span><span class="ob-status" style="color:${est.c}; background:${est.c}22">${est.txt}</span></span>
-        <span class="ob-title">${o.titulo}</span>
-        <span class="ob-big"><b style="color:${x.color || '#8b8fa3'}">${x.espera ? '—' : x.big}</b><span>${x.espera ? '' : x.unit}</span></span>
-        <span class="ob-bar" style="display:block"><div style="width:${barW(o)}%; background:${x.color || 'var(--border)'}"></div></span>
-      </button>
-      ${chips ? `<div class="ob-chips">${chips}</div>` : ''}
-      <div class="ob-foot">${foot}</div>
-    </div>`;
-  }
-  return h + '</section>';
-}
-// Drill de un objetivo que no es Bugs cero: quién lo tiene. La suma de las personas = el total del objetivo.
-function renderObjDrill(key) {
-  const o = PLAN_OBJ.find(x => x.key === key);
-  const filas = [];
-  let total = 0, unidad = '';
-  if (key === 'prs') {
-    unidad = 'PRs abiertos';
-    if (PRS) {
-      total = PRS.total;
-      const por = {};
-      for (const [login, a] of Object.entries(PRS.autores || {})) {
-        const d = DEVS.find(x => x.id === GITHUB_DEV[login]);
-        const q = d ? d.name : login;
-        const y = por[q] || (por[q] = { n:0, aprobado:0, draft:0 });
-        y.n += a.n; y.aprobado += a.aprobado; y.draft += a.draft;
-      }
-      for (const [q, y] of Object.entries(por)) filas.push({ quien:q, n:y.n, det:`${y.aprobado} aprobados · ${y.draft} draft` });
-    }
-  } else {
-    unidad = 'issues abiertos';
-    const x = linearFrente(key, 0, Infinity), por = {};
-    for (const i of x.issues) {
-      if (i.tipo === 'completed') continue;
-      const q = devDeLinear(i.a);
-      (por[q] = por[q] || []).push(i);
-    }
-    total = x.curso + x.pend;
-    for (const [q, xs] of Object.entries(por)) filas.push({ quien:q, n:xs.length,
-      det: xs.map(i => `<a href="${escapeHtml(i.u || '#')}" target="_blank" rel="noopener" style="color:var(--text)">${escapeHtml(i.id)} ${escapeHtml(i.t)}</a> · ${escapeHtml(i.st)}`).join('<br>') });
-  }
-  filas.sort((a, b) => b.n - a.n);
-  const suma = filas.reduce((a, f) => a + f.n, 0);
-  let h = `<div style="display:flex; align-items:center; gap:10px; margin-bottom:16px; flex-wrap:wrap">
-    <h2 style="font-size:18px; margin:0">${o.titulo}: quién lo tiene <span class="src-pill">${o.fuente}</span></h2>
-    <span style="font-size:13px; color:var(--text-muted)">${filas.length > 1 ? filas.map(f => f.n).join(' + ') + ' = ' : ''}${suma} ${unidad}${suma !== total ? ` <b style="color:#ef4444">(el total dice ${total})</b>` : ''}</span>
-    <button class="btn" style="margin-left:auto" onclick="toggleDrill(null)">✕ Ver a todo el equipo</button>
-  </div>`;
-  if (!filas.length) return h + `<div class="empty">No queda nada abierto.</div>`;
-  h += `<div class="devs-grid">` + filas.map(f => `<div class="dev-card"><div class="dev-header">
-      <div class="dev-name">${escapeHtml(f.quien)}</div><div class="dev-total">${f.n}</div></div>
-      <div style="padding:10px 14px; font-size:12px; line-height:1.6; color:var(--text-muted)">${f.det}</div></div>`).join('') + `</div>`;
-  return h;
-}
+    ${otros ? `<div class="nota">Fuera de los módulos, en Agrosys Módulos: ${otros}</div>` : ''}
+  </section>
 
-// ============================================================
-// EXPORTAR
-// ============================================================
-function buildExportRows() {
-  const tasks = filteredTasks();
-  const rows = [['Dev','Sprint','Tipo','Estado','Tarea','Padre','Asignados','Creada','Última actualización','URL']];
-  for (const d of DEVS_CU) {
-    for (const t of tasks.filter(x => x.parent && x.assignees.includes(d.id))) {
-      const parentName = t.parent && tasksById[t.parent] ? tasksById[t.parent].name : '';
-      rows.push([
-        d.name,
-        t.sprint_short,
-        t.parent ? 'Subtarea' : 'Padre',
-        t.status,
-        t.name,
-        parentName,
-        (t.assignee_names||[]).join('; '),
-        t.date_created ? new Date(t.date_created).toLocaleDateString('es-AR') : '',
-        t.date_updated ? new Date(t.date_updated).toLocaleString('es-AR') : '',
-        t.url
-      ]);
-    }
-  }
-  return rows;
-}
-
-function exportCsv() {
-  const rows = buildExportRows();
-  const csv = rows.map(r => r.map(c => `"${String(c||'').replace(/"/g,'""')}"`).join(',')).join('\n');
-  const blob = new Blob(['﻿'+csv], { type:'text/csv;charset=utf-8;' });
-  const url = URL.createObjectURL(blob);
-  const a = document.createElement('a');
-  a.href = url;
-  a.download = `panel-devs-${new Date().toISOString().slice(0,10)}.csv`;
-  document.body.appendChild(a); a.click(); a.remove();
-  URL.revokeObjectURL(url);
-}
-
-function exportPdf() {
-  // Usa window.print (el navegador permite "Guardar como PDF")
-  window.print();
-}
-
-function renderTaskNode(node, devId) {
-  const t = node.task;
-  const days = t.date_updated ? Math.floor((Date.now() - t.date_updated)/86400000) : '?';
-  const hasSubs = node.subtasks.length > 0;
-  const sc = STATUS_COLORS[t.status] || '#64748b';
-
-  let h = `<div class="task-group">`;
-  h += `<div class="task-row task-parent" onclick="toggleSubs(this, event, '${t.id}')">`;
-  h += `<span class="toggle">${hasSubs ? '▶' : '·'}</span>`;
-  h += `<span class="sprint-pill">${t.sprint_short}</span>`;
-  if (t.status) h += `<span class="status-pill" style="background:${sc}22; color:${sc}; padding:1px 5px; border-radius:3px; font-size:9px; font-weight:600; text-transform:uppercase;">${t.status}</span>`;
-  h += `<span class="task-name" title="${escapeHtml(t.name)}" onclick="event.stopPropagation(); openTask('${t.id}')">${escapeHtml(t.name)}</span>`;
-  if (t.date_updated) h += `<span class="task-days">${days}d</span>`;
-  h += `</div>`;
-
-  if (hasSubs) {
-    h += `<div class="subtask-list" id="subs-${t.id}">`;
-    for (const st of node.subtasks) {
-      const ssc = STATUS_COLORS[st.status] || '#64748b';
-      const sdays = st.date_updated ? Math.floor((Date.now() - st.date_updated)/86400000) : '?';
-      const assigneeChips = st.assignees.map(aid => {
-        const dev = DEVS.find(d => d.id === aid);
-        return dev ? `<span class="assignee-mini" title="${dev.name}"><span class="dot" style="background:${dev.hex}"></span>${dev.short}</span>` : '';
-      }).filter(Boolean).join(' ');
-      h += `<div class="subtask-row" onclick="openTask('${st.id}')">`;
-      h += `<span style="color:var(--text-muted)">└</span>`;
-      h += `<span class="status-pill" style="background:${ssc}22; color:${ssc}">${st.status}</span>`;
-      h += `<span class="task-name" title="${escapeHtml(st.name)}">${escapeHtml(st.name)}</span>`;
-      if (assigneeChips) h += assigneeChips;
-      h += `<span class="task-days">${sdays}d</span>`;
-      h += `</div>`;
-    }
-    h += `</div>`;
-  }
-  h += `</div>`;
-  return h;
-}
-
-// Padres bloqueados (estados que no son parte del flujo de trabajo normal)
-const BLOCKED_STATUSES = ['blocked','bloqueado','bloqueado - rev. fun'];
-function blockedParents(tasks) {
-  return (tasks || filteredTasks()).filter(t => !t.parent && BLOCKED_STATUSES.includes(t.status));
-}
-
-function renderBlocked(tasks) {
-  const blocked = blockedParents(tasks);
-  if (!blocked.length) return '';
-
-  // Agrupar por dev asignado (o "sin asignar")
-  const groups = {};
-  for (const t of blocked) {
-    if (t.assignees.length === 0) { (groups['_un'] = groups['_un'] || []).push(t); }
-    else {
-      for (const aid of t.assignees) {
-        const dev = DEVS.find(d => d.id === aid);
-        const key = dev ? dev.id : 'otros';
-        (groups[key] = groups[key] || []).push(t);
-      }
-    }
-  }
-
-  let html = `<div style="background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:14px 16px; margin-bottom:20px;">
-    <div style="font-size:14px; font-weight:600; margin-bottom:12px; display:flex; align-items:center; gap:8px;">
-      🚫 Bloqueadas
-      <span style="font-size:11px; color:var(--text-muted); font-weight:400;">— en revisión funcional o bloqueadas para avanzar</span>
-      <span style="margin-left:auto; font-size:12px; background:var(--bg); padding:3px 10px; border-radius:10px;">${blocked.length}</span>
+  <section class="seccion entra">
+    <h2>Devs</h2>
+    <div class="card lista" id="lista">
+      <div class="cols"><div>Dev</div><div>Total</div><div>Bugs de Agrosys</div><div>PRs abiertos</div><div class="col-merge">Mergeados · 7 días</div><div class="col-obj">Objetivo semanal</div></div>
     </div>
-    <div style="display:flex; flex-direction:column; gap:6px;">`;
-  for (const t of blocked) {
-    const days = t.date_updated ? Math.floor((Date.now() - t.date_updated)/86400000) : '?';
-    const sc = STATUS_COLORS[t.status] || '#ef4444';
-    const asg = (t.assignee_names || []).join(', ') || '(sin asignar)';
-    html += `<div class="task-row" style="background:var(--surface2); border-radius:6px;" onclick="openTask('${t.id}')">
-      <span class="sprint-pill">${t.sprint_short}</span>
-      <span style="font-size:9px; padding:1px 5px; border-radius:3px; background:${sc}22; color:${sc}; font-weight:600; text-transform:uppercase;">${t.status}</span>
-      <span class="task-name" title="${escapeHtml(t.name)}">${escapeHtml(t.name)}</span>
-      <span style="font-size:10px; color:var(--text-muted);">${escapeHtml(asg)}</span>
-      <span class="task-days">${days}d</span>
-    </div>`;
-  }
-  html += `</div></div>`;
-  return html;
-}
+  </section>
 
-// Renderiza el detalle al clickear un totalizador
-function renderDrill(tasks) {
-  const BUCKET_INFO = {
-    bugs: { label:'Bugs cero (pendientes + reabiertas + en curso)', color:'#ef4444' },
-    pending: { label:'Pendientes (to do / pendiente)', color:'#94a3b8' },
-    reab: { label:'Reabiertas', color:'#f97316' },
-    dev: { label:'En curso', color:'#3b82f6' }
-  };
-  const info = BUCKET_INFO[currentDrillBucket] || { label:currentDrillBucket, color:'#e4e6ef' };
-
-  // Pool: todas las tarjetas del bucket (tareas y subtareas), agrupadas por su propio asignado.
-  const pool = bugsUniverse().filter(t => currentDrillBucket === 'bugs' ? bugCero(t) : bugCero(t) === currentDrillBucket);
-  const groupsByDev = { _un: [] };
-  for (const d of DEVS_CU) groupsByDev[d.id] = [];
-  for (const t of pool) {
-    const d = DEVS_CU.find(x => x.id === dueno(t).dev);
-    if (d) groupsByDev[d.id].push(t); else groupsByDev._un.push(t);
-  }
-
-  let html = `<div style="display:flex; align-items:center; gap:10px; margin-bottom:16px;">
-    <span style="width:14px; height:14px; border-radius:50%; background:${info.color}"></span>
-    <h2 style="font-size:18px; margin:0">${info.label}</h2>
-    <span style="font-size:13px; color:var(--text-muted)">${pool.length} tareas</span>
-    <button class="btn" style="margin-left:auto" onclick="toggleDrill(null)">✕ Limpiar filtro</button>
-  </div>`;
-
-  html += `<div class="devs-grid">`;
-  for (const d of DEVS_CU) {
-    const items = groupsByDev[d.id];
-    html += `<div class="dev-card">
-      <div class="dev-header">
-        <div class="dev-avatar" style="background:${d.color}">${d.short}</div>
-        <div class="dev-name">${d.name}</div>
-        <div class="dev-total">${items.length}</div>
+  <section class="seccion entra">
+    <h2>PRs <span class="sub">· los mueve Matías Gummá</span></h2>
+    <div class="card prs">
+      <div class="izq">
+        <div class="etq">PRs abiertos <span class="obj">Objetivo 0</span></div>
+        <div class="grande ${p.abiertos ? 'rojo' : 'cero'}">${numero(p.abiertos, 'prs')}</div>
+        <div class="nota">+ ${p.borradores} borradores · ${p.abiertos + p.borradores} en GitHub</div>
       </div>
-      <div class="dev-flow" style="padding:8px;">`;
-    if (!items.length) html += `<div style="font-size:11px; color:var(--text-muted); padding:8px;">Sin tareas</div>`;
-    for (const t of items) {
-      const days = t.date_updated ? Math.floor((Date.now() - t.date_updated)/86400000) : '?';
-      const sc = STATUS_COLORS[t.status] || '#64748b';
-      const isSub = !!t.parent;
-      html += `<div class="task-row" style="background:var(--surface2); border-radius:6px; margin-bottom:4px;" onclick="openTask('${t.id}')">
-        <span class="sprint-pill">${t.sprint_short}</span>
-        <span style="font-size:9px; padding:1px 4px; border-radius:3px; background:${isSub?'var(--bg)':'var(--surface)'}; color:var(--text-muted); font-weight:600">${isSub?'S':'P'}</span>
-        <span style="font-size:9px; padding:1px 5px; border-radius:3px; background:${sc}22; color:${sc}; font-weight:600; text-transform:uppercase;">${t.status}</span>
-        <span class="task-name" title="${escapeHtml(t.name)}">${escapeHtml(t.name)}</span>
-        <span class="task-days">${days}d</span>
-      </div>`;
-    }
-    html += `</div></div>`;
-  }
-  html += `</div>`;
-
-  return html;
-}
-
-function toggleDrill(bucket) {
-  currentDrillBucket = (currentDrillBucket === bucket) ? null : bucket;
-  render();
-}
-
-function renderKanban() {
-  const tasks = filteredTasks();
-  // Si hay drill activo, mostrar detalle en lugar de kanban completo
-  if (currentDrillBucket && PLAN_OBJ.some(o => o.key === currentDrillBucket && o.key !== 'bugs')) return renderObjDrill(currentDrillBucket);
-  if (currentDrillBucket) return renderDrill(tasks);
-  // 30/11: por dev, sus bugs abiertos (tareas y subtareas asignadas a él en los 6 módulos STAGING) y el avance
-  // de la semana; Facundo y Matías Martin, sus frentes de Linear (mismas reglas que el Plan migración).
-  const uni = bugsUniverse();
-  const lunes = startOfWeek(new Date()).getTime();
-  const foto = sinFiltros() ? BUGS_SEM[weekKeyOf(new Date())] : null;
-  const chip = (lbl, n, color) => `<span><span class="lbl" style="color:${color}">${lbl}</span> <b>${n}</b></span>`;
-  let html = '<div class="kpis" style="grid-template-columns:repeat(auto-fill,minmax(240px,1fr))">';
-  for (const d of DEVS_CU) {
-    const xs = bugsDe(d.id, uni);
-    const n = k => xs.filter(t => bugKey(t) === k).length;
-    const av = foto ? avanceSemana(foto, d.id) : null;
-    const ini = foto ? fotoIni(foto, d.id) : null;
-    // 02/12 (Lorena): el número grande = Pend + Reab + Curso de ClickUp, igual que Bugs cero (la suma de los devs
-    // da el totalizador). Linear de Ignacio se muestra aparte y no suma.
-    const lin = d.linear && LINEAR ? linearDe(d.linear, lunes) : null;
-    const linAb = lin ? lin.curso + lin.pend : 0;
-    const total = xs.length;
-    html += `<div class="tot-card" onclick="toggleDrill('bugs')">
-      <div class="tot-label"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:${d.color}"></span>${d.name} <span class="src-pill">ClickUp</span>${linAb ? ' <span class="src-pill">Linear</span>' : ''}</div>
-      <div class="tot-row">
-        <div class="tot-value" style="color:${total ? d.color : '#22c55e'}">${total}</div>
-        <div class="tot-ps">${chip('Pend', n('pending'), '#94a3b8')}${chip('Reab', n('reab'), '#f97316')}${chip('Curso', n('dev'), '#3b82f6')}${linAb ? chip('Linear', linAb, '#10b981') : ''}</div>
-      </div>
-      <div class="tot-sub">${linAb ? `${xs.length} bugs (subtareas) en ClickUp · meta 0 · aparte, ${linAb} issues abiertos en Linear (no suman)`
-        : d.linear && !LINEAR ? `${xs.length} bugs en ClickUp + Linear: ${LINEAR_ERR ? '⚠ no se pudo leer (' + escapeHtml(LINEAR_ERR) + ')' : 'cargando…'}`
-        : 'bugs (subtareas) asignados a él · meta 0'}</div>
-      <div class="tot-sem">${(() => {
-        const a = avanceCU(d.id, PERIODO.desde, PERIODO.hasta);
-        const mg = prsMergeados(d.id, PERIODO.desde, PERIODO.hasta), pr = prsDe(d.id);
-        const lp = lin ? linearDe(d.linear, PERIODO.desde, PERIODO.hasta).semana : null;
-        return `<b>${PERIODO.label}</b>: ` + (a ? `sacó <b style="color:#22c55e">${a.sac}</b> · pasaron a otro <b>${a.otro}</b> · entraron <b style="color:#f97316">${a.ent}</b>${notaCubre(a, PERIODO.desde)}` : 'sin datos de ClickUp (se registra desde el 30/11)')
-          + (mg != null ? ` · PRs mergeados <b>${mg}</b>` : '') + (lp != null && linAb ? ` · Linear cerró <b>${lp}</b>` : '')
-          + (pr ? `<br>PRs abiertos hoy <b>${pr.n}</b>${pr.aprobado ? ` (${pr.aprobado} aprobados)` : ''}` : '')
-          + (lin && linAb ? `<br>Linear hoy: ${lin.curso} en curso, ${lin.pend} pendientes` : '');
-      })()}</div>
-    </div>`;
-  }
-  for (const d of DEVS_LINEAR) {
-    const x = linearDe(d.linear, lunes);
-    const w = v => x.n ? (v * 100 / x.n) : 0;
-    const proys = Object.entries(x.proyectos).sort((a, b) => b[1] - a[1]).slice(0, 4)
-      .map(([nom, n]) => `<span>${escapeHtml(nom)} <b style="color:var(--text)">${n}</b></span>`).join('');
-    const cuerpo = !LINEAR
-      ? `<div class="tot-sub">${LINEAR_ERR ? 'No se pudo leer Linear: ' + escapeHtml(LINEAR_ERR) : 'Esperando datos de Linear…'}</div>`
-      : `<div class="lin-frente">
-          <div class="lf-tit"><span>Sus issues en Linear</span><span>${x.n ? Math.round(x.hechos * 100 / x.n) : 0}% hechos</span></div>
-          <div class="lf-bar"><div style="width:${w(x.hechos)}%;background:#22c55e"></div><div style="width:${w(x.curso)}%;background:#f59e0b"></div><div style="width:${w(x.pend)}%;background:#ef4444"></div></div>
-          <div class="lf-sub"><span>Hechos <b style="color:var(--text)">${x.hechos}</b>/${x.n}</span><span>En curso <b style="color:var(--text)">${x.curso}</b></span><span>Pendientes <b style="color:var(--text)">${x.pend}</b></span></div>
-        </div>${proys ? `<div class="tot-sub">Abiertos por proyecto: ${proys}</div>` : ''}`;
-    html += `<div class="tot-card" style="cursor:default">
-      <div class="tot-label"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:${d.color}"></span>${d.name} <span class="src-pill">Linear</span></div>
-      <div class="tot-row"><div class="tot-value" style="color:${d.color}">${LINEAR ? x.curso + x.pend + bugsAparte(d.id, uni).length : '—'}</div>
-        <div class="tot-sub" style="margin:0">abiertos: ${LINEAR ? x.curso + x.pend : '—'} issues en Linear (${d.linear}) + ${bugsAparte(d.id, uni).length} bugs en ClickUp</div></div>
-      ${cuerpo}
-      ${LINEAR ? `<div class="tot-sem"><b>${PERIODO.label}</b>: terminó <b>${linearDe(d.linear, PERIODO.desde, PERIODO.hasta).semana}</b> issues${(() => { const mg = prsMergeados(d.id, PERIODO.desde, PERIODO.hasta); return mg ? ` · PRs mergeados <b>${mg}</b>` : ''; })()}</div>` : ''}
-      ${(() => { const pr = prsDe(d.id); return pr && pr.n ? `<div class="tot-sem">PRs abiertos en agrosys <b>${pr.n}</b>${pr.draft ? ` (${pr.draft} draft)` : ''}</div>` : ''; })()}
-      ${lineaBugsAparte(d.id, uni)}
-    </div>`;
-  }
-  // Matías Fluctum: PRs abiertos vs mergeados (es quien mergea)
-  if (DEV_MERGE) {
-    const wk = weekKeyOf(new Date());
-    const ant = weekKeyOf(new Date(Date.now() - 7 * 86400000));
-    const m = PRS ? (PRS.mergeados || {}) : {};
-    html += `<div class="tot-card" style="cursor:default">
-      <div class="tot-label"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:${DEV_MERGE.color}"></span>${DEV_MERGE.name} <span class="src-pill">Merge</span></div>
-      <div class="tot-row">
-        <div class="tot-value" style="color:${DEV_MERGE.color}">${PRS ? PRS.total : '—'}</div>
-        <div class="tot-ps">${PRS ? `<span><span class="lbl">Mergeados</span> <b>${prsMergeados(null, PERIODO.desde, PERIODO.hasta) ?? (m[wk] || 0)}</b></span><span><span class="lbl">A staging</span> <b>${promocionesEn(PERIODO.desde, PERIODO.hasta).length}</b></span>` : ''}<span><span class="lbl">Bugs ClickUp</span> <b>${bugsAparte(DEV_MERGE.id, uni).length}</b></span></div>
-      </div>
-      <div class="tot-sub">PRs abiertos en agrosys vs mergeados a development (${PERIODO.label.toLowerCase()})${PRS ? ` · aprobados sin mergear <b style="color:var(--text)">${(PRS.revision || {}).aprobado || 0}</b><br>${ultimaPromocion()}` : ''}</div>
-      ${foto && foto.prs != null && PRS ? `<div class="tot-sem">Al lunes había <b>${foto.prs}</b> abiertos, hoy <b>${PRS.total}</b></div>` : ''}
-      ${lineaBugsAparte(DEV_MERGE.id, uni)}
-    </div>`;
-  }
-  html += '</div>';
-
-  // Kanban: por dev, sus subtareas (hijas) por estado; el padre se muestra sólo como referencia.
-  html += '<div class="devs-grid">';
-  for (const d of DEVS_CU) {
-    const hijas = tasks.filter(t => esBug(t) && t.assignees.includes(d.id));
-    html += `<div class="dev-card">
-      <div class="dev-header">
-        <div class="dev-avatar" style="background:${d.color}">${d.short}</div>
-        <div class="dev-name">${d.name}</div>
-        <div class="dev-total">${hijas.length} bugs (hijas + tareas sin hijas)</div>
-      </div>
-      <div class="dev-flow">`;
-    for (const step of FLOW) {
-      const xs = hijas.filter(t => step.statuses.includes(t.status));
-      html += `<div class="flow-step">
-        <div class="flow-step-header" onclick="this.nextElementSibling.classList.toggle('open')">
-          <div class="flow-step-name"><span class="status-dot" style="background:${step.color}"></span>${step.label}</div>
-          <div class="flow-step-count">${xs.length}</div>
+      <div class="comp">
+        <div class="barra">
+          <div style="flex:${p.sin_revisar / sum};background:#C7C7CC"></div>
+          <div style="flex:${p.con_comentarios / sum};background:#FF9F0A;transition-delay:60ms"></div>
+          <div style="flex:${p.aprobados / sum};background:#0A84FF;transition-delay:120ms"></div>
         </div>
-        <div class="flow-tasks">`;
-      if (!xs.length) html += `<div style="font-size:11px; color:var(--text-muted); padding:4px;">Sin subtareas</div>`;
-      for (const t of xs) {
-        const pa = tasksById[t.parent];
-        const days = t.date_updated ? Math.floor((Date.now() - t.date_updated) / 86400000) : '?';
-        html += `<div class="task-row" onclick="openTask('${t.id}')" title="${escapeHtml(t.name)}${pa ? ' — padre: ' + escapeHtml(pa.name) : ''}">
-          <span class="sprint-pill">${t.sprint_short}</span>
-          <span class="task-name">${escapeHtml(t.name)}</span>
-          <span class="task-days">${days}d</span>
-        </div>`;
-      }
-      html += `</div></div>`;
-    }
-    html += `</div></div>`;
-  }
-  html += '</div>';
-  return html;
-}
-
-// 30/11 (Lorena: «todo lo que no nos dé un dato real, sacarlo»). Antes «Esta semana» contaba las tareas del dev que
-// cualquiera tocó en la semana (date_updated), y eso no es avance del dev. Ahora:
-//   ClickUp: «sacó» = bugs de su backlog del lunes (foto exacta) que hoy ya no están en pendiente / reabierta / en curso;
-//            «entraron» = bugs que hoy son suyos y el lunes no (nuevos, reabiertos o reasignados).
-//   Linear:  issues asignados a él con fecha de cierre real (completedAt) en la semana.
-function filaTarea(t) {
-  const c = STATUS_COLORS[t.status] || '#64748b';
-  return `<div class="weekly-event" onclick="openTask('${t.id}')">
-    <span class="ev-status" style="background:${c}22; color:${c}">${t.status}</span>
-    <span class="sprint-pill">${t.sprint_short}</span>
-    <span class="task-name" style="flex:1; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;" title="${escapeHtml(t.name)}">${escapeHtml(t.name)}</span>
-  </div>`;
-}
-function renderWeekly() {
-  const P = PERIODO;
-  const base = baseViva();
-  let html = `<div style="background:var(--surface); border:1px solid var(--border); border-radius:10px; padding:10px 14px; margin-bottom:14px; font-size:12px; color:var(--text-muted);">
-    📌 <b style="color:var(--text)">${P.label}</b> (${fmtD(P.desde)} – ${fmtD(P.hasta - 1)}) · ClickUp (los 6 módulos en STAGING): bugs que cada dev sacó, que pasaron a otro y que le entraron,
-    con los registros diarios de las 16 hs${base ? ` y en vivo desde la foto del ${fmtDH(base.ts)}` : ''} (antes del 30/11 no hay datos) ·
-    Linear: issues cerrados en el período (fecha real) · PRs: mergeados en el período (fecha real).
-  </div>`;
-  html += `<div class="kpis" style="grid-template-columns:repeat(auto-fill,minmax(230px,1fr))">`;
-  for (const d of DEVS_CU) {
-    const a = avanceCU(d.id, P.desde, P.hasta), mg = prsMergeados(d.id, P.desde, P.hasta);
-    html += `<div class="kpi">
-      <div class="label">${d.name} <span class="src-pill">ClickUp</span></div>
-      ${a ? `<div class="value"><span style="color:#22c55e">−${a.sac}</span> <span style="font-size:20px; color:var(--text-muted)">−${a.otro}</span> <span style="color:#f97316; font-size:20px">+${a.ent}</span></div>
-      <div class="sub">${a.ini} − sacó ${a.sac} − pasaron a otro ${a.otro} + entraron ${a.ent} = ${a.ini - a.sac - a.otro + a.ent} bugs${notaCubre(a, P.desde)}${mg != null ? ` · PRs mergeados ${mg}` : ''}</div>`
-        : `<div class="value" style="color:var(--text-muted); font-size:18px">sin datos</div><div class="sub">ClickUp se registra desde el 30/11${mg != null ? ` · PRs mergeados ${mg}` : ''}</div>`}
-    </div>`;
-  }
-  for (const d of DEVS.filter(x => x.linear)) {   // también Ignacio, que tiene issues en Linear
-    const x = linearDe(d.linear, P.desde, P.hasta);
-    html += `<div class="kpi">
-      <div class="label">${d.name} <span class="src-pill">Linear</span></div>
-      <div class="value" style="color:#22c55e">${LINEAR ? x.semana : '—'}</div>
-      <div class="sub">issues cerrados en el período · abiertos hoy ${LINEAR ? x.curso + x.pend : '—'}</div>
-    </div>`;
-  }
-  html += `</div>`;
-  // Detalle de tareas: sólo del tramo en vivo (desde la última foto), que es lo que se puede listar
-  const vivo = base && P.hasta >= Date.now() - 60000;
-  html += vivo ? `<div style="font-size:12px; color:var(--text-muted); margin:6px 0 10px">Detalle de tareas desde la foto del <b style="color:var(--text)">${fmtDH(base.ts)}</b> hasta ahora:</div>`
-               : `<div class="empty" style="padding:14px">El detalle de tareas se ve cuando el período llega a hoy. Para períodos pasados se muestran los totales.</div>`;
-  html += `<div class="weekly-detail">`;
-  for (const d of (vivo ? DEVS_CU : [])) {
-    const x = detalleSemana(base, d.id), sa = x.sacados, en = x.entraron, ot = x.aOtro;
-    html += `<div class="weekly-dev">
-      <div class="weekly-dev-header"><div class="dev-avatar" style="width:24px;height:24px;font-size:10px;background:${d.color}">${d.short}</div>${d.name}</div>
-      <div class="weekly-events">
-        <div style="font-size:10px; text-transform:uppercase; color:#22c55e; font-weight:600; margin:4px 0;">✓ Sacó del backlog (${sa.length}) — estado de hoy</div>
-        ${sa.length ? sa.map(filaTarea).join('') : '<div style="font-size:11px; color:var(--text-muted)">Ninguno todavía</div>'}
-        <div style="font-size:10px; text-transform:uppercase; color:var(--text-muted); font-weight:600; margin:8px 0 4px;">→ Pasaron a otro (${ot.length}) — otra persona, bug heredado (VB6) o bloqueado por QA</div>
-        ${ot.length ? ot.map(t => t.fuera ? `<div class="weekly-event"><span class="task-name">${t.id} · ya no está en STAGING</span></div>` : filaTarea(t) + `<div style="font-size:10px; color:var(--text-muted); margin:-3px 0 4px 8px">${NO_ES_DEL_DEV.has(t.status) ? (t.status.includes('vb6') ? 'bug heredado (VB6): lo corrige legacy' : 'bloqueado por QA') : 'ahora: ' + escapeHtml((t.assignee_names || []).join(', ') || 'sin asignar')}</div>`).join('') : '<div style="font-size:11px; color:var(--text-muted)">Ninguno</div>'}
-        <div style="font-size:10px; text-transform:uppercase; color:#f97316; font-weight:600; margin:8px 0 4px;">+ Entraron (${en.length}) — nuevos, reabiertos o reasignados</div>
-        ${en.length ? en.map(filaTarea).join('') : '<div style="font-size:11px; color:var(--text-muted)">Ninguno</div>'}
-      </div></div>`;
-  }
-  for (const d of DEVS.filter(x => x.linear)) {   // también Ignacio, que tiene issues en Linear
-    const xs = [];
-    if (LINEAR) for (const p of LINEAR.proyectos) for (const i of p.issues)
-      if (i.a === d.linear && i.c && Date.parse(i.c) >= P.desde && Date.parse(i.c) < P.hasta) xs.push(i);
-    html += `<div class="weekly-dev">
-      <div class="weekly-dev-header"><div class="dev-avatar" style="width:24px;height:24px;font-size:10px;background:${d.color}">${d.short}</div>${d.name} <span class="src-pill">Linear</span></div>
-      <div class="weekly-events">
-        <div style="font-size:10px; text-transform:uppercase; color:#22c55e; font-weight:600; margin:4px 0;">✓ Cerró en el período (${xs.length})</div>
-        ${xs.length ? xs.map(i => `<a class="weekly-event" href="${escapeHtml(i.u)}" target="_blank" style="color:var(--text); text-decoration:none">
-          <span class="ev-status" style="background:#22c55e22; color:#22c55e">${escapeHtml(i.st)}</span>
-          <span class="sprint-pill">${escapeHtml(i.id)}</span>
-          <span class="task-name" style="flex:1; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;" title="${escapeHtml(i.t)}">${escapeHtml(i.t)}</span></a>`).join('')
-          : `<div style="font-size:11px; color:var(--text-muted)">${LINEAR ? 'Ninguno todavía' : 'Esperando datos de Linear…'}</div>`}
-      </div></div>`;
-  }
-  return html + `</div>`;
-}
-
-// 30/11: avance semanal de Bugs cero por dev, con la foto exacta del lunes (KV devs_bugs_cero): sacados y entraron.
-function renderBugsSemanal() {
-  const uni = bugsUniverse();
-  const hoy = new Date(), semanas = [];
-  for (let i = 5; i >= 0; i--) {
-    const d = new Date(hoy); d.setDate(d.getDate() - i * 7);
-    const st = startOfWeek(d).getTime();
-    semanas.push({ desde: st, hasta: st + 7 * 86400000, label: weekLabel(new Date(st)), wk: weekKeyOf(new Date(st)), actual: i === 0 });
-  }
-  const fotos = BUGS_SEM;
-  let h = `<h2 style="margin-bottom:6px">Avance semanal — Bugs cero</h2>
-    <div style="font-size:12px; color:var(--text-muted); margin-bottom:12px">Por dev: <b style="color:#22c55e">−sacó</b> (bugs suyos del lunes que pasaron a revisión, QA o terminadas), <span style="color:var(--text-muted)">−pasaron a otro</span> (hoy son de otra persona, bug heredado VB6 o bloqueado por QA) y <b style="color:#f97316">+entraron</b> (nuevos, reabiertos o reasignados a él en la semana) · entre paréntesis, su backlog al inicio · ClickUp se registra desde el 30/11/2026 (antes no hay historial de estados) · PRs mergeados por dev: fecha de merge real en GitHub · Linear: issues asignados a él que terminó en la semana (fecha de cierre real en Linear).</div>
-    <div style="background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:6px 10px; margin-bottom:24px; overflow-x:auto">
-    <table class="sem-table"><tr><th>Dev</th>${semanas.map(s => `<th>${s.label}${s.actual ? ' (actual)' : ''}</th>`).join('')}</tr>`;
-  for (const d of DEVS_CU) {
-    h += `<tr><td><span style="color:${d.color}">●</span> ${d.name}</td>` + semanas.map(s => {
-      const a = avanceCU(d.id, s.desde, Math.min(s.hasta, Date.now() + 1));
-      return a ? `<td><b style="color:#22c55e">−${a.sac}</b> <span style="color:var(--text-muted)">−${a.otro}</span> <b style="color:#f97316">+${a.ent}</b> <span style="color:var(--text-muted)">(${a.ini})</span></td>` : '<td>—</td>';
-    }).join('') + '</tr>';
-  }
-  for (const d of DEVS.filter(x => x.fuente === 'clickup' || x.linear)) {
-    if (!Object.keys(GITHUB_DEV).some(k => GITHUB_DEV[k] === d.id)) continue;
-    h += `<tr><td><span style="color:${d.color}">●</span> ${d.name} <span class="src-pill">PRs mergeados</span></td>` + semanas.map(s => {
-      const n = prsMergeados(d.id, s.desde, s.hasta);
-      return `<td>${n == null ? '—' : `<b>${n}</b>`}</td>`;
-    }).join('') + '</tr>';
-  }
-  for (const d of DEVS.filter(x => x.linear)) {   // también Ignacio, que tiene issues en Linear
-    h += `<tr><td><span style="color:${d.color}">●</span> ${d.name} <span class="src-pill">Linear</span></td>` + semanas.map(s => {
-      if (!LINEAR) return '<td>—</td>';
-      return `<td><b>${linearDe(d.linear, s.desde, s.hasta).semana}</b></td>`;
-    }).join('') + '</tr>';
-  }
-  h += `<tr><td><b>Backlog total al lunes</b></td>` + semanas.map(s => `<td>${fotos[s.wk] ? fotoTotal(fotos[s.wk]) : '—'}</td>`).join('') + '</tr>';
-  h += `<tr><td><span style="color:#8b5cf6">●</span> PRs mergeados <span class="src-pill">Matías Fluctum</span></td>` + semanas.map(s => `<td><b>${PRS ? ((PRS.mergeados || {})[s.wk] || 0) : '—'}</b></td>`).join('') + '</tr>';
-  h += `<tr><td><span style="color:#8b5cf6">●</span> Merges a staging (promociones)</td>` + semanas.map(s => { if (!PRS) return '<td>—</td>'; const xs = (PRS.promociones || []).filter(x => weekKeyOf(new Date(x.fecha)) === s.wk); return `<td><b>${xs.length}</b>${xs.length && xs.every(x => x.prs) ? ` <span style="color:var(--text-muted)">(${xs.reduce((a, x) => a + x.prs, 0)} PRs)</span>` : ''}</td>`; }).join('') + '</tr>';
-  h += `<tr><td>PRs abiertos al lunes</td>` + semanas.map(s => `<td>${fotos[s.wk] && fotos[s.wk].prs != null ? fotos[s.wk].prs : '—'}</td>`).join('') + '</tr>';
-  return h + '</table></div>';
-}
-
-// 30/11: se sacó el gráfico «tareas movidas (date_updated)»: sólo veía la ÚLTIMA actualización de cada tarea y no era
-// un dato real del avance por semana. Queda la tabla exacta de renderBugsSemanal().
-
-function selectWeek(start) {
-  selectedWeek = (selectedWeek === start) ? null : start;
-  render();
-}
-
-// ============================================================
-// INTERACTION
-// ============================================================
-function toggleSubs(el, event, taskId) {
-  if (event.target.classList.contains('task-name')) return;
-  const subs = document.getElementById('subs-' + taskId);
-  if (!subs) return;
-  subs.classList.toggle('open');
-  const t = el.querySelector('.toggle');
-  if (t && t.textContent !== '·') t.textContent = subs.classList.contains('open') ? '▼' : '▶';
-}
-
-async function openTask(taskId) {
-  const t = tasksById[taskId] || allTasks.find(x => x.id === taskId);
-  if (!t) return;
-  const modal = document.getElementById('modalOverlay');
-  document.getElementById('modalTitle').textContent = t.name;
-  const assignees = t.assignee_names && t.assignee_names.length ? t.assignee_names.join(', ') : '—';
-  const parent = t.parent && tasksById[t.parent] ? `<a class="modal-link" href="${tasksById[t.parent].url}" target="_blank">${escapeHtml(tasksById[t.parent].name)} ↗</a>` : '—';
-  const subs = allTasks.filter(x => x.parent === t.id);
-  let subsHtml = '';
-  if (subs.length) {
-    subsHtml = `<div style="margin-top:14px"><div class="meta-label">Subtareas (${subs.length})</div>`;
-    for (const s of subs) {
-      const sc = STATUS_COLORS[s.status] || '#64748b';
-      subsHtml += `<div style="padding:6px 0; border-bottom:1px solid var(--border); display:flex; gap:8px; align-items:center; font-size:12px;">
-        <span class="ev-status" style="background:${sc}22; color:${sc}">${s.status}</span>
-        <a href="${s.url}" target="_blank" style="color:var(--text); text-decoration:none; flex:1">${escapeHtml(s.name)}</a>
-        <span style="color:var(--text-muted); font-size:11px">${(s.assignee_names||[]).join(', ')}</span>
-      </div>`;
-    }
-    subsHtml += `</div>`;
-  }
-  document.getElementById('modalBody').innerHTML = `
-    <div class="modal-meta">
-      <div><div class="meta-label">Estado</div><div class="meta-value"><span class="ev-status" style="padding:3px 8px; border-radius:4px; background:${(STATUS_COLORS[t.status]||'#64748b')}33; color:${STATUS_COLORS[t.status]||'#64748b'}">${t.status||'—'}</span></div></div>
-      <div><div class="meta-label">Sprint</div><div class="meta-value">${t.sprint_short} — ${escapeHtml(t.sprint_name||'')}</div></div>
-      <div><div class="meta-label">Asignados</div><div class="meta-value">${assignees}</div></div>
-      <div><div class="meta-label">Padre</div><div class="meta-value">${parent}</div></div>
-      <div><div class="meta-label">Creada</div><div class="meta-value">${t.date_created? new Date(t.date_created).toLocaleDateString('es-AR'):'—'}</div></div>
-      <div><div class="meta-label">Última actualización</div><div class="meta-value">${t.date_updated? new Date(t.date_updated).toLocaleString('es-AR'):'—'}</div></div>
-      <div><div class="meta-label">Cerrada</div><div class="meta-value">${t.date_closed? new Date(t.date_closed).toLocaleDateString('es-AR'):'—'}</div></div>
+        <div class="leyenda">
+          <div><b>${numero(p.sin_revisar, 'pr-sr')}</b><span>Sin revisar</span></div>
+          <div><b>${numero(p.con_comentarios, 'pr-cc')}</b><span>Con comentarios a resolver</span></div>
+          <div><b>${numero(p.aprobados, 'pr-ap')}</b><span>Aprobados, por mergear</span></div>
+        </div>
+      </div>
     </div>
-    <a class="modal-link" href="${t.url}" target="_blank">Abrir en ClickUp ↗</a>
-    ${subsHtml}
-  `;
-  modal.classList.add('active');
+    <div class="flujo"><b>${numero(p.mergeados_7d, 'merg')}</b> mergeados en los últimos 7 días · ${p.a_staging_7d} de ellos subieron a staging</div>
+  </section>
+
+  <section class="seccion entra">
+    <h2>QA</h2>
+    <div class="card">${d.qa.map(q => `
+      <div class="qa"><div class="avatar">${esc(q.ini)}</div>
+        <div class="nom">${esc(q.nombre)}<span>listo para qa ${q.listo} · en qa ${q.en_qa}</span></div>
+        <div class="n">${numero(q.listo + q.en_qa, 'qa-' + q.ini)}</div></div>`).join('')}
+    </div>
+  </section>
+
+  <p class="nota como entra">Cómo se cuenta. Linear, equipos Agrosys y Agrosys Módulos. Total = tickets del dev en pendiente, reabierta, en curso, blockeada, Todo o In Progress (es el mismo estado); Backlog no entra. Bugs de Agrosys = Agrosys Módulos, proyectos Granos, Contable, Insumos, Fletes y Sueldos, de cualquier dev. Una tarea madre no cuenta: cuentan sus hijos. Al tocar un dev se ven sus tickets agrupados por tarea madre; cada uno abre en Linear. «sin usuario: Tiago Roccatagliata» cuenta para Tiago. PRs: repo agrosys, abiertos y sin borradores. Con comentarios = tiene una revisión o un comentario de otra persona y todavía no está aprobado. Mergeados = PRs del dev mergeados en los últimos 7 días.</p>`;
+
+  const lista = $('#lista');
+  d.devs.forEach((dev, i) => lista.append(filaDev(dev, i)));
+  lista.insertAdjacentHTML('beforeend', `<div class="pie"><div>Total devs</div><div class="tot">${numero(tot('total'), 'tt')}</div><div>${tot('bugs')}</div><div>${tot('prs')}</div><div class="merge col-merge">${tot('mergeados')}</div><div class="col-obj"></div></div>`);
 }
-function closeModal() { document.getElementById('modalOverlay').classList.remove('active'); }
 
-function escapeHtml(s) {
-  return String(s||'').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+function filaDev(dev, i) {
+  const it = document.createElement('div');
+  it.className = 'item' + (abiertos.has(dev.nombre) ? ' abierto' : '');
+  const fila = document.createElement('button');
+  fila.className = 'dev';
+  fila.setAttribute('aria-expanded', abiertos.has(dev.nombre));
+  const borr = dev.borradores ? `<span class="borr">+${dev.borradores} borr.</span>` : '';
+  fila.innerHTML = `<div class="quien"></div>
+    <div class="n total">${numero(dev.total, 't' + i)}</div>
+    <div class="n">${numero(dev.bugs, 'b' + i)}</div>
+    <div class="n ${dev.prs || dev.borradores ? '' : 'vacio-n'}">${dev.prs || dev.borradores ? numero(dev.prs, 'p' + i) : '—'}${borr}</div>
+    <div class="n merge col-merge">${dev.mergeados}</div>
+    <div class="sin col-obj">Sin definir</div>`;
+  const q = fila.querySelector('.quien');
+  q.append(chev());
+  q.insertAdjacentHTML('beforeend', `<div class="avatar">${esc(dev.ini)}</div>${esc(dev.nombre)}`);
+  const det = document.createElement('div');
+  det.className = 'det';
+  const env = document.createElement('div');
+  const dentro = document.createElement('div');
+  dentro.className = 'dentro';
+  if (!dev.grupos.length) dentro.innerHTML = '<div class="nota" style="padding:12px 14px">Sin tickets en estados de dev.</div>';
+  dev.grupos.forEach(g => dentro.append(...grupo(g)));
+  env.append(dentro);
+  det.append(env);
+  fila.onclick = () => {
+    const a = !it.classList.contains('abierto');
+    it.classList.toggle('abierto', a);
+    fila.setAttribute('aria-expanded', a);
+    a ? abiertos.add(dev.nombre) : abiertos.delete(dev.nombre);
+  };
+  it.append(fila, det);
+  return it;
 }
 
-document.querySelectorAll('.tab').forEach(b => b.addEventListener('click', () => {
-  document.querySelectorAll('.tab').forEach(x => x.classList.remove('active'));
-  b.classList.add('active');
-  currentTab = b.dataset.tab;
-  render();
-}));
-document.getElementById('sprintFilter').addEventListener('change', e => { currentSprint = e.target.value; render(); });
-document.getElementById('viewFilter').addEventListener('change', e => { currentView = e.target.value; render(); });
-document.getElementById('refreshBtn').addEventListener('click', () => init());
-document.getElementById('exportCsvBtn').addEventListener('click', exportCsv);
-document.getElementById('exportPdfBtn').addEventListener('click', exportPdf);
-
-document.querySelectorAll('.btn-quick').forEach(b => b.addEventListener('click', () => {
-  document.querySelectorAll('.btn-quick').forEach(x => x.classList.remove('active'));
-  b.classList.add('active');
-  document.getElementById('perDesde').value = ''; document.getElementById('perHasta').value = '';
-  PERIODO = periodoDe(b.dataset.periodo);
-  render();
-}));
-['perDesde', 'perHasta'].forEach(id => document.getElementById(id).addEventListener('change', () => {
-  const de = document.getElementById('perDesde').value, ha = document.getElementById('perHasta').value;
-  if (!de && !ha) { document.querySelector('[data-periodo="semana"]').click(); return; }
-  document.querySelectorAll('.btn-quick').forEach(x => x.classList.remove('active'));
-  PERIODO = periodoDe('rango', de, ha);
-  render();
-}));
-document.getElementById('modalClose').addEventListener('click', closeModal);
-document.getElementById('modalOverlay').addEventListener('click', e => { if (e.target.id==='modalOverlay') closeModal(); });
-
-function rebuildSprintFilter() {
-  const sel = document.getElementById('sprintFilter');
-  sel.innerHTML = '<option value="all">Todos los módulos</option>';
-  for (const [id, s] of Object.entries(SPRINTS)) {
-    const opt = document.createElement('option');
-    opt.value = id; opt.textContent = `${s.short} — ${s.name}`;
-    sel.appendChild(opt);
+function grupo(g) {
+  const url = id => DATOS.linear + encodeURIComponent(id);
+  const m = document.createElement('button');
+  m.className = 'madre';
+  m.setAttribute('aria-expanded', 'false');
+  m.append(chev());
+  const n = g.tickets.length;
+  m.insertAdjacentHTML('beforeend', g.madre
+    ? `<span class="tit">${esc(g.madre)} <a class="ir" href="${url(g.madre)}" target="_blank" rel="noopener">abrir en Linear ↗</a></span><span class="cant">${n} ${n === 1 ? 'ticket' : 'tickets'}</span>`
+    : `<span class="tit">Sin tarea madre</span><span class="cant">${n} ${n === 1 ? 'ticket' : 'tickets'}</span>`);
+  m.querySelector('.ir')?.addEventListener('click', e => e.stopPropagation());
+  const h = document.createElement('div');
+  h.className = 'hijos';
+  const env = document.createElement('div');
+  const chips = document.createElement('div');
+  chips.className = 'chips';
+  const poner = ids => ids.forEach(id => chips.insertAdjacentHTML('beforeend', `<a class="hijo" href="${url(id)}" target="_blank" rel="noopener">${esc(id)}</a>`));
+  poner(g.tickets.slice(0, VISIBLES));
+  if (n > VISIBLES) {
+    const mas = document.createElement('button');
+    mas.className = 'mas';
+    mas.textContent = `Ver los ${n - VISIBLES} restantes`;
+    mas.onclick = () => { mas.remove(); poner(g.tickets.slice(VISIBLES)); requestAnimationFrame(() => chips.querySelectorAll('.hijo').forEach(x => x.style.opacity = 1)); };
+    chips.append(mas);
   }
+  env.append(chips);
+  h.append(env);
+  m.onclick = () => {
+    const a = !h.classList.contains('abiertos');
+    h.classList.toggle('abiertos', a);
+    m.classList.toggle('abierta', a);
+    m.setAttribute('aria-expanded', a);
+  };
+  return [m, h];
 }
 
-// 30/11: primera pintura al instante con la última lectura guardada en este navegador; ClickUp se lee detrás.
-const CACHE_TAREAS = 'panelDevs.tareas.v1';
-function leerCacheTareas() {
-  try { const c = JSON.parse(localStorage.getItem(CACHE_TAREAS) || 'null'); return c && c.tasks ? c : null; }
-  catch (e) { return null; }
-}
-function guardarCacheTareas() {
-  try { localStorage.setItem(CACHE_TAREAS, JSON.stringify({ ts: Date.now(), tasks: allTasks })); }
-  catch (e) { console.warn('cache tareas', e); }
-}
-
-// 30/11: Linear se pide al arrancar y el panel se redibuja apenas llega, sin esperar a ClickUp (si no, la tarjeta de
-// Ignacio mostraba sólo ClickUp hasta que terminaba la lectura completa).
-let LINEAR_PROM = null;
-function pedirLinear() {
-  if (!LINEAR_PROM) LINEAR_PROM = fetchLinear().then(() => { LINEAR_PROM = null; if (allTasks.length) render(); });
-  return LINEAR_PROM;
+function actualizarValores(nuevos) {
+  const antes = new Map([...document.querySelectorAll('.valor')].map(v => [v.dataset.k, v.textContent]));
+  DATOS = nuevos;
+  $('#contenido').classList.add('quieto');
+  render();
+  document.querySelectorAll('.valor').forEach(v => {
+    if (antes.has(v.dataset.k) && antes.get(v.dataset.k) !== v.textContent) {
+      v.classList.add('cambiando');
+      requestAnimationFrame(() => requestAnimationFrame(() => v.classList.remove('cambiando')));
+    }
+  });
+  pintarEstado();
 }
 
-async function init() {
-  pedirLinear();
-  PERIODO = PERIODO.clave === 'rango' ? PERIODO : periodoDe(PERIODO.clave);   // «hasta» = ahora en cada refresco
-  const cache = !allTasks.length && leerCacheTareas();
-  if (cache) {
-    SPRINTS = await discoverSprints(); rebuildSprintFilter();
-    allTasks = cache.tasks; tasksById = {}; marcarHijas();
-    for (const t of allTasks) tasksById[t.id] = t;
-    await Promise.all([loadHist(), fetchPrs(), loadBugsSem(), loadDia()]);
-    document.getElementById('lastUpdated').textContent = `Datos de las ${new Date(cache.ts).toLocaleTimeString('es-AR')} · actualizando desde ClickUp…`;
-    document.getElementById('weekLabel').textContent = weekLabel(new Date());
+async function iniciar() {
+  try {
+    DATOS = await traer();
     render();
+    pintarEstado();
+  } catch (e) {
+    $('#contenido').innerHTML = `<div class="card error entra">No se pudo leer data.json (${esc(e.message)}). La Action todavía no corrió o falló.</div>`;
+    $('#estadoTxt').textContent = 'Sin datos';
   }
-  if (!allTasks.length) document.getElementById('content').innerHTML = '<div class="loading"><div class="spinner"></div>Cargando datos de ClickUp…</div>';
-  await loadHist();
-  SPRINTS = await discoverSprints();
-  rebuildSprintFilter();
-  const lin = Promise.all([pedirLinear(), fetchPrs(), loadBugsSem(), loadDia()]);
-  try { allTasks = await fetchAllTasks(); }
-  catch (e) {
-    if (allTasks.length) { document.getElementById('lastUpdated').textContent += ` · ⚠ ${e.message}`; return; }
-    document.getElementById('content').innerHTML = `<div class="empty">⚠ ${escapeHtml(e.message)}. Probá «Actualizar» en un momento.</div>`;
-    return;
-  }
-  guardarCacheTareas();
-  await lin;
-  tasksById = {}; marcarHijas();
-  for (const t of allTasks) tasksById[t.id] = t;
-  snapshotThisWeek(allTasks);
-  if (fotoSemanal(allTasks.filter(esBug))) saveBugsSem();
-  const anchorTxt = STATE.anchor_ms ? new Date(STATE.anchor_ms).toLocaleDateString('es-AR') : '—';
-  const wk = weekKeyOf(new Date());
-  document.getElementById('lastUpdated').textContent = 'Actualizado ' + new Date().toLocaleTimeString('es-AR') + ` · ${allTasks.length} tareas`;
-  document.getElementById('weekLabel').textContent = weekLabel(new Date());
-  render();
+  requestAnimationFrame(() => requestAnimationFrame(() => $('#pagina').classList.add('listo')));
 }
 
-init();
-setInterval(init, 5*60*1000);
+let esperando = null;
+$('#actualizar').addEventListener('click', () => {
+  if (esperando) return;
+  const boton = $('#actualizar'), previo = DATOS && DATOS.actualizado;
+  boton.classList.add('trabajando');
+  $('#botonTxt').textContent = 'Esperando la Action…';
+  $('#estado').classList.add('esperando');
+  const fin = Date.now() + 6 * 60000;
+  esperando = setInterval(async () => {
+    try {
+      const n = await traer();
+      if (n.actualizado !== previo || Date.now() > fin) {
+        clearInterval(esperando); esperando = null;
+        boton.classList.remove('trabajando');
+        $('#botonTxt').textContent = 'Actualizar ahora';
+        $('#estado').classList.remove('esperando');
+        if (n.actualizado !== previo) actualizarValores(n);
+      }
+    } catch (e) {}
+  }, 15000);
+});
+
+setInterval(async () => {
+  if (esperando || document.hidden) return;
+  try { const n = await traer(); if (!DATOS || n.actualizado !== DATOS.actualizado) actualizarValores(n); else pintarEstado(); } catch (e) {}
+}, 5 * 60000);
+
+iniciar();
 </script>
 </body>
 </html>
