@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-14T21:18:28+00:00",
+ "actualizado": "2026-12-15T00:46:04+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
-  "total": 157,
+  "total": 155,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 140
+    "n": 138
    },
    {
     "nombre": "Contable",
@@ -47,12 +47,12 @@
     "n": 12
    },
    {
-    "nombre": "Backlog de bugs",
+    "nombre": "Sin proyecto",
     "n": 4
    },
    {
-    "nombre": "Sin proyecto",
-    "n": 3
+    "nombre": "Backlog de bugs",
+    "n": 4
    },
    {
     "nombre": "Automation QA",
@@ -66,9 +66,9 @@
    "ini": "FM",
    "total": 99,
    "bugs": 0,
-   "prs": 61,
+   "prs": 56,
    "borradores": 2,
-   "mergeados": 32,
+   "mergeados": 33,
    "grupos": [
     {
      "madre": "AS-282",
@@ -216,9 +216,9 @@
    "ini": "IM",
    "total": 26,
    "bugs": 0,
-   "prs": 9,
+   "prs": 8,
    "borradores": 19,
-   "mergeados": 28,
+   "mergeados": 29,
    "grupos": [
     {
      "madre": "AS-254",
@@ -280,7 +280,7 @@
    "bugs": 0,
    "prs": 0,
    "borradores": 0,
-   "mergeados": 54,
+   "mergeados": 52,
    "grupos": [
     {
      "madre": "PMC-2354",
@@ -323,12 +323,194 @@
   {
    "nombre": "Matías Martín",
    "ini": "MM",
-   "total": 37,
-   "bugs": 0,
+   "total": 142,
+   "bugs": 105,
    "prs": 3,
    "borradores": 9,
-   "mergeados": 4,
+   "mergeados": 2,
    "grupos": [
+    {
+     "madre": "PMC-1774",
+     "tickets": [
+      "PMC-3497",
+      "PMC-3498",
+      "PMC-3499",
+      "PMC-3500",
+      "PMC-3501",
+      "PMC-3502",
+      "PMC-3503",
+      "PMC-3504",
+      "PMC-3505",
+      "PMC-3506",
+      "PMC-3507"
+     ]
+    },
+    {
+     "madre": "PMC-1765",
+     "tickets": [
+      "PMC-3460",
+      "PMC-3461",
+      "PMC-3462",
+      "PMC-3463",
+      "PMC-3464",
+      "PMC-3465",
+      "PMC-3466",
+      "PMC-3467",
+      "PMC-3472",
+      "PMC-3473"
+     ]
+    },
+    {
+     "madre": "PMC-1747",
+     "tickets": [
+      "PMC-3405",
+      "PMC-3406",
+      "PMC-3407",
+      "PMC-3408",
+      "PMC-3409",
+      "PMC-3410",
+      "PMC-3411",
+      "PMC-3559"
+     ]
+    },
+    {
+     "madre": "PMC-1750",
+     "tickets": [
+      "PMC-3451",
+      "PMC-3452",
+      "PMC-3456",
+      "PMC-3457",
+      "PMC-3458",
+      "PMC-3459",
+      "PMC-3474"
+     ]
+    },
+    {
+     "madre": "PMC-1772",
+     "tickets": [
+      "PMC-3522",
+      "PMC-3523",
+      "PMC-3524",
+      "PMC-3525",
+      "PMC-3526",
+      "PMC-3527",
+      "PMC-3528"
+     ]
+    },
+    {
+     "madre": "PMC-1748",
+     "tickets": [
+      "PMC-3412",
+      "PMC-3413",
+      "PMC-3414",
+      "PMC-3415",
+      "PMC-3416",
+      "PMC-3417"
+     ]
+    },
+    {
+     "madre": "PMC-1757",
+     "tickets": [
+      "PMC-3492",
+      "PMC-3493",
+      "PMC-3494",
+      "PMC-3495",
+      "PMC-3496"
+     ]
+    },
+    {
+     "madre": "PMC-1789",
+     "tickets": [
+      "PMC-3546",
+      "PMC-3547",
+      "PMC-3548",
+      "PMC-3549",
+      "PMC-3550"
+     ]
+    },
+    {
+     "madre": "PMC-1749",
+     "tickets": [
+      "PMC-3418",
+      "PMC-3419",
+      "PMC-3420",
+      "PMC-3421"
+     ]
+    },
+    {
+     "madre": "PMC-1754",
+     "tickets": [
+      "PMC-3444",
+      "PMC-3445",
+      "PMC-3446",
+      "PMC-3447"
+     ]
+    },
+    {
+     "madre": "PMC-1766",
+     "tickets": [
+      "PMC-3442",
+      "PMC-3443",
+      "PMC-3475",
+      "PMC-3476"
+     ]
+    },
+    {
+     "madre": "PMC-1773",
+     "tickets": [
+      "PMC-3530",
+      "PMC-3531",
+      "PMC-3532",
+      "PMC-3533"
+     ]
+    },
+    {
+     "madre": "PMC-1796",
+     "tickets": [
+      "PMC-3534",
+      "PMC-3535",
+      "PMC-3536",
+      "PMC-3537"
+     ]
+    },
+    {
+     "madre": "PMC-1808",
+     "tickets": [
+      "PMC-3508",
+      "PMC-3509",
+      "PMC-3510",
+      "PMC-3511"
+     ]
+    },
+    {
+     "madre": "PMC-1745",
+     "tickets": [
+      "PMC-3431",
+      "PMC-3433",
+      "PMC-3435"
+     ]
+    },
+    {
+     "madre": "PMC-1764",
+     "tickets": [
+      "PMC-3423",
+      "PMC-3424",
+      "PMC-3425"
+     ]
+    },
+    {
+     "madre": "PMC-1746",
+     "tickets": [
+      "PMC-3403",
+      "PMC-3404"
+     ]
+    },
+    {
+     "madre": "PMC-1794",
+     "tickets": [
+      "PMC-3538"
+     ]
+    },
     {
      "madre": null,
      "tickets": [
@@ -368,7 +550,20 @@
       "PMC-2289",
       "PMC-2290",
       "PMC-2294",
-      "PMC-2300"
+      "PMC-2300",
+      "PMC-2428",
+      "PMC-2429",
+      "PMC-2431",
+      "PMC-2438",
+      "PMC-2523",
+      "PMC-2526",
+      "PMC-2528",
+      "PMC-2531",
+      "PMC-2532",
+      "PMC-3604",
+      "PMC-3605",
+      "PMC-3606",
+      "PMC-3607"
      ]
     }
    ]
@@ -376,131 +571,12 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 187,
-   "bugs": 157,
-   "prs": 119,
+   "total": 80,
+   "bugs": 50,
+   "prs": 111,
    "borradores": 0,
-   "mergeados": 102,
+   "mergeados": 109,
    "grupos": [
-    {
-     "madre": "PMC-1774",
-     "tickets": [
-      "PMC-3497",
-      "PMC-3498",
-      "PMC-3499",
-      "PMC-3500",
-      "PMC-3501",
-      "PMC-3502",
-      "PMC-3503",
-      "PMC-3504",
-      "PMC-3505",
-      "PMC-3506",
-      "PMC-3507",
-      "PMC-3564"
-     ]
-    },
-    {
-     "madre": "PMC-1765",
-     "tickets": [
-      "PMC-3460",
-      "PMC-3461",
-      "PMC-3462",
-      "PMC-3463",
-      "PMC-3464",
-      "PMC-3465",
-      "PMC-3466",
-      "PMC-3467",
-      "PMC-3472",
-      "PMC-3473",
-      "PMC-3573"
-     ]
-    },
-    {
-     "madre": "PMC-1747",
-     "tickets": [
-      "PMC-3405",
-      "PMC-3406",
-      "PMC-3407",
-      "PMC-3408",
-      "PMC-3409",
-      "PMC-3410",
-      "PMC-3411",
-      "PMC-3559",
-      "PMC-3577"
-     ]
-    },
-    {
-     "madre": "PMC-1745",
-     "tickets": [
-      "PMC-3426",
-      "PMC-3427",
-      "PMC-3430",
-      "PMC-3431",
-      "PMC-3432",
-      "PMC-3433",
-      "PMC-3435",
-      "PMC-3579"
-     ]
-    },
-    {
-     "madre": "PMC-1750",
-     "tickets": [
-      "PMC-3451",
-      "PMC-3452",
-      "PMC-3456",
-      "PMC-3457",
-      "PMC-3458",
-      "PMC-3459",
-      "PMC-3474",
-      "PMC-3572"
-     ]
-    },
-    {
-     "madre": "PMC-1748",
-     "tickets": [
-      "PMC-3412",
-      "PMC-3413",
-      "PMC-3414",
-      "PMC-3415",
-      "PMC-3416",
-      "PMC-3417",
-      "PMC-3578"
-     ]
-    },
-    {
-     "madre": "PMC-1772",
-     "tickets": [
-      "PMC-3522",
-      "PMC-3523",
-      "PMC-3524",
-      "PMC-3525",
-      "PMC-3526",
-      "PMC-3527",
-      "PMC-3528"
-     ]
-    },
-    {
-     "madre": "PMC-1757",
-     "tickets": [
-      "PMC-3492",
-      "PMC-3493",
-      "PMC-3494",
-      "PMC-3495",
-      "PMC-3496",
-      "PMC-3574"
-     ]
-    },
-    {
-     "madre": "PMC-1766",
-     "tickets": [
-      "PMC-3442",
-      "PMC-3443",
-      "PMC-3475",
-      "PMC-3476",
-      "PMC-3544",
-      "PMC-3581"
-     ]
-    },
     {
      "madre": "PMC-2353",
      "tickets": [
@@ -510,74 +586,6 @@
       "PMC-3378",
       "PMC-3379",
       "PMC-3381"
-     ]
-    },
-    {
-     "madre": "PMC-1754",
-     "tickets": [
-      "PMC-3444",
-      "PMC-3445",
-      "PMC-3446",
-      "PMC-3447",
-      "PMC-3582"
-     ]
-    },
-    {
-     "madre": "PMC-1773",
-     "tickets": [
-      "PMC-3530",
-      "PMC-3531",
-      "PMC-3532",
-      "PMC-3533",
-      "PMC-3571"
-     ]
-    },
-    {
-     "madre": "PMC-1789",
-     "tickets": [
-      "PMC-3546",
-      "PMC-3547",
-      "PMC-3548",
-      "PMC-3549",
-      "PMC-3550"
-     ]
-    },
-    {
-     "madre": "PMC-1796",
-     "tickets": [
-      "PMC-3534",
-      "PMC-3535",
-      "PMC-3536",
-      "PMC-3537",
-      "PMC-3584"
-     ]
-    },
-    {
-     "madre": "PMC-1808",
-     "tickets": [
-      "PMC-3508",
-      "PMC-3509",
-      "PMC-3510",
-      "PMC-3511",
-      "PMC-3570"
-     ]
-    },
-    {
-     "madre": "PMC-1749",
-     "tickets": [
-      "PMC-3418",
-      "PMC-3419",
-      "PMC-3420",
-      "PMC-3421"
-     ]
-    },
-    {
-     "madre": "PMC-1764",
-     "tickets": [
-      "PMC-3423",
-      "PMC-3424",
-      "PMC-3425",
-      "PMC-3576"
      ]
     },
     {
@@ -622,10 +630,10 @@
      ]
     },
     {
-     "madre": "PMC-1746",
+     "madre": "PMC-1766",
      "tickets": [
-      "PMC-3403",
-      "PMC-3404"
+      "PMC-3544",
+      "PMC-3581"
      ]
     },
     {
@@ -681,15 +689,81 @@
      ]
     },
     {
+     "madre": "PMC-1745",
+     "tickets": [
+      "PMC-3579"
+     ]
+    },
+    {
+     "madre": "PMC-1747",
+     "tickets": [
+      "PMC-3577"
+     ]
+    },
+    {
+     "madre": "PMC-1748",
+     "tickets": [
+      "PMC-3578"
+     ]
+    },
+    {
+     "madre": "PMC-1750",
+     "tickets": [
+      "PMC-3572"
+     ]
+    },
+    {
      "madre": "PMC-1752",
      "tickets": [
       "PMC-3441"
      ]
     },
     {
-     "madre": "PMC-1794",
+     "madre": "PMC-1754",
      "tickets": [
-      "PMC-3538"
+      "PMC-3582"
+     ]
+    },
+    {
+     "madre": "PMC-1757",
+     "tickets": [
+      "PMC-3574"
+     ]
+    },
+    {
+     "madre": "PMC-1764",
+     "tickets": [
+      "PMC-3576"
+     ]
+    },
+    {
+     "madre": "PMC-1765",
+     "tickets": [
+      "PMC-3573"
+     ]
+    },
+    {
+     "madre": "PMC-1773",
+     "tickets": [
+      "PMC-3571"
+     ]
+    },
+    {
+     "madre": "PMC-1774",
+     "tickets": [
+      "PMC-3564"
+     ]
+    },
+    {
+     "madre": "PMC-1796",
+     "tickets": [
+      "PMC-3584"
+     ]
+    },
+    {
+     "madre": "PMC-1808",
+     "tickets": [
+      "PMC-3570"
      ]
     },
     {
@@ -731,13 +805,9 @@
       "PMC-2219",
       "PMC-2265",
       "PMC-2276",
-      "PMC-2428",
-      "PMC-2429",
-      "PMC-2431",
       "PMC-2432",
       "PMC-2433",
       "PMC-2434",
-      "PMC-2438",
       "PMC-2440",
       "PMC-2451",
       "PMC-2455",
@@ -748,13 +818,6 @@
       "PMC-2470",
       "PMC-2471",
       "PMC-2472",
-      "PMC-2523",
-      "PMC-2526",
-      "PMC-2527",
-      "PMC-2528",
-      "PMC-2530",
-      "PMC-2531",
-      "PMC-2532",
       "PMC-2584",
       "PMC-2601",
       "PMC-2602",
@@ -800,19 +863,19 @@
   }
  ],
  "prs": {
-  "abiertos": 205,
+  "abiertos": 191,
   "borradores": 34,
-  "sin_revisar": 90,
-  "con_comentarios": 55,
-  "aprobados": 60,
-  "mergeados_7d": 248,
-  "a_staging_7d": 6
+  "sin_revisar": 81,
+  "con_comentarios": 54,
+  "aprobados": 56,
+  "mergeados_7d": 253,
+  "a_staging_7d": 5
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 279,
+   "listo": 281,
    "en_qa": 89
   }
  ]
