@@ -23,7 +23,6 @@ ETIQUETA_DE = {"sin usuario: tiago roccatagliata": "tiago.roccatagliata"}
 
 EQUIPOS = ["AS", "PMC"]
 ESTADOS_DEV = {"pendiente", "reabierta", "en curso", "todo", "in progress"}
-ESTADOS_DEVELOPMENT = {"in development"}
 ESTADOS_BLOQUEADO = {"blockeada", "blocked"}
 ESTADOS_QA = {"listo para qa": "listo", "en qa": "en_qa", "ready for qa": "listo", "in qa": "en_qa"}
 MODULOS = {
@@ -134,7 +133,7 @@ def generar(clave_linear, token_github, ahora):
     issues, url_key = issues_linear(clave_linear)
     bugs_modulo, bugs_otros = Counter(), Counter()
     bugs_bloqueados = 0
-    por_dev = {d["linear"]: {"total": 0, "bugs": 0, "bloqueados": 0, "development": 0, "grupos": defaultdict(list)} for d in DEVS}
+    por_dev = {d["linear"]: {"total": 0, "bugs": 0, "bloqueados": 0, "grupos": defaultdict(list)} for d in DEVS}
     por_qa = {q["linear"]: Counter() for q in QA}
 
     for i in issues:
@@ -155,9 +154,6 @@ def generar(clave_linear, token_github, ahora):
                 d["total"] += 1
                 d["bugs"] += es_bug
                 d["grupos"][(i.get("parent") or {}).get("identifier")].append(i["identifier"])
-        elif estado in ESTADOS_DEVELOPMENT:
-            if quien in por_dev:
-                por_dev[quien]["development"] += 1
         elif estado in ESTADOS_BLOQUEADO:
             bugs_bloqueados += es_bug
             if quien in por_dev:
@@ -189,7 +185,6 @@ def generar(clave_linear, token_github, ahora):
             "total": x["total"],
             "bugs": x["bugs"],
             "bloqueados": x["bloqueados"],
-            "development": x["development"],
             "prs": prs_autor[d["github"]],
             "borradores": borradores_autor[d["github"]],
             "mergeados": mergeados_autor[d["github"]],
