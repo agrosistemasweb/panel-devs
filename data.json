@@ -1,21 +1,21 @@
 {
- "actualizado": "2026-12-15T19:54:24+00:00",
+ "actualizado": "2026-12-15T19:58:07+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
-  "total": 144,
+  "total": 127,
   "bloqueados": 40,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 126
+    "n": 121
    },
    {
     "nombre": "Contable",
-    "n": 11
+    "n": 4
    },
    {
     "nombre": "Insumos",
-    "n": 7
+    "n": 2
    },
    {
     "nombre": "Fletes",
@@ -72,6 +72,7 @@
    "total": 101,
    "bugs": 0,
    "bloqueados": 0,
+   "development": 0,
    "prs": 58,
    "borradores": 0,
    "mergeados": 35,
@@ -230,6 +231,7 @@
    "total": 18,
    "bugs": 0,
    "bloqueados": 0,
+   "development": 0,
    "prs": 8,
    "borradores": 19,
    "mergeados": 32,
@@ -292,9 +294,10 @@
   {
    "nombre": "Matías Gummá",
    "ini": "MG",
-   "total": 24,
-   "bugs": 3,
+   "total": 22,
+   "bugs": 1,
    "bloqueados": 1,
+   "development": 2,
    "prs": 0,
    "borradores": 0,
    "mergeados": 59,
@@ -318,13 +321,6 @@
       "PMC-3397",
       "PMC-3398",
       "PMC-3399"
-     ]
-    },
-    {
-     "madre": "PMC-1345",
-     "tickets": [
-      "PMC-2006",
-      "PMC-2027"
      ]
     },
     {
@@ -353,9 +349,10 @@
   {
    "nombre": "Matías Martín",
    "ini": "MM",
-   "total": 146,
-   "bugs": 109,
+   "total": 142,
+   "bugs": 105,
    "bloqueados": 0,
+   "development": 4,
    "prs": 3,
    "borradores": 9,
    "mergeados": 2,
@@ -402,18 +399,6 @@
       "PMC-3410",
       "PMC-3411",
       "PMC-3559"
-     ]
-    },
-    {
-     "madre": "PMC-1745",
-     "tickets": [
-      "PMC-3426",
-      "PMC-3427",
-      "PMC-3430",
-      "PMC-3431",
-      "PMC-3432",
-      "PMC-3433",
-      "PMC-3435"
      ]
     },
     {
@@ -526,6 +511,14 @@
      ]
     },
     {
+     "madre": "PMC-1745",
+     "tickets": [
+      "PMC-3431",
+      "PMC-3433",
+      "PMC-3435"
+     ]
+    },
+    {
      "madre": "PMC-1764",
      "tickets": [
       "PMC-3423",
@@ -606,34 +599,14 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 33,
-   "bugs": 23,
+   "total": 23,
+   "bugs": 13,
    "bloqueados": 18,
+   "development": 10,
    "prs": 130,
    "borradores": 0,
    "mergeados": 153,
    "grupos": [
-    {
-     "madre": "PMC-1346",
-     "tickets": [
-      "PMC-1660",
-      "PMC-2517"
-     ]
-    },
-    {
-     "madre": "PMC-1696",
-     "tickets": [
-      "PMC-2938",
-      "PMC-3245"
-     ]
-    },
-    {
-     "madre": "PMC-1884",
-     "tickets": [
-      "PMC-3589",
-      "PMC-3592"
-     ]
-    },
     {
      "madre": "PMC-2072",
      "tickets": [
@@ -652,18 +625,6 @@
      "madre": "PMC-1353",
      "tickets": [
       "PMC-3561"
-     ]
-    },
-    {
-     "madre": "PMC-1362",
-     "tickets": [
-      "PMC-2568"
-     ]
-    },
-    {
-     "madre": "PMC-1726",
-     "tickets": [
-      "PMC-3263"
      ]
     },
     {
@@ -697,12 +658,6 @@
      ]
     },
     {
-     "madre": "PMC-1795",
-     "tickets": [
-      "PMC-3517"
-     ]
-    },
-    {
      "madre": "PMC-1796",
      "tickets": [
       "PMC-3584"
@@ -733,12 +688,6 @@
      ]
     },
     {
-     "madre": "PMC-358",
-     "tickets": [
-      "PMC-2583"
-     ]
-    },
-    {
      "madre": "PMC-402",
      "tickets": [
       "PMC-1195"
@@ -761,9 +710,10 @@
   {
    "nombre": "Tiago Roccatagliata",
    "ini": "TR",
-   "total": 8,
-   "bugs": 2,
+   "total": 7,
+   "bugs": 1,
    "bloqueados": 13,
+   "development": 1,
    "prs": 10,
    "borradores": 4,
    "mergeados": 31,
@@ -780,12 +730,6 @@
      "madre": "PMC-1661",
      "tickets": [
       "PMC-2604"
-     ]
-    },
-    {
-     "madre": "PMC-336",
-     "tickets": [
-      "PMC-1305"
      ]
     },
     {
@@ -807,8 +751,8 @@
  "prs": {
   "abiertos": 209,
   "borradores": 32,
-  "sin_revisar": 101,
-  "con_comentarios": 49,
+  "sin_revisar": 99,
+  "con_comentarios": 51,
   "aprobados": 59,
   "mergeados_7d": 312,
   "a_staging_7d": 6
