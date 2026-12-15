@@ -257,7 +257,7 @@ function render() {
     <h2>QA</h2>
     <div class="card">${d.qa.map(q => `
       <div class="qa"><div class="avatar">${esc(q.ini)}</div>
-        <div class="nom">${esc(q.nombre)}<span>Ready for QA ${q.listo} · In QA ${q.en_qa}</span></div>
+        <div class="nom">${esc(q.nombre)}<span>Ready for QA ${q.listo} · In QA ${q.en_qa}${q.por_entrar != null ? ` · por entrar ${q.por_entrar} (en development, falta staging)` : ''}</span></div>
         <div class="n">${numero(q.listo + q.en_qa, 'qa-' + q.ini)}</div></div>`).join('')}
     </div>
   </section>

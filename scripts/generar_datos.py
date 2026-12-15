@@ -133,6 +133,7 @@ def generar(clave_linear, token_github, ahora):
     issues, url_key = issues_linear(clave_linear)
     bugs_modulo, bugs_otros = Counter(), Counter()
     bugs_bloqueados = 0
+    por_entrar_qa = 0
     por_dev = {d["linear"]: {"total": 0, "bugs": 0, "bloqueados": 0, "grupos": defaultdict(list)} for d in DEVS}
     por_qa = {q["linear"]: Counter() for q in QA}
 
@@ -154,6 +155,8 @@ def generar(clave_linear, token_github, ahora):
                 d["total"] += 1
                 d["bugs"] += es_bug
                 d["grupos"][(i.get("parent") or {}).get("identifier")].append(i["identifier"])
+        elif estado == "in development":
+            por_entrar_qa += 1
         elif estado in ESTADOS_BLOQUEADO:
             bugs_bloqueados += es_bug
             if quien in por_dev:
@@ -212,7 +215,8 @@ def generar(clave_linear, token_github, ahora):
             "a_staging_7d": sum(pr.get("baseRefName") == "staging" for pr in mergeados),
         },
         "qa": [{"nombre": q["nombre"], "ini": q["ini"],
-                "listo": por_qa[q["linear"]]["listo"], "en_qa": por_qa[q["linear"]]["en_qa"]} for q in QA],
+                "listo": por_qa[q["linear"]]["listo"], "en_qa": por_qa[q["linear"]]["en_qa"],
+                "por_entrar": por_entrar_qa} for q in QA],
     }
 
 
