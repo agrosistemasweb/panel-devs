@@ -24,6 +24,9 @@ ETIQUETA_DE = {"sin usuario: tiago roccatagliata": "tiago.roccatagliata"}
 EQUIPOS = ["AS", "PMC"]
 ESTADOS_DEV = {"pendiente", "reabierta", "en curso", "todo", "in progress"}
 ESTADOS_BLOQUEADO = {"blockeada", "blocked"}
+# Mergeado en development, falta staging: lo sube Matías Gummá, cuenta para él.
+ESTADOS_PROMOCION = {"in development"}
+RESPONSABLE_PROMOCION = "matiasgumma"
 ESTADOS_QA = {"listo para qa": "listo", "en qa": "en_qa", "ready for qa": "listo", "in qa": "en_qa"}
 MODULOS = {
     "Granos": "Granos",
@@ -144,7 +147,10 @@ def generar(clave_linear, token_github, ahora):
         proyecto = (i.get("project") or {}).get("name")
         es_bug = i["team"]["key"] == "PMC" and proyecto in MODULOS
         quien = dueno(i)
-        if estado in ESTADOS_DEV:
+        if estado in ESTADOS_PROMOCION:
+            por_entrar_qa += 1
+            quien = RESPONSABLE_PROMOCION
+        if estado in ESTADOS_DEV or estado in ESTADOS_PROMOCION:
             if i["team"]["key"] == "PMC":
                 if es_bug:
                     bugs_modulo[MODULOS[proyecto]] += 1
@@ -155,8 +161,6 @@ def generar(clave_linear, token_github, ahora):
                 d["total"] += 1
                 d["bugs"] += es_bug
                 d["grupos"][(i.get("parent") or {}).get("identifier")].append(i["identifier"])
-        elif estado == "in development":
-            por_entrar_qa += 1
         elif estado in ESTADOS_BLOQUEADO:
             bugs_bloqueados += es_bug
             if quien in por_dev:
