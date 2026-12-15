@@ -22,7 +22,8 @@ QA = [{"nombre": "Laura Mignanelli", "ini": "LM", "linear": "laura.mignanelli"}]
 ETIQUETA_DE = {"sin usuario: tiago roccatagliata": "tiago.roccatagliata"}
 
 EQUIPOS = ["AS", "PMC"]
-ESTADOS_DEV = {"pendiente", "reabierta", "en curso", "blockeada", "todo", "in progress", "in development", "blocked"}
+ESTADOS_DEV = {"pendiente", "reabierta", "en curso", "todo", "in progress", "in development"}
+ESTADOS_BLOQUEADO = {"blockeada", "blocked"}
 ESTADOS_QA = {"listo para qa": "listo", "en qa": "en_qa", "ready for qa": "listo", "in qa": "en_qa"}
 MODULOS = {
     "Granos": "Granos",
@@ -131,7 +132,8 @@ def estado_revision(pr):
 def generar(clave_linear, token_github, ahora):
     issues, url_key = issues_linear(clave_linear)
     bugs_modulo, bugs_otros = Counter(), Counter()
-    por_dev = {d["linear"]: {"total": 0, "bugs": 0, "grupos": defaultdict(list)} for d in DEVS}
+    bugs_bloqueados = 0
+    por_dev = {d["linear"]: {"total": 0, "bugs": 0, "bloqueados": 0, "grupos": defaultdict(list)} for d in DEVS}
     por_qa = {q["linear"]: Counter() for q in QA}
 
     for i in issues:
@@ -152,6 +154,10 @@ def generar(clave_linear, token_github, ahora):
                 d["total"] += 1
                 d["bugs"] += es_bug
                 d["grupos"][(i.get("parent") or {}).get("identifier")].append(i["identifier"])
+        elif estado in ESTADOS_BLOQUEADO:
+            bugs_bloqueados += es_bug
+            if quien in por_dev:
+                por_dev[quien]["bloqueados"] += 1
         elif estado in ESTADOS_QA and quien in por_qa:
             por_qa[quien][ESTADOS_QA[estado]] += 1
 
@@ -178,6 +184,7 @@ def generar(clave_linear, token_github, ahora):
             "ini": d["ini"],
             "total": x["total"],
             "bugs": x["bugs"],
+            "bloqueados": x["bloqueados"],
             "prs": prs_autor[d["github"]],
             "borradores": borradores_autor[d["github"]],
             "mergeados": mergeados_autor[d["github"]],
@@ -190,6 +197,7 @@ def generar(clave_linear, token_github, ahora):
         "linear": f"https://linear.app/{url_key}/issue/",
         "bugs": {
             "total": sum(bugs_modulo.values()),
+            "bloqueados": bugs_bloqueados,
             "modulos": [{"nombre": m, "n": bugs_modulo[m]} for m in MODULOS.values()],
             "otros": [{"nombre": n, "n": c} for n, c in otros],
         },
