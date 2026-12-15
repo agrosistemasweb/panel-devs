@@ -262,7 +262,7 @@ function render() {
     </div>
   </section>
 
-  <p class="nota como entra">Cómo se cuenta. Linear, equipos Agrosys y Agrosys Módulos. Total = tickets del dev en Todo, In Progress o In Development; Backlog no entra. Bloqueados = tickets del dev en Blocked: van aparte y no suman al Total ni a Bugs de Agrosys. Bugs de Agrosys = Agrosys Módulos, proyectos Granos, Contable, Insumos, Fletes y Sueldos, de cualquier dev. Una tarea madre no cuenta: cuentan sus hijos. Al tocar un dev se ven sus tickets agrupados por tarea madre; cada uno abre en Linear. «sin usuario: Tiago Roccatagliata» cuenta para Tiago. PRs: repo agrosys, abiertos y sin borradores. Con comentarios = tiene una revisión o un comentario de otra persona y todavía no está aprobado. Mergeados = PRs del dev mergeados en los últimos 7 días.</p>`;
+  <p class="nota como entra">Cómo se cuenta. Linear, equipos Agrosys y Agrosys Módulos. Total = tickets del dev en Todo o In Progress; Backlog no entra, e In Development (mergeada en development, falta staging) ya no es del dev. Bloqueados = tickets del dev en Blocked: van aparte y no suman al Total ni a Bugs de Agrosys. Bugs de Agrosys = Agrosys Módulos, proyectos Granos, Contable, Insumos, Fletes y Sueldos, de cualquier dev. Una tarea madre no cuenta: cuentan sus hijos. Al tocar un dev se ven sus tickets agrupados por tarea madre; cada uno abre en Linear. «sin usuario: Tiago Roccatagliata» cuenta para Tiago. PRs: repo agrosys, abiertos y sin borradores. Con comentarios = tiene una revisión o un comentario de otra persona y todavía no está aprobado. Mergeados = PRs del dev mergeados en los últimos 7 días.</p>`;
 
   const lista = $('#lista');
   d.devs.forEach((dev, i) => lista.append(filaDev(dev, i)));

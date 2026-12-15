@@ -22,7 +22,7 @@ QA = [{"nombre": "Laura Mignanelli", "ini": "LM", "linear": "laura.mignanelli"}]
 ETIQUETA_DE = {"sin usuario: tiago roccatagliata": "tiago.roccatagliata"}
 
 EQUIPOS = ["AS", "PMC"]
-ESTADOS_DEV = {"pendiente", "reabierta", "en curso", "todo", "in progress", "in development"}
+ESTADOS_DEV = {"pendiente", "reabierta", "en curso", "todo", "in progress"}
 ESTADOS_BLOQUEADO = {"blockeada", "blocked"}
 ESTADOS_QA = {"listo para qa": "listo", "en qa": "en_qa", "ready for qa": "listo", "in qa": "en_qa"}
 MODULOS = {
