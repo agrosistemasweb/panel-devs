@@ -22,8 +22,8 @@ QA = [{"nombre": "Laura Mignanelli", "ini": "LM", "linear": "laura.mignanelli"}]
 ETIQUETA_DE = {"sin usuario: tiago roccatagliata": "tiago.roccatagliata"}
 
 EQUIPOS = ["AS", "PMC"]
-ESTADOS_DEV = {"pendiente", "reabierta", "en curso", "blockeada", "todo", "in progress"}
-ESTADOS_QA = {"listo para qa": "listo", "en qa": "en_qa"}
+ESTADOS_DEV = {"pendiente", "reabierta", "en curso", "blockeada", "todo", "in progress", "in development", "blocked"}
+ESTADOS_QA = {"listo para qa": "listo", "en qa": "en_qa", "ready for qa": "listo", "in qa": "en_qa"}
 MODULOS = {
     "Granos": "Granos",
     "Contable (piloto ClickUp)": "Contable",
