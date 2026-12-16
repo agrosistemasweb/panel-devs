@@ -1,21 +1,21 @@
 {
- "actualizado": "2026-12-16T18:55:28+00:00",
+ "actualizado": "2026-12-16T19:08:11+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
-  "total": 245,
-  "bloqueados": 57,
+  "total": 232,
+  "bloqueados": 59,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 90
+    "n": 86
    },
    {
     "nombre": "Contable",
-    "n": 113
+    "n": 102
    },
    {
     "nombre": "Insumos",
-    "n": 33
+    "n": 35
    },
    {
     "nombre": "Fletes",
@@ -249,9 +249,9 @@
    "total": 45,
    "todo": 45,
    "en_curso": 0,
-   "en_development": 161,
+   "en_development": 163,
    "bugs": 5,
-   "revision": 408,
+   "revision": 406,
    "prs": 0,
    "borradores": 0,
    "grupos": [
@@ -512,39 +512,21 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 54,
-   "todo": 43,
+   "total": 39,
+   "todo": 28,
    "en_curso": 11,
    "en_development": 0,
-   "bugs": 37,
-   "revision": 41,
-   "prs": 116,
+   "bugs": 22,
+   "revision": 54,
+   "prs": 128,
    "borradores": 0,
    "grupos": [
     {
      "madre": "PMC-1860",
      "tickets": [
-      "PMC-3697",
       "PMC-3698",
       "PMC-3699",
       "PMC-3700"
-     ]
-    },
-    {
-     "madre": "PMC-394",
-     "tickets": [
-      "PMC-1193",
-      "PMC-3692",
-      "PMC-3693",
-      "PMC-3695"
-     ]
-    },
-    {
-     "madre": "PMC-1797",
-     "tickets": [
-      "PMC-3687",
-      "PMC-3688",
-      "PMC-3689"
      ]
     },
     {
@@ -574,20 +556,6 @@
      "tickets": [
       "PMC-3355",
       "PMC-3369"
-     ]
-    },
-    {
-     "madre": "PMC-336",
-     "tickets": [
-      "PMC-3690",
-      "PMC-3691"
-     ]
-    },
-    {
-     "madre": "PMC-402",
-     "tickets": [
-      "PMC-1195",
-      "PMC-3684"
      ]
     },
     {
@@ -627,39 +595,21 @@
      ]
     },
     {
-     "madre": "PMC-335",
-     "tickets": [
-      "PMC-3686"
-     ]
-    },
-    {
-     "madre": "PMC-345",
-     "tickets": [
-      "PMC-3683"
-     ]
-    },
-    {
-     "madre": "PMC-352",
-     "tickets": [
-      "PMC-3685"
-     ]
-    },
-    {
      "madre": "PMC-381",
      "tickets": [
       "PMC-809"
      ]
     },
     {
-     "madre": "PMC-387",
+     "madre": "PMC-394",
      "tickets": [
-      "PMC-3696"
+      "PMC-1193"
      ]
     },
     {
-     "madre": "PMC-400",
+     "madre": "PMC-402",
      "tickets": [
-      "PMC-3694"
+      "PMC-1195"
      ]
     },
     {
@@ -761,12 +711,12 @@
   }
  ],
  "prs": {
-  "abiertos": 237,
+  "abiertos": 249,
   "borradores": 26,
-  "sin_revisar": 145,
-  "con_comentarios": 36,
-  "aprobados": 56,
-  "mergeados_7d": 465,
+  "sin_revisar": 152,
+  "con_comentarios": 38,
+  "aprobados": 59,
+  "mergeados_7d": 466,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-02",
@@ -826,7 +776,7 @@
    },
    {
     "dia": "2026-12-16",
-    "n": 182
+    "n": 183
    }
   ],
   "a_staging_7d": 4
@@ -837,7 +787,7 @@
    "ini": "LM",
    "listo": 160,
    "en_qa": 22,
-   "por_entrar": 161,
+   "por_entrar": 163,
    "pendientes": 1,
    "bloqueados": 31
   }
