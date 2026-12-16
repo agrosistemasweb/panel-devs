@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-16T21:17:52+00:00",
+ "actualizado": "2026-12-16T21:25:32+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
   "total": 35,
   "bloqueados": 69,
-  "en_development": 278,
+  "en_development": 281,
   "sin_dev": 2,
   "modulos": [
    {
@@ -274,9 +274,9 @@
    "total": 45,
    "todo": 45,
    "en_curso": 0,
-   "en_development": 320,
+   "en_development": 323,
    "bugs": 6,
-   "revision": 306,
+   "revision": 303,
    "prs": 0,
    "borradores": 0,
    "grupos": [
@@ -381,7 +381,7 @@
    "en_development": 0,
    "bugs": 13,
    "revision": 0,
-   "prs": 45,
+   "prs": 43,
    "borradores": 0,
    "grupos": [
     {
@@ -440,7 +440,7 @@
    "en_development": 0,
    "bugs": 9,
    "revision": 0,
-   "prs": 124,
+   "prs": 123,
    "borradores": 0,
    "grupos": [
     {
@@ -551,12 +551,12 @@
   }
  ],
  "prs": {
-  "abiertos": 239,
+  "abiertos": 236,
   "borradores": 26,
-  "sin_revisar": 149,
-  "con_comentarios": 38,
-  "aprobados": 52,
-  "mergeados_7d": 527,
+  "sin_revisar": 148,
+  "con_comentarios": 37,
+  "aprobados": 51,
+  "mergeados_7d": 530,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-02",
@@ -616,7 +616,7 @@
    },
    {
     "dia": "2026-12-16",
-    "n": 244
+    "n": 247
    }
   ],
   "a_staging_7d": 4
@@ -627,7 +627,7 @@
    "ini": "LM",
    "listo": 196,
    "en_qa": 22,
-   "por_entrar": 320,
+   "por_entrar": 323,
    "pendientes": 1,
    "bloqueados": 31
   }
