@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-16T19:24:33+00:00",
+ "actualizado": "2026-12-16T19:25:28+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
-  "total": 63,
+  "total": 57,
   "bloqueados": 60,
   "en_development": 156,
   "sin_dev": 2,
@@ -13,7 +13,7 @@
    },
    {
     "nombre": "Contable",
-    "n": 31
+    "n": 25
    },
    {
     "nombre": "Insumos",
@@ -327,13 +327,13 @@
   {
    "nombre": "Matías Martín",
    "ini": "MM",
-   "total": 33,
+   "total": 27,
    "todo": 9,
-   "en_curso": 24,
+   "en_curso": 18,
    "en_development": 0,
-   "bugs": 33,
-   "revision": 5,
-   "prs": 42,
+   "bugs": 27,
+   "revision": 11,
+   "prs": 44,
    "borradores": 0,
    "grupos": [
     {
@@ -373,27 +373,9 @@
      ]
     },
     {
-     "madre": "PMC-376",
-     "tickets": [
-      "PMC-1320"
-     ]
-    },
-    {
-     "madre": "PMC-377",
-     "tickets": [
-      "PMC-1322"
-     ]
-    },
-    {
      "madre": "PMC-378",
      "tickets": [
       "PMC-1314"
-     ]
-    },
-    {
-     "madre": "PMC-379",
-     "tickets": [
-      "PMC-1324"
      ]
     },
     {
@@ -406,18 +388,6 @@
      "madre": "PMC-381",
      "tickets": [
       "PMC-1315"
-     ]
-    },
-    {
-     "madre": "PMC-382",
-     "tickets": [
-      "PMC-1326"
-     ]
-    },
-    {
-     "madre": "PMC-388",
-     "tickets": [
-      "PMC-1321"
      ]
     },
     {
@@ -451,12 +421,6 @@
      ]
     },
     {
-     "madre": "PMC-412",
-     "tickets": [
-      "PMC-1325"
-     ]
-    },
-    {
      "madre": "PMC-414",
      "tickets": [
       "PMC-1329"
@@ -485,7 +449,7 @@
    "en_development": 0,
    "bugs": 17,
    "revision": 7,
-   "prs": 134,
+   "prs": 135,
    "borradores": 0,
    "grupos": [
     {
@@ -602,7 +566,7 @@
    "en_development": 0,
    "bugs": 4,
    "revision": 0,
-   "prs": 22,
+   "prs": 21,
    "borradores": 4,
    "grupos": [
     {
@@ -647,11 +611,11 @@
   }
  ],
  "prs": {
-  "abiertos": 264,
+  "abiertos": 266,
   "borradores": 26,
-  "sin_revisar": 158,
+  "sin_revisar": 161,
   "con_comentarios": 39,
-  "aprobados": 67,
+  "aprobados": 66,
   "mergeados_7d": 468,
   "mergeados_por_dia": [
    {
