@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-16T23:16:11+00:00",
+ "actualizado": "2026-12-16T23:25:05+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
-  "total": 35,
+  "total": 34,
   "bloqueados": 69,
   "en_development": 333,
   "sin_dev": 2,
@@ -21,7 +21,7 @@
    },
    {
     "nombre": "Fletes",
-    "n": 2
+    "n": 1
    },
    {
     "nombre": "Sueldos",
@@ -74,7 +74,7 @@
    "bugs": 2,
    "revision": 0,
    "prs": 58,
-   "borradores": 6,
+   "borradores": 7,
    "grupos": [
     {
      "madre": "AS-609",
@@ -434,12 +434,12 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 15,
+   "total": 14,
    "todo": 1,
-   "en_curso": 14,
+   "en_curso": 13,
    "en_development": 0,
-   "bugs": 9,
-   "revision": 0,
+   "bugs": 8,
+   "revision": 1,
    "prs": 81,
    "borradores": 0,
    "grupos": [
@@ -448,13 +448,6 @@
      "tickets": [
       "AS-595",
       "AS-597"
-     ]
-    },
-    {
-     "madre": "PMC-2072",
-     "tickets": [
-      "PMC-3362",
-      "PMC-3367"
      ]
     },
     {
@@ -474,6 +467,12 @@
      "madre": "PMC-2069",
      "tickets": [
       "PMC-3363"
+     ]
+    },
+    {
+     "madre": "PMC-2072",
+     "tickets": [
+      "PMC-3367"
      ]
     },
     {
@@ -553,11 +552,11 @@
  ],
  "prs": {
   "abiertos": 184,
-  "borradores": 29,
-  "sin_revisar": 100,
-  "con_comentarios": 37,
-  "aprobados": 47,
-  "mergeados_7d": 585,
+  "borradores": 30,
+  "sin_revisar": 92,
+  "con_comentarios": 31,
+  "aprobados": 61,
+  "mergeados_7d": 586,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-02",
@@ -617,7 +616,7 @@
    },
    {
     "dia": "2026-12-16",
-    "n": 302
+    "n": 303
    }
   ],
   "a_staging_7d": 4
@@ -626,7 +625,7 @@
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 196,
+   "listo": 195,
    "en_qa": 22,
    "por_entrar": 377,
    "pendientes": 1,

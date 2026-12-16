@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-16T23:16:49+00:00",
+ "actualizado": "2026-12-16T23:25:43+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
-  "total": 35,
+  "total": 34,
   "modulos": [
    {
     "nombre": "Granos",
@@ -18,7 +18,7 @@
    },
    {
     "nombre": "Fletes",
-    "n": 2
+    "n": 1
    },
    {
     "nombre": "Sueldos",
@@ -66,9 +66,9 @@
  },
  "prs": {
   "total": 184,
-  "sin_revisar": 100,
-  "con_comentarios": 37,
-  "aprobados": 47,
+  "sin_revisar": 92,
+  "con_comentarios": 31,
+  "aprobados": 61,
   "mergeados": [
    {
     "dia": "2026-12-09",
@@ -100,13 +100,13 @@
    },
    {
     "dia": "2026-12-16",
-    "n": 302
+    "n": 303
    }
   ]
  },
  "qa": {
-  "total": 218,
-  "listo": 196,
+  "total": 217,
+  "listo": 195,
   "en_qa": 22,
   "aprobados": [
    {
