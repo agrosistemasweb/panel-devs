@@ -1,21 +1,21 @@
 {
- "actualizado": "2026-12-16T14:54:42+00:00",
+ "actualizado": "2026-12-16T15:10:22+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
-  "total": 89,
+  "total": 128,
   "bloqueados": 46,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 23
+    "n": 38
    },
    {
     "nombre": "Contable",
-    "n": 42
+    "n": 48
    },
    {
     "nombre": "Insumos",
-    "n": 23
+    "n": 41
    },
    {
     "nombre": "Fletes",
@@ -29,7 +29,7 @@
   "otros": [
    {
     "nombre": "Seguridad",
-    "n": 49
+    "n": 43
    },
    {
     "nombre": "Reglas UI",
@@ -37,7 +37,7 @@
    },
    {
     "nombre": "Actualizaciones",
-    "n": 10
+    "n": 16
    },
    {
     "nombre": "Deploy",
@@ -56,12 +56,12 @@
     "n": 4
    },
    {
-    "nombre": "Automation QA",
-    "n": 4
-   },
-   {
     "nombre": "Backlog de bugs",
     "n": 3
+   },
+   {
+    "nombre": "Automation QA",
+    "n": 1
    }
   ]
  },
@@ -181,8 +181,8 @@
   {
    "nombre": "Ignacio Martín",
    "ini": "IM",
-   "total": 8,
-   "bugs": 2,
+   "total": 9,
+   "bugs": 3,
    "bloqueados": 1,
    "revision": 0,
    "prs": 10,
@@ -216,6 +216,7 @@
     {
      "madre": null,
      "tickets": [
+      "PMC-1440",
       "PMC-18",
       "PMC-2381",
       "PMC-2533",
@@ -414,8 +415,8 @@
   {
    "nombre": "Matías Martín",
    "ini": "MM",
-   "total": 27,
-   "bugs": 6,
+   "total": 24,
+   "bugs": 11,
    "bloqueados": 0,
    "revision": 96,
    "prs": 93,
@@ -425,26 +426,25 @@
     {
      "madre": "PMC-1774",
      "tickets": [
-      "PMC-3501"
+      "PMC-3501",
+      "PMC-3512"
+     ]
+    },
+    {
+     "madre": "PMC-1795",
+     "tickets": [
+      "PMC-3520"
      ]
     },
     {
      "madre": null,
      "tickets": [
-      "PMC-2245",
       "PMC-2246",
       "PMC-2251",
       "PMC-2253",
       "PMC-2258",
-      "PMC-2259",
-      "PMC-2261",
-      "PMC-2262",
-      "PMC-2263",
-      "PMC-2264",
       "PMC-2267",
-      "PMC-2268",
       "PMC-2270",
-      "PMC-2272",
       "PMC-2275",
       "PMC-2278",
       "PMC-2279",
@@ -453,6 +453,9 @@
       "PMC-2294",
       "PMC-2300",
       "PMC-2526",
+      "PMC-2559",
+      "PMC-2560",
+      "PMC-2561",
       "PMC-3604",
       "PMC-3605",
       "PMC-3606",
@@ -464,8 +467,8 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 38,
-   "bugs": 25,
+   "total": 57,
+   "bugs": 30,
    "bloqueados": 19,
    "revision": 17,
    "prs": 121,
@@ -486,6 +489,14 @@
       "PMC-2594",
       "PMC-2595",
       "PMC-2596"
+     ]
+    },
+    {
+     "madre": "PMC-376",
+     "tickets": [
+      "PMC-613",
+      "PMC-618",
+      "PMC-638"
      ]
     },
     {
@@ -517,6 +528,13 @@
      ]
     },
     {
+     "madre": "PMC-394",
+     "tickets": [
+      "PMC-1193",
+      "PMC-2580"
+     ]
+    },
+    {
      "madre": "PMC-1347",
      "tickets": [
       "PMC-2017"
@@ -544,12 +562,6 @@
      "madre": "PMC-1748",
      "tickets": [
       "PMC-3578"
-     ]
-    },
-    {
-     "madre": "PMC-1749",
-     "tickets": [
-      "PMC-3422"
      ]
     },
     {
@@ -607,9 +619,15 @@
      ]
     },
     {
-     "madre": "PMC-394",
+     "madre": "PMC-334",
      "tickets": [
-      "PMC-2580"
+      "PMC-2585"
+     ]
+    },
+    {
+     "madre": "PMC-381",
+     "tickets": [
+      "PMC-809"
      ]
     },
     {
@@ -633,8 +651,22 @@
     {
      "madre": null,
      "tickets": [
+      "PMC-2064",
+      "PMC-2067",
       "PMC-2265",
       "PMC-2276",
+      "PMC-2442",
+      "PMC-2443",
+      "PMC-2445",
+      "PMC-2446",
+      "PMC-2447",
+      "PMC-2449",
+      "PMC-2453",
+      "PMC-2454",
+      "PMC-2461",
+      "PMC-2463",
+      "PMC-2464",
+      "PMC-2468",
       "PMC-3597",
       "PMC-3628",
       "PMC-462"
@@ -645,11 +677,11 @@
   {
    "nombre": "Tiago Roccatagliata",
    "ini": "TR",
-   "total": 15,
-   "bugs": 1,
+   "total": 16,
+   "bugs": 0,
    "bloqueados": 13,
-   "revision": 4,
-   "prs": 13,
+   "revision": 10,
+   "prs": 20,
    "borradores": 4,
    "mergeados": 32,
    "grupos": [
@@ -668,21 +700,17 @@
      ]
     },
     {
-     "madre": "PMC-399",
-     "tickets": [
-      "PMC-1241"
-     ]
-    },
-    {
      "madre": null,
      "tickets": [
-      "PMC-2244",
-      "PMC-2248",
+      "PMC-2245",
       "PMC-2249",
-      "PMC-2271",
-      "PMC-2274",
-      "PMC-2280",
-      "PMC-2287",
+      "PMC-2259",
+      "PMC-2261",
+      "PMC-2262",
+      "PMC-2263",
+      "PMC-2264",
+      "PMC-2268",
+      "PMC-2272",
       "PMC-2581",
       "PMC-3640",
       "PMC-3641"
@@ -692,9 +720,9 @@
   }
  ],
  "prs": {
-  "abiertos": 310,
+  "abiertos": 317,
   "borradores": 23,
-  "sin_revisar": 213,
+  "sin_revisar": 220,
   "con_comentarios": 49,
   "aprobados": 48,
   "mergeados_7d": 349,
@@ -704,10 +732,10 @@
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 235,
-   "en_qa": 67,
+   "listo": 211,
+   "en_qa": 22,
    "por_entrar": 27,
-   "pendientes": 38,
+   "pendientes": 55,
    "bloqueados": 27
   }
  ],
