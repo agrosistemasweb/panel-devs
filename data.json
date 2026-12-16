@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-16T19:37:49+00:00",
+ "actualizado": "2026-12-16T19:39:31+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
   "total": 53,
   "bloqueados": 60,
-  "en_development": 233,
+  "en_development": 248,
   "sin_dev": 2,
   "modulos": [
    {
@@ -228,9 +228,9 @@
    "total": 45,
    "todo": 45,
    "en_curso": 0,
-   "en_development": 265,
+   "en_development": 282,
    "bugs": 6,
-   "revision": 359,
+   "revision": 317,
    "prs": 0,
    "borradores": 0,
    "grupos": [
@@ -451,7 +451,7 @@
    "en_development": 0,
    "bugs": 15,
    "revision": 11,
-   "prs": 134,
+   "prs": 133,
    "borradores": 0,
    "grupos": [
     {
@@ -588,10 +588,10 @@
   }
  ],
  "prs": {
-  "abiertos": 253,
+  "abiertos": 252,
   "borradores": 26,
-  "sin_revisar": 157,
-  "con_comentarios": 41,
+  "sin_revisar": 154,
+  "con_comentarios": 43,
   "aprobados": 55,
   "mergeados_7d": 484,
   "mergeados_por_dia": [
@@ -662,9 +662,9 @@
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 164,
+   "listo": 189,
    "en_qa": 22,
-   "por_entrar": 265,
+   "por_entrar": 282,
    "pendientes": 1,
    "bloqueados": 31
   }
