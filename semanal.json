@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-16T20:17:27+00:00",
+ "actualizado": "2026-12-16T20:18:44+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
-  "total": 48,
+  "total": 40,
   "modulos": [
    {
     "nombre": "Granos",
@@ -10,7 +10,7 @@
    },
    {
     "nombre": "Contable",
-    "n": 21
+    "n": 13
    },
    {
     "nombre": "Insumos",
@@ -66,9 +66,9 @@
  },
  "prs": {
   "total": 269,
-  "sin_revisar": 173,
-  "con_comentarios": 41,
-  "aprobados": 55,
+  "sin_revisar": 172,
+  "con_comentarios": 39,
+  "aprobados": 58,
   "mergeados": [
    {
     "dia": "2026-12-09",
@@ -105,8 +105,8 @@
   ]
  },
  "qa": {
-  "total": 218,
-  "listo": 196,
+  "total": 217,
+  "listo": 195,
   "en_qa": 22,
   "aprobados": [
    {

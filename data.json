@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-16T20:11:20+00:00",
+ "actualizado": "2026-12-16T20:18:07+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
-  "total": 48,
+  "total": 40,
   "bloqueados": 66,
   "en_development": 250,
   "sin_dev": 2,
@@ -13,7 +13,7 @@
    },
    {
     "nombre": "Contable",
-    "n": 21
+    "n": 13
    },
    {
     "nombre": "Insumos",
@@ -274,9 +274,9 @@
    "total": 45,
    "todo": 45,
    "en_curso": 0,
-   "en_development": 290,
+   "en_development": 291,
    "bugs": 6,
-   "revision": 318,
+   "revision": 333,
    "prs": 0,
    "borradores": 0,
    "grupos": [
@@ -375,13 +375,13 @@
   {
    "nombre": "Matías Martín",
    "ini": "MM",
-   "total": 23,
+   "total": 15,
    "todo": 5,
-   "en_curso": 18,
+   "en_curso": 10,
    "en_development": 0,
-   "bugs": 21,
+   "bugs": 13,
    "revision": 0,
-   "prs": 48,
+   "prs": 49,
    "borradores": 0,
    "grupos": [
     {
@@ -415,57 +415,9 @@
      ]
     },
     {
-     "madre": "PMC-378",
-     "tickets": [
-      "PMC-1314"
-     ]
-    },
-    {
-     "madre": "PMC-380",
-     "tickets": [
-      "PMC-1318"
-     ]
-    },
-    {
-     "madre": "PMC-381",
-     "tickets": [
-      "PMC-1315"
-     ]
-    },
-    {
-     "madre": "PMC-389",
-     "tickets": [
-      "PMC-1316"
-     ]
-    },
-    {
-     "madre": "PMC-391",
-     "tickets": [
-      "PMC-1317"
-     ]
-    },
-    {
-     "madre": "PMC-392",
-     "tickets": [
-      "PMC-1319"
-     ]
-    },
-    {
      "madre": "PMC-394",
      "tickets": [
       "PMC-1323"
-     ]
-    },
-    {
-     "madre": "PMC-405",
-     "tickets": [
-      "PMC-1327"
-     ]
-    },
-    {
-     "madre": "PMC-414",
-     "tickets": [
-      "PMC-1329"
      ]
     },
     {
@@ -487,8 +439,8 @@
    "en_curso": 12,
    "en_development": 0,
    "bugs": 14,
-   "revision": 8,
-   "prs": 147,
+   "revision": 0,
+   "prs": 146,
    "borradores": 0,
    "grupos": [
     {
@@ -637,9 +589,9 @@
  "prs": {
   "abiertos": 269,
   "borradores": 26,
-  "sin_revisar": 173,
-  "con_comentarios": 41,
-  "aprobados": 55,
+  "sin_revisar": 172,
+  "con_comentarios": 39,
+  "aprobados": 58,
   "mergeados_7d": 494,
   "mergeados_por_dia": [
    {
@@ -709,9 +661,9 @@
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 196,
+   "listo": 195,
    "en_qa": 22,
-   "por_entrar": 290,
+   "por_entrar": 291,
    "pendientes": 1,
    "bloqueados": 31
   }
