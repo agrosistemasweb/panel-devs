@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-16T18:12:49+00:00",
+ "actualizado": "2026-12-16T18:20:49+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
-  "total": 239,
+  "total": 240,
   "bloqueados": 56,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 66
+    "n": 67
    },
    {
     "nombre": "Contable",
@@ -76,7 +76,7 @@
    "bugs": 1,
    "revision": 0,
    "prs": 65,
-   "borradores": 2,
+   "borradores": 3,
    "grupos": [
     {
      "madre": "PMC-2056",
@@ -251,8 +251,8 @@
    "en_curso": 0,
    "en_development": 116,
    "bugs": 114,
-   "revision": 440,
-   "prs": 0,
+   "revision": 453,
+   "prs": 1,
    "borradores": 0,
    "grupos": [
     {
@@ -878,12 +878,12 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 89,
-   "todo": 78,
+   "total": 90,
+   "todo": 79,
    "en_curso": 11,
    "en_development": 0,
-   "bugs": 72,
-   "revision": 13,
+   "bugs": 73,
+   "revision": 0,
    "prs": 89,
    "borradores": 0,
    "grupos": [
@@ -1040,6 +1040,12 @@
      "madre": "PMC-1713",
      "tickets": [
       "PMC-3667"
+     ]
+    },
+    {
+     "madre": "PMC-1860",
+     "tickets": [
+      "PMC-3697"
      ]
     },
     {
@@ -1225,11 +1231,11 @@
   }
  ],
  "prs": {
-  "abiertos": 232,
-  "borradores": 25,
+  "abiertos": 233,
+  "borradores": 26,
   "sin_revisar": 127,
   "con_comentarios": 40,
-  "aprobados": 65,
+  "aprobados": 66,
   "mergeados_7d": 429,
   "mergeados_por_dia": [
    {
