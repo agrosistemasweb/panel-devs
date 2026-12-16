@@ -1,17 +1,17 @@
 {
- "actualizado": "2026-12-16T12:48:59+00:00",
+ "actualizado": "2026-12-16T14:27:08+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
-  "total": 61,
-  "bloqueados": 40,
+  "total": 58,
+  "bloqueados": 45,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 30
+    "n": 22
    },
    {
     "nombre": "Contable",
-    "n": 23
+    "n": 28
    },
    {
     "nombre": "Insumos",
@@ -65,13 +65,13 @@
   {
    "nombre": "Facundo Martín",
    "ini": "FM",
-   "total": 61,
-   "bugs": 0,
+   "total": 62,
+   "bugs": 1,
    "bloqueados": 0,
    "revision": 0,
-   "prs": 76,
+   "prs": 75,
    "borradores": 0,
-   "mergeados": 36,
+   "mergeados": 37,
    "grupos": [
     {
      "madre": "AS-282",
@@ -109,6 +109,12 @@
      "madre": "PMC-2331",
      "tickets": [
       "PMC-3374"
+     ]
+    },
+    {
+     "madre": "PMC-358",
+     "tickets": [
+      "PMC-733"
      ]
     },
     {
@@ -178,7 +184,7 @@
    "bugs": 0,
    "bloqueados": 1,
    "revision": 0,
-   "prs": 9,
+   "prs": 10,
    "borradores": 19,
    "mergeados": 30,
    "grupos": [
@@ -199,10 +205,10 @@
   {
    "nombre": "Matías Gummá",
    "ini": "MG",
-   "total": 50,
-   "bugs": 29,
+   "total": 49,
+   "bugs": 28,
    "bloqueados": 1,
-   "revision": 372,
+   "revision": 375,
    "prs": 0,
    "borradores": 0,
    "mergeados": 53,
@@ -324,12 +330,6 @@
      ]
     },
     {
-     "madre": "PMC-336",
-     "tickets": [
-      "PMC-1305"
-     ]
-    },
-    {
      "madre": "PMC-358",
      "tickets": [
       "PMC-2583"
@@ -371,8 +371,8 @@
    "bugs": 6,
    "bloqueados": 0,
    "revision": 96,
-   "prs": 85,
-   "borradores": 9,
+   "prs": 94,
+   "borradores": 0,
    "mergeados": 15,
    "grupos": [
     {
@@ -433,26 +433,14 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 30,
-   "bugs": 20,
-   "bloqueados": 18,
-   "revision": 2,
-   "prs": 108,
+   "total": 22,
+   "bugs": 12,
+   "bloqueados": 19,
+   "revision": 17,
+   "prs": 120,
    "borradores": 0,
-   "mergeados": 176,
+   "mergeados": 179,
    "grupos": [
-    {
-     "madre": "PMC-1798",
-     "tickets": [
-      "PMC-3617",
-      "PMC-3620",
-      "PMC-3621",
-      "PMC-3622",
-      "PMC-3623",
-      "PMC-3624",
-      "PMC-3625"
-     ]
-    },
     {
      "madre": "PMC-2072",
      "tickets": [
@@ -504,12 +492,6 @@
      ]
     },
     {
-     "madre": "PMC-1795",
-     "tickets": [
-      "PMC-3583"
-     ]
-    },
-    {
      "madre": "PMC-1796",
      "tickets": [
       "PMC-3584"
@@ -540,15 +522,15 @@
      ]
     },
     {
-     "madre": "PMC-358",
-     "tickets": [
-      "PMC-733"
-     ]
-    },
-    {
      "madre": "PMC-402",
      "tickets": [
       "PMC-1195"
+     ]
+    },
+    {
+     "madre": "PMC-416",
+     "tickets": [
+      "PMC-1230"
      ]
     },
     {
@@ -566,13 +548,13 @@
   {
    "nombre": "Tiago Roccatagliata",
    "ini": "TR",
-   "total": 8,
+   "total": 7,
    "bugs": 2,
    "bloqueados": 13,
-   "revision": 0,
-   "prs": 9,
+   "revision": 1,
+   "prs": 10,
    "borradores": 4,
-   "mergeados": 31,
+   "mergeados": 32,
    "grupos": [
     {
      "madre": "PMC-2521",
@@ -589,45 +571,39 @@
      ]
     },
     {
-     "madre": "PMC-336",
+     "madre": "PMC-399",
      "tickets": [
-      "PMC-1283"
-     ]
-    },
-    {
-     "madre": "PMC-416",
-     "tickets": [
-      "PMC-1230"
+      "PMC-1241"
      ]
     },
     {
      "madre": null,
      "tickets": [
-      "AS-541",
-      "PMC-2581"
+      "PMC-2581",
+      "PMC-462"
      ]
     }
    ]
   }
  ],
  "prs": {
-  "abiertos": 287,
-  "borradores": 32,
-  "sin_revisar": 187,
-  "con_comentarios": 46,
-  "aprobados": 54,
-  "mergeados_7d": 341,
+  "abiertos": 309,
+  "borradores": 23,
+  "sin_revisar": 210,
+  "con_comentarios": 48,
+  "aprobados": 51,
+  "mergeados_7d": 346,
   "a_staging_7d": 5
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 410,
+   "listo": 306,
    "en_qa": 88,
-   "por_entrar": 28,
-   "pendientes": 19,
-   "bloqueados": 22
+   "por_entrar": 27,
+   "pendientes": 25,
+   "bloqueados": 27
   }
  ],
  "fuera": [
