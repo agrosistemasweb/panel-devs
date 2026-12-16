@@ -165,8 +165,11 @@ def generar(clave_linear, token_github, ahora):
             bugs_bloqueados += es_bug
             if quien in por_dev:
                 por_dev[quien]["bloqueados"] += 1
-        elif estado in ESTADOS_QA and quien in por_qa:
-            por_qa[quien][ESTADOS_QA[estado]] += 1
+        elif estado in ESTADOS_QA:
+            # En QA manda el asignado real: la etiqueta «sin usuario» no reatribuye.
+            asignado = (i.get("assignee") or {}).get("displayName")
+            if asignado in por_qa:
+                por_qa[asignado][ESTADOS_QA[estado]] += 1
 
     abiertos = buscar_prs(token_github, f"repo:{REPO} is:pr is:open")
     desde = (ahora - timedelta(days=7)).strftime("%Y-%m-%d")
