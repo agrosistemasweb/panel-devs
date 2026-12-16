@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-16T16:20:06+00:00",
+ "actualizado": "2026-12-16T16:27:12+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
-  "total": 150,
+  "total": 151,
   "bloqueados": 49,
   "modulos": [
    {
@@ -11,7 +11,7 @@
    },
    {
     "nombre": "Contable",
-    "n": 77
+    "n": 78
    },
    {
     "nombre": "Insumos",
@@ -243,13 +243,13 @@
   {
    "nombre": "Matías Gummá",
    "ini": "MG",
-   "total": 72,
-   "bugs": 32,
+   "total": 73,
+   "bugs": 33,
    "bloqueados": 1,
-   "revision": 386,
-   "prs": 2,
+   "revision": 385,
+   "prs": 3,
    "borradores": 0,
-   "mergeados": 57,
+   "mergeados": 58,
    "grupos": [
     {
      "madre": "PMC-2354",
@@ -323,6 +323,13 @@
      "tickets": [
       "PMC-3589",
       "PMC-3592"
+     ]
+    },
+    {
+     "madre": "PMC-388",
+     "tickets": [
+      "PMC-3598",
+      "PMC-549"
      ]
     },
     {
@@ -402,12 +409,6 @@
      "madre": "PMC-378",
      "tickets": [
       "PMC-771"
-     ]
-    },
-    {
-     "madre": "PMC-388",
-     "tickets": [
-      "PMC-549"
      ]
     },
     {
@@ -618,9 +619,9 @@
    "bugs": 69,
    "bloqueados": 19,
    "revision": 17,
-   "prs": 118,
+   "prs": 117,
    "borradores": 0,
-   "mergeados": 180,
+   "mergeados": 181,
    "grupos": [
     {
      "madre": "PMC-1798",
@@ -954,10 +955,10 @@
  "prs": {
   "abiertos": 319,
   "borradores": 23,
-  "sin_revisar": 206,
-  "con_comentarios": 56,
-  "aprobados": 57,
-  "mergeados_7d": 356,
+  "sin_revisar": 198,
+  "con_comentarios": 65,
+  "aprobados": 56,
+  "mergeados_7d": 358,
   "a_staging_7d": 5
  },
  "qa": [
@@ -966,7 +967,7 @@
    "ini": "LM",
    "listo": 180,
    "en_qa": 22,
-   "por_entrar": 27,
+   "por_entrar": 28,
    "pendientes": 1,
    "bloqueados": 30
   }
