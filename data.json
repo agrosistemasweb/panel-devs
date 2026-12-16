@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T23:09:03+00:00",
+ "actualizado": "2026-12-16T23:16:11+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
   "total": 35,
@@ -51,7 +51,7 @@
    },
    {
     "nombre": "Sin proyecto",
-    "n": 3
+    "n": 4
    },
    {
     "nombre": "Bugs VB6",
@@ -434,13 +434,13 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 14,
-   "todo": 0,
+   "total": 15,
+   "todo": 1,
    "en_curso": 14,
    "en_development": 0,
    "bugs": 9,
    "revision": 0,
-   "prs": 80,
+   "prs": 81,
    "borradores": 0,
    "grupos": [
     {
@@ -499,7 +499,8 @@
      "tickets": [
       "PMC-2447",
       "PMC-3597",
-      "PMC-3628"
+      "PMC-3628",
+      "PMC-3701"
      ]
     }
    ]
@@ -551,10 +552,10 @@
   }
  ],
  "prs": {
-  "abiertos": 183,
+  "abiertos": 184,
   "borradores": 29,
-  "sin_revisar": 102,
-  "con_comentarios": 34,
+  "sin_revisar": 100,
+  "con_comentarios": 37,
   "aprobados": 47,
   "mergeados_7d": 585,
   "mergeados_por_dia": [
