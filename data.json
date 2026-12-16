@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T16:36:34+00:00",
+ "actualizado": "2026-12-16T16:45:09+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
   "total": 151,
@@ -73,7 +73,7 @@
    "bugs": 1,
    "bloqueados": 1,
    "revision": 0,
-   "prs": 74,
+   "prs": 75,
    "borradores": 0,
    "mergeados": 39,
    "grupos": [
@@ -247,9 +247,9 @@
    "bugs": 33,
    "bloqueados": 1,
    "revision": 385,
-   "prs": 3,
+   "prs": 2,
    "borradores": 0,
-   "mergeados": 58,
+   "mergeados": 59,
    "grupos": [
     {
      "madre": "PMC-2354",
@@ -955,10 +955,10 @@
  "prs": {
   "abiertos": 319,
   "borradores": 23,
-  "sin_revisar": 192,
-  "con_comentarios": 62,
+  "sin_revisar": 184,
+  "con_comentarios": 70,
   "aprobados": 65,
-  "mergeados_7d": 358,
+  "mergeados_7d": 359,
   "a_staging_7d": 5
  },
  "qa": [
