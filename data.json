@@ -1,21 +1,21 @@
 {
- "actualizado": "2026-12-16T17:36:23+00:00",
+ "actualizado": "2026-12-16T17:44:39+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
-  "total": 176,
+  "total": 188,
   "bloqueados": 55,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 47
+    "n": 52
    },
    {
     "nombre": "Contable",
-    "n": 88
+    "n": 92
    },
    {
     "nombre": "Insumos",
-    "n": 34
+    "n": 37
    },
    {
     "nombre": "Fletes",
@@ -245,13 +245,13 @@
   {
    "nombre": "Matías Gummá",
    "ini": "MG",
-   "total": 108,
+   "total": 120,
    "todo": 45,
    "en_curso": 0,
-   "en_development": 63,
-   "bugs": 61,
-   "revision": 493,
-   "prs": 1,
+   "en_development": 75,
+   "bugs": 73,
+   "revision": 481,
+   "prs": 0,
    "borradores": 0,
    "grupos": [
     {
@@ -282,7 +282,18 @@
       "PMC-3427",
       "PMC-3430",
       "PMC-3431",
-      "PMC-3432"
+      "PMC-3432",
+      "PMC-3433"
+     ]
+    },
+    {
+     "madre": "PMC-1677",
+     "tickets": [
+      "PMC-2617",
+      "PMC-2775",
+      "PMC-2778",
+      "PMC-3613",
+      "PMC-3614"
      ]
     },
     {
@@ -304,11 +315,19 @@
      ]
     },
     {
-     "madre": "PMC-1677",
+     "madre": "PMC-1348",
      "tickets": [
-      "PMC-2617",
-      "PMC-2775",
-      "PMC-2778"
+      "PMC-2147",
+      "PMC-2216",
+      "PMC-2221"
+     ]
+    },
+    {
+     "madre": "PMC-1766",
+     "tickets": [
+      "PMC-3442",
+      "PMC-3443",
+      "PMC-3476"
      ]
     },
     {
@@ -337,6 +356,13 @@
      "tickets": [
       "PMC-3501",
       "PMC-3505"
+     ]
+    },
+    {
+     "madre": "PMC-1795",
+     "tickets": [
+      "PMC-3517",
+      "PMC-3521"
      ]
     },
     {
@@ -447,15 +473,15 @@
      ]
     },
     {
-     "madre": "PMC-1765",
+     "madre": "PMC-1752",
      "tickets": [
-      "PMC-3467"
+      "PMC-3543"
      ]
     },
     {
-     "madre": "PMC-1766",
+     "madre": "PMC-1765",
      "tickets": [
-      "PMC-3442"
+      "PMC-3467"
      ]
     },
     {
@@ -471,12 +497,6 @@
      ]
     },
     {
-     "madre": "PMC-1795",
-     "tickets": [
-      "PMC-3517"
-     ]
-    },
-    {
      "madre": "PMC-1796",
      "tickets": [
       "PMC-3535"
@@ -486,6 +506,12 @@
      "madre": "PMC-2069",
      "tickets": [
       "PMC-3357"
+     ]
+    },
+    {
+     "madre": "PMC-2070",
+     "tickets": [
+      "PMC-3358"
      ]
     },
     {
@@ -504,6 +530,12 @@
      "madre": "PMC-334",
      "tickets": [
       "PMC-684"
+     ]
+    },
+    {
+     "madre": "PMC-352",
+     "tickets": [
+      "PMC-783"
      ]
     },
     {
@@ -588,7 +620,7 @@
    "en_development": 0,
    "bugs": 38,
    "revision": 0,
-   "prs": 80,
+   "prs": 77,
    "borradores": 0,
    "grupos": [
     {
@@ -750,7 +782,7 @@
    "en_development": 0,
    "bugs": 66,
    "revision": 2,
-   "prs": 101,
+   "prs": 97,
    "borradores": 0,
    "grupos": [
     {
@@ -1007,7 +1039,7 @@
    "en_development": 0,
    "bugs": 3,
    "revision": 0,
-   "prs": 24,
+   "prs": 23,
    "borradores": 4,
    "grupos": [
     {
@@ -1046,12 +1078,12 @@
   }
  ],
  "prs": {
-  "abiertos": 277,
+  "abiertos": 268,
   "borradores": 25,
-  "sin_revisar": 157,
-  "con_comentarios": 59,
-  "aprobados": 61,
-  "mergeados_7d": 374,
+  "sin_revisar": 152,
+  "con_comentarios": 56,
+  "aprobados": 60,
+  "mergeados_7d": 382,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-02",
@@ -1111,7 +1143,7 @@
    },
    {
     "dia": "2026-12-16",
-    "n": 91
+    "n": 99
    }
   ],
   "a_staging_7d": 4
@@ -1120,9 +1152,9 @@
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 184,
+   "listo": 183,
    "en_qa": 22,
-   "por_entrar": 63,
+   "por_entrar": 75,
    "pendientes": 1,
    "bloqueados": 30
   }
