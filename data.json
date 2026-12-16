@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-16T20:55:24+00:00",
+ "actualizado": "2026-12-16T21:11:02+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
-  "total": 40,
-  "bloqueados": 66,
-  "en_development": 264,
+  "total": 35,
+  "bloqueados": 69,
+  "en_development": 275,
   "sin_dev": 2,
   "modulos": [
    {
@@ -13,11 +13,11 @@
    },
    {
     "nombre": "Contable",
-    "n": 13
+    "n": 12
    },
    {
     "nombre": "Insumos",
-    "n": 14
+    "n": 10
    },
    {
     "nombre": "Fletes",
@@ -43,7 +43,7 @@
    },
    {
     "nombre": "Generales Agrosys",
-    "n": 11
+    "n": 10
    },
    {
     "nombre": "Actualizaciones",
@@ -274,9 +274,9 @@
    "total": 45,
    "todo": 45,
    "en_curso": 0,
-   "en_development": 306,
+   "en_development": 317,
    "bugs": 6,
-   "revision": 318,
+   "revision": 307,
    "prs": 0,
    "borradores": 0,
    "grupos": [
@@ -381,7 +381,7 @@
    "en_development": 0,
    "bugs": 13,
    "revision": 0,
-   "prs": 47,
+   "prs": 46,
    "borradores": 0,
    "grupos": [
     {
@@ -434,13 +434,13 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 20,
-   "todo": 8,
+   "total": 14,
+   "todo": 2,
    "en_curso": 12,
    "en_development": 0,
-   "bugs": 14,
-   "revision": 0,
-   "prs": 135,
+   "bugs": 9,
+   "revision": 2,
+   "prs": 126,
    "borradores": 0,
    "grupos": [
     {
@@ -462,42 +462,6 @@
      "tickets": [
       "PMC-3355",
       "PMC-3369"
-     ]
-    },
-    {
-     "madre": "PMC-1349",
-     "tickets": [
-      "PMC-2407"
-     ]
-    },
-    {
-     "madre": "PMC-1362",
-     "tickets": [
-      "PMC-2571"
-     ]
-    },
-    {
-     "madre": "PMC-1378",
-     "tickets": [
-      "PMC-1946"
-     ]
-    },
-    {
-     "madre": "PMC-1379",
-     "tickets": [
-      "PMC-2045"
-     ]
-    },
-    {
-     "madre": "PMC-1648",
-     "tickets": [
-      "PMC-1649"
-     ]
-    },
-    {
-     "madre": "PMC-1713",
-     "tickets": [
-      "PMC-3601"
      ]
     },
     {
@@ -587,12 +551,12 @@
   }
  ],
  "prs": {
-  "abiertos": 252,
+  "abiertos": 242,
   "borradores": 26,
-  "sin_revisar": 162,
-  "con_comentarios": 38,
-  "aprobados": 52,
-  "mergeados_7d": 513,
+  "sin_revisar": 152,
+  "con_comentarios": 39,
+  "aprobados": 51,
+  "mergeados_7d": 524,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-02",
@@ -652,7 +616,7 @@
    },
    {
     "dia": "2026-12-16",
-    "n": 230
+    "n": 241
    }
   ],
   "a_staging_7d": 4
@@ -663,7 +627,7 @@
    "ini": "LM",
    "listo": 195,
    "en_qa": 22,
-   "por_entrar": 306,
+   "por_entrar": 317,
    "pendientes": 1,
    "bloqueados": 31
   }
