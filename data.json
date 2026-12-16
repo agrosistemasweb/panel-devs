@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-16T19:14:42+00:00",
+ "actualizado": "2026-12-16T19:24:24+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
-  "total": 230,
+  "total": 219,
   "bloqueados": 59,
   "modulos": [
    {
@@ -11,11 +11,11 @@
    },
    {
     "nombre": "Contable",
-    "n": 102
+    "n": 96
    },
    {
     "nombre": "Insumos",
-    "n": 34
+    "n": 29
    },
    {
     "nombre": "Fletes",
@@ -45,7 +45,7 @@
    },
    {
     "nombre": "Generales Agrosys",
-    "n": 10
+    "n": 9
    },
    {
     "nombre": "Sin proyecto",
@@ -329,24 +329,20 @@
   {
    "nombre": "Matías Martín",
    "ini": "MM",
-   "total": 38,
+   "total": 33,
    "todo": 9,
-   "en_curso": 29,
+   "en_curso": 24,
    "en_development": 0,
-   "bugs": 38,
-   "revision": 0,
-   "prs": 36,
+   "bugs": 33,
+   "revision": 5,
+   "prs": 41,
    "borradores": 0,
    "grupos": [
     {
      "madre": "PMC-1441",
      "tickets": [
-      "PMC-2540",
       "PMC-2546",
       "PMC-2549",
-      "PMC-2551",
-      "PMC-2552",
-      "PMC-2554",
       "PMC-2556"
      ]
     },
@@ -364,12 +360,6 @@
       "PMC-1309",
       "PMC-1310",
       "PMC-1311"
-     ]
-    },
-    {
-     "madre": "PMC-1402",
-     "tickets": [
-      "PMC-2597"
      ]
     },
     {
@@ -491,13 +481,13 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 40,
-   "todo": 29,
+   "total": 33,
+   "todo": 22,
    "en_curso": 11,
    "en_development": 0,
-   "bugs": 23,
-   "revision": 0,
-   "prs": 128,
+   "bugs": 17,
+   "revision": 7,
+   "prs": 135,
    "borradores": 0,
    "grupos": [
     {
@@ -506,14 +496,6 @@
       "PMC-3698",
       "PMC-3699",
       "PMC-3700"
-     ]
-    },
-    {
-     "madre": "PMC-376",
-     "tickets": [
-      "PMC-613",
-      "PMC-618",
-      "PMC-638"
      ]
     },
     {
@@ -538,12 +520,6 @@
      ]
     },
     {
-     "madre": "PMC-1648",
-     "tickets": [
-      "PMC-1649"
-     ]
-    },
-    {
      "madre": "PMC-1886",
      "tickets": [
       "PMC-2780"
@@ -565,24 +541,6 @@
      "madre": "PMC-333",
      "tickets": [
       "PMC-923"
-     ]
-    },
-    {
-     "madre": "PMC-334",
-     "tickets": [
-      "PMC-2585"
-     ]
-    },
-    {
-     "madre": "PMC-381",
-     "tickets": [
-      "PMC-809"
-     ]
-    },
-    {
-     "madre": "PMC-394",
-     "tickets": [
-      "PMC-1193"
      ]
     },
     {
@@ -691,12 +649,12 @@
   }
  ],
  "prs": {
-  "abiertos": 251,
+  "abiertos": 263,
   "borradores": 26,
-  "sin_revisar": 154,
-  "con_comentarios": 38,
-  "aprobados": 59,
-  "mergeados_7d": 466,
+  "sin_revisar": 157,
+  "con_comentarios": 40,
+  "aprobados": 66,
+  "mergeados_7d": 468,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-02",
@@ -756,7 +714,7 @@
    },
    {
     "dia": "2026-12-16",
-    "n": 183
+    "n": 185
    }
   ],
   "a_staging_7d": 4
