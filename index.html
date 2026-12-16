@@ -239,6 +239,8 @@ function render() {
   const tot = k => d.devs.reduce((s, x) => s + x[k], 0);
   const fuera = (d.fuera || []).map(o => `${esc(o.nombre)} ${o.n}`).join(' · ');
   const otros = d.bugs.otros.map(o => `${esc(o.nombre)} ${o.n}`).join(' · ');
+  const aparte = [[d.bugs.en_development, 'arreglados, falta subir a staging'], [d.bugs.bloqueados, 'bloqueados'], [d.bugs.sin_dev, 'sin un dev asignado']]
+    .filter(([n]) => n).map(([n, t]) => `${n} ${t}`).join(' · ');
   const p = d.prs, sum = p.sin_revisar + p.con_comentarios + p.aprobados || 1;
   $('#contenido').innerHTML = `
   <section class="card bugs entra">
@@ -247,7 +249,7 @@ function render() {
         <div class="grande ${d.bugs.total ? 'rojo' : 'cero'}">${numero(d.bugs.total, 'bugs')}</div></div>
       <div class="mods">${d.bugs.modulos.map(m => `<div class="mod"><b>${numero(m.n, 'mod-' + m.nombre)}</b><span>${esc(m.nombre)}</span></div>`).join('')}</div>
     </div>
-    ${d.bugs.bloqueados ? `<div class="nota">+ ${d.bugs.bloqueados} bloqueados (Blocked), no cuentan en el total</div>` : ''}
+    ${aparte ? `<div class="nota">No cuentan en el total: ${aparte}</div>` : ''}
     ${otros ? `<div class="nota">Fuera de los módulos, en Agrosys Módulos: ${otros}</div>` : ''}
   </section>
 
@@ -293,7 +295,7 @@ function render() {
     </div>
   </section>
 
-  <p class="nota como entra">Cómo se cuenta. Linear, equipos Agrosys y Agrosys Módulos. Total = lo que le falta hacer al dev: To Do más In Progress; Backlog no entra. In Development (mergeado en development, falta staging) no suma al Total ni a los Bugs de la tabla: se muestra aparte, debajo del Total de Matías Gummá, que lo sube a staging. Sí cuenta en la tarjeta de Bugs de Agrosys. Los tickets en Blocked no suman al Total ni a Bugs de Agrosys. In Review = tickets en revisión asignados al dev (el revisor), aparte del Total. Duplicate no cuenta. Bugs de Agrosys = Agrosys Módulos, proyectos Granos, Contable, Insumos, Fletes y Sueldos, o cualquier ticket con una etiqueta del grupo «Modulo» (incluye Negocios y Cupos), de cualquier dev; Seguridad, Actualizaciones y Generales Agrosys no entran. Una tarea madre no cuenta: cuentan sus hijos. Al tocar un dev se ven sus tickets agrupados por tarea madre; cada uno abre en Linear. «sin usuario: Tiago Roccatagliata» cuenta para Tiago. PRs: repo agrosys, abiertos y sin borradores. Con comentarios = tiene una revisión o un comentario de otra persona y todavía no está aprobado. Mergeados por día = PRs del repo agrosys mergeados a cualquier rama, en hora argentina.</p>`;
+  <p class="nota como entra">Cómo se cuenta. Linear, equipos Agrosys y Agrosys Módulos. Total = lo que le falta hacer al dev: To Do más In Progress; Backlog no entra. In Development (mergeado en development, falta staging) no suma al Total ni a Bugs de Agrosys: se muestra aparte, debajo del Total de Matías Gummá, que lo sube a staging. Los tickets en Blocked no suman al Total ni a Bugs de Agrosys. In Review = tickets en revisión asignados al dev (el revisor), aparte del Total. Duplicate no cuenta. Bugs de Agrosys = tickets en To Do o In Progress asignados a un dev, de Agrosys Módulos, proyectos Granos, Contable, Insumos, Fletes, Sueldos y Negocios y Cupos, o con una etiqueta del grupo «Modulo». El número rojo es siempre la suma de la columna de la tabla; Seguridad, Actualizaciones y Generales Agrosys no entran. Una tarea madre no cuenta: cuentan sus hijos. Al tocar un dev se ven sus tickets agrupados por tarea madre; cada uno abre en Linear. «sin usuario: Tiago Roccatagliata» cuenta para Tiago. PRs: repo agrosys, abiertos y sin borradores. Con comentarios = tiene una revisión o un comentario de otra persona y todavía no está aprobado. Mergeados por día = PRs del repo agrosys mergeados a cualquier rama, en hora argentina.</p>`;
 
   const lista = $('#lista');
   d.devs.forEach((dev, i) => lista.append(filaDev(dev, i)));

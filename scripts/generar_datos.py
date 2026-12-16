@@ -37,6 +37,7 @@ MODULOS = {
     "Insumos (piloto ClickUp)": "Insumos",
     "Fletes (piloto ClickUp)": "Fletes",
     "Sueldos (piloto ClickUp)": "Sueldos",
+    "Negocios y Cupos (piloto ClickUp)": "Negocios y Cupos",
 }
 # Etiquetas del grupo «Modulo»: valen como módulo aunque el ticket esté en otro proyecto.
 GRUPO_MODULO = "Modulo"
@@ -179,7 +180,8 @@ def estado_revision(pr):
 def generar(clave_linear, token_github, ahora):
     issues, url_key = issues_linear(clave_linear)
     bugs_modulo, bugs_otros = Counter(), Counter()
-    bugs_bloqueados = 0
+    # La tarjeta cuenta lo mismo que la columna Bugs de la tabla; el resto va aparte.
+    bugs_bloqueados = bugs_en_development = bugs_sin_dev = 0
     por_entrar_qa = 0
     por_dev = {d["linear"]: {"total": 0, "todo": 0, "en_curso": 0, "en_development": 0, "bugs": 0, "revision": 0, "grupos": defaultdict(list)}
                for d in DEVS}
@@ -205,15 +207,16 @@ def generar(clave_linear, token_github, ahora):
             fuera[quien or "Sin asignar"] += 1
         if estado in ESTADOS_PROMOCION:
             por_entrar_qa += 1
-        if estado in ESTADOS_DEV or estado in ESTADOS_PROMOCION:
-            if i["team"]["key"] == "PMC":
-                if es_bug:
-                    bugs_modulo[mod] += 1
-                else:
-                    bugs_otros[proyecto or "Sin proyecto"] += 1
-            if estado in ESTADOS_PROMOCION:
-                por_dev[RESPONSABLE_PROMOCION]["en_development"] += 1
-            elif quien in por_dev:
+            bugs_en_development += es_bug
+            por_dev[RESPONSABLE_PROMOCION]["en_development"] += 1
+        elif estado in ESTADOS_DEV:
+            if es_bug and quien in por_dev:
+                bugs_modulo[mod] += 1
+            elif es_bug:
+                bugs_sin_dev += 1
+            elif i["team"]["key"] == "PMC":
+                bugs_otros[proyecto or "Sin proyecto"] += 1
+            if quien in por_dev:
                 d = por_dev[quien]
                 d["total"] += 1
                 d["todo"] += estado in ESTADOS_TODO
@@ -269,6 +272,8 @@ def generar(clave_linear, token_github, ahora):
         "bugs": {
             "total": sum(bugs_modulo.values()),
             "bloqueados": bugs_bloqueados,
+            "en_development": bugs_en_development,
+            "sin_dev": bugs_sin_dev,
             "modulos": [{"nombre": m, "n": bugs_modulo[m]} for m in NOMBRES_MODULOS],
             "otros": [{"nombre": n, "n": c} for n, c in otros],
         },

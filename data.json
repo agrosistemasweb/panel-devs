@@ -1,39 +1,41 @@
 {
- "actualizado": "2026-12-16T19:24:24+00:00",
+ "actualizado": "2026-12-16T19:24:33+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
-  "total": 219,
-  "bloqueados": 59,
+  "total": 63,
+  "bloqueados": 60,
+  "en_development": 156,
+  "sin_dev": 2,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 86
+    "n": 15
    },
    {
     "nombre": "Contable",
-    "n": 96
+    "n": 31
    },
    {
     "nombre": "Insumos",
-    "n": 29
+    "n": 10
    },
    {
     "nombre": "Fletes",
-    "n": 3
+    "n": 2
    },
    {
     "nombre": "Sueldos",
-    "n": 3
+    "n": 2
    },
    {
     "nombre": "Negocios y Cupos",
-    "n": 2
+    "n": 3
    }
   ],
   "otros": [
    {
     "nombre": "Reglas UI",
-    "n": 46
+    "n": 42
    },
    {
     "nombre": "Seguridad",
@@ -41,7 +43,7 @@
    },
    {
     "nombre": "Actualizaciones",
-    "n": 19
+    "n": 16
    },
    {
     "nombre": "Generales Agrosys",
@@ -50,10 +52,6 @@
    {
     "nombre": "Sin proyecto",
     "n": 3
-   },
-   {
-    "nombre": "Negocios y Cupos (piloto ClickUp)",
-    "n": 2
    },
    {
     "nombre": "Bugs VB6",
@@ -229,7 +227,7 @@
    "todo": 45,
    "en_curso": 0,
    "en_development": 163,
-   "bugs": 5,
+   "bugs": 6,
    "revision": 460,
    "prs": 0,
    "borradores": 0,
@@ -335,7 +333,7 @@
    "en_development": 0,
    "bugs": 33,
    "revision": 5,
-   "prs": 41,
+   "prs": 42,
    "borradores": 0,
    "grupos": [
     {
@@ -487,7 +485,7 @@
    "en_development": 0,
    "bugs": 17,
    "revision": 7,
-   "prs": 135,
+   "prs": 134,
    "borradores": 0,
    "grupos": [
     {
@@ -604,7 +602,7 @@
    "en_development": 0,
    "bugs": 4,
    "revision": 0,
-   "prs": 21,
+   "prs": 22,
    "borradores": 4,
    "grupos": [
     {
@@ -649,11 +647,11 @@
   }
  ],
  "prs": {
-  "abiertos": 263,
+  "abiertos": 264,
   "borradores": 26,
-  "sin_revisar": 157,
-  "con_comentarios": 40,
-  "aprobados": 66,
+  "sin_revisar": 158,
+  "con_comentarios": 39,
+  "aprobados": 67,
   "mergeados_7d": 468,
   "mergeados_por_dia": [
    {
