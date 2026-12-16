@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T23:25:43+00:00",
+ "actualizado": "2026-12-16T23:29:05+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
   "total": 34,
@@ -65,10 +65,10 @@
   ]
  },
  "prs": {
-  "total": 184,
-  "sin_revisar": 92,
-  "con_comentarios": 31,
-  "aprobados": 61,
+  "total": 182,
+  "sin_revisar": 91,
+  "con_comentarios": 29,
+  "aprobados": 62,
   "mergeados": [
    {
     "dia": "2026-12-09",
@@ -100,7 +100,7 @@
    },
    {
     "dia": "2026-12-16",
-    "n": 303
+    "n": 306
    }
   ]
  },
@@ -184,10 +184,7 @@
    "etapas": {
     "por_hacer": 6,
     "en_curso": 0,
-    "en_revision": 5,
-    "en_development": 0,
-    "en_qa": 0,
-    "hecho": 3
+    "hecho": 8
    }
   },
   {
@@ -196,10 +193,16 @@
    "etapas": {
     "por_hacer": 1,
     "en_curso": 1,
-    "en_revision": 13,
-    "en_development": 1,
-    "en_qa": 0,
-    "hecho": 3
+    "hecho": 17
+   }
+  },
+  {
+   "nombre": "Migración Aplicación web",
+   "madre": "AS-545",
+   "etapas": {
+    "por_hacer": 8,
+    "en_curso": 2,
+    "hecho": 1
    }
   }
  ]
