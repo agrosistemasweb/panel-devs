@@ -36,6 +36,19 @@ MODULOS = {
     "Fletes (piloto ClickUp)": "Fletes",
     "Sueldos (piloto ClickUp)": "Sueldos",
 }
+# Etiquetas del grupo «Modulo»: valen como módulo aunque el ticket esté en otro proyecto.
+GRUPO_MODULO = "Modulo"
+ETIQUETAS_MODULO = {
+    "Insumos": "Insumos",
+    "Contable": "Contable",
+    "Core / Contable": "Contable",
+    "Fletes": "Fletes",
+    "Sueldos": "Sueldos",
+    "Negocios y Cupos": "Negocios y Cupos",
+}
+# Trabajo que no es bug de módulo aunque lleve la etiqueta.
+PROYECTOS_SIN_BUGS = {"Seguridad", "Actualizaciones", "Generales Agrosys"}
+NOMBRES_MODULOS = list(dict.fromkeys([*MODULOS.values(), *ETIQUETAS_MODULO.values()]))
 REPO = "agrosistemasweb/agrosys"
 
 
@@ -67,7 +80,7 @@ query($equipos: [String!], $despues: String) {
       assignee { displayName }
       project { name }
       team { key }
-      labels { nodes { name } }
+      labels { nodes { name parent { name } } }
       parent { identifier }
       children(first: 1) { nodes { id } }
     }
@@ -91,6 +104,20 @@ def dueno(issue):
         if etiqueta["name"].lower() in ETIQUETA_DE:
             return ETIQUETA_DE[etiqueta["name"].lower()]
     return (issue.get("assignee") or {}).get("displayName")
+
+
+def modulo(issue):
+    if issue["team"]["key"] != "PMC":
+        return None
+    proyecto = (issue.get("project") or {}).get("name")
+    if proyecto in MODULOS:
+        return MODULOS[proyecto]
+    if proyecto in PROYECTOS_SIN_BUGS:
+        return None
+    for etiqueta in issue["labels"]["nodes"]:
+        if (etiqueta.get("parent") or {}).get("name") == GRUPO_MODULO and etiqueta["name"] in ETIQUETAS_MODULO:
+            return ETIQUETAS_MODULO[etiqueta["name"]]
+    return None
 
 
 def es_madre(issue):
@@ -148,7 +175,8 @@ def generar(clave_linear, token_github, ahora):
             continue
         estado = i["state"]["name"].lower()
         proyecto = (i.get("project") or {}).get("name")
-        es_bug = i["team"]["key"] == "PMC" and proyecto in MODULOS
+        mod = modulo(i)
+        es_bug = mod is not None
         quien = dueno(i)
         asignado = (i.get("assignee") or {}).get("displayName")
         if asignado in por_qa and estado not in ESTADOS_QA and estado not in ESTADOS_PROMOCION:
@@ -165,7 +193,7 @@ def generar(clave_linear, token_github, ahora):
         if estado in ESTADOS_DEV or estado in ESTADOS_PROMOCION:
             if i["team"]["key"] == "PMC":
                 if es_bug:
-                    bugs_modulo[MODULOS[proyecto]] += 1
+                    bugs_modulo[mod] += 1
                 else:
                     bugs_otros[proyecto or "Sin proyecto"] += 1
             if quien in por_dev:
@@ -223,7 +251,7 @@ def generar(clave_linear, token_github, ahora):
         "bugs": {
             "total": sum(bugs_modulo.values()),
             "bloqueados": bugs_bloqueados,
-            "modulos": [{"nombre": m, "n": bugs_modulo[m]} for m in MODULOS.values()],
+            "modulos": [{"nombre": m, "n": bugs_modulo[m]} for m in NOMBRES_MODULOS],
             "otros": [{"nombre": n, "n": c} for n, c in otros],
         },
         "devs": devs,
