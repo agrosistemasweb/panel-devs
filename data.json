@@ -1,21 +1,21 @@
 {
- "actualizado": "2026-12-16T17:26:10+00:00",
+ "actualizado": "2026-12-16T17:28:51+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
-  "total": 162,
+  "total": 164,
   "bloqueados": 55,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 38
+    "n": 40
    },
    {
     "nombre": "Contable",
-    "n": 82
+    "n": 83
    },
    {
     "nombre": "Insumos",
-    "n": 35
+    "n": 34
    },
    {
     "nombre": "Fletes",
@@ -33,7 +33,7 @@
   "otros": [
    {
     "nombre": "Reglas UI",
-    "n": 43
+    "n": 45
    },
    {
     "nombre": "Seguridad",
@@ -49,7 +49,7 @@
    },
    {
     "nombre": "Negocios y Cupos (piloto ClickUp)",
-    "n": 3
+    "n": 4
    },
    {
     "nombre": "Sin proyecto",
@@ -75,7 +75,7 @@
    "en_development": 0,
    "bugs": 1,
    "revision": 0,
-   "prs": 71,
+   "prs": 69,
    "borradores": 2,
    "grupos": [
     {
@@ -195,7 +195,7 @@
    "en_development": 0,
    "bugs": 5,
    "revision": 0,
-   "prs": 7,
+   "prs": 6,
    "borradores": 19,
    "grupos": [
     {
@@ -245,13 +245,13 @@
   {
    "nombre": "Matías Gummá",
    "ini": "MG",
-   "total": 87,
+   "total": 93,
    "todo": 45,
    "en_curso": 0,
-   "en_development": 42,
-   "bugs": 46,
-   "revision": 514,
-   "prs": 0,
+   "en_development": 48,
+   "bugs": 49,
+   "revision": 508,
+   "prs": 1,
    "borradores": 0,
    "grupos": [
     {
@@ -303,6 +303,14 @@
      ]
     },
     {
+     "madre": "PMC-1808",
+     "tickets": [
+      "PMC-3508",
+      "PMC-3509",
+      "PMC-3510"
+     ]
+    },
+    {
      "madre": "PMC-1345",
      "tickets": [
       "PMC-2006",
@@ -331,13 +339,6 @@
      ]
     },
     {
-     "madre": "PMC-1808",
-     "tickets": [
-      "PMC-3509",
-      "PMC-3510"
-     ]
-    },
-    {
      "madre": "PMC-1884",
      "tickets": [
       "PMC-3589",
@@ -362,6 +363,12 @@
      "madre": "AS-545",
      "tickets": [
       "AS-596"
+     ]
+    },
+    {
+     "madre": "PMC-11",
+     "tickets": [
+      "PMC-79"
      ]
     },
     {
@@ -419,6 +426,12 @@
      ]
     },
     {
+     "madre": "PMC-1766",
+     "tickets": [
+      "PMC-3442"
+     ]
+    },
+    {
      "madre": "PMC-1789",
      "tickets": [
       "PMC-3548"
@@ -467,6 +480,12 @@
      ]
     },
     {
+     "madre": "PMC-436",
+     "tickets": [
+      "PMC-3639"
+     ]
+    },
+    {
      "madre": "PMC-438",
      "tickets": [
       "PMC-3627"
@@ -486,6 +505,8 @@
       "PMC-1430",
       "PMC-1443",
       "PMC-2153",
+      "PMC-2189",
+      "PMC-2211",
       "PMC-2243",
       "PMC-2246",
       "PMC-2251",
@@ -517,7 +538,7 @@
    "en_development": 0,
    "bugs": 38,
    "revision": 0,
-   "prs": 87,
+   "prs": 85,
    "borradores": 0,
    "grupos": [
     {
@@ -673,13 +694,13 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 84,
+   "total": 83,
    "todo": 72,
-   "en_curso": 12,
+   "en_curso": 11,
    "en_development": 0,
-   "bugs": 67,
-   "revision": 1,
-   "prs": 115,
+   "bugs": 66,
+   "revision": 2,
+   "prs": 114,
    "borradores": 0,
    "grupos": [
     {
@@ -823,12 +844,6 @@
      "madre": "PMC-1347",
      "tickets": [
       "PMC-2017"
-     ]
-    },
-    {
-     "madre": "PMC-1353",
-     "tickets": [
-      "PMC-3561"
      ]
     },
     {
@@ -981,12 +996,12 @@
   }
  ],
  "prs": {
-  "abiertos": 304,
+  "abiertos": 299,
   "borradores": 25,
-  "sin_revisar": 160,
+  "sin_revisar": 161,
   "con_comentarios": 59,
-  "aprobados": 85,
-  "mergeados_7d": 385,
+  "aprobados": 79,
+  "mergeados_7d": 351,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-02",
@@ -1046,10 +1061,10 @@
    },
    {
     "dia": "2026-12-16",
-    "n": 62
+    "n": 68
    }
   ],
-  "a_staging_7d": 5
+  "a_staging_7d": 4
  },
  "qa": [
   {
@@ -1057,7 +1072,7 @@
    "ini": "LM",
    "listo": 184,
    "en_qa": 22,
-   "por_entrar": 42,
+   "por_entrar": 48,
    "pendientes": 1,
    "bloqueados": 30
   }
