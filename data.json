@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-16T16:17:20+00:00",
+ "actualizado": "2026-12-16T16:20:06+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
-  "total": 142,
+  "total": 150,
   "bloqueados": 49,
   "modulos": [
    {
@@ -11,19 +11,23 @@
    },
    {
     "nombre": "Contable",
-    "n": 76
+    "n": 77
    },
    {
     "nombre": "Insumos",
-    "n": 34
+    "n": 35
    },
    {
     "nombre": "Fletes",
-    "n": 0
+    "n": 2
    },
    {
     "nombre": "Sueldos",
-    "n": 1
+    "n": 3
+   },
+   {
+    "nombre": "Negocios y Cupos",
+    "n": 2
    }
   ],
   "otros": [
@@ -41,26 +45,22 @@
    },
    {
     "nombre": "Generales Agrosys",
-    "n": 11
-   },
-   {
-    "nombre": "Deploy",
-    "n": 7
+    "n": 10
    },
    {
     "nombre": "Negocios y Cupos (piloto ClickUp)",
-    "n": 5
+    "n": 3
    },
    {
     "nombre": "Sin proyecto",
     "n": 2
    },
    {
-    "nombre": "Bugs VB6",
-    "n": 1
+    "nombre": "Deploy",
+    "n": 2
    },
    {
-    "nombre": "Automation QA",
+    "nombre": "Bugs VB6",
     "n": 1
    }
   ]
@@ -70,7 +70,7 @@
    "nombre": "Facundo Martín",
    "ini": "FM",
    "total": 66,
-   "bugs": 0,
+   "bugs": 1,
    "bloqueados": 1,
    "revision": 0,
    "prs": 74,
@@ -189,12 +189,12 @@
    "nombre": "Ignacio Martín",
    "ini": "IM",
    "total": 12,
-   "bugs": 3,
+   "bugs": 5,
    "bloqueados": 1,
    "revision": 0,
-   "prs": 9,
+   "prs": 8,
    "borradores": 19,
-   "mergeados": 31,
+   "mergeados": 32,
    "grupos": [
     {
      "madre": "AS-545",
@@ -615,12 +615,12 @@
    "nombre": "Pablo Muller",
    "ini": "PM",
    "total": 86,
-   "bugs": 64,
+   "bugs": 69,
    "bloqueados": 19,
    "revision": 17,
-   "prs": 119,
+   "prs": 118,
    "borradores": 0,
-   "mergeados": 179,
+   "mergeados": 180,
    "grupos": [
     {
      "madre": "PMC-1798",
@@ -908,7 +908,7 @@
   {
    "nombre": "Tiago Roccatagliata",
    "ini": "TR",
-   "total": 13,
+   "total": 12,
    "bugs": 3,
    "bloqueados": 15,
    "revision": 14,
@@ -932,12 +932,6 @@
      ]
     },
     {
-     "madre": "PMC-1661",
-     "tickets": [
-      "PMC-2604"
-     ]
-    },
-    {
      "madre": "PMC-399",
      "tickets": [
       "PMC-978"
@@ -958,12 +952,12 @@
   }
  ],
  "prs": {
-  "abiertos": 321,
+  "abiertos": 319,
   "borradores": 23,
   "sin_revisar": 206,
-  "con_comentarios": 67,
-  "aprobados": 48,
-  "mergeados_7d": 354,
+  "con_comentarios": 56,
+  "aprobados": 57,
+  "mergeados_7d": 356,
   "a_staging_7d": 5
  },
  "qa": [
