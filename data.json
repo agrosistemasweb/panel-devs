@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-16T14:33:43+00:00",
+ "actualizado": "2026-12-16T14:44:45+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
-  "total": 58,
-  "bloqueados": 45,
+  "total": 59,
+  "bloqueados": 46,
   "modulos": [
    {
     "nombre": "Granos",
@@ -11,7 +11,7 @@
    },
    {
     "nombre": "Contable",
-    "n": 28
+    "n": 29
    },
    {
     "nombre": "Insumos",
@@ -29,7 +29,7 @@
   "otros": [
    {
     "nombre": "Seguridad",
-    "n": 55
+    "n": 53
    },
    {
     "nombre": "Reglas UI",
@@ -49,7 +49,7 @@
    },
    {
     "nombre": "Sin proyecto",
-    "n": 4
+    "n": 3
    },
    {
     "nombre": "Backlog de bugs",
@@ -65,13 +65,13 @@
   {
    "nombre": "Facundo Martín",
    "ini": "FM",
-   "total": 62,
-   "bugs": 1,
-   "bloqueados": 0,
+   "total": 61,
+   "bugs": 0,
+   "bloqueados": 1,
    "revision": 0,
-   "prs": 75,
+   "prs": 73,
    "borradores": 0,
-   "mergeados": 38,
+   "mergeados": 39,
    "grupos": [
     {
      "madre": "AS-282",
@@ -109,12 +109,6 @@
      "madre": "PMC-2331",
      "tickets": [
       "PMC-3374"
-     ]
-    },
-    {
-     "madre": "PMC-358",
-     "tickets": [
-      "PMC-733"
      ]
     },
     {
@@ -367,13 +361,13 @@
   {
    "nombre": "Matías Martín",
    "ini": "MM",
-   "total": 30,
+   "total": 28,
    "bugs": 6,
    "bloqueados": 0,
    "revision": 96,
-   "prs": 94,
+   "prs": 93,
    "borradores": 0,
-   "mergeados": 15,
+   "mergeados": 16,
    "grupos": [
     {
      "madre": "PMC-1774",
@@ -384,10 +378,8 @@
     {
      "madre": null,
      "tickets": [
-      "PMC-2243",
       "PMC-2245",
       "PMC-2246",
-      "PMC-2250",
       "PMC-2251",
       "PMC-2253",
       "PMC-2258",
@@ -420,7 +412,7 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 22,
+   "total": 21,
    "bugs": 12,
    "bloqueados": 19,
    "revision": 17,
@@ -525,7 +517,6 @@
      "tickets": [
       "PMC-2265",
       "PMC-2276",
-      "PMC-3565",
       "PMC-3597",
       "PMC-3628"
      ]
@@ -535,8 +526,8 @@
   {
    "nombre": "Tiago Roccatagliata",
    "ini": "TR",
-   "total": 20,
-   "bugs": 2,
+   "total": 21,
+   "bugs": 3,
    "bloqueados": 13,
    "revision": 1,
    "prs": 10,
@@ -564,6 +555,12 @@
      ]
     },
     {
+     "madre": "PMC-443",
+     "tickets": [
+      "PMC-1106"
+     ]
+    },
+    {
      "madre": null,
      "tickets": [
       "PMC-2242",
@@ -587,22 +584,22 @@
   }
  ],
  "prs": {
-  "abiertos": 309,
+  "abiertos": 306,
   "borradores": 23,
   "sin_revisar": 209,
   "con_comentarios": 49,
-  "aprobados": 51,
-  "mergeados_7d": 347,
+  "aprobados": 48,
+  "mergeados_7d": 349,
   "a_staging_7d": 5
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 305,
+   "listo": 265,
    "en_qa": 88,
    "por_entrar": 27,
-   "pendientes": 25,
+   "pendientes": 27,
    "bloqueados": 27
   }
  ],
