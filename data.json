@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-16T19:25:28+00:00",
+ "actualizado": "2026-12-16T19:37:49+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
-  "total": 57,
+  "total": 53,
   "bloqueados": 60,
-  "en_development": 156,
+  "en_development": 233,
   "sin_dev": 2,
   "modulos": [
    {
@@ -13,7 +13,7 @@
    },
    {
     "nombre": "Contable",
-    "n": 25
+    "n": 21
    },
    {
     "nombre": "Insumos",
@@ -39,7 +39,7 @@
    },
    {
     "nombre": "Seguridad",
-    "n": 35
+    "n": 34
    },
    {
     "nombre": "Actualizaciones",
@@ -67,28 +67,29 @@
   {
    "nombre": "Facundo Martín",
    "ini": "FM",
-   "total": 67,
-   "todo": 35,
+   "total": 69,
+   "todo": 37,
    "en_curso": 32,
    "en_development": 0,
    "bugs": 1,
    "revision": 0,
-   "prs": 64,
+   "prs": 63,
    "borradores": 3,
    "grupos": [
+    {
+     "madre": "AS-282",
+     "tickets": [
+      "AS-516",
+      "AS-517",
+      "AS-610"
+     ]
+    },
     {
      "madre": "PMC-2056",
      "tickets": [
       "PMC-3317",
       "PMC-3318",
       "PMC-3319"
-     ]
-    },
-    {
-     "madre": "AS-282",
-     "tickets": [
-      "AS-516",
-      "AS-517"
      ]
     },
     {
@@ -139,6 +140,7 @@
       "AS-562",
       "AS-593",
       "AS-594",
+      "AS-609",
       "PMC-1434",
       "PMC-2148",
       "PMC-2149",
@@ -226,9 +228,9 @@
    "total": 45,
    "todo": 45,
    "en_curso": 0,
-   "en_development": 163,
+   "en_development": 265,
    "bugs": 6,
-   "revision": 460,
+   "revision": 359,
    "prs": 0,
    "borradores": 0,
    "grupos": [
@@ -333,7 +335,7 @@
    "en_development": 0,
    "bugs": 27,
    "revision": 11,
-   "prs": 44,
+   "prs": 41,
    "borradores": 0,
    "grupos": [
     {
@@ -443,13 +445,13 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 33,
-   "todo": 22,
+   "total": 31,
+   "todo": 20,
    "en_curso": 11,
    "en_development": 0,
-   "bugs": 17,
-   "revision": 7,
-   "prs": 135,
+   "bugs": 15,
+   "revision": 11,
+   "prs": 134,
    "borradores": 0,
    "grupos": [
     {
@@ -512,12 +514,6 @@
      ]
     },
     {
-     "madre": "PMC-408",
-     "tickets": [
-      "PMC-1253"
-     ]
-    },
-    {
      "madre": "PMC-416",
      "tickets": [
       "PMC-1230"
@@ -527,12 +523,6 @@
      "madre": "PMC-442",
      "tickets": [
       "PMC-788"
-     ]
-    },
-    {
-     "madre": "PMC-443",
-     "tickets": [
-      "PMC-1106"
      ]
     },
     {
@@ -560,13 +550,13 @@
   {
    "nombre": "Tiago Roccatagliata",
    "ini": "TR",
-   "total": 13,
-   "todo": 10,
-   "en_curso": 3,
+   "total": 10,
+   "todo": 8,
+   "en_curso": 2,
    "en_development": 0,
-   "bugs": 4,
+   "bugs": 2,
    "revision": 0,
-   "prs": 21,
+   "prs": 13,
    "borradores": 4,
    "grupos": [
     {
@@ -584,21 +574,8 @@
      ]
     },
     {
-     "madre": "PMC-409",
-     "tickets": [
-      "PMC-852"
-     ]
-    },
-    {
-     "madre": "PMC-410",
-     "tickets": [
-      "PMC-972"
-     ]
-    },
-    {
      "madre": null,
      "tickets": [
-      "PMC-2249",
       "PMC-2265",
       "PMC-2268",
       "PMC-2272",
@@ -611,12 +588,12 @@
   }
  ],
  "prs": {
-  "abiertos": 266,
+  "abiertos": 253,
   "borradores": 26,
-  "sin_revisar": 161,
-  "con_comentarios": 39,
-  "aprobados": 66,
-  "mergeados_7d": 468,
+  "sin_revisar": 157,
+  "con_comentarios": 41,
+  "aprobados": 55,
+  "mergeados_7d": 484,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-02",
@@ -676,7 +653,7 @@
    },
    {
     "dia": "2026-12-16",
-    "n": 185
+    "n": 201
    }
   ],
   "a_staging_7d": 4
@@ -687,7 +664,7 @@
    "ini": "LM",
    "listo": 164,
    "en_qa": 22,
-   "por_entrar": 163,
+   "por_entrar": 265,
    "pendientes": 1,
    "bloqueados": 31
   }
