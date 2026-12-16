@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-16T16:55:10+00:00",
+ "actualizado": "2026-12-16T17:09:15+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
-  "total": 159,
+  "total": 164,
   "bloqueados": 49,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 35
+    "n": 40
    },
    {
     "nombre": "Contable",
@@ -247,9 +247,9 @@
    "bugs": 41,
    "bloqueados": 1,
    "revision": 385,
-   "prs": 3,
+   "prs": 0,
    "borradores": 0,
-   "mergeados": 59,
+   "mergeados": 63,
    "grupos": [
     {
      "madre": "PMC-2354",
@@ -653,8 +653,8 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 86,
-   "bugs": 69,
+   "total": 91,
+   "bugs": 74,
    "bloqueados": 19,
    "revision": 12,
    "prs": 112,
@@ -670,6 +670,16 @@
       "PMC-3674",
       "PMC-3675",
       "PMC-3676"
+     ]
+    },
+    {
+     "madre": "PMC-1800",
+     "tickets": [
+      "PMC-3677",
+      "PMC-3678",
+      "PMC-3679",
+      "PMC-3680",
+      "PMC-3681"
      ]
     },
     {
@@ -991,19 +1001,19 @@
   }
  ],
  "prs": {
-  "abiertos": 310,
+  "abiertos": 307,
   "borradores": 23,
-  "sin_revisar": 185,
-  "con_comentarios": 62,
+  "sin_revisar": 172,
+  "con_comentarios": 72,
   "aprobados": 63,
-  "mergeados_7d": 369,
+  "mergeados_7d": 373,
   "a_staging_7d": 5
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 179,
+   "listo": 176,
    "en_qa": 22,
    "por_entrar": 36,
    "pendientes": 1,
