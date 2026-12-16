@@ -1,17 +1,17 @@
 {
- "actualizado": "2026-12-16T18:27:46+00:00",
+ "actualizado": "2026-12-16T18:36:43+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
-  "total": 240,
-  "bloqueados": 56,
+  "total": 230,
+  "bloqueados": 57,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 67
+    "n": 79
    },
    {
     "nombre": "Contable",
-    "n": 124
+    "n": 102
    },
    {
     "nombre": "Insumos",
@@ -41,7 +41,7 @@
    },
    {
     "nombre": "Actualizaciones",
-    "n": 18
+    "n": 19
    },
    {
     "nombre": "Generales Agrosys",
@@ -246,12 +246,12 @@
   {
    "nombre": "Matías Gummá",
    "ini": "MG",
-   "total": 161,
+   "total": 178,
    "todo": 45,
    "en_curso": 0,
-   "en_development": 116,
-   "bugs": 114,
-   "revision": 453,
+   "en_development": 133,
+   "bugs": 130,
+   "revision": 436,
    "prs": 0,
    "borradores": 0,
    "grupos": [
@@ -289,6 +289,17 @@
      ]
     },
     {
+     "madre": "PMC-1696",
+     "tickets": [
+      "PMC-2704",
+      "PMC-2837",
+      "PMC-2938",
+      "PMC-2989",
+      "PMC-3245",
+      "PMC-3633"
+     ]
+    },
+    {
      "madre": "PMC-1747",
      "tickets": [
       "PMC-3405",
@@ -321,13 +332,13 @@
      ]
     },
     {
-     "madre": "PMC-1696",
+     "madre": "PMC-1774",
      "tickets": [
-      "PMC-2704",
-      "PMC-2837",
-      "PMC-2938",
-      "PMC-3245",
-      "PMC-3633"
+      "PMC-3497",
+      "PMC-3501",
+      "PMC-3503",
+      "PMC-3505",
+      "PMC-3506"
      ]
     },
     {
@@ -338,6 +349,15 @@
       "PMC-3295",
       "PMC-3589",
       "PMC-3592"
+     ]
+    },
+    {
+     "madre": "PMC-1796",
+     "tickets": [
+      "PMC-3534",
+      "PMC-3535",
+      "PMC-3536",
+      "PMC-3537"
      ]
     },
     {
@@ -382,6 +402,14 @@
      ]
     },
     {
+     "madre": "PMC-1789",
+     "tickets": [
+      "PMC-3546",
+      "PMC-3548",
+      "PMC-3549"
+     ]
+    },
+    {
      "madre": "PMC-1345",
      "tickets": [
       "PMC-2006",
@@ -417,17 +445,17 @@
      ]
     },
     {
+     "madre": "PMC-1764",
+     "tickets": [
+      "PMC-3424",
+      "PMC-3425"
+     ]
+    },
+    {
      "madre": "PMC-1773",
      "tickets": [
       "PMC-3532",
       "PMC-3533"
-     ]
-    },
-    {
-     "madre": "PMC-1774",
-     "tickets": [
-      "PMC-3501",
-      "PMC-3505"
      ]
     },
     {
@@ -445,10 +473,24 @@
      ]
     },
     {
+     "madre": "PMC-345",
+     "tickets": [
+      "PMC-3595",
+      "PMC-3596"
+     ]
+    },
+    {
      "madre": "PMC-358",
      "tickets": [
       "PMC-2583",
       "PMC-3619"
+     ]
+    },
+    {
+     "madre": "PMC-369",
+     "tickets": [
+      "PMC-3599",
+      "PMC-3636"
      ]
     },
     {
@@ -545,6 +587,12 @@
      ]
     },
     {
+     "madre": "PMC-1754",
+     "tickets": [
+      "PMC-3445"
+     ]
+    },
+    {
      "madre": "PMC-1765",
      "tickets": [
       "PMC-3467"
@@ -557,21 +605,9 @@
      ]
     },
     {
-     "madre": "PMC-1789",
-     "tickets": [
-      "PMC-3548"
-     ]
-    },
-    {
      "madre": "PMC-1794",
      "tickets": [
       "PMC-3538"
-     ]
-    },
-    {
-     "madre": "PMC-1796",
-     "tickets": [
-      "PMC-3535"
      ]
     },
     {
@@ -620,12 +656,6 @@
      "madre": "PMC-352",
      "tickets": [
       "PMC-783"
-     ]
-    },
-    {
-     "madre": "PMC-369",
-     "tickets": [
-      "PMC-3636"
      ]
     },
     {
@@ -696,8 +726,10 @@
       "PMC-2290",
       "PMC-2294",
       "PMC-2300",
+      "PMC-2455",
       "PMC-2470",
       "PMC-2472",
+      "PMC-2523",
       "PMC-2531",
       "PMC-2532",
       "PMC-2584",
@@ -722,7 +754,7 @@
    "en_development": 0,
    "bugs": 38,
    "revision": 0,
-   "prs": 54,
+   "prs": 42,
    "borradores": 0,
    "grupos": [
     {
@@ -878,13 +910,13 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 90,
-   "todo": 79,
+   "total": 64,
+   "todo": 53,
    "en_curso": 11,
    "en_development": 0,
-   "bugs": 73,
-   "revision": 0,
-   "prs": 113,
+   "bugs": 47,
+   "revision": 25,
+   "prs": 108,
    "borradores": 0,
    "grupos": [
     {
@@ -892,40 +924,9 @@
      "tickets": [
       "PMC-1193",
       "PMC-2580",
-      "PMC-3648",
-      "PMC-3651",
-      "PMC-3656",
       "PMC-3692",
       "PMC-3693",
       "PMC-3695"
-     ]
-    },
-    {
-     "madre": "PMC-376",
-     "tickets": [
-      "PMC-3646",
-      "PMC-3662",
-      "PMC-613",
-      "PMC-618",
-      "PMC-638"
-     ]
-    },
-    {
-     "madre": "PMC-336",
-     "tickets": [
-      "PMC-3644",
-      "PMC-3645",
-      "PMC-3690",
-      "PMC-3691"
-     ]
-    },
-    {
-     "madre": "PMC-390",
-     "tickets": [
-      "PMC-3652",
-      "PMC-3653",
-      "PMC-3654",
-      "PMC-3668"
      ]
     },
     {
@@ -953,19 +954,11 @@
      ]
     },
     {
-     "madre": "PMC-379",
+     "madre": "PMC-376",
      "tickets": [
-      "PMC-3663",
-      "PMC-3665",
-      "PMC-3666"
-     ]
-    },
-    {
-     "madre": "PMC-402",
-     "tickets": [
-      "PMC-1195",
-      "PMC-3647",
-      "PMC-3684"
+      "PMC-613",
+      "PMC-618",
+      "PMC-638"
      ]
     },
     {
@@ -997,31 +990,17 @@
      ]
     },
     {
-     "madre": "PMC-386",
+     "madre": "PMC-336",
      "tickets": [
-      "PMC-3661",
-      "PMC-3664"
+      "PMC-3690",
+      "PMC-3691"
      ]
     },
     {
-     "madre": "PMC-388",
+     "madre": "PMC-402",
      "tickets": [
-      "PMC-3650",
-      "PMC-3660"
-     ]
-    },
-    {
-     "madre": "PMC-399",
-     "tickets": [
-      "PMC-3655",
-      "PMC-3669"
-     ]
-    },
-    {
-     "madre": "PMC-400",
-     "tickets": [
-      "PMC-3657",
-      "PMC-3694"
+      "PMC-1195",
+      "PMC-3684"
      ]
     },
     {
@@ -1034,12 +1013,6 @@
      "madre": "PMC-1648",
      "tickets": [
       "PMC-1649"
-     ]
-    },
-    {
-     "madre": "PMC-1713",
-     "tickets": [
-      "PMC-3667"
      ]
     },
     {
@@ -1109,9 +1082,9 @@
      ]
     },
     {
-     "madre": "PMC-404",
+     "madre": "PMC-400",
      "tickets": [
-      "PMC-3658"
+      "PMC-3694"
      ]
     },
     {
@@ -1121,21 +1094,9 @@
      ]
     },
     {
-     "madre": "PMC-409",
-     "tickets": [
-      "PMC-3659"
-     ]
-    },
-    {
      "madre": "PMC-416",
      "tickets": [
       "PMC-1230"
-     ]
-    },
-    {
-     "madre": "PMC-441",
-     "tickets": [
-      "PMC-3649"
      ]
     },
     {
@@ -1231,12 +1192,12 @@
   }
  ],
  "prs": {
-  "abiertos": 256,
+  "abiertos": 239,
   "borradores": 26,
-  "sin_revisar": 150,
-  "con_comentarios": 39,
-  "aprobados": 67,
-  "mergeados_7d": 431,
+  "sin_revisar": 143,
+  "con_comentarios": 38,
+  "aprobados": 58,
+  "mergeados_7d": 449,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-02",
@@ -1296,7 +1257,7 @@
    },
    {
     "dia": "2026-12-16",
-    "n": 148
+    "n": 166
    }
   ],
   "a_staging_7d": 4
@@ -1305,9 +1266,9 @@
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 162,
+   "listo": 160,
    "en_qa": 22,
-   "por_entrar": 116,
+   "por_entrar": 133,
    "pendientes": 1,
    "bloqueados": 31
   }
