@@ -23,13 +23,15 @@ ARREGLADO = ESTADOS_REVISION | ESTADOS_PROMOCION | set(ESTADOS_QA)
 OBJETIVOS = [
     {"nombre": "Conciliación bancaria automática", "madre": "AS-316"},
     {"nombre": "Carga de comprobantes automática", "madre": "AS-254"},
+    {"nombre": "Migración Aplicación web", "madre": "AS-545"},
 ]
 # Decisiones y notas de la revisión del diseño: no son trabajo a seguir.
 ETIQUETAS_NOTA = {"lámina", "decisión"}
+# Con la PR subida el trabajo está hecho: de In Review en adelante cuenta como hecho.
 ETAPAS = {
     "backlog": "por_hacer", "todo": "por_hacer", "blocked": "por_hacer",
-    "in progress": "en_curso", "in review": "en_revision", "in development": "en_development",
-    "ready for qa": "en_qa", "in qa": "en_qa", "done": "hecho",
+    "in progress": "en_curso",
+    "in review": "hecho", "in development": "hecho", "ready for qa": "hecho", "in qa": "hecho", "done": "hecho",
 }
 
 Q_MOVIMIENTOS = """
