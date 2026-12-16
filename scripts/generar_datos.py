@@ -231,7 +231,8 @@ def generar(clave_linear, token_github, ahora):
                 por_qa[asignado][ESTADOS_QA[estado]] += 1
 
     abiertos = buscar_prs(token_github, f"repo:{REPO} is:pr is:open")
-    desde = (ahora - timedelta(days=7)).strftime("%Y-%m-%d")
+    # Siete días con hoy incluido, hora argentina: igual que las últimas 7 barras del gráfico.
+    desde = (ahora.astimezone(ARGENTINA) - timedelta(days=6)).strftime("%Y-%m-%dT00:00:00-03:00")
     mergeados = buscar_prs(token_github, f"repo:{REPO} is:pr is:merged merged:>={desde}")
 
     prs_autor, borradores_autor, revision = Counter(), Counter(), Counter()
