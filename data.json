@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T15:24:55+00:00",
+ "actualizado": "2026-12-16T15:36:04+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
   "total": 131,
@@ -28,12 +28,12 @@
   ],
   "otros": [
    {
-    "nombre": "Seguridad",
-    "n": 43
-   },
-   {
     "nombre": "Reglas UI",
     "n": 42
+   },
+   {
+    "nombre": "Seguridad",
+    "n": 36
    },
    {
     "nombre": "Actualizaciones",
@@ -229,13 +229,13 @@
   {
    "nombre": "Matías Gummá",
    "ini": "MG",
-   "total": 68,
+   "total": 69,
    "bugs": 32,
    "bloqueados": 1,
    "revision": 386,
    "prs": 1,
    "borradores": 0,
-   "mergeados": 53,
+   "mergeados": 55,
    "grupos": [
     {
      "madre": "PMC-2354",
@@ -408,6 +408,7 @@
       "PMC-1423",
       "PMC-1430",
       "PMC-1443",
+      "PMC-2243",
       "PMC-2246",
       "PMC-2251",
       "PMC-2253",
@@ -814,11 +815,11 @@
   {
    "nombre": "Tiago Roccatagliata",
    "ini": "TR",
-   "total": 19,
+   "total": 11,
    "bugs": 3,
    "bloqueados": 15,
-   "revision": 10,
-   "prs": 20,
+   "revision": 14,
+   "prs": 24,
    "borradores": 4,
    "mergeados": 32,
    "grupos": [
@@ -852,37 +853,29 @@
     {
      "madre": null,
      "tickets": [
-      "PMC-2245",
       "PMC-2249",
-      "PMC-2259",
-      "PMC-2261",
-      "PMC-2262",
-      "PMC-2263",
-      "PMC-2264",
       "PMC-2268",
       "PMC-2272",
-      "PMC-2581",
-      "PMC-3640",
-      "PMC-3641"
+      "PMC-2581"
      ]
     }
    ]
   }
  ],
  "prs": {
-  "abiertos": 315,
+  "abiertos": 319,
   "borradores": 23,
-  "sin_revisar": 201,
+  "sin_revisar": 205,
   "con_comentarios": 66,
   "aprobados": 48,
-  "mergeados_7d": 350,
+  "mergeados_7d": 352,
   "a_staging_7d": 5
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 185,
+   "listo": 183,
    "en_qa": 22,
    "por_entrar": 27,
    "pendientes": 1,
