@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-16T19:39:31+00:00",
+ "actualizado": "2026-12-16T19:44:32+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
-  "total": 53,
-  "bloqueados": 60,
+  "total": 52,
+  "bloqueados": 61,
   "en_development": 248,
   "sin_dev": 2,
   "modulos": [
@@ -13,7 +13,7 @@
    },
    {
     "nombre": "Contable",
-    "n": 21
+    "n": 20
    },
    {
     "nombre": "Insumos",
@@ -451,7 +451,7 @@
    "en_development": 0,
    "bugs": 15,
    "revision": 11,
-   "prs": 133,
+   "prs": 135,
    "borradores": 0,
    "grupos": [
     {
@@ -550,11 +550,11 @@
   {
    "nombre": "Tiago Roccatagliata",
    "ini": "TR",
-   "total": 10,
-   "todo": 8,
+   "total": 9,
+   "todo": 7,
    "en_curso": 2,
    "en_development": 0,
-   "bugs": 2,
+   "bugs": 1,
    "revision": 0,
    "prs": 13,
    "borradores": 4,
@@ -580,17 +580,16 @@
       "PMC-2268",
       "PMC-2272",
       "PMC-2276",
-      "PMC-2581",
-      "PMC-474"
+      "PMC-2581"
      ]
     }
    ]
   }
  ],
  "prs": {
-  "abiertos": 252,
+  "abiertos": 254,
   "borradores": 26,
-  "sin_revisar": 154,
+  "sin_revisar": 156,
   "con_comentarios": 43,
   "aprobados": 55,
   "mergeados_7d": 484,
