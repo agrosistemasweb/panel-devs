@@ -1,0 +1,206 @@
+{
+ "actualizado": "2026-12-16T20:17:27+00:00",
+ "linear": "https://linear.app/means-os/issue/",
+ "bugs": {
+  "total": 48,
+  "modulos": [
+   {
+    "nombre": "Granos",
+    "n": 6
+   },
+   {
+    "nombre": "Contable",
+    "n": 21
+   },
+   {
+    "nombre": "Insumos",
+    "n": 14
+   },
+   {
+    "nombre": "Fletes",
+    "n": 2
+   },
+   {
+    "nombre": "Sueldos",
+    "n": 2
+   },
+   {
+    "nombre": "Negocios y Cupos",
+    "n": 3
+   }
+  ],
+  "arreglados": [
+   {
+    "dia": "2026-12-09",
+    "n": null
+   },
+   {
+    "dia": "2026-12-10",
+    "n": null
+   },
+   {
+    "dia": "2026-12-11",
+    "n": null
+   },
+   {
+    "dia": "2026-12-12",
+    "n": null
+   },
+   {
+    "dia": "2026-12-13",
+    "n": null
+   },
+   {
+    "dia": "2026-12-14",
+    "n": 85
+   },
+   {
+    "dia": "2026-12-15",
+    "n": 192
+   },
+   {
+    "dia": "2026-12-16",
+    "n": 154
+   }
+  ]
+ },
+ "prs": {
+  "total": 269,
+  "sin_revisar": 173,
+  "con_comentarios": 41,
+  "aprobados": 55,
+  "mergeados": [
+   {
+    "dia": "2026-12-09",
+    "n": 40
+   },
+   {
+    "dia": "2026-12-10",
+    "n": 58
+   },
+   {
+    "dia": "2026-12-11",
+    "n": 59
+   },
+   {
+    "dia": "2026-12-12",
+    "n": 21
+   },
+   {
+    "dia": "2026-12-13",
+    "n": 19
+   },
+   {
+    "dia": "2026-12-14",
+    "n": 55
+   },
+   {
+    "dia": "2026-12-15",
+    "n": 71
+   },
+   {
+    "dia": "2026-12-16",
+    "n": 211
+   }
+  ]
+ },
+ "qa": {
+  "total": 218,
+  "listo": 196,
+  "en_qa": 22,
+  "aprobados": [
+   {
+    "dia": "2026-12-09",
+    "n": null
+   },
+   {
+    "dia": "2026-12-10",
+    "n": null
+   },
+   {
+    "dia": "2026-12-11",
+    "n": null
+   },
+   {
+    "dia": "2026-12-12",
+    "n": null
+   },
+   {
+    "dia": "2026-12-13",
+    "n": null
+   },
+   {
+    "dia": "2026-12-14",
+    "n": 159
+   },
+   {
+    "dia": "2026-12-15",
+    "n": 186
+   },
+   {
+    "dia": "2026-12-16",
+    "n": 224
+   }
+  ],
+  "devueltos": [
+   {
+    "dia": "2026-12-09",
+    "n": null
+   },
+   {
+    "dia": "2026-12-10",
+    "n": null
+   },
+   {
+    "dia": "2026-12-11",
+    "n": null
+   },
+   {
+    "dia": "2026-12-12",
+    "n": null
+   },
+   {
+    "dia": "2026-12-13",
+    "n": null
+   },
+   {
+    "dia": "2026-12-14",
+    "n": 25
+   },
+   {
+    "dia": "2026-12-15",
+    "n": 31
+   },
+   {
+    "dia": "2026-12-16",
+    "n": 28
+   }
+  ]
+ },
+ "objetivos": [
+  {
+   "nombre": "Conciliación bancaria automática",
+   "madre": "AS-316",
+   "etapas": {
+    "por_hacer": 6,
+    "en_curso": 0,
+    "en_revision": 5,
+    "en_development": 0,
+    "en_qa": 0,
+    "hecho": 3
+   }
+  },
+  {
+   "nombre": "Carga de comprobantes automática",
+   "madre": "AS-254",
+   "etapas": {
+    "por_hacer": 1,
+    "en_curso": 1,
+    "en_revision": 13,
+    "en_development": 1,
+    "en_qa": 0,
+    "hecho": 3
+   }
+  }
+ ]
+}
