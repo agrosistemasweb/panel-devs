@@ -27,7 +27,7 @@ ESTADOS_EN_CURSO = {"en curso", "in progress"}
 ESTADOS_DEV = ESTADOS_TODO | ESTADOS_EN_CURSO
 ESTADOS_BLOQUEADO = {"blockeada", "blocked"}
 ESTADOS_REVISION = {"in review"}
-# Mergeado en development, falta staging: lo sube Matías Gummá, cuenta para él.
+# Mergeado en development, falta staging: lo sube Matías Gummá. Se le muestra aparte, no suma a su Total.
 ESTADOS_PROMOCION = {"in development"}
 RESPONSABLE_PROMOCION = "matiasgumma"
 ESTADOS_QA = {"listo para qa": "listo", "en qa": "en_qa", "ready for qa": "listo", "in qa": "en_qa"}
@@ -205,19 +205,19 @@ def generar(clave_linear, token_github, ahora):
             fuera[quien or "Sin asignar"] += 1
         if estado in ESTADOS_PROMOCION:
             por_entrar_qa += 1
-            quien = RESPONSABLE_PROMOCION
         if estado in ESTADOS_DEV or estado in ESTADOS_PROMOCION:
             if i["team"]["key"] == "PMC":
                 if es_bug:
                     bugs_modulo[mod] += 1
                 else:
                     bugs_otros[proyecto or "Sin proyecto"] += 1
-            if quien in por_dev:
+            if estado in ESTADOS_PROMOCION:
+                por_dev[RESPONSABLE_PROMOCION]["en_development"] += 1
+            elif quien in por_dev:
                 d = por_dev[quien]
                 d["total"] += 1
                 d["todo"] += estado in ESTADOS_TODO
                 d["en_curso"] += estado in ESTADOS_EN_CURSO
-                d["en_development"] += estado in ESTADOS_PROMOCION
                 d["bugs"] += es_bug
                 d["grupos"][(i.get("parent") or {}).get("identifier")].append(i["identifier"])
         elif estado in ESTADOS_BLOQUEADO:

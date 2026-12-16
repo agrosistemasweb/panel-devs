@@ -293,11 +293,11 @@ function render() {
     </div>
   </section>
 
-  <p class="nota como entra">Cómo se cuenta. Linear, equipos Agrosys y Agrosys Módulos. Total = lo que le falta hacer al dev: To Do más In Progress; Backlog no entra. In Development (mergeado en development, falta staging) cuenta en el Total de Matías Gummá, que lo sube a staging, y se aclara debajo del número. Los tickets en Blocked no suman al Total ni a Bugs de Agrosys. In Review = tickets en revisión asignados al dev (el revisor), aparte del Total. Duplicate no cuenta. Bugs de Agrosys = Agrosys Módulos, proyectos Granos, Contable, Insumos, Fletes y Sueldos, o cualquier ticket con una etiqueta del grupo «Modulo» (incluye Negocios y Cupos), de cualquier dev; Seguridad, Actualizaciones y Generales Agrosys no entran. Una tarea madre no cuenta: cuentan sus hijos. Al tocar un dev se ven sus tickets agrupados por tarea madre; cada uno abre en Linear. «sin usuario: Tiago Roccatagliata» cuenta para Tiago. PRs: repo agrosys, abiertos y sin borradores. Con comentarios = tiene una revisión o un comentario de otra persona y todavía no está aprobado. Mergeados por día = PRs del repo agrosys mergeados a cualquier rama, en hora argentina.</p>`;
+  <p class="nota como entra">Cómo se cuenta. Linear, equipos Agrosys y Agrosys Módulos. Total = lo que le falta hacer al dev: To Do más In Progress; Backlog no entra. In Development (mergeado en development, falta staging) no suma al Total ni a los Bugs de la tabla: se muestra aparte, debajo del Total de Matías Gummá, que lo sube a staging. Sí cuenta en la tarjeta de Bugs de Agrosys. Los tickets en Blocked no suman al Total ni a Bugs de Agrosys. In Review = tickets en revisión asignados al dev (el revisor), aparte del Total. Duplicate no cuenta. Bugs de Agrosys = Agrosys Módulos, proyectos Granos, Contable, Insumos, Fletes y Sueldos, o cualquier ticket con una etiqueta del grupo «Modulo» (incluye Negocios y Cupos), de cualquier dev; Seguridad, Actualizaciones y Generales Agrosys no entran. Una tarea madre no cuenta: cuentan sus hijos. Al tocar un dev se ven sus tickets agrupados por tarea madre; cada uno abre en Linear. «sin usuario: Tiago Roccatagliata» cuenta para Tiago. PRs: repo agrosys, abiertos y sin borradores. Con comentarios = tiene una revisión o un comentario de otra persona y todavía no está aprobado. Mergeados por día = PRs del repo agrosys mergeados a cualquier rama, en hora argentina.</p>`;
 
   const lista = $('#lista');
   d.devs.forEach((dev, i) => lista.append(filaDev(dev, i)));
-  lista.insertAdjacentHTML('beforeend', `<div class="pie"><div>Total devs</div><div class="tot">${numero(tot('total'), 'tt')}${tot('en_development') ? `<span class="borr">incluye ${tot('en_development')} en development</span>` : ''}</div><div>${tot('todo')}</div><div>${tot('en_curso')}</div><div>${tot('bugs')}</div><div class="col-rev">${tot('revision')}</div><div class="col-prs">${tot('prs')}</div><div class="col-obj"></div></div>`);
+  lista.insertAdjacentHTML('beforeend', `<div class="pie"><div>Total devs</div><div class="tot">${numero(tot('total'), 'tt')}${tot('en_development') ? `<span class="borr">+ ${tot('en_development')} para subir a staging</span>` : ''}</div><div>${tot('todo')}</div><div>${tot('en_curso')}</div><div>${tot('bugs')}</div><div class="col-rev">${tot('revision')}</div><div class="col-prs">${tot('prs')}</div><div class="col-obj"></div></div>`);
 }
 
 function graficoMerges(dias) {
@@ -334,7 +334,7 @@ function filaDev(dev, i) {
   fila.className = 'dev';
   fila.setAttribute('aria-expanded', abiertos.has(dev.nombre));
   const borr = dev.borradores ? `<span class="borr">+${dev.borradores} borr.</span>` : '';
-  const enDev = dev.en_development ? `<span class="borr">incluye ${dev.en_development} en development</span>` : '';
+  const enDev = dev.en_development ? `<span class="borr">+ ${dev.en_development} para subir a staging</span>` : '';
   const celda = (n, k, c = '') => `<div class="n ${c} ${n ? '' : 'vacio-n'}">${n ? numero(n, k) : '—'}</div>`;
   fila.innerHTML = `<div class="quien"></div>
     <div class="n total">${numero(dev.total, 't' + i)}${enDev}</div>
