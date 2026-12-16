@@ -22,7 +22,9 @@ QA = [{"nombre": "Laura Mignanelli", "ini": "LM", "linear": "laura.mignanelli"}]
 ETIQUETA_DE = {"sin usuario: tiago roccatagliata": "tiago.roccatagliata"}
 
 EQUIPOS = ["AS", "PMC"]
-ESTADOS_DEV = {"pendiente", "reabierta", "en curso", "todo", "in progress"}
+ESTADOS_TODO = {"pendiente", "reabierta", "todo"}
+ESTADOS_EN_CURSO = {"en curso", "in progress"}
+ESTADOS_DEV = ESTADOS_TODO | ESTADOS_EN_CURSO
 ESTADOS_BLOQUEADO = {"blockeada", "blocked"}
 ESTADOS_REVISION = {"in review"}
 # Mergeado en development, falta staging: lo sube Matías Gummá, cuenta para él.
@@ -50,6 +52,8 @@ ETIQUETAS_MODULO = {
 PROYECTOS_SIN_BUGS = {"Seguridad", "Actualizaciones", "Generales Agrosys"}
 NOMBRES_MODULOS = list(dict.fromkeys([*MODULOS.values(), *ETIQUETAS_MODULO.values()]))
 REPO = "agrosistemasweb/agrosys"
+ARGENTINA = timezone(timedelta(hours=-3))
+DIAS_GRAFICO = 15
 
 
 def post(url, token, query, variables, auth_prefix=""):
@@ -151,6 +155,18 @@ def buscar_prs(token, consulta):
         despues = d["search"]["pageInfo"]["endCursor"]
 
 
+def mergeados_por_dia(token, ahora):
+    """PRs mergeados por día, hora argentina, de los últimos DIAS_GRAFICO días (hoy incluido)."""
+    hoy = ahora.astimezone(ARGENTINA).date()
+    dias = [(hoy - timedelta(days=n)).isoformat() for n in reversed(range(DIAS_GRAFICO))]
+    partes = " ".join(
+        f'd{n}: search(type: ISSUE, query: "repo:{REPO} is:pr is:merged '
+        f'merged:{dia}T00:00:00-03:00..{dia}T23:59:59-03:00") {{ issueCount }}'
+        for n, dia in enumerate(dias))
+    d = post("https://api.github.com/graphql", token, f"{{ {partes} }}", {}, "bearer ")
+    return [{"dia": dia, "n": d[f"d{n}"]["issueCount"]} for n, dia in enumerate(dias)]
+
+
 def estado_revision(pr):
     if pr.get("reviewDecision") == "APPROVED":
         return "aprobados"
@@ -165,7 +181,7 @@ def generar(clave_linear, token_github, ahora):
     bugs_modulo, bugs_otros = Counter(), Counter()
     bugs_bloqueados = 0
     por_entrar_qa = 0
-    por_dev = {d["linear"]: {"total": 0, "bugs": 0, "bloqueados": 0, "revision": 0, "grupos": defaultdict(list)}
+    por_dev = {d["linear"]: {"total": 0, "todo": 0, "en_curso": 0, "en_development": 0, "bugs": 0, "revision": 0, "grupos": defaultdict(list)}
                for d in DEVS}
     por_qa = {q["linear"]: Counter() for q in QA}
     fuera = Counter()
@@ -199,12 +215,13 @@ def generar(clave_linear, token_github, ahora):
             if quien in por_dev:
                 d = por_dev[quien]
                 d["total"] += 1
+                d["todo"] += estado in ESTADOS_TODO
+                d["en_curso"] += estado in ESTADOS_EN_CURSO
+                d["en_development"] += estado in ESTADOS_PROMOCION
                 d["bugs"] += es_bug
                 d["grupos"][(i.get("parent") or {}).get("identifier")].append(i["identifier"])
         elif estado in ESTADOS_BLOQUEADO:
             bugs_bloqueados += es_bug
-            if quien in por_dev:
-                por_dev[quien]["bloqueados"] += 1
         elif estado in ESTADOS_REVISION:
             if asignado in por_dev:
                 por_dev[asignado]["revision"] += 1
@@ -225,7 +242,6 @@ def generar(clave_linear, token_github, ahora):
             continue
         prs_autor[autor] += 1
         revision[estado_revision(pr)] += 1
-    mergeados_autor = Counter((pr.get("author") or {}).get("login") for pr in mergeados)
 
     devs = []
     for d in DEVS:
@@ -235,12 +251,13 @@ def generar(clave_linear, token_github, ahora):
             "nombre": d["nombre"],
             "ini": d["ini"],
             "total": x["total"],
+            "todo": x["todo"],
+            "en_curso": x["en_curso"],
+            "en_development": x["en_development"],
             "bugs": x["bugs"],
-            "bloqueados": x["bloqueados"],
             "revision": x["revision"],
             "prs": prs_autor[d["github"]],
             "borradores": borradores_autor[d["github"]],
-            "mergeados": mergeados_autor[d["github"]],
             "grupos": [{"madre": madre, "tickets": sorted(ids)} for madre, ids in grupos],
         })
 
@@ -262,6 +279,7 @@ def generar(clave_linear, token_github, ahora):
             "con_comentarios": revision["con_comentarios"],
             "aprobados": revision["aprobados"],
             "mergeados_7d": len(mergeados),
+            "mergeados_por_dia": mergeados_por_dia(token_github, ahora),
             "a_staging_7d": sum(pr.get("baseRefName") == "staging" for pr in mergeados),
         },
         "qa": [{"nombre": q["nombre"], "ini": q["ini"],

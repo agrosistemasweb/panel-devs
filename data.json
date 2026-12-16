@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-16T17:24:40+00:00",
+ "actualizado": "2026-12-16T17:25:32+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
-  "total": 160,
+  "total": 162,
   "bloqueados": 55,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 36
+    "n": 38
    },
    {
     "nombre": "Contable",
@@ -70,12 +70,13 @@
    "nombre": "Facundo Martín",
    "ini": "FM",
    "total": 66,
+   "todo": 34,
+   "en_curso": 32,
+   "en_development": 0,
    "bugs": 1,
-   "bloqueados": 1,
    "revision": 0,
    "prs": 72,
-   "borradores": 1,
-   "mergeados": 42,
+   "borradores": 2,
    "grupos": [
     {
      "madre": "PMC-2056",
@@ -189,12 +190,13 @@
    "nombre": "Ignacio Martín",
    "ini": "IM",
    "total": 12,
+   "todo": 11,
+   "en_curso": 1,
+   "en_development": 0,
    "bugs": 5,
-   "bloqueados": 1,
    "revision": 0,
    "prs": 8,
    "borradores": 19,
-   "mergeados": 32,
    "grupos": [
     {
      "madre": "AS-545",
@@ -243,13 +245,14 @@
   {
    "nombre": "Matías Gummá",
    "ini": "MG",
-   "total": 84,
-   "bugs": 44,
-   "bloqueados": 1,
-   "revision": 517,
+   "total": 86,
+   "todo": 45,
+   "en_curso": 0,
+   "en_development": 41,
+   "bugs": 46,
+   "revision": 515,
    "prs": 0,
    "borradores": 0,
-   "mergeados": 66,
    "grupos": [
     {
      "madre": "PMC-2354",
@@ -273,21 +276,22 @@
      ]
     },
     {
+     "madre": "PMC-1745",
+     "tickets": [
+      "PMC-3426",
+      "PMC-3427",
+      "PMC-3430",
+      "PMC-3431",
+      "PMC-3432"
+     ]
+    },
+    {
      "madre": "PMC-1696",
      "tickets": [
       "PMC-2704",
       "PMC-2938",
       "PMC-3245",
       "PMC-3633"
-     ]
-    },
-    {
-     "madre": "PMC-1745",
-     "tickets": [
-      "PMC-3426",
-      "PMC-3427",
-      "PMC-3430",
-      "PMC-3432"
      ]
     },
     {
@@ -324,6 +328,13 @@
      "tickets": [
       "PMC-3623",
       "PMC-3624"
+     ]
+    },
+    {
+     "madre": "PMC-1808",
+     "tickets": [
+      "PMC-3509",
+      "PMC-3510"
      ]
     },
     {
@@ -426,12 +437,6 @@
      ]
     },
     {
-     "madre": "PMC-1808",
-     "tickets": [
-      "PMC-3510"
-     ]
-    },
-    {
      "madre": "PMC-2069",
      "tickets": [
       "PMC-3357"
@@ -506,12 +511,13 @@
    "nombre": "Matías Martín",
    "ini": "MM",
    "total": 38,
+   "todo": 9,
+   "en_curso": 29,
+   "en_development": 0,
    "bugs": 38,
-   "bloqueados": 0,
    "revision": 0,
-   "prs": 89,
+   "prs": 87,
    "borradores": 0,
-   "mergeados": 21,
    "grupos": [
     {
      "madre": "PMC-1441",
@@ -667,12 +673,13 @@
    "nombre": "Pablo Muller",
    "ini": "PM",
    "total": 84,
+   "todo": 72,
+   "en_curso": 12,
+   "en_development": 0,
    "bugs": 67,
-   "bloqueados": 25,
    "revision": 1,
    "prs": 115,
    "borradores": 0,
-   "mergeados": 188,
    "grupos": [
     {
      "madre": "PMC-1798",
@@ -929,12 +936,13 @@
    "nombre": "Tiago Roccatagliata",
    "ini": "TR",
    "total": 12,
+   "todo": 9,
+   "en_curso": 3,
+   "en_development": 0,
    "bugs": 3,
-   "bloqueados": 15,
    "revision": 0,
    "prs": 24,
    "borradores": 4,
-   "mergeados": 32,
    "grupos": [
     {
      "madre": "PMC-2521",
@@ -972,21 +980,83 @@
   }
  ],
  "prs": {
-  "abiertos": 308,
-  "borradores": 24,
+  "abiertos": 306,
+  "borradores": 25,
   "sin_revisar": 160,
   "con_comentarios": 59,
-  "aprobados": 89,
-  "mergeados_7d": 381,
+  "aprobados": 87,
+  "mergeados_7d": 383,
+  "mergeados_por_dia": [
+   {
+    "dia": "2026-12-02",
+    "n": 70
+   },
+   {
+    "dia": "2026-12-03",
+    "n": 64
+   },
+   {
+    "dia": "2026-12-04",
+    "n": 36
+   },
+   {
+    "dia": "2026-12-05",
+    "n": 12
+   },
+   {
+    "dia": "2026-12-06",
+    "n": 26
+   },
+   {
+    "dia": "2026-12-07",
+    "n": 8
+   },
+   {
+    "dia": "2026-12-08",
+    "n": 14
+   },
+   {
+    "dia": "2026-12-09",
+    "n": 40
+   },
+   {
+    "dia": "2026-12-10",
+    "n": 58
+   },
+   {
+    "dia": "2026-12-11",
+    "n": 59
+   },
+   {
+    "dia": "2026-12-12",
+    "n": 21
+   },
+   {
+    "dia": "2026-12-13",
+    "n": 19
+   },
+   {
+    "dia": "2026-12-14",
+    "n": 55
+   },
+   {
+    "dia": "2026-12-15",
+    "n": 71
+   },
+   {
+    "dia": "2026-12-16",
+    "n": 60
+   }
+  ],
   "a_staging_7d": 5
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 185,
+   "listo": 184,
    "en_qa": 22,
-   "por_entrar": 39,
+   "por_entrar": 41,
    "pendientes": 1,
    "bloqueados": 30
   }

@@ -9,7 +9,7 @@
 :root{
   --ease-out:cubic-bezier(0.23,1,0.32,1);
   --t1:#1C1C1E;--t2:#6E6E73;--t3:#8E8E93;--line:#3C3C431F;
-  --rojo:#FF3B30;--verde:#248A3D;--cols:1fr 100px 140px 110px 120px 120px 140px 150px;
+  --rojo:#FF3B30;--verde:#248A3D;--cols:1fr 150px 100px 120px 150px 110px 130px 150px;
 }
 *{box-sizing:border-box}
 body{margin:0;background:linear-gradient(180deg,#FAFAFC 0%,#F5F5F7 35%,#F0F0F3 100%);background-attachment:fixed;color:var(--t1);
@@ -63,6 +63,7 @@ h2{margin:0;padding:0 20px;font-size:24px;line-height:30px;font-weight:700;lette
 h2 .sub{color:var(--t2);font-weight:400}
 .seccion{display:flex;flex-direction:column;gap:10px}
 .lista{overflow:hidden}
+@media (min-width:861px){.borr{white-space:nowrap}}
 .cols,.dev,.pie{display:grid;grid-template-columns:var(--cols);align-items:center;padding:14px 24px;column-gap:8px}
 .cols{color:var(--t2);font-size:13px;font-weight:590;border-bottom:1px solid var(--line)}
 .cols div:not(:first-child),.n{text-align:right}
@@ -76,9 +77,8 @@ h2 .sub{color:var(--t2);font-weight:400}
 .avatar{width:40px;height:40px;border-radius:50%;background:rgba(118,118,128,.16);display:grid;place-items:center;color:#3A3A3C;font-size:15px;font-weight:590;flex-shrink:0}
 .n{font-size:17px}
 .n.total{font-size:34px;line-height:42px;font-weight:700;letter-spacing:-.01em}
-.n .borr{display:block;color:var(--t3);font-size:12px;line-height:14px}
+.borr{display:block;color:var(--t3);font-size:12px;line-height:14px;font-weight:400;letter-spacing:0}
 .vacio-n{color:var(--t3)}
-.merge{color:var(--verde)}
 .sin{color:var(--t3);font-size:15px;text-align:right}
 .valor{display:inline-block;transition:opacity 220ms ease,filter 220ms ease,transform 220ms var(--ease-out)}
 .valor.cambiando{transform:translateY(-3px)}
@@ -125,6 +125,26 @@ h2 .sub{color:var(--t2);font-weight:400}
 .leyenda>div{flex:1}
 .leyenda b{display:block;font-size:34px;line-height:42px;font-weight:700}
 .leyenda>div>span{color:var(--t2);font-size:14px}
+.merges{padding:24px 28px;display:flex;flex-direction:column;gap:20px}
+.merges .cab{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}
+.graf{position:relative;height:200px;margin-left:36px}
+.graf .guia{position:absolute;left:0;right:0;height:1px;background:var(--line)}
+.graf .guia span{position:absolute;right:100%;margin-right:10px;top:-8px;color:var(--t2);font-size:12px;line-height:16px}
+.dias{position:absolute;inset:0;display:flex}
+.dia{flex:1;position:relative;outline:none}
+.dia .col{position:absolute;bottom:0;left:50%;width:min(24px,70%);transform:translateX(-50%);background:#34A853;border-radius:4px 4px 0 0;transition:background-color 150ms ease}
+.dia .tope{position:absolute;left:50%;transform:translateX(-50%);padding-bottom:4px;font-size:13px;line-height:16px;font-weight:590}
+.dia .globo{position:absolute;left:50%;transform:translateX(-50%);margin-bottom:8px;padding:6px 10px;border-radius:10px;background:var(--t1);color:#fff;font-size:12px;line-height:16px;white-space:nowrap;text-align:center;opacity:0;pointer-events:none;z-index:1;transition:opacity 120ms ease}
+.dia .globo b{display:block;font-size:15px;line-height:18px}
+.dia:first-child .globo{left:0;transform:none}
+.dia:last-child .globo{left:auto;right:0;transform:none}
+.dia:hover .col,.dia:focus-visible .col{background:#1E7A37}
+.dia:hover .globo,.dia:focus-visible .globo{opacity:1}
+.dia:focus-visible .col{outline:2px solid #0A84FF;outline-offset:2px}
+.ejes{display:flex;margin:-12px 0 0 36px;color:var(--t2);font-size:12px;line-height:16px;text-align:center}
+.ejes div{flex:1;min-width:0}
+.ejes .hoy{color:var(--t1);font-weight:590}
+.oculto{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .flujo{display:flex;align-items:baseline;gap:8px;padding:0 20px;color:var(--t2);font-size:15px}
 .flujo b{color:var(--verde);font-size:22px;font-weight:700}
 .qa{display:flex;align-items:center;gap:14px;padding:16px 24px}
@@ -135,12 +155,24 @@ h2 .sub{color:var(--t2);font-weight:400}
 .error{padding:16px 24px;color:var(--rojo);font-size:15px}
 
 @media (max-width:860px){
-  :root{--cols:1fr 52px 64px 64px 64px 60px}
-  .col-merge,.col-obj{display:none}
+  :root{--cols:1fr 76px 52px 68px 68px 60px 64px}
+  .col-obj{display:none}
   .pagina{padding:32px 14px 56px}
   h1{font-size:32px;line-height:38px}
   .avatar{display:none}
+  .mods{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;min-width:280px}
   .det .dentro{padding-left:24px}
+}
+@media (max-width:600px){
+  :root{--cols:minmax(0,1fr) 70px 40px 60px 54px}
+  .col-rev,.col-prs{display:none}
+  .cols,.dev,.pie{padding-left:14px;padding-right:14px}
+  .quien{font-size:14px;gap:6px}
+  .n.total{font-size:26px;line-height:32px}
+  .n{font-size:15px}
+  .borr{font-size:11px}
+  .ejes div{white-space:nowrap}
+  .ejes div:not(:nth-child(3n)){visibility:hidden}
 }
 @media (prefers-reduced-motion:reduce){
   .entra,.hijo{transform:none!important}
@@ -222,7 +254,7 @@ function render() {
   <section class="seccion entra">
     <h2>Devs</h2>
     <div class="card lista" id="lista">
-      <div class="cols"><div>Dev</div><div>Total</div><div>Bugs de Agrosys</div><div>Bloqueados</div><div>In Review</div><div>PRs abiertos</div><div class="col-merge">Mergeados · 7 días</div><div class="col-obj">Objetivo semanal</div></div>
+      <div class="cols"><div>Dev</div><div>Total</div><div>To Do</div><div>In Progress</div><div>Bugs de Agrosys</div><div class="col-rev">In Review</div><div class="col-prs">PRs abiertos</div><div class="col-obj">Objetivo semanal</div></div>
     </div>
     ${fuera ? `<div class="nota" style="margin-top:10px">Tickets abiertos de personas que no están en el panel: ${fuera}</div>` : ''}
   </section>
@@ -248,6 +280,7 @@ function render() {
         </div>
       </div>
     </div>
+    ${graficoMerges(p.mergeados_por_dia)}
     <div class="flujo"><b>${numero(p.mergeados_7d, 'merg')}</b> mergeados en los últimos 7 días · ${p.a_staging_7d} de ellos subieron a staging</div>
   </section>
 
@@ -260,11 +293,38 @@ function render() {
     </div>
   </section>
 
-  <p class="nota como entra">Cómo se cuenta. Linear, equipos Agrosys y Agrosys Módulos. Total = lo que le falta hacer al dev: Todo o In Progress; Backlog no entra. In Development (mergeado en development, falta staging) cuenta para Matías Gummá, que lo sube a staging. Bloqueados = tickets del dev en Blocked: van aparte y no suman al Total ni a Bugs de Agrosys. In Review = tickets en revisión asignados al dev (el revisor), aparte del Total. Duplicate no cuenta. Bugs de Agrosys = Agrosys Módulos, proyectos Granos, Contable, Insumos, Fletes y Sueldos, o cualquier ticket con una etiqueta del grupo «Modulo» (incluye Negocios y Cupos), de cualquier dev; Seguridad, Actualizaciones y Generales Agrosys no entran. Una tarea madre no cuenta: cuentan sus hijos. Al tocar un dev se ven sus tickets agrupados por tarea madre; cada uno abre en Linear. «sin usuario: Tiago Roccatagliata» cuenta para Tiago. PRs: repo agrosys, abiertos y sin borradores. Con comentarios = tiene una revisión o un comentario de otra persona y todavía no está aprobado. Mergeados = PRs del dev mergeados en los últimos 7 días.</p>`;
+  <p class="nota como entra">Cómo se cuenta. Linear, equipos Agrosys y Agrosys Módulos. Total = lo que le falta hacer al dev: To Do más In Progress; Backlog no entra. In Development (mergeado en development, falta staging) cuenta en el Total de Matías Gummá, que lo sube a staging, y se aclara debajo del número. Los tickets en Blocked no suman al Total ni a Bugs de Agrosys. In Review = tickets en revisión asignados al dev (el revisor), aparte del Total. Duplicate no cuenta. Bugs de Agrosys = Agrosys Módulos, proyectos Granos, Contable, Insumos, Fletes y Sueldos, o cualquier ticket con una etiqueta del grupo «Modulo» (incluye Negocios y Cupos), de cualquier dev; Seguridad, Actualizaciones y Generales Agrosys no entran. Una tarea madre no cuenta: cuentan sus hijos. Al tocar un dev se ven sus tickets agrupados por tarea madre; cada uno abre en Linear. «sin usuario: Tiago Roccatagliata» cuenta para Tiago. PRs: repo agrosys, abiertos y sin borradores. Con comentarios = tiene una revisión o un comentario de otra persona y todavía no está aprobado. Mergeados por día = PRs del repo agrosys mergeados a cualquier rama, en hora argentina.</p>`;
 
   const lista = $('#lista');
   d.devs.forEach((dev, i) => lista.append(filaDev(dev, i)));
-  lista.insertAdjacentHTML('beforeend', `<div class="pie"><div>Total devs</div><div class="tot">${numero(tot('total'), 'tt')}</div><div>${tot('bugs')}</div><div>${tot('bloqueados')}</div><div>${tot('revision')}</div><div>${tot('prs')}</div><div class="merge col-merge">${tot('mergeados')}</div><div class="col-obj"></div></div>`);
+  lista.insertAdjacentHTML('beforeend', `<div class="pie"><div>Total devs</div><div class="tot">${numero(tot('total'), 'tt')}${tot('en_development') ? `<span class="borr">incluye ${tot('en_development')} en development</span>` : ''}</div><div>${tot('todo')}</div><div>${tot('en_curso')}</div><div>${tot('bugs')}</div><div class="col-rev">${tot('revision')}</div><div class="col-prs">${tot('prs')}</div><div class="col-obj"></div></div>`);
+}
+
+function graficoMerges(dias) {
+  if (!dias || !dias.length) return '';
+  const max = Math.max(...dias.map(x => x.n), 1);
+  const paso = [1, 2, 5, 10, 20, 25, 50, 100, 200, 500].find(s => max / s <= 4) || Math.ceil(max / 4);
+  const techo = Math.ceil(max / paso) * paso;
+  const guias = Array.from({ length: techo / paso + 1 }, (_, k) => k * paso);
+  const fecha = x => new Date(x.dia + 'T12:00:00');
+  const corto = x => `${fecha(x).getDate()}/${fecha(x).getMonth() + 1}`;
+  const largo = x => `${fecha(x).toLocaleDateString('es-AR', { weekday: 'long' })} ${corto(x)}`;
+  const semana = x => fecha(x).toLocaleDateString('es-AR', { weekday: 'short' });
+  const ultimo = dias.length - 1, pico = dias.findIndex(x => x.n === max);
+  const total = dias.reduce((s, x) => s + x.n, 0);
+  return `<div class="card merges">
+      <div class="cab"><div class="etq">PRs mergeados por día</div><div class="nota">${total} en los últimos ${dias.length} días, hoy incluido</div></div>
+      <div class="graf">
+        ${guias.map(g => `<div class="guia" style="bottom:${g / techo * 100}%"><span>${g}</span></div>`).join('')}
+        <div class="dias">${dias.map((x, k) => `<div class="dia" tabindex="0" role="img" aria-label="${largo(x)}: ${x.n} mergeados">
+          <div class="col" style="height:${x.n / techo * 100}%"></div>
+          ${k === pico || k === ultimo ? `<div class="tope" style="bottom:${x.n / techo * 100}%">${x.n}</div>` : ''}
+          <div class="globo" style="bottom:${x.n / techo * 100}%"><b>${x.n}</b>${largo(x)}${k === ultimo ? ' · hasta ahora' : ''}</div></div>`).join('')}
+        </div>
+      </div>
+      <div class="ejes" aria-hidden="true">${dias.map((x, k) => `<div class="${k === ultimo ? 'hoy' : ''}">${k === ultimo ? 'hoy' : semana(x)}<br>${corto(x)}</div>`).join('')}</div>
+      <table class="oculto"><caption>PRs mergeados por día</caption><tr><th>Día</th><th>Mergeados</th></tr>${dias.map(x => `<tr><td>${largo(x)}</td><td>${x.n}</td></tr>`).join('')}</table>
+    </div>`;
 }
 
 function filaDev(dev, i) {
@@ -274,13 +334,15 @@ function filaDev(dev, i) {
   fila.className = 'dev';
   fila.setAttribute('aria-expanded', abiertos.has(dev.nombre));
   const borr = dev.borradores ? `<span class="borr">+${dev.borradores} borr.</span>` : '';
+  const enDev = dev.en_development ? `<span class="borr">incluye ${dev.en_development} en development</span>` : '';
+  const celda = (n, k, c = '') => `<div class="n ${c} ${n ? '' : 'vacio-n'}">${n ? numero(n, k) : '—'}</div>`;
   fila.innerHTML = `<div class="quien"></div>
-    <div class="n total">${numero(dev.total, 't' + i)}</div>
+    <div class="n total">${numero(dev.total, 't' + i)}${enDev}</div>
+    ${celda(dev.todo, 'td' + i)}
+    ${celda(dev.en_curso, 'ec' + i)}
     <div class="n">${numero(dev.bugs, 'b' + i)}</div>
-    <div class="n ${dev.bloqueados ? '' : 'vacio-n'}">${dev.bloqueados ? numero(dev.bloqueados, 'bl' + i) : '—'}</div>
-    <div class="n ${dev.revision ? '' : 'vacio-n'}">${dev.revision ? numero(dev.revision, 'r' + i) : '—'}</div>
-    <div class="n ${dev.prs || dev.borradores ? '' : 'vacio-n'}">${dev.prs || dev.borradores ? numero(dev.prs, 'p' + i) : '—'}${borr}</div>
-    <div class="n merge col-merge">${dev.mergeados}</div>
+    ${celda(dev.revision, 'r' + i, 'col-rev')}
+    <div class="n col-prs ${dev.prs || dev.borradores ? '' : 'vacio-n'}">${dev.prs || dev.borradores ? numero(dev.prs, 'p' + i) : '—'}${borr}</div>
     <div class="sin col-obj">Sin definir</div>`;
   const q = fila.querySelector('.quien');
   q.append(chev());
