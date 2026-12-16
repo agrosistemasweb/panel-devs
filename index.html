@@ -196,10 +196,10 @@ function hace(iso) {
 
 function pintarEstado() {
   const e = $('#estado'), t = $('#estadoTxt');
-  const viejo = Date.now() - new Date(DATOS.actualizado) > 75 * 60000;
+  const viejo = Date.now() - new Date(DATOS.actualizado) > 40 * 60000;
   e.classList.remove('esperando');
   e.classList.toggle('viejo', viejo);
-  t.innerHTML = `${hace(DATOS.actualizado)} <span class="sub">· cada 30 min</span>`;
+  t.innerHTML = `${hace(DATOS.actualizado)} <span class="sub">· cada 10 min</span>`;
 }
 
 function numero(n, k, clase = '') {
@@ -396,7 +396,7 @@ $('#actualizar').addEventListener('click', async () => {
 setInterval(async () => {
   if (cargando || document.hidden) return;
   try { const n = await traer(); if (!DATOS || n.actualizado !== DATOS.actualizado) actualizarValores(n); else pintarEstado(); } catch (e) {}
-}, 5 * 60000);
+}, 2 * 60000);
 
 iniciar();
 </script>
