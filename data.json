@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T12:46:48+00:00",
+ "actualizado": "2026-12-16T12:48:59+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
   "total": 61,
@@ -68,6 +68,7 @@
    "total": 61,
    "bugs": 0,
    "bloqueados": 0,
+   "revision": 0,
    "prs": 76,
    "borradores": 0,
    "mergeados": 36,
@@ -176,6 +177,7 @@
    "total": 2,
    "bugs": 0,
    "bloqueados": 1,
+   "revision": 0,
    "prs": 9,
    "borradores": 19,
    "mergeados": 30,
@@ -200,6 +202,7 @@
    "total": 50,
    "bugs": 29,
    "bloqueados": 1,
+   "revision": 372,
    "prs": 0,
    "borradores": 0,
    "mergeados": 53,
@@ -367,6 +370,7 @@
    "total": 43,
    "bugs": 6,
    "bloqueados": 0,
+   "revision": 96,
    "prs": 85,
    "borradores": 9,
    "mergeados": 15,
@@ -432,6 +436,7 @@
    "total": 30,
    "bugs": 20,
    "bloqueados": 18,
+   "revision": 2,
    "prs": 108,
    "borradores": 0,
    "mergeados": 176,
@@ -564,6 +569,7 @@
    "total": 8,
    "bugs": 2,
    "bloqueados": 13,
+   "revision": 0,
    "prs": 9,
    "borradores": 4,
    "mergeados": 31,
@@ -617,9 +623,21 @@
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 412,
+   "listo": 410,
    "en_qa": 88,
-   "por_entrar": 28
+   "por_entrar": 28,
+   "pendientes": 19,
+   "bloqueados": 22
+  }
+ ],
+ "fuera": [
+  {
+   "nombre": "lucia.martin",
+   "n": 4
+  },
+  {
+   "nombre": "capacitacion",
+   "n": 1
   }
  ]
 }

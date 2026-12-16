@@ -24,6 +24,7 @@ ETIQUETA_DE = {"sin usuario: tiago roccatagliata": "tiago.roccatagliata"}
 EQUIPOS = ["AS", "PMC"]
 ESTADOS_DEV = {"pendiente", "reabierta", "en curso", "todo", "in progress"}
 ESTADOS_BLOQUEADO = {"blockeada", "blocked"}
+ESTADOS_REVISION = {"in review"}
 # Mergeado en development, falta staging: lo sube Matías Gummá, cuenta para él.
 ESTADOS_PROMOCION = {"in development"}
 RESPONSABLE_PROMOCION = "matiasgumma"
@@ -57,7 +58,7 @@ query($equipos: [String!], $despues: String) {
   organization { urlKey }
   issues(first: 200, after: $despues, filter: {
     team: { key: { in: $equipos } },
-    state: { type: { nin: ["completed", "canceled"] } }
+    state: { type: { nin: ["completed", "canceled", "duplicate"] } }
   }) {
     pageInfo { hasNextPage endCursor }
     nodes {
@@ -137,8 +138,10 @@ def generar(clave_linear, token_github, ahora):
     bugs_modulo, bugs_otros = Counter(), Counter()
     bugs_bloqueados = 0
     por_entrar_qa = 0
-    por_dev = {d["linear"]: {"total": 0, "bugs": 0, "bloqueados": 0, "grupos": defaultdict(list)} for d in DEVS}
+    por_dev = {d["linear"]: {"total": 0, "bugs": 0, "bloqueados": 0, "revision": 0, "grupos": defaultdict(list)}
+               for d in DEVS}
     por_qa = {q["linear"]: Counter() for q in QA}
+    fuera = Counter()
 
     for i in issues:
         if es_madre(i):
@@ -147,6 +150,15 @@ def generar(clave_linear, token_github, ahora):
         proyecto = (i.get("project") or {}).get("name")
         es_bug = i["team"]["key"] == "PMC" and proyecto in MODULOS
         quien = dueno(i)
+        asignado = (i.get("assignee") or {}).get("displayName")
+        if asignado in por_qa and estado not in ESTADOS_QA and estado not in ESTADOS_PROMOCION:
+            if estado in ESTADOS_DEV:
+                por_qa[asignado]["pendientes"] += 1
+            elif estado in ESTADOS_BLOQUEADO:
+                por_qa[asignado]["bloqueados"] += 1
+        activo = estado in ESTADOS_DEV or estado in ESTADOS_BLOQUEADO or estado in ESTADOS_REVISION
+        if activo and quien not in por_dev and asignado not in por_qa:
+            fuera[quien or "Sin asignar"] += 1
         if estado in ESTADOS_PROMOCION:
             por_entrar_qa += 1
             quien = RESPONSABLE_PROMOCION
@@ -165,9 +177,11 @@ def generar(clave_linear, token_github, ahora):
             bugs_bloqueados += es_bug
             if quien in por_dev:
                 por_dev[quien]["bloqueados"] += 1
+        elif estado in ESTADOS_REVISION:
+            if asignado in por_dev:
+                por_dev[asignado]["revision"] += 1
         elif estado in ESTADOS_QA:
             # En QA manda el asignado real: la etiqueta «sin usuario» no reatribuye.
-            asignado = (i.get("assignee") or {}).get("displayName")
             if asignado in por_qa:
                 por_qa[asignado][ESTADOS_QA[estado]] += 1
 
@@ -195,6 +209,7 @@ def generar(clave_linear, token_github, ahora):
             "total": x["total"],
             "bugs": x["bugs"],
             "bloqueados": x["bloqueados"],
+            "revision": x["revision"],
             "prs": prs_autor[d["github"]],
             "borradores": borradores_autor[d["github"]],
             "mergeados": mergeados_autor[d["github"]],
@@ -223,7 +238,10 @@ def generar(clave_linear, token_github, ahora):
         },
         "qa": [{"nombre": q["nombre"], "ini": q["ini"],
                 "listo": por_qa[q["linear"]]["listo"], "en_qa": por_qa[q["linear"]]["en_qa"],
-                "por_entrar": por_entrar_qa} for q in QA],
+                "por_entrar": por_entrar_qa,
+                "pendientes": por_qa[q["linear"]]["pendientes"],
+                "bloqueados": por_qa[q["linear"]]["bloqueados"]} for q in QA],
+        "fuera": [{"nombre": n, "n": c} for n, c in fuera.most_common()],
     }
 
 
