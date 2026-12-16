@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T22:17:21+00:00",
+ "actualizado": "2026-12-16T22:25:20+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
   "total": 35,
@@ -65,10 +65,10 @@
   ]
  },
  "prs": {
-  "total": 215,
-  "sin_revisar": 129,
-  "con_comentarios": 36,
-  "aprobados": 50,
+  "total": 212,
+  "sin_revisar": 126,
+  "con_comentarios": 35,
+  "aprobados": 51,
   "mergeados": [
    {
     "dia": "2026-12-09",
@@ -100,7 +100,7 @@
    },
    {
     "dia": "2026-12-16",
-    "n": 269
+    "n": 272
    }
   ]
  },
