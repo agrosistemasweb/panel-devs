@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-16T16:10:56+00:00",
+ "actualizado": "2026-12-16T16:17:20+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
-  "total": 136,
+  "total": 142,
   "bloqueados": 49,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 25
+    "n": 31
    },
    {
     "nombre": "Contable",
@@ -41,7 +41,7 @@
    },
    {
     "nombre": "Generales Agrosys",
-    "n": 10
+    "n": 11
    },
    {
     "nombre": "Deploy",
@@ -61,10 +61,6 @@
    },
    {
     "nombre": "Automation QA",
-    "n": 1
-   },
-   {
-    "nombre": "Backlog de bugs",
     "n": 1
    }
   ]
@@ -618,14 +614,25 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 80,
-   "bugs": 58,
+   "total": 86,
+   "bugs": 64,
    "bloqueados": 19,
    "revision": 17,
    "prs": 119,
    "borradores": 0,
    "mergeados": 179,
    "grupos": [
+    {
+     "madre": "PMC-1798",
+     "tickets": [
+      "PMC-3671",
+      "PMC-3672",
+      "PMC-3673",
+      "PMC-3674",
+      "PMC-3675",
+      "PMC-3676"
+     ]
+    },
     {
      "madre": "PMC-376",
      "tickets": [
@@ -963,7 +970,7 @@
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 181,
+   "listo": 180,
    "en_qa": 22,
    "por_entrar": 27,
    "pendientes": 1,
