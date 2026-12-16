@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-16T17:15:33+00:00",
+ "actualizado": "2026-12-16T17:24:40+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
-  "total": 161,
-  "bloqueados": 52,
+  "total": 160,
+  "bloqueados": 55,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 37
+    "n": 36
    },
    {
     "nombre": "Contable",
@@ -73,9 +73,9 @@
    "bugs": 1,
    "bloqueados": 1,
    "revision": 0,
-   "prs": 73,
-   "borradores": 0,
-   "mergeados": 41,
+   "prs": 72,
+   "borradores": 1,
+   "mergeados": 42,
    "grupos": [
     {
      "madre": "PMC-2056",
@@ -243,13 +243,13 @@
   {
    "nombre": "Matías Gummá",
    "ini": "MG",
-   "total": 81,
-   "bugs": 41,
+   "total": 84,
+   "bugs": 44,
    "bloqueados": 1,
-   "revision": 520,
+   "revision": 517,
    "prs": 0,
    "borradores": 0,
-   "mergeados": 65,
+   "mergeados": 66,
    "grupos": [
     {
      "madre": "PMC-2354",
@@ -317,6 +317,13 @@
      "tickets": [
       "PMC-2038",
       "PMC-2059"
+     ]
+    },
+    {
+     "madre": "PMC-1798",
+     "tickets": [
+      "PMC-3623",
+      "PMC-3624"
      ]
     },
     {
@@ -395,21 +402,27 @@
      ]
     },
     {
+     "madre": "PMC-1765",
+     "tickets": [
+      "PMC-3467"
+     ]
+    },
+    {
      "madre": "PMC-1789",
      "tickets": [
       "PMC-3548"
      ]
     },
     {
-     "madre": "PMC-1795",
+     "madre": "PMC-1794",
      "tickets": [
-      "PMC-3517"
+      "PMC-3538"
      ]
     },
     {
-     "madre": "PMC-1798",
+     "madre": "PMC-1795",
      "tickets": [
-      "PMC-3623"
+      "PMC-3517"
      ]
     },
     {
@@ -496,9 +509,9 @@
    "bugs": 38,
    "bloqueados": 0,
    "revision": 0,
-   "prs": 90,
+   "prs": 89,
    "borradores": 0,
-   "mergeados": 19,
+   "mergeados": 21,
    "grupos": [
     {
      "madre": "PMC-1441",
@@ -653,13 +666,13 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 88,
-   "bugs": 71,
-   "bloqueados": 22,
-   "revision": 0,
-   "prs": 112,
+   "total": 84,
+   "bugs": 67,
+   "bloqueados": 25,
+   "revision": 1,
+   "prs": 115,
    "borradores": 0,
-   "mergeados": 186,
+   "mergeados": 188,
    "grupos": [
     {
      "madre": "PMC-1798",
@@ -823,30 +836,6 @@
      ]
     },
     {
-     "madre": "PMC-1747",
-     "tickets": [
-      "PMC-3577"
-     ]
-    },
-    {
-     "madre": "PMC-1754",
-     "tickets": [
-      "PMC-3582"
-     ]
-    },
-    {
-     "madre": "PMC-1766",
-     "tickets": [
-      "PMC-3581"
-     ]
-    },
-    {
-     "madre": "PMC-1796",
-     "tickets": [
-      "PMC-3584"
-     ]
-    },
-    {
      "madre": "PMC-1886",
      "tickets": [
       "PMC-2780"
@@ -983,12 +972,12 @@
   }
  ],
  "prs": {
-  "abiertos": 307,
-  "borradores": 23,
-  "sin_revisar": 169,
-  "con_comentarios": 72,
-  "aprobados": 66,
-  "mergeados_7d": 375,
+  "abiertos": 308,
+  "borradores": 24,
+  "sin_revisar": 160,
+  "con_comentarios": 59,
+  "aprobados": 89,
+  "mergeados_7d": 381,
   "a_staging_7d": 5
  },
  "qa": [
@@ -997,7 +986,7 @@
    "ini": "LM",
    "listo": 185,
    "en_qa": 22,
-   "por_entrar": 36,
+   "por_entrar": 39,
    "pendientes": 1,
    "bloqueados": 30
   }
