@@ -1,21 +1,21 @@
 {
- "actualizado": "2026-12-16T18:54:03+00:00",
+ "actualizado": "2026-12-16T18:55:28+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
-  "total": 221,
+  "total": 245,
   "bloqueados": 57,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 83
+    "n": 90
    },
    {
     "nombre": "Contable",
-    "n": 97
+    "n": 113
    },
    {
     "nombre": "Insumos",
-    "n": 32
+    "n": 33
    },
    {
     "nombre": "Fletes",
@@ -249,9 +249,9 @@
    "total": 45,
    "todo": 45,
    "en_curso": 0,
-   "en_development": 137,
+   "en_development": 161,
    "bugs": 5,
-   "revision": 432,
+   "revision": 408,
    "prs": 0,
    "borradores": 0,
    "grupos": [
@@ -356,7 +356,7 @@
    "en_development": 0,
    "bugs": 38,
    "revision": 0,
-   "prs": 41,
+   "prs": 34,
    "borradores": 0,
    "grupos": [
     {
@@ -518,7 +518,7 @@
    "en_development": 0,
    "bugs": 37,
    "revision": 41,
-   "prs": 117,
+   "prs": 116,
    "borradores": 0,
    "grupos": [
     {
@@ -716,7 +716,7 @@
    "en_development": 0,
    "bugs": 4,
    "revision": 0,
-   "prs": 22,
+   "prs": 21,
    "borradores": 4,
    "grupos": [
     {
@@ -761,12 +761,12 @@
   }
  ],
  "prs": {
-  "abiertos": 246,
+  "abiertos": 237,
   "borradores": 26,
-  "sin_revisar": 150,
+  "sin_revisar": 145,
   "con_comentarios": 36,
-  "aprobados": 60,
-  "mergeados_7d": 456,
+  "aprobados": 56,
+  "mergeados_7d": 465,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-02",
@@ -826,7 +826,7 @@
    },
    {
     "dia": "2026-12-16",
-    "n": 177
+    "n": 182
    }
   ],
   "a_staging_7d": 4
@@ -837,7 +837,7 @@
    "ini": "LM",
    "listo": 160,
    "en_qa": 22,
-   "por_entrar": 137,
+   "por_entrar": 161,
    "pendientes": 1,
    "bloqueados": 31
   }
