@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-16T17:09:15+00:00",
+ "actualizado": "2026-12-16T17:15:33+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
-  "total": 164,
-  "bloqueados": 49,
+  "total": 161,
+  "bloqueados": 52,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 40
+    "n": 37
    },
    {
     "nombre": "Contable",
@@ -246,10 +246,10 @@
    "total": 81,
    "bugs": 41,
    "bloqueados": 1,
-   "revision": 385,
+   "revision": 520,
    "prs": 0,
    "borradores": 0,
-   "mergeados": 63,
+   "mergeados": 65,
    "grupos": [
     {
      "madre": "PMC-2354",
@@ -495,7 +495,7 @@
    "total": 38,
    "bugs": 38,
    "bloqueados": 0,
-   "revision": 109,
+   "revision": 0,
    "prs": 90,
    "borradores": 0,
    "mergeados": 19,
@@ -653,10 +653,10 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 91,
-   "bugs": 74,
-   "bloqueados": 19,
-   "revision": 12,
+   "total": 88,
+   "bugs": 71,
+   "bloqueados": 22,
+   "revision": 0,
    "prs": 112,
    "borradores": 0,
    "mergeados": 186,
@@ -829,21 +829,9 @@
      ]
     },
     {
-     "madre": "PMC-1748",
-     "tickets": [
-      "PMC-3578"
-     ]
-    },
-    {
      "madre": "PMC-1754",
      "tickets": [
       "PMC-3582"
-     ]
-    },
-    {
-     "madre": "PMC-1757",
-     "tickets": [
-      "PMC-3574"
      ]
     },
     {
@@ -856,12 +844,6 @@
      "madre": "PMC-1796",
      "tickets": [
       "PMC-3584"
-     ]
-    },
-    {
-     "madre": "PMC-1808",
-     "tickets": [
-      "PMC-3570"
      ]
     },
     {
@@ -960,7 +942,7 @@
    "total": 12,
    "bugs": 3,
    "bloqueados": 15,
-   "revision": 14,
+   "revision": 0,
    "prs": 24,
    "borradores": 4,
    "mergeados": 32,
@@ -1003,17 +985,17 @@
  "prs": {
   "abiertos": 307,
   "borradores": 23,
-  "sin_revisar": 172,
+  "sin_revisar": 169,
   "con_comentarios": 72,
-  "aprobados": 63,
-  "mergeados_7d": 373,
+  "aprobados": 66,
+  "mergeados_7d": 375,
   "a_staging_7d": 5
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 176,
+   "listo": 185,
    "en_qa": 22,
    "por_entrar": 36,
    "pendientes": 1,
