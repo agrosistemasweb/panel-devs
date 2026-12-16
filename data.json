@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-16T15:17:06+00:00",
+ "actualizado": "2026-12-16T15:24:55+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
-  "total": 129,
+  "total": 131,
   "bloqueados": 49,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 38
+    "n": 39
    },
    {
     "nombre": "Contable",
@@ -15,7 +15,7 @@
    },
    {
     "nombre": "Insumos",
-    "n": 41
+    "n": 42
    },
    {
     "nombre": "Fletes",
@@ -41,7 +41,7 @@
    },
    {
     "nombre": "Generales Agrosys",
-    "n": 7
+    "n": 8
    },
    {
     "nombre": "Deploy",
@@ -69,7 +69,7 @@
   {
    "nombre": "Facundo Martín",
    "ini": "FM",
-   "total": 64,
+   "total": 65,
    "bugs": 0,
    "bloqueados": 1,
    "revision": 0,
@@ -132,7 +132,8 @@
       "AS-481",
       "AS-482",
       "AS-562",
-      "AS-592",
+      "AS-593",
+      "AS-594",
       "PMC-1434",
       "PMC-2148",
       "PMC-2149",
@@ -185,9 +186,9 @@
    "bugs": 3,
    "bloqueados": 1,
    "revision": 0,
-   "prs": 10,
+   "prs": 9,
    "borradores": 19,
-   "mergeados": 30,
+   "mergeados": 31,
    "grupos": [
     {
      "madre": "AS-254",
@@ -228,7 +229,7 @@
   {
    "nombre": "Matías Gummá",
    "ini": "MG",
-   "total": 67,
+   "total": 68,
    "bugs": 32,
    "bloqueados": 1,
    "revision": 386,
@@ -420,6 +421,7 @@
       "PMC-2290",
       "PMC-2294",
       "PMC-2300",
+      "PMC-3642",
       "PMC-465"
      ]
     }
@@ -606,7 +608,7 @@
    "bugs": 30,
    "bloqueados": 19,
    "revision": 17,
-   "prs": 121,
+   "prs": 119,
    "borradores": 0,
    "mergeados": 179,
    "grupos": [
@@ -868,22 +870,22 @@
   }
  ],
  "prs": {
-  "abiertos": 318,
+  "abiertos": 315,
   "borradores": 23,
-  "sin_revisar": 221,
-  "con_comentarios": 49,
+  "sin_revisar": 201,
+  "con_comentarios": 66,
   "aprobados": 48,
-  "mergeados_7d": 349,
+  "mergeados_7d": 350,
   "a_staging_7d": 5
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 186,
+   "listo": 185,
    "en_qa": 22,
    "por_entrar": 27,
-   "pendientes": 0,
+   "pendientes": 1,
    "bloqueados": 30
   }
  ],
@@ -891,6 +893,10 @@
   {
    "nombre": "lucia.martin",
    "n": 4
+  },
+  {
+   "nombre": "Sin asignar",
+   "n": 1
   },
   {
    "nombre": "capacitacion",
