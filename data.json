@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-16T22:35:54+00:00",
+ "actualizado": "2026-12-16T22:45:04+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
   "total": 35,
   "bloqueados": 69,
-  "en_development": 306,
+  "en_development": 310,
   "sin_dev": 2,
   "modulos": [
    {
@@ -73,7 +73,7 @@
    "en_development": 0,
    "bugs": 2,
    "revision": 0,
-   "prs": 60,
+   "prs": 59,
    "borradores": 4,
    "grupos": [
     {
@@ -274,9 +274,9 @@
    "total": 45,
    "todo": 45,
    "en_curso": 0,
-   "en_development": 350,
+   "en_development": 354,
    "bugs": 6,
-   "revision": 276,
+   "revision": 272,
    "prs": 0,
    "borradores": 0,
    "grupos": [
@@ -435,12 +435,12 @@
    "nombre": "Pablo Muller",
    "ini": "PM",
    "total": 14,
-   "todo": 2,
-   "en_curso": 12,
+   "todo": 0,
+   "en_curso": 14,
    "en_development": 0,
    "bugs": 9,
    "revision": 0,
-   "prs": 99,
+   "prs": 95,
    "borradores": 0,
    "grupos": [
     {
@@ -551,12 +551,12 @@
   }
  ],
  "prs": {
-  "abiertos": 210,
+  "abiertos": 205,
   "borradores": 27,
-  "sin_revisar": 122,
-  "con_comentarios": 38,
-  "aprobados": 50,
-  "mergeados_7d": 557,
+  "sin_revisar": 119,
+  "con_comentarios": 37,
+  "aprobados": 49,
+  "mergeados_7d": 562,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-02",
@@ -616,7 +616,7 @@
    },
    {
     "dia": "2026-12-16",
-    "n": 274
+    "n": 279
    }
   ],
   "a_staging_7d": 4
@@ -627,7 +627,7 @@
    "ini": "LM",
    "listo": 196,
    "en_qa": 22,
-   "por_entrar": 350,
+   "por_entrar": 354,
    "pendientes": 1,
    "bloqueados": 31
   }
