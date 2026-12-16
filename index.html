@@ -161,10 +161,10 @@ h2 .sub{color:var(--t2);font-weight:400}
     </div>
     <div class="acciones">
       <div class="estado esperando" id="estado"><span class="punto"></span><span class="txt" id="estadoTxt">Cargando…</span></div>
-      <a class="boton" id="actualizar" href="https://github.com/agrosistemasweb/panel-devs/actions/workflows/datos.yml" target="_blank" rel="noopener">
+      <button class="boton" id="actualizar" type="button">
         <svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.64-6.36" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M21 4v5h-5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
         <span id="botonTxt">Actualizar ahora</span>
-      </a>
+      </button>
     </div>
   </header>
   <div id="contenido" style="display:contents"></div>
@@ -370,30 +370,31 @@ async function iniciar() {
   requestAnimationFrame(() => requestAnimationFrame(() => $('#pagina').classList.add('listo')));
 }
 
-let esperando = null;
-$('#actualizar').addEventListener('click', () => {
-  if (esperando) return;
-  const boton = $('#actualizar'), previo = DATOS && DATOS.actualizado;
+const pausa = ms => new Promise(r => setTimeout(r, ms));
+let cargando = false;
+
+$('#actualizar').addEventListener('click', async () => {
+  if (cargando) return;
+  cargando = true;
+  const boton = $('#actualizar'), texto = $('#botonTxt');
   boton.classList.add('trabajando');
-  $('#botonTxt').textContent = 'Esperando la Action…';
-  $('#estado').classList.add('esperando');
-  const fin = Date.now() + 6 * 60000;
-  esperando = setInterval(async () => {
-    try {
-      const n = await traer();
-      if (n.actualizado !== previo || Date.now() > fin) {
-        clearInterval(esperando); esperando = null;
-        boton.classList.remove('trabajando');
-        $('#botonTxt').textContent = 'Actualizar ahora';
-        $('#estado').classList.remove('esperando');
-        if (n.actualizado !== previo) actualizarValores(n);
-      }
-    } catch (e) {}
-  }, 15000);
+  texto.textContent = 'Cargando…';
+  let final = 'Listo';
+  try {
+    const [n] = await Promise.all([traer(), pausa(500)]);
+    actualizarValores(n);
+  } catch (e) {
+    final = 'No se pudo cargar';
+  }
+  boton.classList.remove('trabajando');
+  texto.textContent = final;
+  await pausa(1500);
+  texto.textContent = 'Actualizar ahora';
+  cargando = false;
 });
 
 setInterval(async () => {
-  if (esperando || document.hidden) return;
+  if (cargando || document.hidden) return;
   try { const n = await traer(); if (!DATOS || n.actualizado !== DATOS.actualizado) actualizarValores(n); else pintarEstado(); } catch (e) {}
 }, 5 * 60000);
 
