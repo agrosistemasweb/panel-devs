@@ -1,15 +1,15 @@
 {
- "actualizado": "2026-12-16T19:54:29+00:00",
+ "actualizado": "2026-12-16T20:03:52+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
-  "total": 57,
-  "bloqueados": 62,
-  "en_development": 250,
+  "total": 52,
+  "bloqueados": 66,
+  "en_development": 256,
   "sin_dev": 2,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 15
+    "n": 11
    },
    {
     "nombre": "Contable",
@@ -17,7 +17,7 @@
    },
    {
     "nombre": "Insumos",
-    "n": 14
+    "n": 13
    },
    {
     "nombre": "Fletes",
@@ -43,7 +43,7 @@
    },
    {
     "nombre": "Actualizaciones",
-    "n": 16
+    "n": 12
    },
    {
     "nombre": "Generales Agrosys",
@@ -67,15 +67,48 @@
   {
    "nombre": "Facundo Martín",
    "ini": "FM",
-   "total": 72,
-   "todo": 40,
+   "total": 99,
+   "todo": 67,
    "en_curso": 32,
    "en_development": 0,
    "bugs": 2,
    "revision": 0,
-   "prs": 63,
+   "prs": 62,
    "borradores": 3,
    "grupos": [
+    {
+     "madre": "AS-609",
+     "tickets": [
+      "AS-611",
+      "AS-612",
+      "AS-613",
+      "AS-614",
+      "AS-615",
+      "AS-616",
+      "AS-617",
+      "AS-618",
+      "AS-619",
+      "AS-620",
+      "AS-621",
+      "AS-622",
+      "AS-623",
+      "AS-624",
+      "AS-625",
+      "AS-626",
+      "AS-627",
+      "AS-628",
+      "AS-629",
+      "AS-630",
+      "AS-631",
+      "AS-632",
+      "AS-633",
+      "AS-634",
+      "AS-635",
+      "AS-636",
+      "AS-637",
+      "AS-638"
+     ]
+    },
     {
      "madre": "AS-282",
      "tickets": [
@@ -148,7 +181,6 @@
       "AS-562",
       "AS-593",
       "AS-594",
-      "AS-609",
       "PMC-1434",
       "PMC-2148",
       "PMC-2149",
@@ -242,9 +274,9 @@
    "total": 45,
    "todo": 45,
    "en_curso": 0,
-   "en_development": 286,
+   "en_development": 294,
    "bugs": 6,
-   "revision": 317,
+   "revision": 310,
    "prs": 0,
    "borradores": 0,
    "grupos": [
@@ -343,11 +375,11 @@
   {
    "nombre": "Matías Martín",
    "ini": "MM",
-   "total": 29,
-   "todo": 11,
+   "total": 25,
+   "todo": 7,
    "en_curso": 18,
    "en_development": 0,
-   "bugs": 27,
+   "bugs": 23,
    "revision": 0,
    "prs": 41,
    "borradores": 0,
@@ -374,12 +406,6 @@
       "PMC-1309",
       "PMC-1310",
       "PMC-1311"
-     ]
-    },
-    {
-     "madre": "PMC-1774",
-     "tickets": [
-      "PMC-3512"
      ]
     },
     {
@@ -448,9 +474,6 @@
       "AS-283",
       "AS-343",
       "PMC-2526",
-      "PMC-2559",
-      "PMC-2560",
-      "PMC-2561",
       "PMC-3605",
       "PMC-3606",
       "PMC-3607"
@@ -461,13 +484,13 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 35,
-   "todo": 24,
-   "en_curso": 11,
+   "total": 30,
+   "todo": 18,
+   "en_curso": 12,
    "en_development": 0,
-   "bugs": 18,
-   "revision": 0,
-   "prs": 137,
+   "bugs": 17,
+   "revision": 2,
+   "prs": 140,
    "borradores": 0,
    "grupos": [
     {
@@ -568,19 +591,14 @@
     {
      "madre": null,
      "tickets": [
-      "PMC-1440",
       "PMC-2442",
       "PMC-2443",
       "PMC-2445",
       "PMC-2446",
       "PMC-2447",
-      "PMC-2449",
       "PMC-2453",
-      "PMC-2454",
-      "PMC-2461",
       "PMC-2463",
       "PMC-2464",
-      "PMC-2468",
       "PMC-3597",
       "PMC-3628"
      ]
@@ -596,7 +614,7 @@
    "en_development": 0,
    "bugs": 2,
    "revision": 0,
-   "prs": 11,
+   "prs": 10,
    "borradores": 4,
    "grupos": [
     {
@@ -628,12 +646,12 @@
   }
  ],
  "prs": {
-  "abiertos": 254,
+  "abiertos": 255,
   "borradores": 26,
-  "sin_revisar": 155,
-  "con_comentarios": 40,
-  "aprobados": 59,
-  "mergeados_7d": 487,
+  "sin_revisar": 162,
+  "con_comentarios": 39,
+  "aprobados": 54,
+  "mergeados_7d": 493,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-02",
@@ -693,7 +711,7 @@
    },
    {
     "dia": "2026-12-16",
-    "n": 204
+    "n": 210
    }
   ],
   "a_staging_7d": 4
@@ -704,7 +722,7 @@
    "ini": "LM",
    "listo": 195,
    "en_qa": 22,
-   "por_entrar": 286,
+   "por_entrar": 294,
    "pendientes": 1,
    "bloqueados": 31
   }
