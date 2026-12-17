@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-16T23:55:16+00:00",
+ "actualizado": "2026-12-17T00:04:53+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
-  "total": 34,
-  "bloqueados": 69,
-  "en_development": 358,
+  "total": 32,
+  "bloqueados": 68,
+  "en_development": 364,
   "sin_dev": 2,
   "modulos": [
    {
@@ -29,7 +29,7 @@
    },
    {
     "nombre": "Negocios y Cupos",
-    "n": 3
+    "n": 1
    }
   ],
   "otros": [
@@ -73,7 +73,7 @@
    "en_development": 0,
    "bugs": 2,
    "revision": 0,
-   "prs": 57,
+   "prs": 56,
    "borradores": 7,
    "grupos": [
     {
@@ -230,11 +230,11 @@
   {
    "nombre": "Ignacio Martín",
    "ini": "IM",
-   "total": 7,
+   "total": 5,
    "todo": 4,
-   "en_curso": 3,
+   "en_curso": 1,
    "en_development": 0,
-   "bugs": 2,
+   "bugs": 0,
    "revision": 0,
    "prs": 2,
    "borradores": 19,
@@ -245,13 +245,6 @@
       "AS-550",
       "AS-598",
       "AS-599"
-     ]
-    },
-    {
-     "madre": "PMC-17",
-     "tickets": [
-      "PMC-87",
-      "PMC-88"
      ]
     },
     {
@@ -274,9 +267,9 @@
    "total": 45,
    "todo": 45,
    "en_curso": 0,
-   "en_development": 402,
+   "en_development": 413,
    "bugs": 6,
-   "revision": 224,
+   "revision": 222,
    "prs": 0,
    "borradores": 0,
    "grupos": [
@@ -440,7 +433,7 @@
    "en_development": 0,
    "bugs": 8,
    "revision": 1,
-   "prs": 64,
+   "prs": 52,
    "borradores": 0,
    "grupos": [
     {
@@ -513,7 +506,7 @@
    "en_development": 0,
    "bugs": 3,
    "revision": 0,
-   "prs": 6,
+   "prs": 4,
    "borradores": 4,
    "grupos": [
     {
@@ -551,12 +544,12 @@
   }
  ],
  "prs": {
-  "abiertos": 159,
+  "abiertos": 144,
   "borradores": 30,
-  "sin_revisar": 74,
-  "con_comentarios": 39,
+  "sin_revisar": 61,
+  "con_comentarios": 37,
   "aprobados": 46,
-  "mergeados_7d": 612,
+  "mergeados_7d": 623,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-02",
@@ -616,7 +609,7 @@
    },
    {
     "dia": "2026-12-16",
-    "n": 329
+    "n": 340
    }
   ],
   "a_staging_7d": 4
@@ -626,10 +619,10 @@
    "nombre": "Laura Mignanelli",
    "ini": "LM",
    "listo": 195,
-   "en_qa": 22,
-   "por_entrar": 402,
+   "en_qa": 23,
+   "por_entrar": 413,
    "pendientes": 1,
-   "bloqueados": 31
+   "bloqueados": 32
   }
  ],
  "fuera": [
