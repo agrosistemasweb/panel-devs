@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T10:54:29+00:00",
+ "actualizado": "2026-12-17T11:10:35+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
   "total": 18,
@@ -411,8 +411,8 @@
    "nombre": "Pablo Muller",
    "ini": "PM",
    "total": 14,
-   "todo": 1,
-   "en_curso": 13,
+   "todo": 0,
+   "en_curso": 14,
    "en_development": 0,
    "bugs": 8,
    "revision": 0,
