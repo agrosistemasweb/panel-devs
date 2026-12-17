@@ -9,7 +9,7 @@
 :root{
   --ease-out:cubic-bezier(0.23,1,0.32,1);
   --t1:#1C1C1E;--t2:#6E6E73;--t3:#8E8E93;--line:#3C3C431F;
-  --rojo:#FF3B30;--verde:#248A3D;--cols:1fr 150px 100px 120px 150px 110px 130px 150px;
+  --rojo:#FF3B30;--verde:#248A3D;--cols:1fr 150px 80px 110px 130px 110px 170px 190px;
 }
 *{box-sizing:border-box}
 body{margin:0;background:linear-gradient(180deg,#FAFAFC 0%,#F5F5F7 35%,#F0F0F3 100%);background-attachment:fixed;color:var(--t1);
@@ -24,7 +24,7 @@ body{margin:0;background:linear-gradient(180deg,#FAFAFC 0%,#F5F5F7 35%,#F0F0F3 1
 .listo .entra:nth-child(3){transition-delay:100ms}
 .listo .entra:nth-child(4){transition-delay:150ms}
 .listo .entra:nth-child(n+5){transition-delay:200ms}
-.quieto .entra,.quieto .barra div{opacity:1;transform:none;transition:none}
+.quieto .entra{opacity:1;transform:none;transition:none}
 
 .enc{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;padding:0 4px 8px}
 .marca{display:flex;align-items:center;gap:8px;color:var(--t2);font-size:15px;font-weight:590}
@@ -52,18 +52,20 @@ h1{margin:4px 0 0;font-size:44px;line-height:52px;font-weight:700;letter-spacing
 .rojo{color:var(--rojo)}
 .cero{color:var(--verde)}
 .nota{color:var(--t2);font-size:13px;line-height:18px}
-.bugs{padding:24px 28px;display:flex;flex-direction:column;gap:18px}
-.bugs .fila{display:flex;align-items:flex-end;gap:40px;flex-wrap:wrap}
-.mods{flex:1;display:flex;justify-content:space-between;gap:24px;min-width:320px}
-.mod b{display:block;font-size:34px;line-height:40px;font-weight:700}
-.mod>span{color:var(--t2);font-size:14px}
-.bugs .nota{border-top:1px solid var(--line);padding-top:14px}
+.dos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.kpi{padding:24px 28px 22px;display:flex;flex-direction:column;gap:18px}
+.kpi .grande{margin-top:2px;font-size:88px;line-height:92px;letter-spacing:-.03em}
+.mods{display:flex;flex-wrap:wrap;gap:12px 20px;justify-content:space-between}
+.mods.suelto{gap:12px 48px;justify-content:flex-start}
+.mod b{display:block;font-size:24px;line-height:30px;font-weight:700}
+.mod>span{display:block;color:var(--t2);font-size:13px;line-height:18px}
+.kpi .nota{margin-top:auto;border-top:1px solid var(--line);padding-top:14px}
 
 h2{margin:0;padding:0 20px;font-size:24px;line-height:30px;font-weight:700;letter-spacing:-.01em}
 h2 .sub{color:var(--t2);font-weight:400}
 .seccion{display:flex;flex-direction:column;gap:10px}
 .lista{overflow:hidden}
-@media (min-width:861px){.borr{white-space:nowrap}}
+@media (min-width:1301px){.borr{white-space:nowrap}}
 .cols,.dev,.pie{display:grid;grid-template-columns:var(--cols);align-items:center;padding:14px 24px;column-gap:8px}
 .cols{color:var(--t2);font-size:13px;font-weight:590;border-bottom:1px solid var(--line)}
 .cols div:not(:first-child),.n{text-align:right}
@@ -79,7 +81,8 @@ h2 .sub{color:var(--t2);font-weight:400}
 .n.total{font-size:34px;line-height:42px;font-weight:700;letter-spacing:-.01em}
 .borr{display:block;color:var(--t3);font-size:12px;line-height:14px;font-weight:400;letter-spacing:0}
 .vacio-n{color:var(--t3)}
-.sin{color:var(--t3);font-size:15px;text-align:right}
+.sin{color:var(--t3);font-size:15px}
+.cols .col-obj:not(:first-child),.cols .col-x100:not(:first-child),.sin{text-align:left;padding-left:24px}
 .valor{display:inline-block;transition:opacity 220ms ease,filter 220ms ease,transform 220ms var(--ease-out)}
 .valor.cambiando{transform:translateY(-3px)}
 
@@ -115,38 +118,18 @@ h2 .sub{color:var(--t2);font-weight:400}
 .pie div:not(:first-child){text-align:right}
 .pie .tot{font-size:26px;line-height:32px;font-weight:700}
 
-.prs{padding:24px 28px;display:flex;gap:48px;align-items:center;flex-wrap:wrap}
-.prs .izq{min-width:220px}
-.comp{flex:1;min-width:320px;display:flex;flex-direction:column;gap:14px}
-.barra{display:flex;gap:3px;height:14px;border-radius:999px;overflow:hidden;background:rgba(118,118,128,.12)}
-.barra div{height:100%;transform-origin:left;transform:scaleX(0);transition:transform 600ms var(--ease-out)}
-.listo .barra div{transform:scaleX(1)}
-.leyenda{display:flex;gap:16px}
-.leyenda>div{flex:1}
-.leyenda b{display:block;font-size:34px;line-height:42px;font-weight:700}
-.leyenda>div>span{color:var(--t2);font-size:14px}
-.merges{padding:24px 28px;display:flex;flex-direction:column;gap:20px}
-.merges .cab{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}
-.graf{position:relative;height:200px;margin-left:36px}
-.graf .guia{position:absolute;left:0;right:0;height:1px;background:var(--line)}
-.graf .guia span{position:absolute;right:100%;margin-right:10px;top:-8px;color:var(--t2);font-size:12px;line-height:16px}
-.dias{position:absolute;inset:0;display:flex}
-.dia{flex:1;position:relative;outline:none}
-.dia .col{position:absolute;bottom:0;left:50%;width:min(24px,70%);transform:translateX(-50%);background:#34A853;border-radius:4px 4px 0 0;transition:background-color 150ms ease}
-.dia .tope{position:absolute;left:50%;transform:translateX(-50%);padding-bottom:4px;font-size:13px;line-height:16px;font-weight:590}
-.dia .globo{position:absolute;left:50%;transform:translateX(-50%);margin-bottom:8px;padding:6px 10px;border-radius:10px;background:var(--t1);color:#fff;font-size:12px;line-height:16px;white-space:nowrap;text-align:center;opacity:0;pointer-events:none;z-index:1;transition:opacity 120ms ease}
-.dia .globo b{display:block;font-size:15px;line-height:18px}
-.dia:first-child .globo{left:0;transform:none}
-.dia:last-child .globo{left:auto;right:0;transform:none}
-.dia:hover .col,.dia:focus-visible .col{background:#1E7A37}
-.dia:hover .globo,.dia:focus-visible .globo{opacity:1}
-.dia:focus-visible .col{outline:2px solid #0A84FF;outline-offset:2px}
-.ejes{display:flex;margin:-12px 0 0 36px;color:var(--t2);font-size:12px;line-height:16px;text-align:center}
-.ejes div{flex:1;min-width:0}
+.graf{padding:24px 28px 22px;display:flex;flex-direction:column;gap:14px}
+.graf .cab{display:flex;justify-content:space-between;align-items:baseline;gap:0 16px;flex-wrap:wrap}
+.graf .res{color:var(--t2);font-size:15px;line-height:28px}
+.graf .res b{color:var(--verde);font-size:22px;font-weight:700}
+.barras{display:flex;gap:8px;height:134px;border-bottom:1px solid #3C3C4333}
+.dia{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;font-size:13px;line-height:20px;font-weight:590}
+.dia i{display:block;width:min(28px,80%);background:#34A853;border-radius:4px 4px 0 0}
+.dia.nada{color:var(--t3)}
+.ejes{display:flex;gap:8px;color:var(--t2);font-size:12px;line-height:16px;text-align:center}
+.ejes div{flex:1;min-width:0;white-space:nowrap}
 .ejes .hoy{color:var(--t1);font-weight:590}
-.oculto{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-.flujo{display:flex;align-items:baseline;gap:8px;padding:0 20px;color:var(--t2);font-size:15px}
-.flujo b{color:var(--verde);font-size:22px;font-weight:700}
+.pie-nota{padding:0 20px}
 .qa{display:flex;align-items:center;gap:14px;padding:16px 24px}
 .qa .nom{flex:1;font-size:17px;font-weight:590}
 .qa .nom span{display:block;color:var(--t2);font-size:13px;font-weight:400}
@@ -154,31 +137,38 @@ h2 .sub{color:var(--t2);font-weight:400}
 .como{padding:0 20px;max-width:1100px}
 .error{padding:16px 24px;color:var(--rojo);font-size:15px}
 
-@media (max-width:860px){
-  :root{--cols:1fr 76px 52px 68px 68px 60px 64px}
+@media (max-width:1300px){
+  :root{--cols:1fr 110px 60px 90px 120px 100px 120px 120px}
+}
+@media (max-width:1080px){
+  :root{--cols:1fr 110px 60px 90px 120px 100px 120px}
   .col-obj{display:none}
+}
+@media (max-width:920px){
+  :root{--cols:1fr 76px 52px 68px 68px 64px}
+  .col-x100{display:none}
+  .dos{grid-template-columns:minmax(0,1fr)}
+  .kpi,.graf{padding-left:20px;padding-right:20px}
   .pagina{padding:32px 14px 56px}
   h1{font-size:32px;line-height:38px}
   .avatar{display:none}
-  .mods{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;min-width:280px}
+  .mods:not(.suelto){display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .mods.suelto{gap:12px 24px}
   .det .dentro{padding-left:24px}
 }
 @media (max-width:600px){
-  :root{--cols:minmax(0,1fr) 70px 40px 60px 54px}
-  .col-rev,.col-prs{display:none}
-  .cols,.dev,.pie{padding-left:14px;padding-right:14px}
+  :root{--cols:minmax(0,1fr) 56px 34px 56px 50px}
+  .col-prs{display:none}
+  .cols,.dev,.pie{padding-left:12px;padding-right:12px;column-gap:4px}
   .quien{font-size:14px;gap:6px}
   .n.total{font-size:26px;line-height:32px}
   .n{font-size:15px}
   .borr{font-size:11px}
-  .ejes div{white-space:nowrap}
-  .ejes div:not(:nth-child(3n)){visibility:hidden}
 }
 @media (prefers-reduced-motion:reduce){
   .entra,.hijo{transform:none!important}
   .chev,.valor{transition:opacity 150ms ease!important}
   .det,.hijos{transition:none!important}
-  .barra div{transition:none!important}
   .boton.trabajando svg{animation:none}
   .boton:active{transform:none}
 }
@@ -202,6 +192,7 @@ h2 .sub{color:var(--t2);font-weight:400}
 
 <script>
 const VISIBLES = 12;
+const DIAS = 8;
 const $ = s => document.querySelector(s);
 const chev = () => $('#chev').content.firstElementChild.cloneNode(true);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -209,9 +200,14 @@ let DATOS = null;
 const abiertos = new Set();
 
 async function traer() {
-  const r = await fetch(`data.json?t=${Date.now()}`, { cache: 'no-store' });
-  if (!r.ok) throw new Error('HTTP ' + r.status);
-  return r.json();
+  const leer = async archivo => {
+    const r = await fetch(`${archivo}?t=${Date.now()}`, { cache: 'no-store' });
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    return r.json();
+  };
+  // Sin semanal.json falta sólo el gráfico de bugs.
+  const [datos, semanal] = await Promise.all([leer('data.json'), leer('semanal.json').catch(() => null)]);
+  return { ...datos, bugs_por_dia: semanal?.bugs.arreglados };
 }
 
 function hace(iso) {
@@ -239,52 +235,43 @@ function render() {
   const tot = k => d.devs.reduce((s, x) => s + x[k], 0);
   const fuera = (d.fuera || []).map(o => `${esc(o.nombre)} ${o.n}`).join(' · ');
   const otros = d.bugs.otros.map(o => `${esc(o.nombre)} ${o.n}`).join(' · ');
-  const aparte = [[d.bugs.en_development, 'arreglados, falta subir a staging'], [d.bugs.bloqueados, 'bloqueados'], [d.bugs.sin_dev, 'sin un dev asignado']]
+  const aparte = [[d.bugs.en_development, 'arreglados, falta subir a staging'], [d.bugs.bloqueados, 'bloqueados'], [d.bugs.sin_dev, 'sin dev']]
     .filter(([n]) => n).map(([n, t]) => `${n} ${t}`).join(' · ');
-  const p = d.prs, sum = p.sin_revisar + p.con_comentarios + p.aprobados || 1;
+  const p = d.prs;
+  const modulos = [...d.bugs.modulos].sort((a, b) => b.n - a.n);
   $('#contenido').innerHTML = `
-  <section class="card bugs entra">
-    <div class="fila">
+  <div class="dos entra">
+    <section class="card kpi">
       <div><div class="etq">Bugs de Agrosys <span class="obj">Objetivo 0</span></div>
         <div class="grande ${d.bugs.total ? 'rojo' : 'cero'}">${numero(d.bugs.total, 'bugs')}</div></div>
-      <div class="mods">${d.bugs.modulos.map(m => `<div class="mod"><b>${numero(m.n, 'mod-' + m.nombre)}</b><span>${esc(m.nombre)}</span></div>`).join('')}</div>
-    </div>
-    ${aparte ? `<div class="nota">No cuentan en el total: ${aparte}</div>` : ''}
-    ${otros ? `<div class="nota">Fuera de los módulos, en Agrosys Módulos: ${otros}</div>` : ''}
-  </section>
+      <div class="mods">${modulos.map(m => `<div class="mod"><b>${numero(m.n, 'mod-' + m.nombre)}</b><span>${esc(m.nombre)}</span></div>`).join('')}</div>
+      ${aparte ? `<div class="nota">Aparte: ${aparte}</div>` : ''}
+    </section>
+    <section class="card kpi">
+      <div><div class="etq">PRs abiertos <span class="obj">Objetivo 0</span></div>
+        <div class="grande ${p.abiertos ? 'rojo' : 'cero'}">${numero(p.abiertos, 'prs')}</div></div>
+      <div class="mods suelto">
+        <div class="mod"><b>${numero(p.sin_revisar, 'pr-sr')}</b><span>Sin revisar</span></div>
+        <div class="mod"><b>${numero(p.con_comentarios, 'pr-cc')}</b><span>Con comentarios a resolver</span></div>
+        <div class="mod"><b>${numero(p.aprobados, 'pr-ap')}</b><span>Aprobados, por mergear</span></div>
+      </div>
+      <div class="nota">Los mueve Matías Gummá · aparte: ${p.borradores} borradores</div>
+    </section>
+  </div>
 
   <section class="seccion entra">
     <h2>Devs</h2>
     <div class="card lista" id="lista">
-      <div class="cols"><div>Dev</div><div>Total</div><div>To Do</div><div>In Progress</div><div>Bugs de Agrosys</div><div class="col-rev">In Review</div><div class="col-prs">PRs abiertos</div><div class="col-obj">Objetivo semanal</div></div>
+      <div class="cols"><div>Dev</div><div>Total</div><div>To Do</div><div>In Progress</div><div>Bugs de Agrosys</div><div class="col-prs">PRs abiertos</div><div class="col-obj">Objetivo semanal</div><div class="col-x100">x100</div></div>
     </div>
-    ${fuera ? `<div class="nota" style="margin-top:10px">Tickets abiertos de personas que no están en el panel: ${fuera}</div>` : ''}
+    ${otros ? `<div class="nota pie-nota">Fuera de los módulos, en Agrosys Módulos: ${otros}</div>` : ''}
+    ${fuera ? `<div class="nota pie-nota">Tickets abiertos de personas que no están en el panel: ${fuera}</div>` : ''}
   </section>
 
-  <section class="seccion entra">
-    <h2>PRs <span class="sub">· los mueve Matías Gummá</span></h2>
-    <div class="card prs">
-      <div class="izq">
-        <div class="etq">PRs abiertos <span class="obj">Objetivo 0</span></div>
-        <div class="grande ${p.abiertos ? 'rojo' : 'cero'}">${numero(p.abiertos, 'prs')}</div>
-        <div class="nota">+ ${p.borradores} borradores · ${p.abiertos + p.borradores} en GitHub</div>
-      </div>
-      <div class="comp">
-        <div class="barra">
-          <div style="flex:${p.sin_revisar / sum};background:#C7C7CC"></div>
-          <div style="flex:${p.con_comentarios / sum};background:#FF9F0A;transition-delay:60ms"></div>
-          <div style="flex:${p.aprobados / sum};background:#0A84FF;transition-delay:120ms"></div>
-        </div>
-        <div class="leyenda">
-          <div><b>${numero(p.sin_revisar, 'pr-sr')}</b><span>Sin revisar</span></div>
-          <div><b>${numero(p.con_comentarios, 'pr-cc')}</b><span>Con comentarios a resolver</span></div>
-          <div><b>${numero(p.aprobados, 'pr-ap')}</b><span>Aprobados, por mergear</span></div>
-        </div>
-      </div>
-    </div>
-    ${graficoMerges(p.mergeados_por_dia)}
-    <div class="flujo"><b>${numero(p.mergeados_7d, 'merg')}</b> mergeados en los últimos 7 días · ${p.a_staging_7d} de ellos subieron a staging</div>
-  </section>
+  <div class="dos entra">
+    ${d.bugs_por_dia ? grafico('Bugs arreglados por día', d.bugs_por_dia) : ''}
+    ${grafico('PRs mergeados por día', p.mergeados_por_dia.slice(-DIAS))}
+  </div>
 
   <section class="seccion entra">
     <h2>QA</h2>
@@ -295,38 +282,27 @@ function render() {
     </div>
   </section>
 
-  <p class="nota como entra">Cómo se cuenta. Linear, equipos Agrosys y Agrosys Módulos. Total = lo que le falta hacer al dev: To Do más In Progress; Backlog no entra. In Development (mergeado en development, falta staging) no suma al Total ni a Bugs de Agrosys: se muestra aparte, debajo del Total de Matías Gummá, que lo sube a staging. Los tickets en Blocked no suman al Total ni a Bugs de Agrosys. In Review = tickets en revisión asignados al dev (el revisor), aparte del Total. Duplicate no cuenta. Bugs de Agrosys = tickets en To Do o In Progress asignados a un dev, de Agrosys Módulos, proyectos Granos, Contable, Insumos, Fletes, Sueldos y Negocios y Cupos, o con una etiqueta del grupo «Modulo». El número rojo es siempre la suma de la columna de la tabla; Seguridad, Actualizaciones y Generales Agrosys no entran. Una tarea madre no cuenta: cuentan sus hijos. Al tocar un dev se ven sus tickets agrupados por tarea madre; cada uno abre en Linear. «sin usuario: Tiago Roccatagliata» cuenta para Tiago. PRs: repo agrosys, abiertos y sin borradores. Con comentarios = tiene una revisión o un comentario de otra persona y todavía no está aprobado. Mergeados por día = PRs del repo agrosys mergeados a cualquier rama, en hora argentina.</p>`;
+  <p class="nota como entra">Cómo se cuenta. Linear, equipos Agrosys y Agrosys Módulos. Total = lo que le falta hacer al dev: To Do más In Progress; Backlog no entra. In Development (mergeado en development, falta staging) no suma al Total ni a Bugs de Agrosys: se muestra aparte, debajo del Total de Matías Gummá, que lo sube a staging. Los tickets en Blocked no suman al Total ni a Bugs de Agrosys. Los tickets en In Review tampoco suman. Duplicate no cuenta. Bugs de Agrosys = tickets en To Do o In Progress asignados a un dev, de Agrosys Módulos, proyectos Granos, Contable, Insumos, Fletes, Sueldos y Negocios y Cupos, o con una etiqueta del grupo «Modulo». El número rojo es siempre la suma de la columna de la tabla; Seguridad, Actualizaciones y Generales Agrosys no entran. Una tarea madre con hijos abiertos no cuenta: cuentan sus hijos. Al tocar un dev se ven sus tickets agrupados por tarea madre; cada uno abre en Linear. «sin usuario: Tiago Roccatagliata» cuenta para Tiago. PRs: repo agrosys, abiertos y sin borradores. Con comentarios = tiene una revisión o un comentario de otra persona y todavía no está aprobado. Bugs arreglados por día = los que pasaron de To Do o In Progress a revisión, development o QA; hay datos desde el 14/12. Mergeados por día = PRs del repo agrosys mergeados a cualquier rama. Los días son en hora argentina.</p>`;
 
   const lista = $('#lista');
   d.devs.forEach((dev, i) => lista.append(filaDev(dev, i)));
-  lista.insertAdjacentHTML('beforeend', `<div class="pie"><div>Total devs</div><div class="tot">${numero(tot('total'), 'tt')}${tot('en_development') ? `<span class="borr">+ ${tot('en_development')} para subir a staging</span>` : ''}</div><div>${tot('todo')}</div><div>${tot('en_curso')}</div><div>${tot('bugs')}</div><div class="col-rev">${tot('revision')}</div><div class="col-prs">${tot('prs')}</div><div class="col-obj"></div></div>`);
+  lista.insertAdjacentHTML('beforeend', `<div class="pie"><div>Total devs</div><div class="tot">${numero(tot('total'), 'tt')}${tot('en_development') ? `<span class="borr">+ ${tot('en_development')} para subir a staging</span>` : ''}</div><div>${tot('todo')}</div><div>${tot('en_curso')}</div><div>${tot('bugs')}</div><div class="col-prs">${tot('prs')}</div><div class="col-obj"></div><div class="col-x100"></div></div>`);
 }
 
-function graficoMerges(dias) {
-  if (!dias || !dias.length) return '';
-  const max = Math.max(...dias.map(x => x.n), 1);
-  const paso = [1, 2, 5, 10, 20, 25, 50, 100, 200, 500].find(s => max / s <= 4) || Math.ceil(max / 4);
-  const techo = Math.ceil(max / paso) * paso;
-  const guias = Array.from({ length: techo / paso + 1 }, (_, k) => k * paso);
+function grafico(titulo, dias) {
   const fecha = x => new Date(x.dia + 'T12:00:00');
-  const corto = x => `${fecha(x).getDate()}/${fecha(x).getMonth() + 1}`;
-  const largo = x => `${fecha(x).toLocaleDateString('es-AR', { weekday: 'long' })} ${corto(x)}`;
-  const semana = x => fecha(x).toLocaleDateString('es-AR', { weekday: 'short' });
-  const ultimo = dias.length - 1, pico = dias.findIndex(x => x.n === max);
-  const total = dias.reduce((s, x) => s + x.n, 0);
-  return `<div class="card merges">
-      <div class="cab"><div class="etq">PRs mergeados por día</div><div class="nota">${total} en los últimos ${dias.length} días, hoy incluido</div></div>
-      <div class="graf">
-        ${guias.map(g => `<div class="guia" style="bottom:${g / techo * 100}%"><span>${g}</span></div>`).join('')}
-        <div class="dias">${dias.map((x, k) => `<div class="dia" tabindex="0" role="img" aria-label="${largo(x)}: ${x.n} mergeados">
-          <div class="col" style="height:${x.n / techo * 100}%"></div>
-          ${k === pico || k === ultimo ? `<div class="tope" style="bottom:${x.n / techo * 100}%">${x.n}</div>` : ''}
-          <div class="globo" style="bottom:${x.n / techo * 100}%"><b>${x.n}</b>${largo(x)}${k === ultimo ? ' · hasta ahora' : ''}</div></div>`).join('')}
-        </div>
-      </div>
-      <div class="ejes" aria-hidden="true">${dias.map((x, k) => `<div class="${k === ultimo ? 'hoy' : ''}">${k === ultimo ? 'hoy' : semana(x)}<br>${corto(x)}</div>`).join('')}</div>
-      <table class="oculto"><caption>PRs mergeados por día</caption><tr><th>Día</th><th>Mergeados</th></tr>${dias.map(x => `<tr><td>${largo(x)}</td><td>${x.n}</td></tr>`).join('')}</table>
-    </div>`;
+  const semana = (x, weekday) => fecha(x).toLocaleDateString('es-AR', { weekday });
+  const max = Math.max(...dias.map(x => x.n || 0), 1);
+  const primero = dias.find(x => x.n !== null);
+  const periodo = primero === dias[0] ? `en ${dias.length} días` : `desde el ${semana(primero, 'long')} ${fecha(primero).getDate()}`;
+  return `<section class="card graf">
+    <div class="cab"><div class="etq">${titulo}</div><div class="res"><b>${dias.reduce((s, x) => s + (x.n || 0), 0)}</b> ${periodo}</div></div>
+    <div class="barras">${dias.map(x => x.n === null
+      ? '<div class="dia nada" title="Sin datos">–</div>'
+      : `<div class="dia">${x.n}<i style="height:${x.n / max * 110}px"></i></div>`).join('')}</div>
+    <div class="ejes">${dias.map((x, k) => { const hoy = k === dias.length - 1;
+      return `<div class="${hoy ? 'hoy' : ''}">${hoy ? 'hoy' : semana(x, 'short')}<br>${fecha(x).getDate()}/${fecha(x).getMonth() + 1}</div>`; }).join('')}</div>
+  </section>`;
 }
 
 function filaDev(dev, i) {
@@ -342,10 +318,10 @@ function filaDev(dev, i) {
     <div class="n total">${numero(dev.total, 't' + i)}${enDev}</div>
     ${celda(dev.todo, 'td' + i)}
     ${celda(dev.en_curso, 'ec' + i)}
-    <div class="n">${numero(dev.bugs, 'b' + i)}</div>
-    ${celda(dev.revision, 'r' + i, 'col-rev')}
+    ${celda(dev.bugs, 'b' + i)}
     <div class="n col-prs ${dev.prs || dev.borradores ? '' : 'vacio-n'}">${dev.prs || dev.borradores ? numero(dev.prs, 'p' + i) : '—'}${borr}</div>
-    <div class="sin col-obj">Sin definir</div>`;
+    <div class="sin col-obj">Sin definir</div>
+    <div class="sin col-x100">Sin definir</div>`;
   const q = fila.querySelector('.quien');
   q.append(chev());
   q.insertAdjacentHTML('beforeend', `<div class="avatar">${esc(dev.ini)}</div>${esc(dev.nombre)}`);

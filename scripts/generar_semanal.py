@@ -1,4 +1,4 @@
-"""Genera semanal.json para el tablero de la weekly: sólo números, nunca títulos de tickets.
+"""Genera semanal.json para el tablero de la weekly: sólo números e IDs de tickets, nunca títulos.
 
 Los tres totales salen de data.json, para que el tablero y el panel de devs digan siempre lo mismo.
 """
@@ -53,7 +53,7 @@ query($equipos: [String!], $desde: DateTimeOrDuration!, $despues: String) {
 
 Q_HIJOS = """
 query($id: String!) {
-  issue(id: $id) { children(first: 100, includeArchived: true) { nodes { state { name } labels { nodes { name } } } } }
+  issue(id: $id) { children(first: 100, includeArchived: true) { nodes { identifier state { name } labels { nodes { name } } } } }
 }"""
 
 
@@ -91,9 +91,11 @@ def series(issues):
 
 def objetivo(clave_linear, o):
     hijos = post("https://api.linear.app/graphql", clave_linear, Q_HIJOS, {"id": o["madre"]})["issue"]["children"]["nodes"]
-    etapas = Counter(ETAPAS.get(h["state"]["name"].lower()) for h in hijos
-                     if not ETIQUETAS_NOTA & {e["name"] for e in h["labels"]["nodes"]})
-    return {**o, "etapas": {e: etapas[e] for e in dict.fromkeys(ETAPAS.values())}}
+    tickets = [{"id": h["identifier"], "etapa": ETAPAS.get(h["state"]["name"].lower())}
+               for h in hijos if not ETIQUETAS_NOTA & {e["name"] for e in h["labels"]["nodes"]}]
+    etapas = Counter(t["etapa"] for t in tickets)
+    return {**o, "etapas": {e: etapas[e] for e in dict.fromkeys(ETAPAS.values())},
+            "faltan": [t for e in ("por_hacer", "en_curso") for t in tickets if t["etapa"] == e]}
 
 
 def generar(clave_linear, datos, ahora):
