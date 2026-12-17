@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-17T15:17:51+00:00",
+ "actualizado": "2026-12-17T15:26:19+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
-  "total": 18,
+  "total": 17,
   "bloqueados": 55,
-  "en_development": 62,
+  "en_development": 68,
   "sin_dev": 2,
   "modulos": [
    {
@@ -13,7 +13,7 @@
    },
    {
     "nombre": "Contable",
-    "n": 14
+    "n": 13
    },
    {
     "nombre": "Insumos",
@@ -69,7 +69,7 @@
    "en_development": 0,
    "bugs": 0,
    "revision": 0,
-   "prs": 35,
+   "prs": 24,
    "borradores": 8,
    "grupos": [
     {
@@ -202,9 +202,9 @@
    "total": 41,
    "todo": 41,
    "en_curso": 0,
-   "en_development": 103,
+   "en_development": 110,
    "bugs": 1,
-   "revision": 150,
+   "revision": 143,
    "prs": 0,
    "borradores": 0,
    "grupos": [
@@ -285,7 +285,7 @@
    "en_development": 0,
    "bugs": 0,
    "revision": 0,
-   "prs": 7,
+   "prs": 6,
    "borradores": 0,
    "grupos": [
     {
@@ -396,24 +396,15 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 21,
+   "total": 20,
    "todo": 0,
-   "en_curso": 21,
+   "en_curso": 20,
    "en_development": 0,
-   "bugs": 16,
-   "revision": 0,
-   "prs": 39,
+   "bugs": 15,
+   "revision": 1,
+   "prs": 35,
    "borradores": 0,
    "grupos": [
-    {
-     "madre": "PMC-1677",
-     "tickets": [
-      "PMC-3881",
-      "PMC-3884",
-      "PMC-3893",
-      "PMC-3897"
-     ]
-    },
     {
      "madre": "PMC-391",
      "tickets": [
@@ -421,6 +412,14 @@
       "PMC-942",
       "PMC-943",
       "PMC-953"
+     ]
+    },
+    {
+     "madre": "PMC-1677",
+     "tickets": [
+      "PMC-3884",
+      "PMC-3893",
+      "PMC-3897"
      ]
     },
     {
@@ -520,13 +519,13 @@
   }
  ],
  "prs": {
-  "abiertos": 85,
+  "abiertos": 69,
   "borradores": 42,
-  "sin_revisar": 47,
-  "con_comentarios": 12,
-  "aprobados": 26,
-  "pendientes_staging": 88,
-  "mergeados_7d": 778,
+  "sin_revisar": 45,
+  "con_comentarios": 3,
+  "aprobados": 21,
+  "pendientes_staging": 93,
+  "mergeados_7d": 783,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-03",
@@ -586,7 +585,7 @@
    },
    {
     "dia": "2026-12-17",
-    "n": 155
+    "n": 160
    }
   ],
   "a_staging_7d": 4
@@ -597,7 +596,7 @@
    "ini": "LM",
    "listo": 591,
    "en_qa": 24,
-   "por_entrar": 103,
+   "por_entrar": 110,
    "pendientes": 1,
    "bloqueados": 31
   }
