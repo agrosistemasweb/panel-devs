@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-17T06:45:46+00:00",
+ "actualizado": "2026-12-17T06:55:27+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
   "total": 18,
   "bloqueados": 68,
-  "en_development": 420,
+  "en_development": 418,
   "sin_dev": 2,
   "modulos": [
    {
@@ -197,7 +197,7 @@
    "total": 47,
    "todo": 47,
    "en_curso": 0,
-   "en_development": 521,
+   "en_development": 520,
    "bugs": 6,
    "revision": 175,
    "prs": 0,
@@ -409,7 +409,7 @@
     {
      "madre": "PMC-3769",
      "tickets": [
-      "PMC-3781"
+      "PMC-3844"
      ]
     },
     {
@@ -430,7 +430,7 @@
    "en_development": 0,
    "bugs": 8,
    "revision": 0,
-   "prs": 28,
+   "prs": 29,
    "borradores": 0,
    "grupos": [
     {
@@ -547,13 +547,13 @@
   }
  ],
  "prs": {
-  "abiertos": 85,
+  "abiertos": 86,
   "borradores": 31,
-  "sin_revisar": 38,
+  "sin_revisar": 40,
   "con_comentarios": 17,
-  "aprobados": 30,
-  "pendientes_staging": 521,
-  "mergeados_7d": 693,
+  "aprobados": 29,
+  "pendientes_staging": 4,
+  "mergeados_7d": 694,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-03",
@@ -613,18 +613,18 @@
    },
    {
     "dia": "2026-12-17",
-    "n": 70
+    "n": 71
    }
   ],
-  "a_staging_7d": 3
+  "a_staging_7d": 4
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 201,
+   "listo": 203,
    "en_qa": 23,
-   "por_entrar": 521,
+   "por_entrar": 520,
    "pendientes": 1,
    "bloqueados": 32
   }
