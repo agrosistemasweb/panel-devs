@@ -17,7 +17,7 @@ DIAS = 8
 # Antes de esta fecha los estados se pasaban de ClickUp en tandas: no miden trabajo de ese día.
 INICIO_LINEAR = "2026-12-14"
 # Aprobar y devolver cuenta sólo si lo movió QA; lo demás es reordenar estados.
-PERSONAS_QA = {"laura.mignanelli", "capacitacion"}
+PERSONAS_QA = {"laura.mignanelli", "capacitacion", "famacartin", "matiasmartin766"}
 ARREGLADO = ESTADOS_REVISION | ESTADOS_PROMOCION | set(ESTADOS_QA)
 
 OBJETIVOS = [
@@ -103,9 +103,7 @@ def generar(clave_linear, datos, ahora):
     dias = [(hoy - timedelta(days=n)).isoformat() for n in reversed(range(DIAS))]
     s = series(movimientos(clave_linear, max(dias[0], INICIO_LINEAR)))
     por_dia = lambda serie: [{"dia": d, "n": len(s[serie][d]) if d >= INICIO_LINEAR else None} for d in dias]
-    qa = Counter()
-    for persona in datos["qa"]:
-        qa.update(listo=persona["listo"], en_qa=persona["en_qa"])
+    qa = datos["qa_total"]
     p = datos["prs"]
     return {
         "actualizado": ahora.isoformat(timespec="seconds"),

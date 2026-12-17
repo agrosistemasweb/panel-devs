@@ -201,6 +201,7 @@ def generar(clave_linear, token_github, ahora):
     por_dev = {d["linear"]: {"total": 0, "todo": 0, "en_curso": 0, "en_development": 0, "bugs": 0, "revision": 0, "grupos": defaultdict(list)}
                for d in DEVS}
     por_qa = {q["linear"]: Counter() for q in QA}
+    en_qa_todos = Counter()
     fuera = Counter()
 
     for i in issues:
@@ -244,6 +245,7 @@ def generar(clave_linear, token_github, ahora):
             if asignado in por_dev:
                 por_dev[asignado]["revision"] += 1
         elif estado in ESTADOS_QA:
+            en_qa_todos[ESTADOS_QA[estado]] += 1
             # En QA manda el asignado real: la etiqueta «sin usuario» no reatribuye.
             if asignado in por_qa:
                 por_qa[asignado][ESTADOS_QA[estado]] += 1
@@ -304,6 +306,7 @@ def generar(clave_linear, token_github, ahora):
             "mergeados_por_dia": mergeados_por_dia(token_github, ahora),
             "a_staging_7d": sum(pr.get("baseRefName") == "staging" for pr in mergeados),
         },
+        "qa_total": {"listo": en_qa_todos["listo"], "en_qa": en_qa_todos["en_qa"]},
         "qa": [{"nombre": q["nombre"], "ini": q["ini"],
                 "listo": por_qa[q["linear"]]["listo"], "en_qa": por_qa[q["linear"]]["en_qa"],
                 "por_entrar": por_entrar_qa,
