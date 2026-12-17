@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T07:54:58+00:00",
+ "actualizado": "2026-12-17T08:14:42+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
   "total": 18,
@@ -35,7 +35,7 @@
   "otros": [
    {
     "nombre": "Sin proyecto",
-    "n": 49
+    "n": 48
    },
    {
     "nombre": "Seguridad",
@@ -69,7 +69,7 @@
    "en_development": 0,
    "bugs": 0,
    "revision": 0,
-   "prs": 43,
+   "prs": 38,
    "borradores": 8,
    "grupos": [
     {
@@ -197,9 +197,9 @@
    "total": 47,
    "todo": 47,
    "en_curso": 0,
-   "en_development": 527,
+   "en_development": 529,
    "bugs": 6,
-   "revision": 173,
+   "revision": 172,
    "prs": 0,
    "borradores": 0,
    "grupos": [
@@ -300,13 +300,13 @@
   {
    "nombre": "Matías Martín",
    "ini": "MM",
-   "total": 47,
-   "todo": 47,
+   "total": 46,
+   "todo": 46,
    "en_curso": 0,
    "en_development": 0,
    "bugs": 0,
    "revision": 0,
-   "prs": 5,
+   "prs": 4,
    "borradores": 0,
    "grupos": [
     {
@@ -354,15 +354,6 @@
      ]
     },
     {
-     "madre": "PMC-3770",
-     "tickets": [
-      "PMC-3777",
-      "PMC-3787",
-      "PMC-3788",
-      "PMC-3846"
-     ]
-    },
-    {
      "madre": "PMC-3705",
      "tickets": [
       "PMC-3736",
@@ -376,6 +367,14 @@
       "PMC-3748",
       "PMC-3750",
       "PMC-3751"
+     ]
+    },
+    {
+     "madre": "PMC-3770",
+     "tickets": [
+      "PMC-3777",
+      "PMC-3787",
+      "PMC-3788"
      ]
     },
     {
@@ -534,13 +533,13 @@
   }
  ],
  "prs": {
-  "abiertos": 82,
+  "abiertos": 76,
   "borradores": 31,
   "sin_revisar": 35,
   "con_comentarios": 17,
-  "aprobados": 30,
-  "pendientes_staging": 16,
-  "mergeados_7d": 706,
+  "aprobados": 24,
+  "pendientes_staging": 19,
+  "mergeados_7d": 709,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-03",
@@ -600,7 +599,7 @@
    },
    {
     "dia": "2026-12-17",
-    "n": 83
+    "n": 86
    }
   ],
   "a_staging_7d": 4
@@ -611,7 +610,7 @@
    "ini": "LM",
    "listo": 203,
    "en_qa": 23,
-   "por_entrar": 527,
+   "por_entrar": 529,
    "pendientes": 1,
    "bloqueados": 32
   }
