@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T02:55:23+00:00",
+ "actualizado": "2026-12-17T03:13:22+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
   "total": 18,
@@ -31,10 +31,6 @@
   ],
   "arreglados": [
    {
-    "dia": "2026-12-09",
-    "n": null
-   },
-   {
     "dia": "2026-12-10",
     "n": null
    },
@@ -61,19 +57,19 @@
    {
     "dia": "2026-12-16",
     "n": 168
+   },
+   {
+    "dia": "2026-12-17",
+    "n": 0
    }
   ]
  },
  "prs": {
-  "total": 97,
-  "sin_revisar": 34,
-  "con_comentarios": 21,
-  "aprobados": 42,
+  "total": 91,
+  "sin_revisar": 39,
+  "con_comentarios": 19,
+  "aprobados": 33,
   "mergeados": [
-   {
-    "dia": "2026-12-09",
-    "n": 40
-   },
    {
     "dia": "2026-12-10",
     "n": 58
@@ -101,6 +97,10 @@
    {
     "dia": "2026-12-16",
     "n": 398
+   },
+   {
+    "dia": "2026-12-17",
+    "n": 11
    }
   ]
  },
@@ -108,12 +108,8 @@
   "total": 224,
   "listo": 201,
   "en_qa": 23,
-  "pendientes_staging": 451,
+  "pendientes_staging": 462,
   "aprobados": [
-   {
-    "dia": "2026-12-09",
-    "n": null
-   },
    {
     "dia": "2026-12-10",
     "n": null
@@ -141,13 +137,13 @@
    {
     "dia": "2026-12-16",
     "n": 224
+   },
+   {
+    "dia": "2026-12-17",
+    "n": 0
    }
   ],
   "devueltos": [
-   {
-    "dia": "2026-12-09",
-    "n": null
-   },
    {
     "dia": "2026-12-10",
     "n": null
@@ -175,6 +171,10 @@
    {
     "dia": "2026-12-16",
     "n": 28
+   },
+   {
+    "dia": "2026-12-17",
+    "n": 0
    }
   ]
  },

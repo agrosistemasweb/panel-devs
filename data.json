@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T02:54:35+00:00",
+ "actualizado": "2026-12-17T03:12:42+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
   "total": 18,
@@ -35,7 +35,7 @@
   "otros": [
    {
     "nombre": "Sin proyecto",
-    "n": 54
+    "n": 52
    },
    {
     "nombre": "Seguridad",
@@ -69,7 +69,7 @@
    "en_development": 0,
    "bugs": 0,
    "revision": 0,
-   "prs": 58,
+   "prs": 47,
    "borradores": 7,
    "grupos": [
     {
@@ -277,13 +277,13 @@
   {
    "nombre": "Matías Martín",
    "ini": "MM",
-   "total": 52,
-   "todo": 52,
+   "total": 50,
+   "todo": 50,
    "en_curso": 0,
    "en_development": 0,
    "bugs": 0,
    "revision": 0,
-   "prs": 5,
+   "prs": 10,
    "borradores": 0,
    "grupos": [
     {
@@ -298,7 +298,6 @@
       "PMC-3758",
       "PMC-3761",
       "PMC-3763",
-      "PMC-3765",
       "PMC-3766",
       "PMC-3768"
      ]
@@ -314,8 +313,7 @@
       "PMC-3713",
       "PMC-3716",
       "PMC-3717",
-      "PMC-3718",
-      "PMC-3721"
+      "PMC-3718"
      ]
     },
     {
@@ -501,18 +499,14 @@
   }
  ],
  "prs": {
-  "abiertos": 97,
+  "abiertos": 91,
   "borradores": 30,
-  "sin_revisar": 34,
-  "con_comentarios": 21,
-  "aprobados": 42,
-  "pendientes_staging": 451,
-  "mergeados_7d": 681,
+  "sin_revisar": 39,
+  "con_comentarios": 19,
+  "aprobados": 33,
+  "pendientes_staging": 462,
+  "mergeados_7d": 634,
   "mergeados_por_dia": [
-   {
-    "dia": "2026-12-02",
-    "n": 70
-   },
    {
     "dia": "2026-12-03",
     "n": 64
@@ -568,9 +562,13 @@
    {
     "dia": "2026-12-16",
     "n": 398
+   },
+   {
+    "dia": "2026-12-17",
+    "n": 11
    }
   ],
-  "a_staging_7d": 4
+  "a_staging_7d": 3
  },
  "qa": [
   {
