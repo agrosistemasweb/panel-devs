@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-17T22:35:47+00:00",
+ "actualizado": "2026-12-17T22:44:33+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 40,
+  "total": 38,
   "bloqueados": 54,
   "en_development": 23,
   "sin_dev": 2,
@@ -17,7 +17,7 @@
    },
    {
     "nombre": "Insumos",
-    "n": 18
+    "n": 16
    },
    {
     "nombre": "Fletes",
@@ -300,13 +300,13 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 45,
-   "todo": 20,
-   "en_curso": 25,
+   "total": 43,
+   "todo": 17,
+   "en_curso": 26,
    "en_development": 0,
-   "bugs": 38,
-   "revision": 0,
-   "prs": 9,
+   "bugs": 36,
+   "revision": 3,
+   "prs": 13,
    "borradores": 0,
    "grupos": [
     {
@@ -324,14 +324,6 @@
       "PMC-3884",
       "PMC-3893",
       "PMC-3904"
-     ]
-    },
-    {
-     "madre": "PMC-3936",
-     "tickets": [
-      "PMC-3938",
-      "PMC-3939",
-      "PMC-3940"
      ]
     },
     {
@@ -481,6 +473,7 @@
       "PMC-1352",
       "PMC-1358",
       "PMC-1365",
+      "PMC-1390",
       "PMC-1437",
       "PMC-2153",
       "PMC-2447",
@@ -534,9 +527,9 @@
   }
  ],
  "prs": {
-  "abiertos": 25,
+  "abiertos": 29,
   "borradores": 48,
-  "sin_revisar": 8,
+  "sin_revisar": 12,
   "con_comentarios": 1,
   "aprobados": 16,
   "pendientes_staging": 43,
@@ -606,8 +599,8 @@
   "a_staging_7d": 5
  },
  "qa_total": {
-  "listo": 516,
-  "en_qa": 39
+  "listo": 461,
+  "en_qa": 93
  },
  "qa": [
   {
