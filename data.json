@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T21:45:20+00:00",
+ "actualizado": "2026-12-17T21:55:02+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 32,
@@ -51,6 +51,10 @@
    },
    {
     "nombre": "Bugs VB6",
+    "n": 1
+   },
+   {
+    "nombre": "Reglas UI",
     "n": 1
    }
   ]
@@ -295,8 +299,8 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 36,
-   "todo": 11,
+   "total": 37,
+   "todo": 12,
    "en_curso": 25,
    "en_development": 0,
    "bugs": 31,
@@ -450,6 +454,7 @@
       "PMC-1358",
       "PMC-1365",
       "PMC-1437",
+      "PMC-2153",
       "PMC-2447",
       "PMC-3597",
       "PMC-3628"
@@ -572,14 +577,14 @@
   "a_staging_7d": 5
  },
  "qa_total": {
-  "listo": 518,
+  "listo": 516,
   "en_qa": 69
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 331,
+   "listo": 330,
    "en_qa": 32,
    "por_entrar": 43,
    "pendientes": 1,
