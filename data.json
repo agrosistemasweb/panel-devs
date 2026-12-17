@@ -1,15 +1,15 @@
 {
- "actualizado": "2026-12-17T15:45:12+00:00",
+ "actualizado": "2026-12-17T15:54:54+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 18,
+  "total": 17,
   "bloqueados": 55,
   "en_development": 70,
   "sin_dev": 2,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 1
+    "n": 0
    },
    {
     "nombre": "Contable",
@@ -284,7 +284,7 @@
    "en_development": 0,
    "bugs": 0,
    "revision": 0,
-   "prs": 3,
+   "prs": 4,
    "borradores": 0,
    "grupos": [
     {
@@ -395,13 +395,13 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 21,
-   "todo": 1,
+   "total": 20,
+   "todo": 0,
    "en_curso": 20,
    "en_development": 0,
-   "bugs": 16,
-   "revision": 4,
-   "prs": 21,
+   "bugs": 15,
+   "revision": 6,
+   "prs": 22,
    "borradores": 0,
    "grupos": [
     {
@@ -439,12 +439,6 @@
      "madre": "PMC-1679",
      "tickets": [
       "PMC-3171"
-     ]
-    },
-    {
-     "madre": "PMC-1798",
-     "tickets": [
-      "PMC-3902"
      ]
     },
     {
@@ -524,11 +518,11 @@
   }
  ],
  "prs": {
-  "abiertos": 52,
+  "abiertos": 54,
   "borradores": 42,
-  "sin_revisar": 25,
-  "con_comentarios": 4,
-  "aprobados": 23,
+  "sin_revisar": 23,
+  "con_comentarios": 5,
+  "aprobados": 26,
   "pendientes_staging": 98,
   "mergeados_7d": 788,
   "mergeados_por_dia": [
@@ -599,8 +593,8 @@
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 585,
-   "en_qa": 24,
+   "listo": 583,
+   "en_qa": 25,
    "por_entrar": 115,
    "pendientes": 1,
    "bloqueados": 31
