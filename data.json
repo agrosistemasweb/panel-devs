@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T03:20:27+00:00",
+ "actualizado": "2026-12-17T03:28:05+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
   "total": 18,
@@ -63,8 +63,8 @@
   {
    "nombre": "Facundo Martín",
    "ini": "FM",
-   "total": 44,
-   "todo": 42,
+   "total": 62,
+   "todo": 60,
    "en_curso": 2,
    "en_development": 0,
    "bugs": 0,
@@ -103,6 +103,29 @@
       "AS-636",
       "AS-637",
       "AS-638"
+     ]
+    },
+    {
+     "madre": "AS-646",
+     "tickets": [
+      "AS-647",
+      "AS-648",
+      "AS-649",
+      "AS-650",
+      "AS-651",
+      "AS-652",
+      "AS-653",
+      "AS-654",
+      "AS-655",
+      "AS-656",
+      "AS-657",
+      "AS-658",
+      "AS-659",
+      "AS-660",
+      "AS-661",
+      "AS-662",
+      "AS-663",
+      "AS-664"
      ]
     },
     {
@@ -283,7 +306,7 @@
    "en_development": 0,
    "bugs": 0,
    "revision": 0,
-   "prs": 13,
+   "prs": 17,
    "borradores": 0,
    "grupos": [
     {
@@ -499,11 +522,11 @@
   }
  ],
  "prs": {
-  "abiertos": 94,
+  "abiertos": 98,
   "borradores": 30,
-  "sin_revisar": 41,
+  "sin_revisar": 44,
   "con_comentarios": 19,
-  "aprobados": 34,
+  "aprobados": 35,
   "pendientes_staging": 462,
   "mergeados_7d": 634,
   "mergeados_por_dia": [
