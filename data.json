@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T12:37:32+00:00",
+ "actualizado": "2026-12-17T12:44:39+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
   "total": 23,
@@ -35,7 +35,7 @@
   "otros": [
    {
     "nombre": "Sin proyecto",
-    "n": 69
+    "n": 68
    },
    {
     "nombre": "Seguridad",
@@ -305,13 +305,13 @@
   {
    "nombre": "Matías Martín",
    "ini": "MM",
-   "total": 68,
-   "todo": 60,
-   "en_curso": 8,
+   "total": 67,
+   "todo": 57,
+   "en_curso": 10,
    "en_development": 0,
    "bugs": 0,
    "revision": 0,
-   "prs": 3,
+   "prs": 4,
    "borradores": 0,
    "grupos": [
     {
@@ -346,20 +346,6 @@
      ]
     },
     {
-     "madre": "PMC-3702",
-     "tickets": [
-      "PMC-3712",
-      "PMC-3713",
-      "PMC-3714",
-      "PMC-3715",
-      "PMC-3717",
-      "PMC-3718",
-      "PMC-3719",
-      "PMC-3720",
-      "PMC-3721"
-     ]
-    },
-    {
      "madre": "PMC-3707",
      "tickets": [
       "PMC-3758",
@@ -371,6 +357,19 @@
       "PMC-3764",
       "PMC-3767",
       "PMC-3768"
+     ]
+    },
+    {
+     "madre": "PMC-3702",
+     "tickets": [
+      "PMC-3712",
+      "PMC-3713",
+      "PMC-3714",
+      "PMC-3715",
+      "PMC-3717",
+      "PMC-3718",
+      "PMC-3719",
+      "PMC-3720"
      ]
     },
     {
@@ -574,9 +573,9 @@
   }
  ],
  "prs": {
-  "abiertos": 61,
+  "abiertos": 62,
   "borradores": 31,
-  "sin_revisar": 27,
+  "sin_revisar": 28,
   "con_comentarios": 12,
   "aprobados": 22,
   "pendientes_staging": 41,
