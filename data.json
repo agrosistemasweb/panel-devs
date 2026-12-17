@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-17T14:44:33+00:00",
+ "actualizado": "2026-12-17T14:54:44+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
-  "total": 17,
+  "total": 24,
   "bloqueados": 55,
   "en_development": 59,
   "sin_dev": 2,
@@ -13,7 +13,7 @@
    },
    {
     "nombre": "Contable",
-    "n": 13
+    "n": 20
    },
    {
     "nombre": "Insumos",
@@ -202,9 +202,9 @@
    "total": 41,
    "todo": 41,
    "en_curso": 0,
-   "en_development": 96,
+   "en_development": 97,
    "bugs": 1,
-   "revision": 131,
+   "revision": 130,
    "prs": 0,
    "borradores": 0,
    "grupos": [
@@ -395,19 +395,31 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 20,
-   "todo": 5,
-   "en_curso": 15,
+   "total": 27,
+   "todo": 8,
+   "en_curso": 19,
    "en_development": 0,
-   "bugs": 15,
-   "revision": 19,
-   "prs": 35,
+   "bugs": 22,
+   "revision": 20,
+   "prs": 36,
    "borradores": 0,
    "grupos": [
     {
+     "madre": "PMC-1677",
+     "tickets": [
+      "PMC-3881",
+      "PMC-3884",
+      "PMC-3893",
+      "PMC-3894",
+      "PMC-3895",
+      "PMC-3896",
+      "PMC-3897"
+     ]
+    },
+    {
      "madre": "PMC-391",
      "tickets": [
-      "PMC-934",
+      "PMC-3891",
       "PMC-941",
       "PMC-942",
       "PMC-943",
@@ -419,13 +431,6 @@
      "tickets": [
       "AS-595",
       "AS-666"
-     ]
-    },
-    {
-     "madre": "PMC-1677",
-     "tickets": [
-      "PMC-3881",
-      "PMC-3884"
      ]
     },
     {
@@ -457,6 +462,18 @@
      "madre": "PMC-2521",
      "tickets": [
       "PMC-3440"
+     ]
+    },
+    {
+     "madre": "PMC-345",
+     "tickets": [
+      "PMC-3892"
+     ]
+    },
+    {
+     "madre": "PMC-376",
+     "tickets": [
+      "PMC-3890"
      ]
     },
     {
@@ -518,13 +535,13 @@
   }
  ],
  "prs": {
-  "abiertos": 84,
+  "abiertos": 85,
   "borradores": 42,
   "sin_revisar": 50,
-  "con_comentarios": 13,
+  "con_comentarios": 14,
   "aprobados": 21,
-  "pendientes_staging": 68,
-  "mergeados_7d": 758,
+  "pendientes_staging": 69,
+  "mergeados_7d": 759,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-03",
@@ -584,7 +601,7 @@
    },
    {
     "dia": "2026-12-17",
-    "n": 135
+    "n": 136
    }
   ],
   "a_staging_7d": 4
@@ -593,9 +610,9 @@
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 472,
+   "listo": 469,
    "en_qa": 24,
-   "por_entrar": 96,
+   "por_entrar": 97,
    "pendientes": 1,
    "bloqueados": 31
   }
