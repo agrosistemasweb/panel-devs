@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T18:11:35+00:00",
+ "actualizado": "2026-12-17T18:18:58+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 17,
@@ -59,13 +59,13 @@
   {
    "nombre": "Facundo Martín",
    "ini": "FM",
-   "total": 60,
-   "todo": 58,
+   "total": 59,
+   "todo": 57,
    "en_curso": 2,
    "en_development": 0,
    "bugs": 0,
-   "revision": 0,
-   "prs": 25,
+   "revision": 1,
+   "prs": 26,
    "borradores": 8,
    "grupos": [
     {
@@ -122,12 +122,6 @@
       "AS-662",
       "AS-663",
       "AS-664"
-     ]
-    },
-    {
-     "madre": "AS-282",
-     "tickets": [
-      "AS-610"
      ]
     },
     {
@@ -197,10 +191,10 @@
    "total": 28,
    "todo": 28,
    "en_curso": 0,
-   "en_development": 165,
+   "en_development": 164,
    "bugs": 0,
-   "revision": 137,
-   "prs": 7,
+   "revision": 138,
+   "prs": 8,
    "borradores": 0,
    "grupos": [
     {
@@ -257,8 +251,8 @@
    "en_development": 0,
    "bugs": 0,
    "revision": 0,
-   "prs": 5,
-   "borradores": 2,
+   "prs": 6,
+   "borradores": 3,
    "grupos": [
     {
      "madre": "PMC-3802",
@@ -495,11 +489,11 @@
   }
  ],
  "prs": {
-  "abiertos": 53,
-  "borradores": 44,
-  "sin_revisar": 25,
+  "abiertos": 56,
+  "borradores": 45,
+  "sin_revisar": 27,
   "con_comentarios": 2,
-  "aprobados": 26,
+  "aprobados": 27,
   "pendientes_staging": 148,
   "mergeados_7d": 838,
   "mergeados_por_dia": [
@@ -567,7 +561,7 @@
   "a_staging_7d": 4
  },
  "qa_total": {
-  "listo": 457,
+  "listo": 456,
   "en_qa": 38
  },
  "qa": [
@@ -576,7 +570,7 @@
    "ini": "LM",
    "listo": 273,
    "en_qa": 33,
-   "por_entrar": 165,
+   "por_entrar": 164,
    "pendientes": 1,
    "bloqueados": 31
   }
