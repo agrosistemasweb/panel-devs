@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T03:37:23+00:00",
+ "actualizado": "2026-12-17T03:45:00+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
   "total": 18,
@@ -35,7 +35,7 @@
   "otros": [
    {
     "nombre": "Sin proyecto",
-    "n": 51
+    "n": 42
    },
    {
     "nombre": "Seguridad",
@@ -197,9 +197,9 @@
    "total": 47,
    "todo": 47,
    "en_curso": 0,
-   "en_development": 472,
+   "en_development": 471,
    "bugs": 6,
-   "revision": 173,
+   "revision": 188,
    "prs": 0,
    "borradores": 0,
    "grupos": [
@@ -300,9 +300,9 @@
   {
    "nombre": "Matías Martín",
    "ini": "MM",
-   "total": 49,
-   "todo": 49,
-   "en_curso": 0,
+   "total": 40,
+   "todo": 35,
+   "en_curso": 5,
    "en_development": 0,
    "bugs": 0,
    "revision": 0,
@@ -310,25 +310,8 @@
    "borradores": 0,
    "grupos": [
     {
-     "madre": "PMC-3707",
-     "tickets": [
-      "PMC-3752",
-      "PMC-3753",
-      "PMC-3754",
-      "PMC-3755",
-      "PMC-3756",
-      "PMC-3757",
-      "PMC-3758",
-      "PMC-3761",
-      "PMC-3763",
-      "PMC-3766",
-      "PMC-3768"
-     ]
-    },
-    {
      "madre": "PMC-3705",
      "tickets": [
-      "PMC-3735",
       "PMC-3736",
       "PMC-3737",
       "PMC-3738",
@@ -340,14 +323,24 @@
      ]
     },
     {
+     "madre": "PMC-3707",
+     "tickets": [
+      "PMC-3754",
+      "PMC-3755",
+      "PMC-3756",
+      "PMC-3757",
+      "PMC-3758",
+      "PMC-3761",
+      "PMC-3763",
+      "PMC-3768"
+     ]
+    },
+    {
      "madre": "PMC-3702",
      "tickets": [
-      "PMC-3709",
-      "PMC-3710",
       "PMC-3711",
       "PMC-3712",
       "PMC-3713",
-      "PMC-3716",
       "PMC-3717",
       "PMC-3718"
      ]
@@ -355,10 +348,7 @@
     {
      "madre": "PMC-3704",
      "tickets": [
-      "PMC-3726",
-      "PMC-3727",
       "PMC-3729",
-      "PMC-3730",
       "PMC-3731",
       "PMC-3732",
       "PMC-3733",
@@ -368,8 +358,6 @@
     {
      "madre": "PMC-3706",
      "tickets": [
-      "PMC-3745",
-      "PMC-3746",
       "PMC-3747",
       "PMC-3748",
       "PMC-3749",
@@ -378,12 +366,25 @@
      ]
     },
     {
+     "madre": "PMC-3770",
+     "tickets": [
+      "PMC-3773",
+      "PMC-3774",
+      "PMC-3775"
+     ]
+    },
+    {
      "madre": "PMC-3703",
      "tickets": [
-      "PMC-3722",
-      "PMC-3723",
       "PMC-3724",
       "PMC-3725"
+     ]
+    },
+    {
+     "madre": "PMC-3769",
+     "tickets": [
+      "PMC-3771",
+      "PMC-3772"
      ]
     },
     {
@@ -524,10 +525,10 @@
   "abiertos": 100,
   "borradores": 30,
   "sin_revisar": 46,
-  "con_comentarios": 19,
-  "aprobados": 35,
-  "pendientes_staging": 465,
-  "mergeados_7d": 637,
+  "con_comentarios": 21,
+  "aprobados": 33,
+  "pendientes_staging": 466,
+  "mergeados_7d": 638,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-03",
@@ -587,7 +588,7 @@
    },
    {
     "dia": "2026-12-17",
-    "n": 14
+    "n": 15
    }
   ],
   "a_staging_7d": 3
@@ -598,7 +599,7 @@
    "ini": "LM",
    "listo": 201,
    "en_qa": 23,
-   "por_entrar": 472,
+   "por_entrar": 471,
    "pendientes": 1,
    "bloqueados": 32
   }
