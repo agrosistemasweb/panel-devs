@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T03:12:42+00:00",
+ "actualizado": "2026-12-17T03:20:27+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
   "total": 18,
@@ -283,7 +283,7 @@
    "en_development": 0,
    "bugs": 0,
    "revision": 0,
-   "prs": 10,
+   "prs": 13,
    "borradores": 0,
    "grupos": [
     {
@@ -499,11 +499,11 @@
   }
  ],
  "prs": {
-  "abiertos": 91,
+  "abiertos": 94,
   "borradores": 30,
-  "sin_revisar": 39,
+  "sin_revisar": 41,
   "con_comentarios": 19,
-  "aprobados": 33,
+  "aprobados": 34,
   "pendientes_staging": 462,
   "mergeados_7d": 634,
   "mergeados_por_dia": [
