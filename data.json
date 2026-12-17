@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-17T11:36:47+00:00",
+ "actualizado": "2026-12-17T11:44:37+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
-  "total": 17,
+  "total": 16,
   "bloqueados": 68,
-  "en_development": 442,
+  "en_development": 444,
   "sin_dev": 2,
   "modulos": [
    {
@@ -17,7 +17,7 @@
    },
    {
     "nombre": "Insumos",
-    "n": 7
+    "n": 6
    },
    {
     "nombre": "Fletes",
@@ -197,9 +197,9 @@
    "total": 47,
    "todo": 47,
    "en_curso": 0,
-   "en_development": 554,
+   "en_development": 557,
    "bugs": 6,
-   "revision": 147,
+   "revision": 145,
    "prs": 0,
    "borradores": 0,
    "grupos": [
@@ -415,8 +415,8 @@
    "en_curso": 13,
    "en_development": 0,
    "bugs": 10,
-   "revision": 1,
-   "prs": 19,
+   "revision": 0,
+   "prs": 18,
    "borradores": 0,
    "grupos": [
     {
@@ -489,12 +489,12 @@
   {
    "nombre": "Tiago Roccatagliata",
    "ini": "TR",
-   "total": 9,
+   "total": 8,
    "todo": 6,
-   "en_curso": 3,
+   "en_curso": 2,
    "en_development": 0,
-   "bugs": 1,
-   "revision": 0,
+   "bugs": 0,
+   "revision": 1,
    "prs": 4,
    "borradores": 4,
    "grupos": [
@@ -504,12 +504,6 @@
       "PMC-3437",
       "PMC-3438",
       "PMC-3439"
-     ]
-    },
-    {
-     "madre": "PMC-1348",
-     "tickets": [
-      "PMC-3626"
      ]
     },
     {
@@ -526,13 +520,13 @@
   }
  ],
  "prs": {
-  "abiertos": 63,
+  "abiertos": 62,
   "borradores": 31,
-  "sin_revisar": 27,
+  "sin_revisar": 28,
   "con_comentarios": 12,
-  "aprobados": 24,
-  "pendientes_staging": 34,
-  "mergeados_7d": 724,
+  "aprobados": 22,
+  "pendientes_staging": 36,
+  "mergeados_7d": 726,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-03",
@@ -592,7 +586,7 @@
    },
    {
     "dia": "2026-12-17",
-    "n": 101
+    "n": 103
    }
   ],
   "a_staging_7d": 4
@@ -603,7 +597,7 @@
    "ini": "LM",
    "listo": 203,
    "en_qa": 23,
-   "por_entrar": 554,
+   "por_entrar": 557,
    "pendientes": 1,
    "bloqueados": 32
   }
