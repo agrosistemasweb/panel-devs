@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-17T13:35:52+00:00",
+ "actualizado": "2026-12-17T13:45:17+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
-  "total": 20,
+  "total": 23,
   "bloqueados": 55,
-  "en_development": 54,
+  "en_development": 56,
   "sin_dev": 2,
   "modulos": [
    {
@@ -13,7 +13,7 @@
    },
    {
     "nombre": "Contable",
-    "n": 9
+    "n": 12
    },
    {
     "nombre": "Insumos",
@@ -199,13 +199,13 @@
   {
    "nombre": "Matías Gummá",
    "ini": "MG",
-   "total": 49,
-   "todo": 49,
+   "total": 48,
+   "todo": 48,
    "en_curso": 0,
-   "en_development": 84,
+   "en_development": 88,
    "bugs": 6,
-   "revision": 126,
-   "prs": 0,
+   "revision": 122,
+   "prs": 1,
    "borradores": 0,
    "grupos": [
     {
@@ -230,17 +230,16 @@
      ]
     },
     {
-     "madre": "AS-545",
-     "tickets": [
-      "AS-596",
-      "AS-667"
-     ]
-    },
-    {
      "madre": "PMC-1360",
      "tickets": [
       "PMC-2038",
       "PMC-2059"
+     ]
+    },
+    {
+     "madre": "AS-545",
+     "tickets": [
+      "AS-667"
      ]
     },
     {
@@ -313,7 +312,7 @@
    "en_development": 0,
    "bugs": 0,
    "revision": 0,
-   "prs": 5,
+   "prs": 3,
    "borradores": 0,
    "grupos": [
     {
@@ -435,23 +434,15 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 19,
-   "todo": 6,
-   "en_curso": 13,
+   "total": 21,
+   "todo": 9,
+   "en_curso": 12,
    "en_development": 0,
-   "bugs": 13,
+   "bugs": 16,
    "revision": 0,
-   "prs": 18,
+   "prs": 16,
    "borradores": 0,
    "grupos": [
-    {
-     "madre": "AS-545",
-     "tickets": [
-      "AS-595",
-      "AS-597",
-      "AS-666"
-     ]
-    },
     {
      "madre": "PMC-2070",
      "tickets": [
@@ -461,10 +452,24 @@
      ]
     },
     {
+     "madre": "AS-545",
+     "tickets": [
+      "AS-595",
+      "AS-666"
+     ]
+    },
+    {
      "madre": "PMC-2073",
      "tickets": [
       "PMC-3355",
       "PMC-3369"
+     ]
+    },
+    {
+     "madre": "PMC-378",
+     "tickets": [
+      "PMC-3872",
+      "PMC-780"
      ]
     },
     {
@@ -498,9 +503,15 @@
      ]
     },
     {
-     "madre": "PMC-378",
+     "madre": "PMC-376",
      "tickets": [
-      "PMC-780"
+      "PMC-3870"
+     ]
+    },
+    {
+     "madre": "PMC-388",
+     "tickets": [
+      "PMC-3871"
      ]
     },
     {
@@ -562,13 +573,13 @@
   }
  ],
  "prs": {
-  "abiertos": 63,
+  "abiertos": 60,
   "borradores": 42,
-  "sin_revisar": 25,
-  "con_comentarios": 13,
-  "aprobados": 25,
-  "pendientes_staging": 56,
-  "mergeados_7d": 746,
+  "sin_revisar": 26,
+  "con_comentarios": 12,
+  "aprobados": 22,
+  "pendientes_staging": 58,
+  "mergeados_7d": 748,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-03",
@@ -628,7 +639,7 @@
    },
    {
     "dia": "2026-12-17",
-    "n": 123
+    "n": 125
    }
   ],
   "a_staging_7d": 4
@@ -637,9 +648,9 @@
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 696,
+   "listo": 694,
    "en_qa": 24,
-   "por_entrar": 84,
+   "por_entrar": 88,
    "pendientes": 1,
    "bloqueados": 31
   }

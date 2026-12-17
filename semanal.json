@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-17T13:36:43+00:00",
+ "actualizado": "2026-12-17T13:46:00+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
-  "total": 20,
+  "total": 23,
   "modulos": [
    {
     "nombre": "Granos",
@@ -10,7 +10,7 @@
    },
    {
     "nombre": "Contable",
-    "n": 9
+    "n": 12
    },
    {
     "nombre": "Insumos",
@@ -65,10 +65,10 @@
   ]
  },
  "prs": {
-  "total": 63,
-  "sin_revisar": 25,
-  "con_comentarios": 13,
-  "aprobados": 25,
+  "total": 60,
+  "sin_revisar": 26,
+  "con_comentarios": 12,
+  "aprobados": 22,
   "mergeados": [
    {
     "dia": "2026-12-10",
@@ -100,15 +100,15 @@
    },
    {
     "dia": "2026-12-17",
-    "n": 123
+    "n": 125
    }
   ]
  },
  "qa": {
-  "total": 720,
-  "listo": 696,
+  "total": 718,
+  "listo": 694,
   "en_qa": 24,
-  "pendientes_staging": 56,
+  "pendientes_staging": 58,
   "aprobados": [
    {
     "dia": "2026-12-10",
@@ -140,7 +140,7 @@
    },
    {
     "dia": "2026-12-17",
-    "n": 24
+    "n": 26
    }
   ],
   "devueltos": [
@@ -237,8 +237,8 @@
    "nombre": "Migración Aplicación web",
    "madre": "AS-545",
    "etapas": {
-    "por_hacer": 10,
-    "en_curso": 2,
+    "por_hacer": 9,
+    "en_curso": 1,
     "hecho": 1
    },
    "faltan": [
@@ -263,10 +263,6 @@
      "etapa": "por_hacer"
     },
     {
-     "id": "AS-596",
-     "etapa": "por_hacer"
-    },
-    {
      "id": "AS-550",
      "etapa": "por_hacer"
     },
@@ -281,10 +277,6 @@
     {
      "id": "AS-547",
      "etapa": "por_hacer"
-    },
-    {
-     "id": "AS-597",
-     "etapa": "en_curso"
     },
     {
      "id": "AS-595",
