@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T15:11:49+00:00",
+ "actualizado": "2026-12-17T15:18:39+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
   "total": 18,
@@ -65,10 +65,10 @@
   ]
  },
  "prs": {
-  "total": 91,
+  "total": 85,
   "sin_revisar": 47,
   "con_comentarios": 12,
-  "aprobados": 32,
+  "aprobados": 26,
   "mergeados": [
    {
     "dia": "2026-12-10",
@@ -100,15 +100,15 @@
    },
    {
     "dia": "2026-12-17",
-    "n": 137
+    "n": 155
    }
   ]
  },
  "qa": {
-  "total": 493,
-  "listo": 469,
+  "total": 615,
+  "listo": 591,
   "en_qa": 24,
-  "pendientes_staging": 70,
+  "pendientes_staging": 88,
   "aprobados": [
    {
     "dia": "2026-12-10",

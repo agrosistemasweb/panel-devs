@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-17T15:10:52+00:00",
+ "actualizado": "2026-12-17T15:17:51+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
   "total": 18,
   "bloqueados": 55,
-  "en_development": 60,
+  "en_development": 62,
   "sin_dev": 2,
   "modulos": [
    {
@@ -35,7 +35,7 @@
   "otros": [
    {
     "nombre": "Sin proyecto",
-    "n": 64
+    "n": 65
    },
    {
     "nombre": "Seguridad",
@@ -202,9 +202,9 @@
    "total": 41,
    "todo": 41,
    "en_curso": 0,
-   "en_development": 98,
+   "en_development": 103,
    "bugs": 1,
-   "revision": 129,
+   "revision": 150,
    "prs": 0,
    "borradores": 0,
    "grupos": [
@@ -279,13 +279,13 @@
   {
    "nombre": "Matías Martín",
    "ini": "MM",
-   "total": 47,
+   "total": 48,
    "todo": 44,
-   "en_curso": 3,
+   "en_curso": 4,
    "en_development": 0,
    "bugs": 0,
    "revision": 0,
-   "prs": 10,
+   "prs": 7,
    "borradores": 0,
    "grupos": [
     {
@@ -387,7 +387,8 @@
      "tickets": [
       "AS-283",
       "AS-343",
-      "PMC-3889"
+      "PMC-3889",
+      "PMC-3898"
      ]
     }
    ]
@@ -400,8 +401,8 @@
    "en_curso": 21,
    "en_development": 0,
    "bugs": 16,
-   "revision": 26,
-   "prs": 42,
+   "revision": 0,
+   "prs": 39,
    "borradores": 0,
    "grupos": [
     {
@@ -519,13 +520,13 @@
   }
  ],
  "prs": {
-  "abiertos": 91,
+  "abiertos": 85,
   "borradores": 42,
   "sin_revisar": 47,
   "con_comentarios": 12,
-  "aprobados": 32,
-  "pendientes_staging": 70,
-  "mergeados_7d": 760,
+  "aprobados": 26,
+  "pendientes_staging": 88,
+  "mergeados_7d": 778,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-03",
@@ -585,7 +586,7 @@
    },
    {
     "dia": "2026-12-17",
-    "n": 137
+    "n": 155
    }
   ],
   "a_staging_7d": 4
@@ -594,9 +595,9 @@
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 469,
+   "listo": 591,
    "en_qa": 24,
-   "por_entrar": 98,
+   "por_entrar": 103,
    "pendientes": 1,
    "bloqueados": 31
   }
