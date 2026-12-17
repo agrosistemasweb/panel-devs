@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-17T13:12:45+00:00",
+ "actualizado": "2026-12-17T13:23:26+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
-  "total": 22,
-  "bloqueados": 54,
+  "total": 19,
+  "bloqueados": 55,
   "en_development": 53,
-  "sin_dev": 3,
+  "sin_dev": 2,
   "modulos": [
    {
     "nombre": "Granos",
@@ -13,7 +13,7 @@
    },
    {
     "nombre": "Contable",
-    "n": 11
+    "n": 8
    },
    {
     "nombre": "Insumos",
@@ -201,10 +201,10 @@
    "total": 48,
    "todo": 48,
    "en_curso": 0,
-   "en_development": 80,
+   "en_development": 81,
    "bugs": 6,
-   "revision": 125,
-   "prs": 2,
+   "revision": 128,
+   "prs": 1,
    "borradores": 0,
    "grupos": [
     {
@@ -311,7 +311,7 @@
    "en_development": 0,
    "bugs": 0,
    "revision": 0,
-   "prs": 7,
+   "prs": 6,
    "borradores": 0,
    "grupos": [
     {
@@ -434,11 +434,11 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 20,
-   "todo": 7,
+   "total": 17,
+   "todo": 4,
    "en_curso": 13,
    "en_development": 0,
-   "bugs": 15,
+   "bugs": 12,
    "revision": 0,
    "prs": 19,
    "borradores": 0,
@@ -472,12 +472,6 @@
      ]
     },
     {
-     "madre": "PMC-1713",
-     "tickets": [
-      "PMC-3601"
-     ]
-    },
-    {
      "madre": "PMC-1886",
      "tickets": [
       "PMC-2780"
@@ -499,18 +493,6 @@
      "madre": "PMC-2521",
      "tickets": [
       "PMC-3440"
-     ]
-    },
-    {
-     "madre": "PMC-376",
-     "tickets": [
-      "PMC-3662"
-     ]
-    },
-    {
-     "madre": "PMC-394",
-     "tickets": [
-      "PMC-3692"
      ]
     },
     {
@@ -545,7 +527,7 @@
    "bugs": 0,
    "revision": 0,
    "prs": 3,
-   "borradores": 14,
+   "borradores": 15,
    "grupos": [
     {
      "madre": "PMC-3853",
@@ -572,13 +554,13 @@
   }
  ],
  "prs": {
-  "abiertos": 68,
-  "borradores": 41,
-  "sin_revisar": 33,
+  "abiertos": 66,
+  "borradores": 42,
+  "sin_revisar": 31,
   "con_comentarios": 13,
   "aprobados": 22,
-  "pendientes_staging": 47,
-  "mergeados_7d": 737,
+  "pendientes_staging": 49,
+  "mergeados_7d": 739,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-03",
@@ -638,7 +620,7 @@
    },
    {
     "dia": "2026-12-17",
-    "n": 114
+    "n": 116
    }
   ],
   "a_staging_7d": 4
@@ -647,9 +629,9 @@
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 689,
-   "en_qa": 23,
-   "por_entrar": 80,
+   "listo": 710,
+   "en_qa": 24,
+   "por_entrar": 81,
    "pendientes": 1,
    "bloqueados": 31
   }
@@ -662,10 +644,6 @@
   {
    "nombre": "capacitacion",
    "n": 2
-  },
-  {
-   "nombre": "Sin asignar",
-   "n": 1
   },
   {
    "nombre": "lorena.ruiz",
