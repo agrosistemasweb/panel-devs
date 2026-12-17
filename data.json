@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T12:28:57+00:00",
+ "actualizado": "2026-12-17T12:37:32+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
   "total": 23,
@@ -35,7 +35,7 @@
   "otros": [
    {
     "nombre": "Sin proyecto",
-    "n": 70
+    "n": 69
    },
    {
     "nombre": "Seguridad",
@@ -305,8 +305,8 @@
   {
    "nombre": "Matías Martín",
    "ini": "MM",
-   "total": 69,
-   "todo": 61,
+   "total": 68,
+   "todo": 60,
    "en_curso": 8,
    "en_development": 0,
    "bugs": 0,
@@ -378,7 +378,6 @@
      "tickets": [
       "PMC-3804",
       "PMC-3807",
-      "PMC-3808",
       "PMC-3809",
       "PMC-3810",
       "PMC-3811",
@@ -650,7 +649,7 @@
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 687,
+   "listo": 686,
    "en_qa": 23,
    "por_entrar": 83,
    "pendientes": 1,
