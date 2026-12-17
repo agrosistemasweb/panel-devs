@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-17T11:24:49+00:00",
+ "actualizado": "2026-12-17T11:36:47+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
-  "total": 18,
+  "total": 17,
   "bloqueados": 68,
-  "en_development": 439,
+  "en_development": 442,
   "sin_dev": 2,
   "modulos": [
    {
@@ -13,7 +13,7 @@
    },
    {
     "nombre": "Contable",
-    "n": 7
+    "n": 6
    },
    {
     "nombre": "Insumos",
@@ -35,7 +35,7 @@
   "otros": [
    {
     "nombre": "Sin proyecto",
-    "n": 48
+    "n": 47
    },
    {
     "nombre": "Seguridad",
@@ -197,9 +197,9 @@
    "total": 47,
    "todo": 47,
    "en_curso": 0,
-   "en_development": 551,
+   "en_development": 554,
    "bugs": 6,
-   "revision": 150,
+   "revision": 147,
    "prs": 0,
    "borradores": 0,
    "grupos": [
@@ -410,13 +410,13 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 14,
-   "todo": 0,
-   "en_curso": 14,
+   "total": 15,
+   "todo": 2,
+   "en_curso": 13,
    "en_development": 0,
-   "bugs": 8,
-   "revision": 0,
-   "prs": 21,
+   "bugs": 10,
+   "revision": 1,
+   "prs": 19,
    "borradores": 0,
    "grupos": [
     {
@@ -424,6 +424,13 @@
      "tickets": [
       "AS-595",
       "AS-597"
+     ]
+    },
+    {
+     "madre": "PMC-1669",
+     "tickets": [
+      "PMC-2835",
+      "PMC-2836"
      ]
     },
     {
@@ -474,8 +481,7 @@
      "tickets": [
       "PMC-2447",
       "PMC-3597",
-      "PMC-3628",
-      "PMC-3701"
+      "PMC-3628"
      ]
     }
    ]
@@ -483,11 +489,11 @@
   {
    "nombre": "Tiago Roccatagliata",
    "ini": "TR",
-   "total": 12,
-   "todo": 10,
-   "en_curso": 2,
+   "total": 9,
+   "todo": 6,
+   "en_curso": 3,
    "en_development": 0,
-   "bugs": 4,
+   "bugs": 1,
    "revision": 0,
    "prs": 4,
    "borradores": 4,
@@ -501,22 +507,9 @@
      ]
     },
     {
-     "madre": "PMC-1669",
-     "tickets": [
-      "PMC-2835",
-      "PMC-2836"
-     ]
-    },
-    {
      "madre": "PMC-1348",
      "tickets": [
       "PMC-3626"
-     ]
-    },
-    {
-     "madre": "PMC-1883",
-     "tickets": [
-      "PMC-2699"
      ]
     },
     {
@@ -533,13 +526,13 @@
   }
  ],
  "prs": {
-  "abiertos": 65,
+  "abiertos": 63,
   "borradores": 31,
   "sin_revisar": 27,
-  "con_comentarios": 13,
-  "aprobados": 25,
-  "pendientes_staging": 31,
-  "mergeados_7d": 721,
+  "con_comentarios": 12,
+  "aprobados": 24,
+  "pendientes_staging": 34,
+  "mergeados_7d": 724,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-03",
@@ -599,7 +592,7 @@
    },
    {
     "dia": "2026-12-17",
-    "n": 98
+    "n": 101
    }
   ],
   "a_staging_7d": 4
@@ -610,7 +603,7 @@
    "ini": "LM",
    "listo": 203,
    "en_qa": 23,
-   "por_entrar": 551,
+   "por_entrar": 554,
    "pendientes": 1,
    "bloqueados": 32
   }
