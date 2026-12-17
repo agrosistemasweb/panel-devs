@@ -1,23 +1,23 @@
 {
- "actualizado": "2026-12-17T13:54:43+00:00",
+ "actualizado": "2026-12-17T14:10:52+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
-  "total": 19,
+  "total": 28,
   "bloqueados": 55,
   "en_development": 56,
   "sin_dev": 2,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 0
+    "n": 3
    },
    {
     "nombre": "Contable",
-    "n": 10
+    "n": 21
    },
    {
     "nombre": "Insumos",
-    "n": 6
+    "n": 2
    },
    {
     "nombre": "Fletes",
@@ -29,17 +29,17 @@
    },
    {
     "nombre": "Negocios y Cupos",
-    "n": 1
+    "n": 0
    }
   ],
   "otros": [
    {
     "nombre": "Sin proyecto",
-    "n": 77
+    "n": 75
    },
    {
     "nombre": "Seguridad",
-    "n": 31
+    "n": 30
    },
    {
     "nombre": "Generales Agrosys",
@@ -199,12 +199,12 @@
   {
    "nombre": "Matías Gummá",
    "ini": "MG",
-   "total": 48,
-   "todo": 48,
+   "total": 42,
+   "todo": 42,
    "en_curso": 0,
    "en_development": 88,
-   "bugs": 6,
-   "revision": 122,
+   "bugs": 1,
+   "revision": 123,
    "prs": 0,
    "borradores": 0,
    "grupos": [
@@ -230,28 +230,9 @@
      ]
     },
     {
-     "madre": "PMC-1360",
-     "tickets": [
-      "PMC-2038",
-      "PMC-2059"
-     ]
-    },
-    {
      "madre": "AS-545",
      "tickets": [
       "AS-667"
-     ]
-    },
-    {
-     "madre": "PMC-1339",
-     "tickets": [
-      "PMC-1950"
-     ]
-    },
-    {
-     "madre": "PMC-1364",
-     "tickets": [
-      "PMC-2066"
      ]
     },
     {
@@ -264,12 +245,6 @@
      "madre": "PMC-438",
      "tickets": [
       "PMC-3627"
-     ]
-    },
-    {
-     "madre": "PMC-5",
-     "tickets": [
-      "PMC-60"
      ]
     },
     {
@@ -295,7 +270,6 @@
       "PMC-2279",
       "PMC-2289",
       "PMC-2290",
-      "PMC-2300",
       "PMC-3642",
       "PMC-3670",
       "PMC-465"
@@ -306,13 +280,13 @@
   {
    "nombre": "Matías Martín",
    "ini": "MM",
-   "total": 60,
-   "todo": 57,
-   "en_curso": 3,
+   "total": 58,
+   "todo": 54,
+   "en_curso": 4,
    "en_development": 0,
    "bugs": 0,
    "revision": 0,
-   "prs": 3,
+   "prs": 10,
    "borradores": 0,
    "grupos": [
     {
@@ -373,24 +347,21 @@
      ]
     },
     {
-     "madre": "PMC-3801",
-     "tickets": [
-      "PMC-3804",
-      "PMC-3807",
-      "PMC-3809",
-      "PMC-3810",
-      "PMC-3811",
-      "PMC-3812",
-      "PMC-3813"
-     ]
-    },
-    {
      "madre": "PMC-3705",
      "tickets": [
       "PMC-3736",
       "PMC-3741",
       "PMC-3743",
       "PMC-3744"
+     ]
+    },
+    {
+     "madre": "PMC-3801",
+     "tickets": [
+      "PMC-3807",
+      "PMC-3809",
+      "PMC-3812",
+      "PMC-3813"
      ]
     },
     {
@@ -410,16 +381,17 @@
      ]
     },
     {
+     "madre": "PMC-3769",
+     "tickets": [
+      "PMC-3852",
+      "PMC-3874"
+     ]
+    },
+    {
      "madre": "PMC-3770",
      "tickets": [
       "PMC-3777",
       "PMC-3787"
-     ]
-    },
-    {
-     "madre": "PMC-3769",
-     "tickets": [
-      "PMC-3852"
      ]
     },
     {
@@ -435,20 +407,41 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 17,
-   "todo": 6,
+   "total": 31,
+   "todo": 20,
    "en_curso": 11,
    "en_development": 0,
-   "bugs": 12,
+   "bugs": 26,
    "revision": 5,
    "prs": 21,
    "borradores": 0,
    "grupos": [
     {
+     "madre": "PMC-1677",
+     "tickets": [
+      "PMC-3878",
+      "PMC-3879",
+      "PMC-3880",
+      "PMC-3881",
+      "PMC-3882",
+      "PMC-3883",
+      "PMC-3884",
+      "PMC-3885",
+      "PMC-3886"
+     ]
+    },
+    {
      "madre": "AS-545",
      "tickets": [
       "AS-595",
       "AS-666"
+     ]
+    },
+    {
+     "madre": "PMC-1797",
+     "tickets": [
+      "PMC-3875",
+      "PMC-3876"
      ]
     },
     {
@@ -463,6 +456,24 @@
      "tickets": [
       "PMC-3872",
       "PMC-780"
+     ]
+    },
+    {
+     "madre": "PMC-1679",
+     "tickets": [
+      "PMC-3171"
+     ]
+    },
+    {
+     "madre": "PMC-1712",
+     "tickets": [
+      "PMC-2965"
+     ]
+    },
+    {
+     "madre": "PMC-1800",
+     "tickets": [
+      "PMC-3877"
      ]
     },
     {
@@ -560,9 +571,9 @@
   }
  ],
  "prs": {
-  "abiertos": 63,
+  "abiertos": 70,
   "borradores": 42,
-  "sin_revisar": 30,
+  "sin_revisar": 37,
   "con_comentarios": 12,
   "aprobados": 21,
   "pendientes_staging": 60,
@@ -635,8 +646,8 @@
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 687,
-   "en_qa": 24,
+   "listo": 674,
+   "en_qa": 23,
    "por_entrar": 88,
    "pendientes": 1,
    "bloqueados": 31
