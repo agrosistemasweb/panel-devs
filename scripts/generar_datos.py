@@ -169,6 +169,20 @@ def mergeados_por_dia(token, ahora):
     return [{"dia": dia, "n": d[f"d{n}"]["issueCount"]} for n, dia in enumerate(dias)]
 
 
+def pendientes_staging(token):
+    """PRs mergeados en development después del último commit que development comparte con staging."""
+    req = urllib.request.Request(f"https://api.github.com/repos/{REPO}/compare/staging...development?per_page=1",
+                                 headers={"Authorization": "bearer " + token, "User-Agent": "panel-devs"})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        corte = datetime.fromisoformat(json.load(r)["merge_base_commit"]["commit"]["committer"]["date"])
+    # GitHub anota el merge un segundo después del commit: sin el margen entra el PR que ya está en staging.
+    corte = (corte + timedelta(seconds=3)).isoformat()
+    consulta = f"repo:{REPO} is:pr is:merged base:development merged:>{corte}"
+    d = post("https://api.github.com/graphql", token, "query($q: String!) { search(query: $q, type: ISSUE) { issueCount } }",
+             {"q": consulta}, "bearer ")
+    return d["search"]["issueCount"]
+
+
 def estado_revision(pr):
     if pr.get("reviewDecision") == "APPROVED":
         return "aprobados"
@@ -285,6 +299,7 @@ def generar(clave_linear, token_github, ahora):
             "sin_revisar": revision["sin_revisar"],
             "con_comentarios": revision["con_comentarios"],
             "aprobados": revision["aprobados"],
+            "pendientes_staging": pendientes_staging(token_github),
             "mergeados_7d": len(mergeados),
             "mergeados_por_dia": mergeados_por_dia(token_github, ahora),
             "a_staging_7d": sum(pr.get("baseRefName") == "staging" for pr in mergeados),

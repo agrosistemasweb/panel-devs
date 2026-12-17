@@ -114,6 +114,7 @@ def generar(clave_linear, datos, ahora):
         "prs": {"total": p["abiertos"], "sin_revisar": p["sin_revisar"], "con_comentarios": p["con_comentarios"],
                 "aprobados": p["aprobados"], "mergeados": p["mergeados_por_dia"][-DIAS:]},
         "qa": {"total": qa["listo"] + qa["en_qa"], "listo": qa["listo"], "en_qa": qa["en_qa"],
+               "pendientes_staging": p["pendientes_staging"],
                "aprobados": por_dia("aprobados"), "devueltos": por_dia("devueltos")},
         "objetivos": [objetivo(clave_linear, o) for o in OBJETIVOS],
     }
