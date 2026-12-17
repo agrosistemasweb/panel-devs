@@ -69,12 +69,16 @@ def movimientos(clave, desde):
 
 
 def series(issues):
-    """Por día, los tickets que cambiaron de estado. Un ticket cuenta una vez por día en cada serie."""
-    dias = {"arreglados": defaultdict(set), "aprobados": defaultdict(set), "devueltos": defaultdict(set)}
+    """Por día, los tickets que cambiaron de estado. Un ticket cuenta una vez por día en cada serie.
+
+    Reabierto: un arreglado que ya había estado en «reabierta» o que QA ya había devuelto antes.
+    """
+    dias = {s: defaultdict(set) for s in ("arreglados", "reabiertos", "aprobados", "devueltos")}
     for i in issues:
         if es_madre(i):
             continue
-        for h in i["history"]["nodes"]:
+        volvio = False
+        for h in sorted(i["history"]["nodes"], key=lambda h: h["createdAt"]):
             if not h["fromState"] or not h["toState"]:
                 continue
             antes, despues = h["fromState"]["name"].lower(), h["toState"]["name"].lower()
@@ -82,10 +86,13 @@ def series(issues):
             movio_qa = (h["actor"] or {}).get("displayName") in PERSONAS_QA
             if modulo(i) and antes in ESTADOS_DEV and despues in ARREGLADO:
                 dias["arreglados"][dia].add(i["identifier"])
+                if volvio or antes == "reabierta":
+                    dias["reabiertos"][dia].add(i["identifier"])
             if movio_qa and antes in ESTADOS_QA and despues == "done":
                 dias["aprobados"][dia].add(i["identifier"])
             if movio_qa and antes in ESTADOS_QA and despues in ESTADOS_DEV:
                 dias["devueltos"][dia].add(i["identifier"])
+            volvio = volvio or despues == "reabierta" or (antes in ESTADOS_QA and despues in ESTADOS_DEV)
     return dias
 
 
@@ -108,7 +115,8 @@ def generar(clave_linear, datos, ahora):
     return {
         "actualizado": ahora.isoformat(timespec="seconds"),
         "linear": datos["linear"],
-        "bugs": {"total": datos["bugs"]["total"], "modulos": datos["bugs"]["modulos"], "arreglados": por_dia("arreglados")},
+        "bugs": {"total": datos["bugs"]["total"], "modulos": datos["bugs"]["modulos"], "arreglados": por_dia("arreglados"),
+                 "reabiertos": por_dia("reabiertos")},
         "prs": {"total": p["abiertos"], "sin_revisar": p["sin_revisar"], "con_comentarios": p["con_comentarios"],
                 "aprobados": p["aprobados"], "mergeados": p["mergeados_por_dia"][-DIAS:]},
         "qa": {"total": qa["listo"] + qa["en_qa"], "listo": qa["listo"], "en_qa": qa["en_qa"],
