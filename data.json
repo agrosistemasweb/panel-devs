@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-17T20:44:32+00:00",
+ "actualizado": "2026-12-17T20:54:52+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 28,
   "bloqueados": 54,
-  "en_development": 137,
+  "en_development": 23,
   "sin_dev": 2,
   "modulos": [
    {
@@ -35,7 +35,7 @@
   "otros": [
    {
     "nombre": "Sin proyecto",
-    "n": 42
+    "n": 43
    },
    {
     "nombre": "Seguridad",
@@ -184,9 +184,9 @@
    "total": 32,
    "todo": 32,
    "en_curso": 0,
-   "en_development": 215,
+   "en_development": 39,
    "bugs": 0,
-   "revision": 143,
+   "revision": 124,
    "prs": 2,
    "borradores": 0,
    "grupos": [
@@ -247,8 +247,8 @@
   {
    "nombre": "Matías Martín",
    "ini": "MM",
-   "total": 13,
-   "todo": 13,
+   "total": 14,
+   "todo": 14,
    "en_curso": 0,
    "en_development": 0,
    "bugs": 0,
@@ -282,6 +282,12 @@
      "madre": "PMC-3706",
      "tickets": [
       "PMC-3933"
+     ]
+    },
+    {
+     "madre": "PMC-3801",
+     "tickets": [
+      "PMC-3806"
      ]
     }
    ]
@@ -478,8 +484,8 @@
   "abiertos": 45,
   "borradores": 48,
   "sin_revisar": 18,
-  "con_comentarios": 6,
-  "aprobados": 21,
+  "con_comentarios": 5,
+  "aprobados": 22,
   "pendientes_staging": 18,
   "mergeados_7d": 896,
   "mergeados_por_dia": [
@@ -547,16 +553,16 @@
   "a_staging_7d": 5
  },
  "qa_total": {
-  "listo": 343,
+  "listo": 538,
   "en_qa": 66
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 229,
+   "listo": 412,
    "en_qa": 32,
-   "por_entrar": 215,
+   "por_entrar": 39,
    "pendientes": 1,
    "bloqueados": 31
   }
