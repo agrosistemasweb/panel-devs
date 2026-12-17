@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T04:13:07+00:00",
+ "actualizado": "2026-12-17T04:22:11+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
   "total": 18,
@@ -69,7 +69,7 @@
    "en_development": 0,
    "bugs": 0,
    "revision": 0,
-   "prs": 49,
+   "prs": 46,
    "borradores": 7,
    "grupos": [
     {
@@ -197,9 +197,9 @@
    "total": 47,
    "todo": 47,
    "en_curso": 0,
-   "en_development": 484,
+   "en_development": 487,
    "bugs": 6,
-   "revision": 182,
+   "revision": 179,
    "prs": 0,
    "borradores": 0,
    "grupos": [
@@ -306,7 +306,7 @@
    "en_development": 0,
    "bugs": 0,
    "revision": 0,
-   "prs": 15,
+   "prs": 12,
    "borradores": 0,
    "grupos": [
     {
@@ -548,13 +548,13 @@
   }
  ],
  "prs": {
-  "abiertos": 98,
+  "abiertos": 92,
   "borradores": 30,
-  "sin_revisar": 46,
-  "con_comentarios": 19,
-  "aprobados": 33,
-  "pendientes_staging": 476,
-  "mergeados_7d": 648,
+  "sin_revisar": 40,
+  "con_comentarios": 20,
+  "aprobados": 32,
+  "pendientes_staging": 482,
+  "mergeados_7d": 654,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-03",
@@ -614,7 +614,7 @@
    },
    {
     "dia": "2026-12-17",
-    "n": 25
+    "n": 31
    }
   ],
   "a_staging_7d": 3
@@ -625,7 +625,7 @@
    "ini": "LM",
    "listo": 201,
    "en_qa": 23,
-   "por_entrar": 484,
+   "por_entrar": 487,
    "pendientes": 1,
    "bloqueados": 32
   }
