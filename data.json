@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T07:12:10+00:00",
+ "actualizado": "2026-12-17T07:28:04+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
   "total": 18,
@@ -35,7 +35,7 @@
   "otros": [
    {
     "nombre": "Sin proyecto",
-    "n": 52
+    "n": 49
    },
    {
     "nombre": "Seguridad",
@@ -197,9 +197,9 @@
    "total": 47,
    "todo": 47,
    "en_curso": 0,
-   "en_development": 523,
+   "en_development": 524,
    "bugs": 6,
-   "revision": 172,
+   "revision": 176,
    "prs": 0,
    "borradores": 0,
    "grupos": [
@@ -300,9 +300,9 @@
   {
    "nombre": "Matías Martín",
    "ini": "MM",
-   "total": 50,
-   "todo": 46,
-   "en_curso": 4,
+   "total": 47,
+   "todo": 47,
+   "en_curso": 0,
    "en_development": 0,
    "bugs": 0,
    "revision": 0,
@@ -354,6 +354,15 @@
      ]
     },
     {
+     "madre": "PMC-3770",
+     "tickets": [
+      "PMC-3777",
+      "PMC-3787",
+      "PMC-3788",
+      "PMC-3846"
+     ]
+    },
+    {
      "madre": "PMC-3705",
      "tickets": [
       "PMC-3736",
@@ -367,22 +376,6 @@
       "PMC-3748",
       "PMC-3750",
       "PMC-3751"
-     ]
-    },
-    {
-     "madre": "PMC-3770",
-     "tickets": [
-      "PMC-3777",
-      "PMC-3787",
-      "PMC-3788"
-     ]
-    },
-    {
-     "madre": "PMC-3789",
-     "tickets": [
-      "PMC-3798",
-      "PMC-3799",
-      "PMC-3800"
      ]
     },
     {
@@ -404,12 +397,6 @@
      "tickets": [
       "PMC-3758",
       "PMC-3768"
-     ]
-    },
-    {
-     "madre": "PMC-3769",
-     "tickets": [
-      "PMC-3844"
      ]
     },
     {
@@ -549,11 +536,11 @@
  "prs": {
   "abiertos": 85,
   "borradores": 31,
-  "sin_revisar": 38,
+  "sin_revisar": 39,
   "con_comentarios": 17,
-  "aprobados": 30,
-  "pendientes_staging": 7,
-  "mergeados_7d": 697,
+  "aprobados": 29,
+  "pendientes_staging": 9,
+  "mergeados_7d": 699,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-03",
@@ -613,7 +600,7 @@
    },
    {
     "dia": "2026-12-17",
-    "n": 74
+    "n": 76
    }
   ],
   "a_staging_7d": 4
@@ -624,7 +611,7 @@
    "ini": "LM",
    "listo": 203,
    "en_qa": 23,
-   "por_entrar": 523,
+   "por_entrar": 524,
    "pendientes": 1,
    "bloqueados": 32
   }
