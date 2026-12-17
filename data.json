@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-17T05:26:23+00:00",
+ "actualizado": "2026-12-17T05:36:36+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
   "total": 18,
   "bloqueados": 68,
-  "en_development": 419,
+  "en_development": 420,
   "sin_dev": 2,
   "modulos": [
    {
@@ -35,7 +35,7 @@
   "otros": [
    {
     "nombre": "Sin proyecto",
-    "n": 69
+    "n": 68
    },
    {
     "nombre": "Seguridad",
@@ -197,9 +197,9 @@
    "total": 47,
    "todo": 47,
    "en_curso": 0,
-   "en_development": 506,
+   "en_development": 507,
    "bugs": 6,
-   "revision": 172,
+   "revision": 173,
    "prs": 0,
    "borradores": 0,
    "grupos": [
@@ -300,13 +300,13 @@
   {
    "nombre": "Matías Martín",
    "ini": "MM",
-   "total": 67,
+   "total": 66,
    "todo": 46,
-   "en_curso": 21,
+   "en_curso": 20,
    "en_development": 0,
    "bugs": 0,
    "revision": 0,
-   "prs": 4,
+   "prs": 6,
    "borradores": 0,
    "grupos": [
     {
@@ -367,16 +367,6 @@
      ]
     },
     {
-     "madre": "PMC-3778",
-     "tickets": [
-      "PMC-3782",
-      "PMC-3790",
-      "PMC-3791",
-      "PMC-3792",
-      "PMC-3793"
-     ]
-    },
-    {
      "madre": "PMC-3789",
      "tickets": [
       "PMC-3796",
@@ -384,6 +374,15 @@
       "PMC-3798",
       "PMC-3799",
       "PMC-3800"
+     ]
+    },
+    {
+     "madre": "PMC-3778",
+     "tickets": [
+      "PMC-3790",
+      "PMC-3791",
+      "PMC-3792",
+      "PMC-3793"
      ]
     },
     {
@@ -400,6 +399,14 @@
       "PMC-3748",
       "PMC-3750",
       "PMC-3751"
+     ]
+    },
+    {
+     "madre": "PMC-3769",
+     "tickets": [
+      "PMC-3780",
+      "PMC-3781",
+      "PMC-3843"
      ]
     },
     {
@@ -424,17 +431,9 @@
      ]
     },
     {
-     "madre": "PMC-3769",
-     "tickets": [
-      "PMC-3780",
-      "PMC-3781"
-     ]
-    },
-    {
      "madre": "PMC-3779",
      "tickets": [
-      "PMC-3783",
-      "PMC-3784"
+      "PMC-3783"
      ]
     },
     {
@@ -574,13 +573,13 @@
   }
  ],
  "prs": {
-  "abiertos": 81,
+  "abiertos": 83,
   "borradores": 30,
-  "sin_revisar": 34,
+  "sin_revisar": 37,
   "con_comentarios": 17,
-  "aprobados": 30,
-  "pendientes_staging": 504,
-  "mergeados_7d": 676,
+  "aprobados": 29,
+  "pendientes_staging": 505,
+  "mergeados_7d": 677,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-03",
@@ -640,7 +639,7 @@
    },
    {
     "dia": "2026-12-17",
-    "n": 53
+    "n": 54
    }
   ],
   "a_staging_7d": 3
@@ -651,7 +650,7 @@
    "ini": "LM",
    "listo": 201,
    "en_qa": 23,
-   "por_entrar": 506,
+   "por_entrar": 507,
    "pendientes": 1,
    "bloqueados": 32
   }
