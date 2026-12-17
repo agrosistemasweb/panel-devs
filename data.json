@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T04:45:01+00:00",
+ "actualizado": "2026-12-17T04:54:33+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
   "total": 18,
@@ -35,7 +35,7 @@
   "otros": [
    {
     "nombre": "Sin proyecto",
-    "n": 76
+    "n": 72
    },
    {
     "nombre": "Seguridad",
@@ -69,7 +69,7 @@
    "en_development": 0,
    "bugs": 0,
    "revision": 0,
-   "prs": 45,
+   "prs": 44,
    "borradores": 7,
    "grupos": [
     {
@@ -197,9 +197,9 @@
    "total": 47,
    "todo": 47,
    "en_curso": 0,
-   "en_development": 492,
+   "en_development": 498,
    "bugs": 6,
-   "revision": 179,
+   "revision": 177,
    "prs": 0,
    "borradores": 0,
    "grupos": [
@@ -300,13 +300,13 @@
   {
    "nombre": "Matías Martín",
    "ini": "MM",
-   "total": 74,
-   "todo": 50,
+   "total": 70,
+   "todo": 46,
    "en_curso": 24,
    "en_development": 0,
    "bugs": 0,
    "revision": 0,
-   "prs": 14,
+   "prs": 9,
    "borradores": 0,
    "grupos": [
     {
@@ -388,24 +388,6 @@
      ]
     },
     {
-     "madre": "PMC-3705",
-     "tickets": [
-      "PMC-3736",
-      "PMC-3740",
-      "PMC-3741",
-      "PMC-3743"
-     ]
-    },
-    {
-     "madre": "PMC-3706",
-     "tickets": [
-      "PMC-3748",
-      "PMC-3749",
-      "PMC-3750",
-      "PMC-3751"
-     ]
-    },
-    {
      "madre": "PMC-3769",
      "tickets": [
       "PMC-3771",
@@ -415,11 +397,19 @@
      ]
     },
     {
-     "madre": "PMC-3704",
+     "madre": "PMC-3705",
      "tickets": [
-      "PMC-3731",
-      "PMC-3732",
-      "PMC-3734"
+      "PMC-3736",
+      "PMC-3741",
+      "PMC-3743"
+     ]
+    },
+    {
+     "madre": "PMC-3706",
+     "tickets": [
+      "PMC-3748",
+      "PMC-3750",
+      "PMC-3751"
      ]
     },
     {
@@ -427,6 +417,13 @@
      "tickets": [
       "PMC-3712",
       "PMC-3713"
+     ]
+    },
+    {
+     "madre": "PMC-3704",
+     "tickets": [
+      "PMC-3732",
+      "PMC-3734"
      ]
     },
     {
@@ -441,12 +438,6 @@
      "tickets": [
       "PMC-3783",
       "PMC-3784"
-     ]
-    },
-    {
-     "madre": "PMC-3703",
-     "tickets": [
-      "PMC-3724"
      ]
     },
     {
@@ -586,13 +577,13 @@
   }
  ],
  "prs": {
-  "abiertos": 93,
+  "abiertos": 87,
   "borradores": 30,
   "sin_revisar": 37,
   "con_comentarios": 18,
-  "aprobados": 38,
-  "pendientes_staging": 488,
-  "mergeados_7d": 660,
+  "aprobados": 32,
+  "pendientes_staging": 495,
+  "mergeados_7d": 667,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-03",
@@ -652,7 +643,7 @@
    },
    {
     "dia": "2026-12-17",
-    "n": 37
+    "n": 44
    }
   ],
   "a_staging_7d": 3
@@ -663,7 +654,7 @@
    "ini": "LM",
    "listo": 201,
    "en_qa": 23,
-   "por_entrar": 492,
+   "por_entrar": 498,
    "pendientes": 1,
    "bloqueados": 32
   }
