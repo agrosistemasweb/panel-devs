@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T05:44:54+00:00",
+ "actualizado": "2026-12-17T05:55:01+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
   "total": 18,
@@ -35,7 +35,7 @@
   "otros": [
    {
     "nombre": "Sin proyecto",
-    "n": 67
+    "n": 60
    },
    {
     "nombre": "Seguridad",
@@ -197,9 +197,9 @@
    "total": 47,
    "todo": 47,
    "en_curso": 0,
-   "en_development": 508,
+   "en_development": 512,
    "bugs": 6,
-   "revision": 173,
+   "revision": 176,
    "prs": 0,
    "borradores": 0,
    "grupos": [
@@ -300,13 +300,13 @@
   {
    "nombre": "Matías Martín",
    "ini": "MM",
-   "total": 65,
+   "total": 58,
    "todo": 46,
-   "en_curso": 19,
+   "en_curso": 12,
    "en_development": 0,
    "bugs": 0,
    "revision": 0,
-   "prs": 6,
+   "prs": 9,
    "borradores": 0,
    "grupos": [
     {
@@ -356,32 +356,12 @@
     {
      "madre": "PMC-3770",
      "tickets": [
-      "PMC-3773",
       "PMC-3774",
       "PMC-3777",
       "PMC-3785",
       "PMC-3786",
       "PMC-3787",
       "PMC-3788"
-     ]
-    },
-    {
-     "madre": "PMC-3789",
-     "tickets": [
-      "PMC-3796",
-      "PMC-3797",
-      "PMC-3798",
-      "PMC-3799",
-      "PMC-3800"
-     ]
-    },
-    {
-     "madre": "PMC-3778",
-     "tickets": [
-      "PMC-3790",
-      "PMC-3791",
-      "PMC-3792",
-      "PMC-3793"
      ]
     },
     {
@@ -409,6 +389,14 @@
      ]
     },
     {
+     "madre": "PMC-3789",
+     "tickets": [
+      "PMC-3798",
+      "PMC-3799",
+      "PMC-3800"
+     ]
+    },
+    {
      "madre": "PMC-3702",
      "tickets": [
       "PMC-3712",
@@ -430,9 +418,9 @@
      ]
     },
     {
-     "madre": "PMC-3779",
+     "madre": "PMC-3778",
      "tickets": [
-      "PMC-3783"
+      "PMC-3791"
      ]
     },
     {
@@ -572,13 +560,13 @@
   }
  ],
  "prs": {
-  "abiertos": 83,
+  "abiertos": 86,
   "borradores": 30,
-  "sin_revisar": 35,
-  "con_comentarios": 19,
+  "sin_revisar": 40,
+  "con_comentarios": 17,
   "aprobados": 29,
-  "pendientes_staging": 506,
-  "mergeados_7d": 678,
+  "pendientes_staging": 510,
+  "mergeados_7d": 682,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-03",
@@ -638,7 +626,7 @@
    },
    {
     "dia": "2026-12-17",
-    "n": 55
+    "n": 59
    }
   ],
   "a_staging_7d": 3
@@ -649,7 +637,7 @@
    "ini": "LM",
    "listo": 201,
    "en_qa": 23,
-   "por_entrar": 508,
+   "por_entrar": 512,
    "pendientes": 1,
    "bloqueados": 32
   }
