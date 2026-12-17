@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T00:18:44+00:00",
+ "actualizado": "2026-12-17T00:26:28+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
   "total": 32,
@@ -34,12 +34,12 @@
   ],
   "otros": [
    {
-    "nombre": "Reglas UI",
-    "n": 42
-   },
-   {
     "nombre": "Seguridad",
     "n": 34
+   },
+   {
+    "nombre": "Reglas UI",
+    "n": 18
    },
    {
     "nombre": "Generales Agrosys",
@@ -67,9 +67,9 @@
   {
    "nombre": "Facundo Martín",
    "ini": "FM",
-   "total": 99,
-   "todo": 67,
-   "en_curso": 32,
+   "total": 75,
+   "todo": 63,
+   "en_curso": 12,
    "en_development": 0,
    "bugs": 2,
    "revision": 0,
@@ -187,31 +187,7 @@
       "PMC-2150",
       "PMC-2151",
       "PMC-2152",
-      "PMC-2164",
-      "PMC-2165",
-      "PMC-2166",
-      "PMC-2167",
-      "PMC-2168",
-      "PMC-2169",
-      "PMC-2170",
-      "PMC-2171",
-      "PMC-2172",
-      "PMC-2177",
-      "PMC-2178",
-      "PMC-2180",
-      "PMC-2181",
-      "PMC-2183",
-      "PMC-2184",
-      "PMC-2185",
-      "PMC-2186",
-      "PMC-2187",
-      "PMC-2190",
-      "PMC-2194",
-      "PMC-2196",
-      "PMC-2197",
       "PMC-2202",
-      "PMC-2204",
-      "PMC-2205",
       "PMC-2208",
       "PMC-2214",
       "PMC-2229",
@@ -547,8 +523,8 @@
   "abiertos": 134,
   "borradores": 30,
   "sin_revisar": 55,
-  "con_comentarios": 32,
-  "aprobados": 47,
+  "con_comentarios": 30,
+  "aprobados": 49,
   "mergeados_7d": 633,
   "mergeados_por_dia": [
    {
