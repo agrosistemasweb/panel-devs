@@ -1,19 +1,19 @@
 {
- "actualizado": "2026-12-17T18:18:58+00:00",
+ "actualizado": "2026-12-17T18:26:38+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 17,
+  "total": 22,
   "bloqueados": 55,
-  "en_development": 106,
+  "en_development": 108,
   "sin_dev": 2,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 0
+    "n": 4
    },
    {
     "nombre": "Contable",
-    "n": 13
+    "n": 14
    },
    {
     "nombre": "Insumos",
@@ -35,7 +35,7 @@
   "otros": [
    {
     "nombre": "Sin proyecto",
-    "n": 58
+    "n": 54
    },
    {
     "nombre": "Seguridad",
@@ -191,10 +191,10 @@
    "total": 28,
    "todo": 28,
    "en_curso": 0,
-   "en_development": 164,
+   "en_development": 166,
    "bugs": 0,
-   "revision": 138,
-   "prs": 8,
+   "revision": 140,
+   "prs": 10,
    "borradores": 0,
    "grupos": [
     {
@@ -245,14 +245,14 @@
   {
    "nombre": "Matías Martín",
    "ini": "MM",
-   "total": 41,
-   "todo": 39,
-   "en_curso": 2,
+   "total": 37,
+   "todo": 36,
+   "en_curso": 1,
    "en_development": 0,
    "bugs": 0,
    "revision": 0,
-   "prs": 6,
-   "borradores": 3,
+   "prs": 7,
+   "borradores": 5,
    "grupos": [
     {
      "madre": "PMC-3802",
@@ -286,15 +286,6 @@
      ]
     },
     {
-     "madre": "PMC-3702",
-     "tickets": [
-      "PMC-3714",
-      "PMC-3715",
-      "PMC-3719",
-      "PMC-3720"
-     ]
-    },
-    {
      "madre": "PMC-3801",
      "tickets": [
       "PMC-3807",
@@ -313,9 +304,9 @@
      ]
     },
     {
-     "madre": "PMC-3704",
+     "madre": "PMC-3702",
      "tickets": [
-      "PMC-3728"
+      "PMC-3715"
      ]
     },
     {
@@ -360,13 +351,13 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 21,
-   "todo": 0,
-   "en_curso": 21,
+   "total": 26,
+   "todo": 4,
+   "en_curso": 22,
    "en_development": 0,
-   "bugs": 16,
-   "revision": 2,
-   "prs": 12,
+   "bugs": 21,
+   "revision": 3,
+   "prs": 13,
    "borradores": 0,
    "grupos": [
     {
@@ -404,6 +395,30 @@
      "madre": "PMC-1679",
      "tickets": [
       "PMC-3171"
+     ]
+    },
+    {
+     "madre": "PMC-1745",
+     "tickets": [
+      "PMC-3917"
+     ]
+    },
+    {
+     "madre": "PMC-1764",
+     "tickets": [
+      "PMC-3920"
+     ]
+    },
+    {
+     "madre": "PMC-1795",
+     "tickets": [
+      "PMC-3919"
+     ]
+    },
+    {
+     "madre": "PMC-1797",
+     "tickets": [
+      "PMC-3918"
      ]
     },
     {
@@ -447,7 +462,8 @@
      "tickets": [
       "PMC-2447",
       "PMC-3597",
-      "PMC-3628"
+      "PMC-3628",
+      "PMC-437"
      ]
     }
    ]
@@ -489,13 +505,13 @@
   }
  ],
  "prs": {
-  "abiertos": 56,
-  "borradores": 45,
-  "sin_revisar": 27,
-  "con_comentarios": 2,
-  "aprobados": 27,
-  "pendientes_staging": 148,
-  "mergeados_7d": 838,
+  "abiertos": 60,
+  "borradores": 47,
+  "sin_revisar": 29,
+  "con_comentarios": 3,
+  "aprobados": 28,
+  "pendientes_staging": 149,
+  "mergeados_7d": 839,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-03",
@@ -555,22 +571,22 @@
    },
    {
     "dia": "2026-12-17",
-    "n": 215
+    "n": 216
    }
   ],
   "a_staging_7d": 4
  },
  "qa_total": {
-  "listo": 456,
-  "en_qa": 38
+  "listo": 454,
+  "en_qa": 37
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
    "listo": 273,
-   "en_qa": 33,
-   "por_entrar": 164,
+   "en_qa": 32,
+   "por_entrar": 166,
    "pendientes": 1,
    "bloqueados": 31
   }
