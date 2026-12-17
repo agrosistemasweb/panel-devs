@@ -1,15 +1,15 @@
 {
- "actualizado": "2026-12-17T17:44:47+00:00",
+ "actualizado": "2026-12-17T17:54:43+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 19,
+  "total": 18,
   "bloqueados": 55,
   "en_development": 99,
   "sin_dev": 2,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 1
+    "n": 0
    },
    {
     "nombre": "Contable",
@@ -35,7 +35,7 @@
   "otros": [
    {
     "nombre": "Sin proyecto",
-    "n": 63
+    "n": 62
    },
    {
     "nombre": "Seguridad",
@@ -251,13 +251,13 @@
   {
    "nombre": "Matías Martín",
    "ini": "MM",
-   "total": 46,
-   "todo": 43,
+   "total": 45,
+   "todo": 42,
    "en_curso": 3,
    "en_development": 0,
    "bugs": 0,
    "revision": 0,
-   "prs": 9,
+   "prs": 10,
    "borradores": 0,
    "grupos": [
     {
@@ -323,7 +323,6 @@
     {
      "madre": "PMC-3707",
      "tickets": [
-      "PMC-3761",
       "PMC-3762",
       "PMC-3764"
      ]
@@ -371,13 +370,13 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 23,
-   "todo": 1,
+   "total": 22,
+   "todo": 0,
    "en_curso": 22,
    "en_development": 0,
-   "bugs": 18,
-   "revision": 7,
-   "prs": 16,
+   "bugs": 17,
+   "revision": 8,
+   "prs": 17,
    "borradores": 0,
    "grupos": [
     {
@@ -416,12 +415,6 @@
      "madre": "PMC-1679",
      "tickets": [
       "PMC-3171"
-     ]
-    },
-    {
-     "madre": "PMC-1766",
-     "tickets": [
-      "PMC-3475"
      ]
     },
     {
@@ -507,11 +500,11 @@
   }
  ],
  "prs": {
-  "abiertos": 60,
+  "abiertos": 62,
   "borradores": 42,
-  "sin_revisar": 30,
-  "con_comentarios": 3,
-  "aprobados": 27,
+  "sin_revisar": 28,
+  "con_comentarios": 2,
+  "aprobados": 32,
   "pendientes_staging": 133,
   "mergeados_7d": 823,
   "mergeados_por_dia": [
@@ -579,15 +572,15 @@
   "a_staging_7d": 4
  },
  "qa_total": {
-  "listo": 465,
-  "en_qa": 35
+  "listo": 459,
+  "en_qa": 37
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 278,
-   "en_qa": 32,
+   "listo": 273,
+   "en_qa": 33,
    "por_entrar": 153,
    "pendientes": 1,
    "bloqueados": 31
