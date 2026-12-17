@@ -1,20 +1,20 @@
 {
- "actualizado": "2026-12-17T22:55:31+00:00",
+ "actualizado": "2026-12-17T23:07:04+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 31,
+  "total": 33,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 5
+    "n": 4
    },
    {
     "nombre": "Contable",
-    "n": 14
+    "n": 12
    },
    {
     "nombre": "Insumos",
-    "n": 10
+    "n": 15
    },
    {
     "nombre": "Fletes",
@@ -60,15 +60,49 @@
    },
    {
     "dia": "2026-12-17",
-    "n": 104
+    "n": 109
+   }
+  ],
+  "reabiertos": [
+   {
+    "dia": "2026-12-10",
+    "n": null
+   },
+   {
+    "dia": "2026-12-11",
+    "n": null
+   },
+   {
+    "dia": "2026-12-12",
+    "n": null
+   },
+   {
+    "dia": "2026-12-13",
+    "n": null
+   },
+   {
+    "dia": "2026-12-14",
+    "n": 52
+   },
+   {
+    "dia": "2026-12-15",
+    "n": 33
+   },
+   {
+    "dia": "2026-12-16",
+    "n": 87
+   },
+   {
+    "dia": "2026-12-17",
+    "n": 49
    }
   ]
  },
  "prs": {
-  "total": 32,
+  "total": 36,
   "sin_revisar": 15,
-  "con_comentarios": 1,
-  "aprobados": 16,
+  "con_comentarios": 3,
+  "aprobados": 18,
   "mergeados": [
    {
     "dia": "2026-12-10",
@@ -100,15 +134,15 @@
    },
    {
     "dia": "2026-12-17",
-    "n": 304
+    "n": 307
    }
   ]
  },
  "qa": {
-  "total": 580,
+  "total": 553,
   "listo": 487,
-  "en_qa": 93,
-  "pendientes_staging": 9,
+  "en_qa": 66,
+  "pendientes_staging": 12,
   "aprobados": [
    {
     "dia": "2026-12-10",
@@ -140,7 +174,7 @@
    },
    {
     "dia": "2026-12-17",
-    "n": 349
+    "n": 363
    }
   ],
   "devueltos": [
@@ -174,7 +208,7 @@
    },
    {
     "dia": "2026-12-17",
-    "n": 53
+    "n": 66
    }
   ]
  },
