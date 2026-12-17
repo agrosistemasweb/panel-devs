@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-17T19:44:36+00:00",
+ "actualizado": "2026-12-17T19:54:40+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 23,
   "bloqueados": 54,
-  "en_development": 120,
+  "en_development": 122,
   "sin_dev": 2,
   "modulos": [
    {
@@ -35,7 +35,7 @@
   "otros": [
    {
     "nombre": "Sin proyecto",
-    "n": 47
+    "n": 43
    },
    {
     "nombre": "Seguridad",
@@ -184,10 +184,10 @@
    "total": 32,
    "todo": 32,
    "en_curso": 0,
-   "en_development": 189,
+   "en_development": 193,
    "bugs": 0,
-   "revision": 152,
-   "prs": 3,
+   "revision": 153,
+   "prs": 2,
    "borradores": 0,
    "grupos": [
     {
@@ -247,13 +247,13 @@
   {
    "nombre": "Matías Martín",
    "ini": "MM",
-   "total": 18,
+   "total": 14,
    "todo": 13,
-   "en_curso": 5,
+   "en_curso": 1,
    "en_development": 0,
    "bugs": 0,
    "revision": 0,
-   "prs": 13,
+   "prs": 12,
    "borradores": 6,
    "grupos": [
     {
@@ -273,14 +273,6 @@
      ]
     },
     {
-     "madre": "PMC-3852",
-     "tickets": [
-      "PMC-3909",
-      "PMC-3910",
-      "PMC-3911"
-     ]
-    },
-    {
      "madre": "PMC-3706",
      "tickets": [
       "PMC-3750",
@@ -291,12 +283,6 @@
      "madre": "PMC-3705",
      "tickets": [
       "PMC-3744"
-     ]
-    },
-    {
-     "madre": "PMC-3789",
-     "tickets": [
-      "PMC-3913"
      ]
     }
    ]
@@ -309,8 +295,8 @@
    "en_curso": 27,
    "en_development": 0,
    "bugs": 23,
-   "revision": 10,
-   "prs": 26,
+   "revision": 9,
+   "prs": 24,
    "borradores": 0,
    "grupos": [
     {
@@ -470,13 +456,13 @@
   }
  ],
  "prs": {
-  "abiertos": 71,
+  "abiertos": 67,
   "borradores": 48,
-  "sin_revisar": 42,
-  "con_comentarios": 6,
-  "aprobados": 23,
-  "pendientes_staging": 177,
-  "mergeados_7d": 867,
+  "sin_revisar": 40,
+  "con_comentarios": 5,
+  "aprobados": 22,
+  "pendientes_staging": 182,
+  "mergeados_7d": 872,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-03",
@@ -536,7 +522,7 @@
    },
    {
     "dia": "2026-12-17",
-    "n": 244
+    "n": 249
    }
   ],
   "a_staging_7d": 4
@@ -551,7 +537,7 @@
    "ini": "LM",
    "listo": 239,
    "en_qa": 32,
-   "por_entrar": 189,
+   "por_entrar": 193,
    "pendientes": 1,
    "bloqueados": 31
   }
