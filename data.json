@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T04:54:33+00:00",
+ "actualizado": "2026-12-17T05:11:15+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
   "total": 18,
@@ -35,7 +35,7 @@
   "otros": [
    {
     "nombre": "Sin proyecto",
-    "n": 72
+    "n": 69
    },
    {
     "nombre": "Seguridad",
@@ -69,7 +69,7 @@
    "en_development": 0,
    "bugs": 0,
    "revision": 0,
-   "prs": 44,
+   "prs": 43,
    "borradores": 7,
    "grupos": [
     {
@@ -197,9 +197,9 @@
    "total": 47,
    "todo": 47,
    "en_curso": 0,
-   "en_development": 498,
+   "en_development": 502,
    "bugs": 6,
-   "revision": 177,
+   "revision": 176,
    "prs": 0,
    "borradores": 0,
    "grupos": [
@@ -300,13 +300,13 @@
   {
    "nombre": "Matías Martín",
    "ini": "MM",
-   "total": 70,
+   "total": 67,
    "todo": 46,
-   "en_curso": 24,
+   "en_curso": 21,
    "en_development": 0,
    "bugs": 0,
    "revision": 0,
-   "prs": 9,
+   "prs": 8,
    "borradores": 0,
    "grupos": [
     {
@@ -346,7 +346,6 @@
       "PMC-3773",
       "PMC-3774",
       "PMC-3775",
-      "PMC-3776",
       "PMC-3777",
       "PMC-3785",
       "PMC-3786",
@@ -388,15 +387,6 @@
      ]
     },
     {
-     "madre": "PMC-3769",
-     "tickets": [
-      "PMC-3771",
-      "PMC-3772",
-      "PMC-3780",
-      "PMC-3781"
-     ]
-    },
-    {
      "madre": "PMC-3705",
      "tickets": [
       "PMC-3736",
@@ -431,6 +421,13 @@
      "tickets": [
       "PMC-3758",
       "PMC-3768"
+     ]
+    },
+    {
+     "madre": "PMC-3769",
+     "tickets": [
+      "PMC-3780",
+      "PMC-3781"
      ]
     },
     {
@@ -577,13 +574,13 @@
   }
  ],
  "prs": {
-  "abiertos": 87,
+  "abiertos": 85,
   "borradores": 30,
   "sin_revisar": 37,
-  "con_comentarios": 18,
-  "aprobados": 32,
-  "pendientes_staging": 495,
-  "mergeados_7d": 667,
+  "con_comentarios": 17,
+  "aprobados": 31,
+  "pendientes_staging": 500,
+  "mergeados_7d": 672,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-03",
@@ -643,7 +640,7 @@
    },
    {
     "dia": "2026-12-17",
-    "n": 44
+    "n": 49
    }
   ],
   "a_staging_7d": 3
@@ -654,7 +651,7 @@
    "ini": "LM",
    "listo": 201,
    "en_qa": 23,
-   "por_entrar": 498,
+   "por_entrar": 502,
    "pendientes": 1,
    "bloqueados": 32
   }
