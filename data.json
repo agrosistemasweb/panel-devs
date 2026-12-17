@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-17T00:04:53+00:00",
+ "actualizado": "2026-12-17T00:18:44+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
   "total": 32,
   "bloqueados": 68,
-  "en_development": 364,
+  "en_development": 370,
   "sin_dev": 2,
   "modulos": [
    {
@@ -73,7 +73,7 @@
    "en_development": 0,
    "bugs": 2,
    "revision": 0,
-   "prs": 56,
+   "prs": 55,
    "borradores": 7,
    "grupos": [
     {
@@ -267,9 +267,9 @@
    "total": 45,
    "todo": 45,
    "en_curso": 0,
-   "en_development": 413,
+   "en_development": 421,
    "bugs": 6,
-   "revision": 222,
+   "revision": 214,
    "prs": 0,
    "borradores": 0,
    "grupos": [
@@ -369,12 +369,12 @@
    "nombre": "Matías Martín",
    "ini": "MM",
    "total": 15,
-   "todo": 5,
-   "en_curso": 10,
+   "todo": 2,
+   "en_curso": 13,
    "en_development": 0,
    "bugs": 13,
    "revision": 0,
-   "prs": 30,
+   "prs": 24,
    "borradores": 0,
    "grupos": [
     {
@@ -433,7 +433,7 @@
    "en_development": 0,
    "bugs": 8,
    "revision": 1,
-   "prs": 52,
+   "prs": 49,
    "borradores": 0,
    "grupos": [
     {
@@ -544,12 +544,12 @@
   }
  ],
  "prs": {
-  "abiertos": 144,
+  "abiertos": 134,
   "borradores": 30,
-  "sin_revisar": 61,
-  "con_comentarios": 37,
-  "aprobados": 46,
-  "mergeados_7d": 623,
+  "sin_revisar": 55,
+  "con_comentarios": 32,
+  "aprobados": 47,
+  "mergeados_7d": 633,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-02",
@@ -609,7 +609,7 @@
    },
    {
     "dia": "2026-12-16",
-    "n": 340
+    "n": 350
    }
   ],
   "a_staging_7d": 4
@@ -620,7 +620,7 @@
    "ini": "LM",
    "listo": 195,
    "en_qa": 23,
-   "por_entrar": 413,
+   "por_entrar": 421,
    "pendientes": 1,
    "bloqueados": 32
   }

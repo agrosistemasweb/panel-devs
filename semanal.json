@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T00:05:33+00:00",
+ "actualizado": "2026-12-17T00:19:25+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
   "total": 32,
@@ -65,10 +65,10 @@
   ]
  },
  "prs": {
-  "total": 144,
-  "sin_revisar": 61,
-  "con_comentarios": 37,
-  "aprobados": 46,
+  "total": 134,
+  "sin_revisar": 55,
+  "con_comentarios": 32,
+  "aprobados": 47,
   "mergeados": [
    {
     "dia": "2026-12-09",
@@ -100,7 +100,7 @@
    },
    {
     "dia": "2026-12-16",
-    "n": 340
+    "n": 350
    }
   ]
  },
@@ -185,7 +185,33 @@
     "por_hacer": 6,
     "en_curso": 0,
     "hecho": 8
-   }
+   },
+   "faltan": [
+    {
+     "id": "AS-608",
+     "etapa": "por_hacer"
+    },
+    {
+     "id": "AS-342",
+     "etapa": "por_hacer"
+    },
+    {
+     "id": "AS-341",
+     "etapa": "por_hacer"
+    },
+    {
+     "id": "AS-340",
+     "etapa": "por_hacer"
+    },
+    {
+     "id": "AS-339",
+     "etapa": "por_hacer"
+    },
+    {
+     "id": "AS-332",
+     "etapa": "por_hacer"
+    }
+   ]
   },
   {
    "nombre": "Carga de comprobantes automática",
@@ -194,7 +220,17 @@
     "por_hacer": 1,
     "en_curso": 1,
     "hecho": 17
-   }
+   },
+   "faltan": [
+    {
+     "id": "AS-368",
+     "etapa": "por_hacer"
+    },
+    {
+     "id": "AS-353",
+     "etapa": "en_curso"
+    }
+   ]
   },
   {
    "nombre": "Migración Aplicación web",
@@ -203,7 +239,49 @@
     "por_hacer": 8,
     "en_curso": 2,
     "hecho": 1
-   }
+   },
+   "faltan": [
+    {
+     "id": "AS-600",
+     "etapa": "por_hacer"
+    },
+    {
+     "id": "AS-599",
+     "etapa": "por_hacer"
+    },
+    {
+     "id": "AS-598",
+     "etapa": "por_hacer"
+    },
+    {
+     "id": "AS-596",
+     "etapa": "por_hacer"
+    },
+    {
+     "id": "AS-550",
+     "etapa": "por_hacer"
+    },
+    {
+     "id": "AS-549",
+     "etapa": "por_hacer"
+    },
+    {
+     "id": "AS-548",
+     "etapa": "por_hacer"
+    },
+    {
+     "id": "AS-547",
+     "etapa": "por_hacer"
+    },
+    {
+     "id": "AS-597",
+     "etapa": "en_curso"
+    },
+    {
+     "id": "AS-595",
+     "etapa": "en_curso"
+    }
+   ]
   }
  ]
 }
