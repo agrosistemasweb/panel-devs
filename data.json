@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T17:09:34+00:00",
+ "actualizado": "2026-12-17T17:16:26+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 17,
@@ -51,10 +51,6 @@
    },
    {
     "nombre": "Bugs VB6",
-    "n": 1
-   },
-   {
-    "nombre": "Deploy",
     "n": 1
    }
   ]
@@ -199,12 +195,12 @@
   {
    "nombre": "Matías Gummá",
    "ini": "MG",
-   "total": 31,
-   "todo": 31,
+   "total": 30,
+   "todo": 30,
    "en_curso": 0,
    "en_development": 123,
    "bugs": 0,
-   "revision": 152,
+   "revision": 159,
    "prs": 1,
    "borradores": 0,
    "grupos": [
@@ -227,12 +223,6 @@
      "madre": "AS-545",
      "tickets": [
       "AS-667"
-     ]
-    },
-    {
-     "madre": "PMC-2069",
-     "tickets": [
-      "PMC-3357"
      ]
     },
     {
@@ -383,7 +373,7 @@
    "en_curso": 21,
    "en_development": 0,
    "bugs": 16,
-   "revision": 7,
+   "revision": 0,
    "prs": 30,
    "borradores": 0,
    "grupos": [
@@ -504,9 +494,9 @@
  "prs": {
   "abiertos": 72,
   "borradores": 42,
-  "sin_revisar": 25,
-  "con_comentarios": 2,
-  "aprobados": 45,
+  "sin_revisar": 21,
+  "con_comentarios": 3,
+  "aprobados": 48,
   "pendientes_staging": 103,
   "mergeados_7d": 793,
   "mergeados_por_dia": [
@@ -577,7 +567,7 @@
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 415,
+   "listo": 505,
    "en_qa": 31,
    "por_entrar": 123,
    "pendientes": 1,
