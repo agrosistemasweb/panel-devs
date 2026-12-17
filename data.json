@@ -1,19 +1,19 @@
 {
- "actualizado": "2026-12-17T17:26:47+00:00",
+ "actualizado": "2026-12-17T17:36:20+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 25,
+  "total": 22,
   "bloqueados": 55,
-  "en_development": 73,
+  "en_development": 99,
   "sin_dev": 2,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 6
+    "n": 4
    },
    {
     "nombre": "Contable",
-    "n": 15
+    "n": 14
    },
    {
     "nombre": "Insumos",
@@ -35,11 +35,11 @@
   "otros": [
    {
     "nombre": "Sin proyecto",
-    "n": 61
+    "n": 58
    },
    {
     "nombre": "Seguridad",
-    "n": 21
+    "n": 20
    },
    {
     "nombre": "Generales Agrosys",
@@ -59,13 +59,13 @@
   {
    "nombre": "Facundo Martín",
    "ini": "FM",
-   "total": 62,
-   "todo": 59,
-   "en_curso": 3,
+   "total": 60,
+   "todo": 58,
+   "en_curso": 2,
    "en_development": 0,
    "bugs": 0,
-   "revision": 0,
-   "prs": 29,
+   "revision": 2,
+   "prs": 26,
    "borradores": 8,
    "grupos": [
     {
@@ -127,8 +127,7 @@
     {
      "madre": "AS-282",
      "tickets": [
-      "AS-610",
-      "AS-670"
+      "AS-610"
      ]
     },
     {
@@ -145,7 +144,6 @@
       "AS-641",
       "AS-642",
       "AS-643",
-      "AS-665",
       "PMC-3603",
       "PMC-3682"
      ]
@@ -161,7 +159,7 @@
    "en_development": 0,
    "bugs": 1,
    "revision": 0,
-   "prs": 2,
+   "prs": 1,
    "borradores": 19,
    "grupos": [
     {
@@ -196,13 +194,13 @@
   {
    "nombre": "Matías Gummá",
    "ini": "MG",
-   "total": 29,
-   "todo": 29,
+   "total": 28,
+   "todo": 28,
    "en_curso": 0,
-   "en_development": 123,
+   "en_development": 153,
    "bugs": 0,
-   "revision": 160,
-   "prs": 1,
+   "revision": 133,
+   "prs": 5,
    "borradores": 0,
    "grupos": [
     {
@@ -240,7 +238,6 @@
       "PMC-2253",
       "PMC-2258",
       "PMC-2265",
-      "PMC-2267",
       "PMC-2270",
       "PMC-2275",
       "PMC-2276",
@@ -254,13 +251,13 @@
   {
    "nombre": "Matías Martín",
    "ini": "MM",
-   "total": 44,
-   "todo": 40,
-   "en_curso": 4,
+   "total": 41,
+   "todo": 38,
+   "en_curso": 3,
    "en_development": 0,
    "bugs": 0,
    "revision": 0,
-   "prs": 10,
+   "prs": 8,
    "borradores": 0,
    "grupos": [
     {
@@ -306,23 +303,20 @@
      ]
     },
     {
-     "madre": "PMC-3707",
-     "tickets": [
-      "PMC-3759",
-      "PMC-3760",
-      "PMC-3761",
-      "PMC-3762",
-      "PMC-3764",
-      "PMC-3767"
-     ]
-    },
-    {
      "madre": "PMC-3801",
      "tickets": [
       "PMC-3807",
       "PMC-3809",
       "PMC-3812",
       "PMC-3813"
+     ]
+    },
+    {
+     "madre": "PMC-3707",
+     "tickets": [
+      "PMC-3761",
+      "PMC-3762",
+      "PMC-3764"
      ]
     },
     {
@@ -367,13 +361,13 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 29,
-   "todo": 8,
-   "en_curso": 21,
+   "total": 26,
+   "todo": 4,
+   "en_curso": 22,
    "en_development": 0,
-   "bugs": 24,
-   "revision": 0,
-   "prs": 30,
+   "bugs": 21,
+   "revision": 3,
+   "prs": 12,
    "borradores": 0,
    "grupos": [
     {
@@ -383,15 +377,6 @@
       "PMC-3893",
       "PMC-3897",
       "PMC-3904"
-     ]
-    },
-    {
-     "madre": "PMC-1774",
-     "tickets": [
-      "PMC-3498",
-      "PMC-3501",
-      "PMC-3506",
-      "PMC-3907"
      ]
     },
     {
@@ -411,17 +396,17 @@
      ]
     },
     {
+     "madre": "PMC-1774",
+     "tickets": [
+      "PMC-3501",
+      "PMC-3907"
+     ]
+    },
+    {
      "madre": "PMC-2073",
      "tickets": [
       "PMC-3355",
       "PMC-3369"
-     ]
-    },
-    {
-     "madre": "PMC-388",
-     "tickets": [
-      "PMC-3634",
-      "PMC-3635"
      ]
     },
     {
@@ -446,6 +431,12 @@
      "madre": "PMC-2521",
      "tickets": [
       "PMC-3440"
+     ]
+    },
+    {
+     "madre": "PMC-388",
+     "tickets": [
+      "PMC-3635"
      ]
     },
     {
@@ -509,13 +500,13 @@
   }
  ],
  "prs": {
-  "abiertos": 75,
+  "abiertos": 55,
   "borradores": 42,
-  "sin_revisar": 24,
+  "sin_revisar": 27,
   "con_comentarios": 2,
-  "aprobados": 49,
-  "pendientes_staging": 103,
-  "mergeados_7d": 793,
+  "aprobados": 26,
+  "pendientes_staging": 133,
+  "mergeados_7d": 823,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-03",
@@ -575,7 +566,7 @@
    },
    {
     "dia": "2026-12-17",
-    "n": 170
+    "n": 200
    }
   ],
   "a_staging_7d": 4
@@ -590,7 +581,7 @@
    "ini": "LM",
    "listo": 384,
    "en_qa": 35,
-   "por_entrar": 123,
+   "por_entrar": 153,
    "pendientes": 1,
    "bloqueados": 31
   }
