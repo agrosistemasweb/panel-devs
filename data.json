@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-17T11:44:37+00:00",
+ "actualizado": "2026-12-17T11:54:23+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
-  "total": 16,
+  "total": 14,
   "bloqueados": 68,
-  "en_development": 444,
+  "en_development": 445,
   "sin_dev": 2,
   "modulos": [
    {
@@ -13,7 +13,7 @@
    },
    {
     "nombre": "Contable",
-    "n": 6
+    "n": 4
    },
    {
     "nombre": "Insumos",
@@ -43,7 +43,7 @@
    },
    {
     "nombre": "Generales Agrosys",
-    "n": 9
+    "n": 8
    },
    {
     "nombre": "Actualizaciones",
@@ -197,7 +197,7 @@
    "total": 47,
    "todo": 47,
    "en_curso": 0,
-   "en_development": 557,
+   "en_development": 558,
    "bugs": 6,
    "revision": 145,
    "prs": 0,
@@ -410,11 +410,11 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 15,
-   "todo": 2,
+   "total": 13,
+   "todo": 0,
    "en_curso": 13,
    "en_development": 0,
-   "bugs": 10,
+   "bugs": 8,
    "revision": 0,
    "prs": 18,
    "borradores": 0,
@@ -424,13 +424,6 @@
      "tickets": [
       "AS-595",
       "AS-597"
-     ]
-    },
-    {
-     "madre": "PMC-1669",
-     "tickets": [
-      "PMC-2835",
-      "PMC-2836"
      ]
     },
     {
@@ -489,13 +482,13 @@
   {
    "nombre": "Tiago Roccatagliata",
    "ini": "TR",
-   "total": 8,
-   "todo": 6,
-   "en_curso": 2,
+   "total": 7,
+   "todo": 3,
+   "en_curso": 4,
    "en_development": 0,
    "bugs": 0,
-   "revision": 1,
-   "prs": 4,
+   "revision": 0,
+   "prs": 3,
    "borradores": 4,
    "grupos": [
     {
@@ -512,21 +505,20 @@
       "PMC-2265",
       "PMC-2268",
       "PMC-2272",
-      "PMC-2276",
-      "PMC-2581"
+      "PMC-2276"
      ]
     }
    ]
   }
  ],
  "prs": {
-  "abiertos": 62,
+  "abiertos": 61,
   "borradores": 31,
-  "sin_revisar": 28,
+  "sin_revisar": 27,
   "con_comentarios": 12,
   "aprobados": 22,
-  "pendientes_staging": 36,
-  "mergeados_7d": 726,
+  "pendientes_staging": 38,
+  "mergeados_7d": 728,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-03",
@@ -586,7 +578,7 @@
    },
    {
     "dia": "2026-12-17",
-    "n": 103
+    "n": 105
    }
   ],
   "a_staging_7d": 4
@@ -597,7 +589,7 @@
    "ini": "LM",
    "listo": 203,
    "en_qa": 23,
-   "por_entrar": 557,
+   "por_entrar": 558,
    "pendientes": 1,
    "bloqueados": 32
   }
