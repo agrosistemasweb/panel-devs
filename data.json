@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-17T14:54:44+00:00",
+ "actualizado": "2026-12-17T15:10:52+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
-  "total": 24,
+  "total": 18,
   "bloqueados": 55,
-  "en_development": 59,
+  "en_development": 60,
   "sin_dev": 2,
   "modulos": [
    {
@@ -13,7 +13,7 @@
    },
    {
     "nombre": "Contable",
-    "n": 20
+    "n": 14
    },
    {
     "nombre": "Insumos",
@@ -202,9 +202,9 @@
    "total": 41,
    "todo": 41,
    "en_curso": 0,
-   "en_development": 97,
+   "en_development": 98,
    "bugs": 1,
-   "revision": 130,
+   "revision": 129,
    "prs": 0,
    "borradores": 0,
    "grupos": [
@@ -395,13 +395,13 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 27,
-   "todo": 8,
-   "en_curso": 19,
+   "total": 21,
+   "todo": 0,
+   "en_curso": 21,
    "en_development": 0,
-   "bugs": 22,
-   "revision": 20,
-   "prs": 36,
+   "bugs": 16,
+   "revision": 26,
+   "prs": 42,
    "borradores": 0,
    "grupos": [
     {
@@ -410,16 +410,12 @@
       "PMC-3881",
       "PMC-3884",
       "PMC-3893",
-      "PMC-3894",
-      "PMC-3895",
-      "PMC-3896",
       "PMC-3897"
      ]
     },
     {
      "madre": "PMC-391",
      "tickets": [
-      "PMC-3891",
       "PMC-941",
       "PMC-942",
       "PMC-943",
@@ -462,18 +458,6 @@
      "madre": "PMC-2521",
      "tickets": [
       "PMC-3440"
-     ]
-    },
-    {
-     "madre": "PMC-345",
-     "tickets": [
-      "PMC-3892"
-     ]
-    },
-    {
-     "madre": "PMC-376",
-     "tickets": [
-      "PMC-3890"
      ]
     },
     {
@@ -535,13 +519,13 @@
   }
  ],
  "prs": {
-  "abiertos": 85,
+  "abiertos": 91,
   "borradores": 42,
-  "sin_revisar": 50,
-  "con_comentarios": 14,
-  "aprobados": 21,
-  "pendientes_staging": 69,
-  "mergeados_7d": 759,
+  "sin_revisar": 47,
+  "con_comentarios": 12,
+  "aprobados": 32,
+  "pendientes_staging": 70,
+  "mergeados_7d": 760,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-03",
@@ -601,7 +585,7 @@
    },
    {
     "dia": "2026-12-17",
-    "n": 136
+    "n": 137
    }
   ],
   "a_staging_7d": 4
@@ -612,7 +596,7 @@
    "ini": "LM",
    "listo": 469,
    "en_qa": 24,
-   "por_entrar": 97,
+   "por_entrar": 98,
    "pendientes": 1,
    "bloqueados": 31
   }
