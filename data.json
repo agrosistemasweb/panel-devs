@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T21:55:02+00:00",
+ "actualizado": "2026-12-17T22:08:46+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 32,
@@ -35,7 +35,7 @@
   "otros": [
    {
     "nombre": "Sin proyecto",
-    "n": 43
+    "n": 44
    },
    {
     "nombre": "Seguridad",
@@ -69,7 +69,7 @@
    "en_development": 0,
    "bugs": 0,
    "revision": 0,
-   "prs": 24,
+   "prs": 10,
    "borradores": 8,
    "grupos": [
     {
@@ -299,8 +299,8 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 37,
-   "todo": 12,
+   "total": 38,
+   "todo": 13,
    "en_curso": 25,
    "en_development": 0,
    "bugs": 31,
@@ -424,6 +424,12 @@
      ]
     },
     {
+     "madre": "PMC-3789",
+     "tickets": [
+      "PMC-3935"
+     ]
+    },
+    {
      "madre": "PMC-388",
      "tickets": [
       "PMC-3635"
@@ -505,13 +511,13 @@
   }
  ],
  "prs": {
-  "abiertos": 40,
+  "abiertos": 26,
   "borradores": 48,
-  "sin_revisar": 15,
-  "con_comentarios": 4,
-  "aprobados": 21,
-  "pendientes_staging": 25,
-  "mergeados_7d": 903,
+  "sin_revisar": 9,
+  "con_comentarios": 1,
+  "aprobados": 16,
+  "pendientes_staging": 39,
+  "mergeados_7d": 917,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-03",
@@ -571,13 +577,13 @@
    },
    {
     "dia": "2026-12-17",
-    "n": 280
+    "n": 294
    }
   ],
   "a_staging_7d": 5
  },
  "qa_total": {
-  "listo": 516,
+  "listo": 515,
   "en_qa": 69
  },
  "qa": [
