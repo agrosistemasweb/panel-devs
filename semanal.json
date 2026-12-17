@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-17T15:27:11+00:00",
- "linear": "https://linear.app/means-os/issue/",
+ "actualizado": "2026-12-17T15:37:54+00:00",
+ "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 17,
   "modulos": [
@@ -60,15 +60,15 @@
    },
    {
     "dia": "2026-12-17",
-    "n": 43
+    "n": 44
    }
   ]
  },
  "prs": {
-  "total": 69,
-  "sin_revisar": 45,
-  "con_comentarios": 3,
-  "aprobados": 21,
+  "total": 56,
+  "sin_revisar": 26,
+  "con_comentarios": 4,
+  "aprobados": 26,
   "mergeados": [
    {
     "dia": "2026-12-10",

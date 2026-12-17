@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-17T15:26:19+00:00",
- "linear": "https://linear.app/means-os/issue/",
+ "actualizado": "2026-12-17T15:37:06+00:00",
+ "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 17,
   "bloqueados": 55,
@@ -35,7 +35,7 @@
   "otros": [
    {
     "nombre": "Sin proyecto",
-    "n": 65
+    "n": 66
    },
    {
     "nombre": "Seguridad",
@@ -279,9 +279,9 @@
   {
    "nombre": "Matías Martín",
    "ini": "MM",
-   "total": 48,
+   "total": 49,
    "todo": 44,
-   "en_curso": 4,
+   "en_curso": 5,
    "en_development": 0,
    "bugs": 0,
    "revision": 0,
@@ -388,7 +388,8 @@
       "AS-283",
       "AS-343",
       "PMC-3889",
-      "PMC-3898"
+      "PMC-3898",
+      "PMC-3900"
      ]
     }
    ]
@@ -401,8 +402,8 @@
    "en_curso": 20,
    "en_development": 0,
    "bugs": 15,
-   "revision": 1,
-   "prs": 35,
+   "revision": 2,
+   "prs": 22,
    "borradores": 0,
    "grupos": [
     {
@@ -519,11 +520,11 @@
   }
  ],
  "prs": {
-  "abiertos": 69,
+  "abiertos": 56,
   "borradores": 42,
-  "sin_revisar": 45,
-  "con_comentarios": 3,
-  "aprobados": 21,
+  "sin_revisar": 26,
+  "con_comentarios": 4,
+  "aprobados": 26,
   "pendientes_staging": 93,
   "mergeados_7d": 783,
   "mergeados_por_dia": [
