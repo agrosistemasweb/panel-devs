@@ -87,7 +87,7 @@ query($equipos: [String!], $despues: String) {
       team { key }
       labels { nodes { name parent { name } } }
       parent { identifier }
-      children(first: 1) { nodes { id } }
+      children(first: 1, filter: { state: { type: { nin: ["completed", "canceled", "duplicate"] } } }) { nodes { id } }
     }
   }
 }"""
@@ -126,6 +126,7 @@ def modulo(issue):
 
 
 def es_madre(issue):
+    """Con hijos abiertos cuentan los hijos. Sin hijos abiertos, la tarea madre cuenta como un ticket más."""
     return bool(issue["children"]["nodes"])
 
 
