@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-17T21:09:31+00:00",
+ "actualizado": "2026-12-17T21:16:21+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 31,
+  "total": 32,
   "bloqueados": 54,
   "en_development": 23,
   "sin_dev": 2,
@@ -17,7 +17,7 @@
    },
    {
     "nombre": "Insumos",
-    "n": 9
+    "n": 10
    },
    {
     "nombre": "Fletes",
@@ -65,7 +65,7 @@
    "en_development": 0,
    "bugs": 0,
    "revision": 0,
-   "prs": 24,
+   "prs": 25,
    "borradores": 8,
    "grupos": [
     {
@@ -184,9 +184,9 @@
    "total": 32,
    "todo": 32,
    "en_curso": 0,
-   "en_development": 42,
+   "en_development": 43,
    "bugs": 0,
-   "revision": 121,
+   "revision": 120,
    "prs": 2,
    "borradores": 0,
    "grupos": [
@@ -253,7 +253,7 @@
    "en_development": 0,
    "bugs": 0,
    "revision": 0,
-   "prs": 3,
+   "prs": 2,
    "borradores": 6,
    "grupos": [
     {
@@ -295,11 +295,11 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 35,
-   "todo": 10,
+   "total": 36,
+   "todo": 11,
    "en_curso": 25,
    "en_development": 0,
-   "bugs": 30,
+   "bugs": 31,
    "revision": 0,
    "prs": 9,
    "borradores": 0,
@@ -333,6 +333,12 @@
      "tickets": [
       "PMC-3355",
       "PMC-3369"
+     ]
+    },
+    {
+     "madre": "PMC-1356",
+     "tickets": [
+      "PMC-2351"
      ]
     },
     {
@@ -496,11 +502,11 @@
  "prs": {
   "abiertos": 41,
   "borradores": 48,
-  "sin_revisar": 15,
+  "sin_revisar": 16,
   "con_comentarios": 4,
-  "aprobados": 22,
-  "pendientes_staging": 22,
-  "mergeados_7d": 900,
+  "aprobados": 21,
+  "pendientes_staging": 23,
+  "mergeados_7d": 901,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-03",
@@ -560,13 +566,13 @@
    },
    {
     "dia": "2026-12-17",
-    "n": 277
+    "n": 278
    }
   ],
   "a_staging_7d": 5
  },
  "qa_total": {
-  "listo": 535,
+  "listo": 534,
   "en_qa": 65
  },
  "qa": [
@@ -575,7 +581,7 @@
    "ini": "LM",
    "listo": 331,
    "en_qa": 32,
-   "por_entrar": 42,
+   "por_entrar": 43,
    "pendientes": 1,
    "bloqueados": 31
   }
