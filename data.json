@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-17T15:54:54+00:00",
+ "actualizado": "2026-12-17T16:11:25+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 17,
+  "total": 19,
   "bloqueados": 55,
   "en_development": 70,
   "sin_dev": 2,
@@ -13,7 +13,7 @@
    },
    {
     "nombre": "Contable",
-    "n": 13
+    "n": 15
    },
    {
     "nombre": "Insumos",
@@ -35,7 +35,7 @@
   "otros": [
    {
     "nombre": "Sin proyecto",
-    "n": 65
+    "n": 64
    },
    {
     "nombre": "Seguridad",
@@ -69,7 +69,7 @@
    "en_development": 0,
    "bugs": 0,
    "revision": 0,
-   "prs": 24,
+   "prs": 25,
    "borradores": 8,
    "grupos": [
     {
@@ -204,7 +204,7 @@
    "en_curso": 0,
    "en_development": 115,
    "bugs": 1,
-   "revision": 139,
+   "revision": 141,
    "prs": 0,
    "borradores": 0,
    "grupos": [
@@ -278,13 +278,13 @@
   {
    "nombre": "Matías Martín",
    "ini": "MM",
-   "total": 48,
+   "total": 47,
    "todo": 44,
-   "en_curso": 4,
+   "en_curso": 3,
    "en_development": 0,
    "bugs": 0,
    "revision": 0,
-   "prs": 4,
+   "prs": 7,
    "borradores": 0,
    "grupos": [
     {
@@ -386,8 +386,7 @@
      "tickets": [
       "AS-283",
       "AS-343",
-      "PMC-3898",
-      "PMC-3900"
+      "PMC-3905"
      ]
     }
    ]
@@ -395,15 +394,25 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 20,
-   "todo": 0,
+   "total": 22,
+   "todo": 2,
    "en_curso": 20,
    "en_development": 0,
-   "bugs": 15,
-   "revision": 6,
-   "prs": 22,
+   "bugs": 17,
+   "revision": 7,
+   "prs": 23,
    "borradores": 0,
    "grupos": [
+    {
+     "madre": "PMC-1677",
+     "tickets": [
+      "PMC-3884",
+      "PMC-3893",
+      "PMC-3897",
+      "PMC-3903",
+      "PMC-3904"
+     ]
+    },
     {
      "madre": "PMC-391",
      "tickets": [
@@ -411,14 +420,6 @@
       "PMC-942",
       "PMC-943",
       "PMC-953"
-     ]
-    },
-    {
-     "madre": "PMC-1677",
-     "tickets": [
-      "PMC-3884",
-      "PMC-3893",
-      "PMC-3897"
      ]
     },
     {
@@ -518,11 +519,11 @@
   }
  ],
  "prs": {
-  "abiertos": 54,
+  "abiertos": 59,
   "borradores": 42,
-  "sin_revisar": 23,
-  "con_comentarios": 5,
-  "aprobados": 26,
+  "sin_revisar": 22,
+  "con_comentarios": 6,
+  "aprobados": 31,
   "pendientes_staging": 98,
   "mergeados_7d": 788,
   "mergeados_por_dia": [
@@ -593,8 +594,8 @@
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 583,
-   "en_qa": 25,
+   "listo": 566,
+   "en_qa": 27,
    "por_entrar": 115,
    "pendientes": 1,
    "bloqueados": 31
