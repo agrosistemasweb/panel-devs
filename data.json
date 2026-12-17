@@ -1,19 +1,19 @@
 {
- "actualizado": "2026-12-17T20:11:02+00:00",
+ "actualizado": "2026-12-17T20:18:26+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 28,
+  "total": 30,
   "bloqueados": 54,
-  "en_development": 127,
+  "en_development": 128,
   "sin_dev": 2,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 5
+    "n": 6
    },
    {
     "nombre": "Contable",
-    "n": 14
+    "n": 15
    },
    {
     "nombre": "Insumos",
@@ -184,9 +184,9 @@
    "total": 32,
    "todo": 32,
    "en_curso": 0,
-   "en_development": 198,
+   "en_development": 199,
    "bugs": 0,
-   "revision": 158,
+   "revision": 157,
    "prs": 2,
    "borradores": 0,
    "grupos": [
@@ -289,13 +289,13 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 32,
-   "todo": 5,
+   "total": 34,
+   "todo": 7,
    "en_curso": 27,
    "en_development": 0,
-   "bugs": 27,
+   "bugs": 29,
    "revision": 0,
-   "prs": 19,
+   "prs": 17,
    "borradores": 0,
    "grupos": [
     {
@@ -360,6 +360,12 @@
      ]
     },
     {
+     "madre": "PMC-1774",
+     "tickets": [
+      "PMC-3504"
+     ]
+    },
+    {
      "madre": "PMC-1796",
      "tickets": [
       "PMC-3584"
@@ -411,6 +417,12 @@
      "madre": "PMC-416",
      "tickets": [
       "PMC-1230"
+     ]
+    },
+    {
+     "madre": "PMC-420",
+     "tickets": [
+      "PMC-3934"
      ]
     },
     {
@@ -470,13 +482,13 @@
   }
  ],
  "prs": {
-  "abiertos": 63,
+  "abiertos": 61,
   "borradores": 48,
-  "sin_revisar": 33,
-  "con_comentarios": 8,
-  "aprobados": 22,
-  "pendientes_staging": 187,
-  "mergeados_7d": 877,
+  "sin_revisar": 26,
+  "con_comentarios": 6,
+  "aprobados": 29,
+  "pendientes_staging": 191,
+  "mergeados_7d": 881,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-03",
@@ -536,22 +548,22 @@
    },
    {
     "dia": "2026-12-17",
-    "n": 254
+    "n": 258
    }
   ],
   "a_staging_7d": 4
  },
  "qa_total": {
-  "listo": 349,
+  "listo": 347,
   "en_qa": 64
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 232,
+   "listo": 231,
    "en_qa": 32,
-   "por_entrar": 198,
+   "por_entrar": 199,
    "pendientes": 1,
    "bloqueados": 31
   }
