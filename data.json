@@ -1,15 +1,15 @@
 {
- "actualizado": "2026-12-17T00:55:09+00:00",
+ "actualizado": "2026-12-17T01:05:08+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
-  "total": 31,
+  "total": 28,
   "bloqueados": 68,
-  "en_development": 379,
+  "en_development": 380,
   "sin_dev": 2,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 6
+    "n": 3
    },
    {
     "nombre": "Contable",
@@ -169,9 +169,9 @@
    "total": 45,
    "todo": 45,
    "en_curso": 0,
-   "en_development": 430,
+   "en_development": 431,
    "bugs": 6,
-   "revision": 206,
+   "revision": 205,
    "prs": 0,
    "borradores": 0,
    "grupos": [
@@ -270,13 +270,13 @@
   {
    "nombre": "Matías Martín",
    "ini": "MM",
-   "total": 15,
+   "total": 12,
    "todo": 2,
-   "en_curso": 13,
+   "en_curso": 10,
    "en_development": 0,
-   "bugs": 13,
-   "revision": 0,
-   "prs": 23,
+   "bugs": 10,
+   "revision": 3,
+   "prs": 26,
    "borradores": 0,
    "grupos": [
     {
@@ -304,12 +304,6 @@
      ]
     },
     {
-     "madre": "PMC-1795",
-     "tickets": [
-      "PMC-3520"
-     ]
-    },
-    {
      "madre": "PMC-394",
      "tickets": [
       "PMC-1323"
@@ -319,9 +313,7 @@
      "madre": null,
      "tickets": [
       "AS-283",
-      "AS-343",
-      "PMC-3605",
-      "PMC-3606"
+      "AS-343"
      ]
     }
    ]
@@ -335,7 +327,7 @@
    "en_development": 0,
    "bugs": 8,
    "revision": 0,
-   "prs": 44,
+   "prs": 43,
    "borradores": 0,
    "grupos": [
     {
@@ -452,12 +444,13 @@
   }
  ],
  "prs": {
-  "abiertos": 127,
+  "abiertos": 129,
   "borradores": 30,
-  "sin_revisar": 50,
+  "sin_revisar": 52,
   "con_comentarios": 30,
   "aprobados": 47,
-  "mergeados_7d": 641,
+  "pendientes_staging": 412,
+  "mergeados_7d": 642,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-02",
@@ -517,7 +510,7 @@
    },
    {
     "dia": "2026-12-16",
-    "n": 358
+    "n": 359
    }
   ],
   "a_staging_7d": 4
@@ -528,7 +521,7 @@
    "ini": "LM",
    "listo": 201,
    "en_qa": 23,
-   "por_entrar": 430,
+   "por_entrar": 431,
    "pendientes": 1,
    "bloqueados": 32
   }
