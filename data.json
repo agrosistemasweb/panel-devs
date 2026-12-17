@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T01:12:04+00:00",
+ "actualizado": "2026-12-17T01:19:08+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
   "total": 27,
@@ -63,8 +63,8 @@
   {
    "nombre": "Facundo Martín",
    "ini": "FM",
-   "total": 39,
-   "todo": 37,
+   "total": 41,
+   "todo": 39,
    "en_curso": 2,
    "en_development": 0,
    "bugs": 0,
@@ -108,6 +108,7 @@
     {
      "madre": "AS-282",
      "tickets": [
+      "AS-306",
       "AS-610"
      ]
     },
@@ -115,9 +116,10 @@
      "madre": null,
      "tickets": [
       "AS-104",
-      "AS-435",
+      "AS-462",
       "AS-481",
       "AS-482",
+      "AS-487",
       "AS-514",
       "AS-562",
       "AS-593",
@@ -171,7 +173,7 @@
    "en_curso": 0,
    "en_development": 431,
    "bugs": 6,
-   "revision": 205,
+   "revision": 209,
    "prs": 0,
    "borradores": 0,
    "grupos": [
@@ -275,7 +277,7 @@
    "en_curso": 9,
    "en_development": 0,
    "bugs": 9,
-   "revision": 4,
+   "revision": 0,
    "prs": 26,
    "borradores": 0,
    "grupos": [
