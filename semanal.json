@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-17T01:05:48+00:00",
+ "actualizado": "2026-12-17T01:12:49+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
-  "total": 28,
+  "total": 27,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 3
+    "n": 2
    },
    {
     "nombre": "Contable",

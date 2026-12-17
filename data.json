@@ -1,15 +1,15 @@
 {
- "actualizado": "2026-12-17T01:05:08+00:00",
+ "actualizado": "2026-12-17T01:12:04+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
-  "total": 28,
+  "total": 27,
   "bloqueados": 68,
   "en_development": 380,
   "sin_dev": 2,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 3
+    "n": 2
    },
    {
     "nombre": "Contable",
@@ -270,12 +270,12 @@
   {
    "nombre": "Matías Martín",
    "ini": "MM",
-   "total": 12,
+   "total": 11,
    "todo": 2,
-   "en_curso": 10,
+   "en_curso": 9,
    "en_development": 0,
-   "bugs": 10,
-   "revision": 3,
+   "bugs": 9,
+   "revision": 4,
    "prs": 26,
    "borradores": 0,
    "grupos": [
@@ -288,19 +288,18 @@
      ]
     },
     {
-     "madre": "PMC-2557",
-     "tickets": [
-      "PMC-3478",
-      "PMC-3480",
-      "PMC-3486"
-     ]
-    },
-    {
      "madre": "PMC-442",
      "tickets": [
       "PMC-1309",
       "PMC-1310",
       "PMC-1311"
+     ]
+    },
+    {
+     "madre": "PMC-2557",
+     "tickets": [
+      "PMC-3478",
+      "PMC-3486"
      ]
     },
     {
