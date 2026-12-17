@@ -1,20 +1,20 @@
 {
- "actualizado": "2026-12-17T02:45:22+00:00",
+ "actualizado": "2026-12-17T02:55:23+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
-  "total": 27,
+  "total": 18,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 2
+    "n": 0
    },
    {
     "nombre": "Contable",
-    "n": 11
+    "n": 7
    },
    {
     "nombre": "Insumos",
-    "n": 10
+    "n": 7
    },
    {
     "nombre": "Fletes",
@@ -60,15 +60,15 @@
    },
    {
     "dia": "2026-12-16",
-    "n": 164
+    "n": 168
    }
   ]
  },
  "prs": {
-  "total": 98,
-  "sin_revisar": 36,
-  "con_comentarios": 19,
-  "aprobados": 43,
+  "total": 97,
+  "sin_revisar": 34,
+  "con_comentarios": 21,
+  "aprobados": 42,
   "mergeados": [
    {
     "dia": "2026-12-09",
@@ -100,7 +100,7 @@
    },
    {
     "dia": "2026-12-16",
-    "n": 397
+    "n": 398
    }
   ]
  },
@@ -108,7 +108,7 @@
   "total": 224,
   "listo": 201,
   "en_qa": 23,
-  "pendientes_staging": 450,
+  "pendientes_staging": 451,
   "aprobados": [
    {
     "dia": "2026-12-09",
