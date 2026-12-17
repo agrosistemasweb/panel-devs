@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-17T12:12:56+00:00",
+ "actualizado": "2026-12-17T12:14:02+00:00",
  "linear": "https://linear.app/means-os/issue/",
  "bugs": {
-  "total": 20,
-  "bloqueados": 56,
-  "en_development": 261,
+  "total": 24,
+  "bloqueados": 52,
+  "en_development": 122,
   "sin_dev": 3,
   "modulos": [
    {
@@ -13,7 +13,7 @@
    },
    {
     "nombre": "Contable",
-    "n": 9
+    "n": 13
    },
    {
     "nombre": "Insumos",
@@ -203,9 +203,9 @@
    "total": 48,
    "todo": 48,
    "en_curso": 0,
-   "en_development": 373,
+   "en_development": 234,
    "bugs": 6,
-   "revision": 137,
+   "revision": 135,
    "prs": 0,
    "borradores": 0,
    "grupos": [
@@ -438,11 +438,11 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 18,
-   "todo": 5,
+   "total": 19,
+   "todo": 6,
    "en_curso": 13,
    "en_development": 0,
-   "bugs": 13,
+   "bugs": 14,
    "revision": 5,
    "prs": 19,
    "borradores": 0,
@@ -473,6 +473,12 @@
      "madre": "PMC-1379",
      "tickets": [
       "PMC-2045"
+     ]
+    },
+    {
+     "madre": "PMC-1713",
+     "tickets": [
+      "PMC-3601"
      ]
     },
     {
@@ -530,22 +536,36 @@
   {
    "nombre": "Tiago Roccatagliata",
    "ini": "TR",
-   "total": 0,
-   "todo": 0,
+   "total": 3,
+   "todo": 3,
    "en_curso": 0,
    "en_development": 0,
-   "bugs": 0,
+   "bugs": 3,
    "revision": 1,
    "prs": 4,
    "borradores": 4,
-   "grupos": []
+   "grupos": [
+    {
+     "madre": "PMC-409",
+     "tickets": [
+      "PMC-1243",
+      "PMC-901"
+     ]
+    },
+    {
+     "madre": "PMC-399",
+     "tickets": [
+      "PMC-1018"
+     ]
+    }
+   ]
   }
  ],
  "prs": {
   "abiertos": 63,
   "borradores": 31,
-  "sin_revisar": 29,
-  "con_comentarios": 12,
+  "sin_revisar": 28,
+  "con_comentarios": 13,
   "aprobados": 22,
   "pendientes_staging": 39,
   "mergeados_7d": 729,
@@ -617,11 +637,11 @@
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 397,
+   "listo": 538,
    "en_qa": 23,
-   "por_entrar": 373,
+   "por_entrar": 234,
    "pendientes": 1,
-   "bloqueados": 32
+   "bloqueados": 29
   }
  ],
  "fuera": [
