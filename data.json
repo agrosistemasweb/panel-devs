@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T23:55:00+00:00",
+ "actualizado": "2026-12-18T00:27:20+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 39,
@@ -35,7 +35,7 @@
   "otros": [
    {
     "nombre": "Sin proyecto",
-    "n": 45
+    "n": 38
    },
    {
     "nombre": "Seguridad",
@@ -65,7 +65,7 @@
    "en_development": 0,
    "bugs": 0,
    "revision": 0,
-   "prs": 11,
+   "prs": 10,
    "borradores": 8,
    "grupos": [
     {
@@ -187,7 +187,7 @@
    "en_curso": 0,
    "en_development": 50,
    "bugs": 0,
-   "revision": 109,
+   "revision": 117,
    "prs": 1,
    "borradores": 0,
    "grupos": [
@@ -248,28 +248,15 @@
   {
    "nombre": "Matías Martín",
    "ini": "MM",
-   "total": 11,
+   "total": 3,
    "todo": 3,
-   "en_curso": 8,
+   "en_curso": 0,
    "en_development": 0,
    "bugs": 0,
    "revision": 0,
-   "prs": 4,
+   "prs": 10,
    "borradores": 6,
    "grupos": [
-    {
-     "madre": "PMC-3802",
-     "tickets": [
-      "PMC-3815",
-      "PMC-3817",
-      "PMC-3818",
-      "PMC-3819",
-      "PMC-3820",
-      "PMC-3821",
-      "PMC-3822",
-      "PMC-3824"
-     ]
-    },
     {
      "madre": "PMC-3705",
      "tickets": [
@@ -293,8 +280,8 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 48,
-   "todo": 23,
+   "total": 49,
+   "todo": 24,
    "en_curso": 25,
    "en_development": 0,
    "bugs": 38,
@@ -305,6 +292,7 @@
     {
      "madre": "PMC-3704",
      "tickets": [
+      "PMC-3727",
       "PMC-3728",
       "PMC-3730",
       "PMC-3732",
@@ -519,13 +507,13 @@
   }
  ],
  "prs": {
-  "abiertos": 22,
+  "abiertos": 27,
   "borradores": 48,
-  "sin_revisar": 6,
+  "sin_revisar": 11,
   "con_comentarios": 1,
   "aprobados": 15,
-  "pendientes_staging": 31,
-  "mergeados_7d": 949,
+  "pendientes_staging": 32,
+  "mergeados_7d": 950,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-03",
@@ -585,14 +573,14 @@
    },
    {
     "dia": "2026-12-17",
-    "n": 326
+    "n": 327
    }
   ],
   "a_staging_7d": 6
  },
  "qa_total": {
   "listo": 457,
-  "en_qa": 66
+  "en_qa": 64
  },
  "qa": [
   {
