@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T01:21:08+00:00",
+ "actualizado": "2026-12-18T01:28:40+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 41,
@@ -35,7 +35,7 @@
   "otros": [
    {
     "nombre": "Sin proyecto",
-    "n": 41
+    "n": 42
    },
    {
     "nombre": "Seguridad",
@@ -493,9 +493,9 @@
   {
    "nombre": "Tiago Roccatagliata",
    "ini": "TR",
-   "total": 16,
+   "total": 17,
    "todo": 0,
-   "en_curso": 16,
+   "en_curso": 17,
    "en_development": 0,
    "bugs": 0,
    "revision": 0,
@@ -520,7 +520,8 @@
       "PMC-3866",
       "PMC-3867",
       "PMC-3868",
-      "PMC-3869"
+      "PMC-3869",
+      "PMC-3942"
      ]
     }
    ]
