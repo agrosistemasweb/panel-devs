@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-18T19:09:55+00:00",
+ "actualizado": "2026-12-18T19:16:40+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 28,
+  "total": 27,
   "bloqueados": 52,
-  "en_development": 37,
-  "sin_dev": 2,
+  "en_development": 24,
+  "sin_dev": 3,
   "modulos": [
    {
     "nombre": "Granos",
@@ -13,11 +13,11 @@
    },
    {
     "nombre": "Contable",
-    "n": 13
+    "n": 14
    },
    {
     "nombre": "Insumos",
-    "n": 6
+    "n": 4
    },
    {
     "nombre": "Fletes",
@@ -145,7 +145,7 @@
    "total": 23,
    "todo": 23,
    "en_curso": 0,
-   "en_development": 55,
+   "en_development": 40,
    "bugs": 0,
    "revision": 153,
    "prs": 1,
@@ -248,13 +248,13 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 29,
+   "total": 28,
    "todo": 4,
-   "en_curso": 25,
+   "en_curso": 24,
    "en_development": 0,
-   "bugs": 23,
+   "bugs": 22,
    "revision": 2,
-   "prs": 11,
+   "prs": 12,
    "borradores": 0,
    "grupos": [
     {
@@ -293,12 +293,6 @@
      "tickets": [
       "PMC-3943",
       "PMC-3944"
-     ]
-    },
-    {
-     "madre": "PMC-1356",
-     "tickets": [
-      "PMC-2068"
      ]
     },
     {
@@ -372,8 +366,8 @@
      "tickets": [
       "PMC-3597",
       "PMC-3628",
-      "PMC-3937",
-      "PMC-3968"
+      "PMC-3968",
+      "PMC-3983"
      ]
     }
    ]
@@ -422,12 +416,12 @@
   }
  ],
  "prs": {
-  "abiertos": 20,
+  "abiertos": 21,
   "borradores": 44,
   "sin_revisar": 17,
-  "con_comentarios": 2,
+  "con_comentarios": 3,
   "aprobados": 1,
-  "pendientes_staging": 23,
+  "pendientes_staging": 24,
   "mergeados_7d": 1000,
   "mergeados_por_dia": [
    {
@@ -488,23 +482,23 @@
    },
    {
     "dia": "2026-12-18",
-    "n": 119
+    "n": 120
    }
   ],
   "a_staging_7d": 13
  },
  "qa_total": {
-  "listo": 412,
+  "listo": 427,
   "en_qa": 28
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 293,
+   "listo": 309,
    "en_qa": 24,
-   "por_entrar": 55,
-   "pendientes": 1,
+   "por_entrar": 40,
+   "pendientes": 2,
    "bloqueados": 30
   }
  ],
