@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-18T16:26:57+00:00",
+ "actualizado": "2026-12-18T16:36:13+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 32,
+  "total": 31,
   "bloqueados": 52,
   "en_development": 62,
   "sin_dev": 2,
@@ -13,7 +13,7 @@
    },
    {
     "nombre": "Contable",
-    "n": 16
+    "n": 15
    },
    {
     "nombre": "Insumos",
@@ -47,7 +47,7 @@
    },
    {
     "nombre": "Actualizaciones",
-    "n": 3
+    "n": 2
    },
    {
     "nombre": "Bugs VB6",
@@ -59,13 +59,13 @@
   {
    "nombre": "Facundo Martín",
    "ini": "FM",
-   "total": 61,
-   "todo": 12,
+   "total": 62,
+   "todo": 13,
    "en_curso": 49,
    "en_development": 0,
-   "bugs": 2,
+   "bugs": 3,
    "revision": 0,
-   "prs": 0,
+   "prs": 1,
    "borradores": 7,
    "grupos": [
     {
@@ -125,6 +125,12 @@
      ]
     },
     {
+     "madre": "PMC-358",
+     "tickets": [
+      "PMC-733"
+     ]
+    },
+    {
      "madre": "PMC-404",
      "tickets": [
       "PMC-3952"
@@ -165,7 +171,7 @@
    "en_development": 0,
    "bugs": 1,
    "revision": 0,
-   "prs": 4,
+   "prs": 5,
    "borradores": 15,
    "grupos": [
     {
@@ -302,13 +308,13 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 38,
-   "todo": 4,
-   "en_curso": 34,
+   "total": 35,
+   "todo": 2,
+   "en_curso": 33,
    "en_development": 0,
-   "bugs": 28,
-   "revision": 5,
-   "prs": 8,
+   "bugs": 26,
+   "revision": 8,
+   "prs": 11,
    "borradores": 0,
    "grupos": [
     {
@@ -334,13 +340,6 @@
      "tickets": [
       "AS-595",
       "AS-666"
-     ]
-    },
-    {
-     "madre": "PMC-1713",
-     "tickets": [
-      "PMC-3966",
-      "PMC-3967"
      ]
     },
     {
@@ -463,7 +462,6 @@
      "madre": null,
      "tickets": [
       "PMC-1399",
-      "PMC-2447",
       "PMC-2463",
       "PMC-3597",
       "PMC-3628"
@@ -515,10 +513,10 @@
   }
  ],
  "prs": {
-  "abiertos": 23,
+  "abiertos": 28,
   "borradores": 44,
-  "sin_revisar": 17,
-  "con_comentarios": 4,
+  "sin_revisar": 21,
+  "con_comentarios": 5,
   "aprobados": 2,
   "pendientes_staging": 28,
   "mergeados_7d": 966,
@@ -587,7 +585,7 @@
   "a_staging_7d": 10
  },
  "qa_total": {
-  "listo": 396,
+  "listo": 395,
   "en_qa": 33
  },
  "qa": [
