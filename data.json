@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-18T14:36:24+00:00",
+ "actualizado": "2026-12-18T14:44:54+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 28,
   "bloqueados": 52,
-  "en_development": 61,
+  "en_development": 62,
   "sin_dev": 2,
   "modulos": [
    {
@@ -39,7 +39,7 @@
    },
    {
     "nombre": "Seguridad",
-    "n": 14
+    "n": 13
    },
    {
     "nombre": "Generales Agrosys",
@@ -198,12 +198,12 @@
   {
    "nombre": "Matías Gummá",
    "ini": "MG",
-   "total": 32,
-   "todo": 32,
+   "total": 31,
+   "todo": 31,
    "en_curso": 0,
-   "en_development": 86,
+   "en_development": 88,
    "bugs": 0,
-   "revision": 113,
+   "revision": 112,
    "prs": 1,
    "borradores": 0,
    "grupos": [
@@ -246,7 +246,6 @@
       "PMC-1430",
       "PMC-1443",
       "PMC-2246",
-      "PMC-2251",
       "PMC-2253",
       "PMC-2258",
       "PMC-2265",
@@ -314,12 +313,12 @@
    "nombre": "Pablo Muller",
    "ini": "PM",
    "total": 33,
-   "todo": 2,
-   "en_curso": 31,
+   "todo": 1,
+   "en_curso": 32,
    "en_development": 0,
    "bugs": 25,
-   "revision": 2,
-   "prs": 5,
+   "revision": 1,
+   "prs": 4,
    "borradores": 0,
    "grupos": [
     {
@@ -495,11 +494,11 @@
   }
  ],
  "prs": {
-  "abiertos": 21,
+  "abiertos": 20,
   "borradores": 45,
   "sin_revisar": 13,
   "con_comentarios": 4,
-  "aprobados": 4,
+  "aprobados": 3,
   "pendientes_staging": 37,
   "mergeados_7d": 947,
   "mergeados_por_dia": [
@@ -576,7 +575,7 @@
    "ini": "LM",
    "listo": 297,
    "en_qa": 24,
-   "por_entrar": 86,
+   "por_entrar": 88,
    "pendientes": 1,
    "bloqueados": 30
   }
