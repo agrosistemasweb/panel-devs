@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-18T17:10:29+00:00",
+ "actualizado": "2026-12-18T17:17:32+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 42,
+  "total": 43,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 10
+    "n": 11
    },
    {
     "nombre": "Contable",
@@ -100,9 +100,9 @@
  },
  "prs": {
   "total": 22,
-  "sin_revisar": 16,
+  "sin_revisar": 15,
   "con_comentarios": 4,
-  "aprobados": 2,
+  "aprobados": 3,
   "mergeados": [
    {
     "dia": "2026-12-11",
