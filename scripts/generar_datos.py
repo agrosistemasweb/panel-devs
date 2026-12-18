@@ -169,23 +169,12 @@ def mergeados_por_dia(token, ahora):
     return [{"dia": dia, "n": d[f"d{n}"]["issueCount"]} for n, dia in enumerate(dias)]
 
 
-def get_github(token, ruta):
-    req = urllib.request.Request(f"https://api.github.com/repos/{REPO}/{ruta}",
+def pendientes_staging(token):
+    """PRs mergeados en development después del último commit que development comparte con staging."""
+    req = urllib.request.Request(f"https://api.github.com/repos/{REPO}/compare/staging...development?per_page=1",
                                  headers={"Authorization": "bearer " + token, "User-Agent": "panel-devs"})
     with urllib.request.urlopen(req, timeout=60) as r:
-        return json.load(r)
-
-
-def pendientes_staging(token):
-    """PRs mergeados en development que todavía no están en la versión publicada de staging.
-
-    Publicada = el último commit de staging cuya imagen se construyó bien: con la imagen fallando,
-    la rama staging avanza pero lo que QA ve no.
-    """
-    corridas = get_github(token, "actions/workflows/imagen-docker.yml/runs?branch=staging&status=success&per_page=1")
-    publicada = corridas["workflow_runs"][0]["head_sha"]
-    base = get_github(token, f"compare/{publicada}...development?per_page=1")["merge_base_commit"]
-    corte = datetime.fromisoformat(base["commit"]["committer"]["date"])
+        corte = datetime.fromisoformat(json.load(r)["merge_base_commit"]["commit"]["committer"]["date"])
     # GitHub anota el merge un segundo después del commit: sin el margen entra el PR que ya está en staging.
     corte = (corte + timedelta(seconds=3)).isoformat()
     consulta = f"repo:{REPO} is:pr is:merged base:development merged:>{corte}"
