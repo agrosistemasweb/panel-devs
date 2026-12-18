@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-18T12:55:01+00:00",
+ "actualizado": "2026-12-18T13:10:29+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 29,
   "bloqueados": 52,
-  "en_development": 51,
+  "en_development": 54,
   "sin_dev": 2,
   "modulos": [
    {
@@ -35,7 +35,7 @@
   "otros": [
    {
     "nombre": "Sin proyecto",
-    "n": 43
+    "n": 42
    },
    {
     "nombre": "Seguridad",
@@ -65,7 +65,7 @@
    "en_development": 0,
    "bugs": 1,
    "revision": 0,
-   "prs": 1,
+   "prs": 0,
    "borradores": 8,
    "grupos": [
     {
@@ -190,9 +190,9 @@
    "total": 32,
    "todo": 32,
    "en_curso": 0,
-   "en_development": 74,
+   "en_development": 77,
    "bugs": 0,
-   "revision": 113,
+   "revision": 116,
    "prs": 1,
    "borradores": 0,
    "grupos": [
@@ -302,13 +302,13 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 36,
-   "todo": 9,
+   "total": 35,
+   "todo": 8,
    "en_curso": 27,
    "en_development": 0,
    "bugs": 27,
-   "revision": 6,
-   "prs": 9,
+   "revision": 1,
+   "prs": 8,
    "borradores": 0,
    "grupos": [
     {
@@ -429,12 +429,6 @@
      ]
     },
     {
-     "madre": "PMC-3704",
-     "tickets": [
-      "PMC-3728"
-     ]
-    },
-    {
      "madre": "PMC-3789",
      "tickets": [
       "PMC-3935"
@@ -507,13 +501,13 @@
   }
  ],
  "prs": {
-  "abiertos": 22,
+  "abiertos": 20,
   "borradores": 49,
-  "sin_revisar": 16,
-  "con_comentarios": 4,
+  "sin_revisar": 15,
+  "con_comentarios": 3,
   "aprobados": 2,
-  "pendientes_staging": 19,
-  "mergeados_7d": 929,
+  "pendientes_staging": 22,
+  "mergeados_7d": 932,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-04",
@@ -573,7 +567,7 @@
    },
    {
     "dia": "2026-12-18",
-    "n": 35
+    "n": 38
    }
   ],
   "a_staging_7d": 9
@@ -586,9 +580,9 @@
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 311,
+   "listo": 304,
    "en_qa": 26,
-   "por_entrar": 74,
+   "por_entrar": 77,
    "pendientes": 1,
    "bloqueados": 30
   }
