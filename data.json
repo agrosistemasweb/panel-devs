@@ -1,15 +1,15 @@
 {
- "actualizado": "2026-12-18T18:45:11+00:00",
+ "actualizado": "2026-12-18T18:54:59+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 29,
   "bloqueados": 52,
-  "en_development": 35,
+  "en_development": 37,
   "sin_dev": 2,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 5
+    "n": 6
    },
    {
     "nombre": "Contable",
@@ -17,7 +17,7 @@
    },
    {
     "nombre": "Insumos",
-    "n": 7
+    "n": 6
    },
    {
     "nombre": "Fletes",
@@ -52,10 +52,6 @@
    {
     "nombre": "Actualizaciones",
     "n": 1
-   },
-   {
-    "nombre": "Reglas UI",
-    "n": 1
    }
   ]
  },
@@ -63,71 +59,15 @@
   {
    "nombre": "Facundo Martín",
    "ini": "FM",
-   "total": 62,
-   "todo": 12,
-   "en_curso": 50,
+   "total": 14,
+   "todo": 11,
+   "en_curso": 3,
    "en_development": 0,
    "bugs": 3,
-   "revision": 0,
-   "prs": 1,
+   "revision": 48,
+   "prs": 3,
    "borradores": 7,
    "grupos": [
-    {
-     "madre": "AS-609",
-     "tickets": [
-      "AS-611",
-      "AS-612",
-      "AS-613",
-      "AS-614",
-      "AS-615",
-      "AS-616",
-      "AS-617",
-      "AS-618",
-      "AS-619",
-      "AS-620",
-      "AS-621",
-      "AS-622",
-      "AS-623",
-      "AS-624",
-      "AS-625",
-      "AS-626",
-      "AS-627",
-      "AS-628",
-      "AS-629",
-      "AS-630",
-      "AS-631",
-      "AS-632",
-      "AS-633",
-      "AS-634",
-      "AS-635",
-      "AS-636",
-      "AS-637",
-      "AS-638"
-     ]
-    },
-    {
-     "madre": "AS-646",
-     "tickets": [
-      "AS-647",
-      "AS-648",
-      "AS-649",
-      "AS-650",
-      "AS-651",
-      "AS-652",
-      "AS-653",
-      "AS-654",
-      "AS-655",
-      "AS-656",
-      "AS-657",
-      "AS-658",
-      "AS-659",
-      "AS-660",
-      "AS-661",
-      "AS-662",
-      "AS-663",
-      "AS-664"
-     ]
-    },
     {
      "madre": "PMC-358",
      "tickets": [
@@ -156,9 +96,7 @@
       "AS-514",
       "AS-562",
       "AS-593",
-      "AS-641",
       "AS-642",
-      "AS-643",
       "AS-673",
       "PMC-3603",
       "PMC-3682"
@@ -207,9 +145,9 @@
    "total": 24,
    "todo": 24,
    "en_curso": 0,
-   "en_development": 46,
+   "en_development": 53,
    "bugs": 0,
-   "revision": 106,
+   "revision": 100,
    "prs": 0,
    "borradores": 0,
    "grupos": [
@@ -268,7 +206,7 @@
    "en_development": 0,
    "bugs": 0,
    "revision": 0,
-   "prs": 8,
+   "prs": 3,
    "borradores": 6,
    "grupos": [
     {
@@ -311,13 +249,13 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 31,
-   "todo": 8,
-   "en_curso": 23,
+   "total": 30,
+   "todo": 5,
+   "en_curso": 25,
    "en_development": 0,
    "bugs": 24,
-   "revision": 4,
-   "prs": 6,
+   "revision": 5,
+   "prs": 8,
    "borradores": 0,
    "grupos": [
     {
@@ -379,12 +317,6 @@
      ]
     },
     {
-     "madre": "PMC-1353",
-     "tickets": [
-      "PMC-3561"
-     ]
-    },
-    {
      "madre": "PMC-1356",
      "tickets": [
       "PMC-2068"
@@ -397,15 +329,15 @@
      ]
     },
     {
-     "madre": "PMC-1886",
+     "madre": "PMC-1797",
      "tickets": [
-      "PMC-2780"
+      "PMC-3876"
      ]
     },
     {
-     "madre": "PMC-2056",
+     "madre": "PMC-1886",
      "tickets": [
-      "PMC-3320"
+      "PMC-2780"
      ]
     },
     {
@@ -487,12 +419,12 @@
   }
  ],
  "prs": {
-  "abiertos": 17,
+  "abiertos": 16,
   "borradores": 44,
-  "sin_revisar": 9,
+  "sin_revisar": 12,
   "con_comentarios": 3,
-  "aprobados": 5,
-  "pendientes_staging": 34,
+  "aprobados": 1,
+  "pendientes_staging": 22,
   "mergeados_7d": 1000,
   "mergeados_por_dia": [
    {
@@ -553,22 +485,22 @@
    },
    {
     "dia": "2026-12-18",
-    "n": 109
+    "n": 118
    }
   ],
-  "a_staging_7d": 12
+  "a_staging_7d": 13
  },
  "qa_total": {
-  "listo": 427,
+  "listo": 419,
   "en_qa": 28
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 305,
+   "listo": 303,
    "en_qa": 24,
-   "por_entrar": 46,
+   "por_entrar": 53,
    "pendientes": 1,
    "bloqueados": 30
   }
