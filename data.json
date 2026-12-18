@@ -1,27 +1,27 @@
 {
- "actualizado": "2026-12-18T17:25:33+00:00",
+ "actualizado": "2026-12-18T17:35:47+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 43,
+  "total": 33,
   "bloqueados": 52,
   "en_development": 51,
   "sin_dev": 2,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 11
+    "n": 5
    },
    {
     "nombre": "Contable",
-    "n": 16
+    "n": 15
    },
    {
     "nombre": "Insumos",
-    "n": 9
+    "n": 7
    },
    {
     "nombre": "Fletes",
-    "n": 5
+    "n": 4
    },
    {
     "nombre": "Sueldos",
@@ -46,11 +46,11 @@
     "n": 5
    },
    {
-    "nombre": "Actualizaciones",
-    "n": 2
+    "nombre": "Bugs VB6",
+    "n": 1
    },
    {
-    "nombre": "Bugs VB6",
+    "nombre": "Actualizaciones",
     "n": 1
    }
   ]
@@ -308,25 +308,15 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 45,
-   "todo": 15,
-   "en_curso": 30,
+   "total": 34,
+   "todo": 3,
+   "en_curso": 31,
    "en_development": 0,
-   "bugs": 37,
-   "revision": 3,
-   "prs": 7,
+   "bugs": 27,
+   "revision": 14,
+   "prs": 19,
    "borradores": 0,
    "grupos": [
-    {
-     "madre": "PMC-1860",
-     "tickets": [
-      "PMC-3700",
-      "PMC-3971",
-      "PMC-3974",
-      "PMC-3976",
-      "PMC-3977"
-     ]
-    },
     {
      "madre": "PMC-1677",
      "tickets": [
@@ -353,13 +343,6 @@
      ]
     },
     {
-     "madre": "PMC-1774",
-     "tickets": [
-      "PMC-3975",
-      "PMC-3979"
-     ]
-    },
-    {
      "madre": "PMC-2073",
      "tickets": [
       "PMC-3355",
@@ -377,12 +360,6 @@
      "madre": "PMC-1343",
      "tickets": [
       "PMC-2309"
-     ]
-    },
-    {
-     "madre": "PMC-1352",
-     "tickets": [
-      "PMC-3972"
      ]
     },
     {
@@ -422,6 +399,12 @@
      ]
     },
     {
+     "madre": "PMC-1860",
+     "tickets": [
+      "PMC-3700"
+     ]
+    },
+    {
      "madre": "PMC-1886",
      "tickets": [
       "PMC-2780"
@@ -434,12 +417,6 @@
      ]
     },
     {
-     "madre": "PMC-2354",
-     "tickets": [
-      "PMC-3973"
-     ]
-    },
-    {
      "madre": "PMC-2521",
      "tickets": [
       "PMC-3440"
@@ -449,12 +426,6 @@
      "madre": "PMC-3789",
      "tickets": [
       "PMC-3935"
-     ]
-    },
-    {
-     "madre": "PMC-388",
-     "tickets": [
-      "PMC-3635"
      ]
     },
     {
@@ -473,13 +444,11 @@
      "madre": null,
      "tickets": [
       "PMC-1399",
-      "PMC-2463",
       "PMC-2566",
       "PMC-3562",
       "PMC-3597",
       "PMC-3628",
-      "PMC-3968",
-      "PMC-3978"
+      "PMC-3968"
      ]
     }
    ]
@@ -488,8 +457,8 @@
    "nombre": "Tiago Roccatagliata",
    "ini": "TR",
    "total": 19,
-   "todo": 2,
-   "en_curso": 17,
+   "todo": 0,
+   "en_curso": 19,
    "en_development": 0,
    "bugs": 2,
    "revision": 0,
@@ -534,11 +503,11 @@
   }
  ],
  "prs": {
-  "abiertos": 22,
+  "abiertos": 34,
   "borradores": 44,
-  "sin_revisar": 17,
+  "sin_revisar": 28,
   "con_comentarios": 4,
-  "aprobados": 1,
+  "aprobados": 2,
   "pendientes_staging": 11,
   "mergeados_7d": 980,
   "mergeados_por_dia": [
@@ -606,8 +575,8 @@
   "a_staging_7d": 12
  },
  "qa_total": {
-  "listo": 408,
-  "en_qa": 33
+  "listo": 409,
+  "en_qa": 32
  },
  "qa": [
   {
