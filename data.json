@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-18T18:27:45+00:00",
+ "actualizado": "2026-12-18T18:36:37+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 29,
+  "total": 32,
   "bloqueados": 52,
   "en_development": 37,
   "sin_dev": 2,
@@ -17,7 +17,7 @@
    },
    {
     "nombre": "Insumos",
-    "n": 7
+    "n": 10
    },
    {
     "nombre": "Fletes",
@@ -51,6 +51,10 @@
    },
    {
     "nombre": "Actualizaciones",
+    "n": 1
+   },
+   {
+    "nombre": "Reglas UI",
     "n": 1
    }
   ]
@@ -205,7 +209,7 @@
    "en_development": 49,
    "bugs": 0,
    "revision": 106,
-   "prs": 1,
+   "prs": 0,
    "borradores": 0,
    "grupos": [
     {
@@ -308,11 +312,11 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 31,
-   "todo": 2,
+   "total": 35,
+   "todo": 6,
    "en_curso": 29,
    "en_development": 0,
-   "bugs": 24,
+   "bugs": 27,
    "revision": 1,
    "prs": 5,
    "borradores": 0,
@@ -343,6 +347,13 @@
      ]
     },
     {
+     "madre": "PMC-1343",
+     "tickets": [
+      "PMC-2309",
+      "PMC-2330"
+     ]
+    },
+    {
      "madre": "PMC-2073",
      "tickets": [
       "PMC-3355",
@@ -357,9 +368,15 @@
      ]
     },
     {
-     "madre": "PMC-1343",
+     "madre": "PMC-1353",
      "tickets": [
-      "PMC-2309"
+      "PMC-3561"
+     ]
+    },
+    {
+     "madre": "PMC-1356",
+     "tickets": [
+      "PMC-2068"
      ]
     },
     {
@@ -402,6 +419,12 @@
      "madre": "PMC-1886",
      "tickets": [
       "PMC-2780"
+     ]
+    },
+    {
+     "madre": "PMC-2056",
+     "tickets": [
+      "PMC-3320"
      ]
     },
     {
@@ -489,12 +512,12 @@
   }
  ],
  "prs": {
-  "abiertos": 17,
+  "abiertos": 16,
   "borradores": 44,
-  "sin_revisar": 11,
-  "con_comentarios": 5,
-  "aprobados": 1,
-  "pendientes_staging": 33,
+  "sin_revisar": 9,
+  "con_comentarios": 4,
+  "aprobados": 3,
+  "pendientes_staging": 34,
   "mergeados_7d": 1000,
   "mergeados_por_dia": [
    {
@@ -555,14 +578,14 @@
    },
    {
     "dia": "2026-12-18",
-    "n": 108
+    "n": 109
    }
   ],
   "a_staging_7d": 12
  },
  "qa_total": {
-  "listo": 435,
-  "en_qa": 33
+  "listo": 430,
+  "en_qa": 28
  },
  "qa": [
   {
