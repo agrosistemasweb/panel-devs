@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T13:36:53+00:00",
+ "actualizado": "2026-12-18T13:44:37+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 32,
@@ -125,6 +125,12 @@
      ]
     },
     {
+     "madre": "AS-594",
+     "tickets": [
+      "AS-672"
+     ]
+    },
+    {
      "madre": "PMC-404",
      "tickets": [
       "PMC-3952"
@@ -146,7 +152,6 @@
       "AS-514",
       "AS-562",
       "AS-593",
-      "AS-594",
       "AS-641",
       "AS-642",
       "AS-643",
@@ -582,7 +587,7 @@
  },
  "qa_total": {
   "listo": 443,
-  "en_qa": 32
+  "en_qa": 31
  },
  "qa": [
   {
