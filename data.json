@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-18T13:26:27+00:00",
+ "actualizado": "2026-12-18T13:36:53+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 31,
+  "total": 32,
   "bloqueados": 52,
-  "en_development": 54,
+  "en_development": 55,
   "sin_dev": 2,
   "modulos": [
    {
@@ -13,11 +13,11 @@
    },
    {
     "nombre": "Contable",
-    "n": 15
+    "n": 17
    },
    {
     "nombre": "Insumos",
-    "n": 9
+    "n": 8
    },
    {
     "nombre": "Fletes",
@@ -59,11 +59,11 @@
   {
    "nombre": "Facundo Martín",
    "ini": "FM",
-   "total": 60,
-   "todo": 11,
+   "total": 61,
+   "todo": 12,
    "en_curso": 49,
    "en_development": 0,
-   "bugs": 1,
+   "bugs": 2,
    "revision": 0,
    "prs": 1,
    "borradores": 8,
@@ -122,6 +122,12 @@
       "AS-662",
       "AS-663",
       "AS-664"
+     ]
+    },
+    {
+     "madre": "PMC-404",
+     "tickets": [
+      "PMC-3952"
      ]
     },
     {
@@ -190,9 +196,9 @@
    "total": 32,
    "todo": 32,
    "en_curso": 0,
-   "en_development": 78,
+   "en_development": 80,
    "bugs": 0,
-   "revision": 115,
+   "revision": 113,
    "prs": 0,
    "borradores": 0,
    "grupos": [
@@ -303,11 +309,11 @@
    "nombre": "Pablo Muller",
    "ini": "PM",
    "total": 37,
-   "todo": 9,
-   "en_curso": 28,
+   "todo": 6,
+   "en_curso": 31,
    "en_development": 0,
    "bugs": 29,
-   "revision": 1,
+   "revision": 2,
    "prs": 8,
    "borradores": 0,
    "grupos": [
@@ -383,15 +389,15 @@
      ]
     },
     {
-     "madre": "PMC-1441",
-     "tickets": [
-      "PMC-2553"
-     ]
-    },
-    {
      "madre": "PMC-1679",
      "tickets": [
       "PMC-3171"
+     ]
+    },
+    {
+     "madre": "PMC-1726",
+     "tickets": [
+      "PMC-3177"
      ]
     },
     {
@@ -505,11 +511,11 @@
  "prs": {
   "abiertos": 20,
   "borradores": 49,
-  "sin_revisar": 13,
+  "sin_revisar": 15,
   "con_comentarios": 3,
-  "aprobados": 4,
-  "pendientes_staging": 24,
-  "mergeados_7d": 934,
+  "aprobados": 2,
+  "pendientes_staging": 26,
+  "mergeados_7d": 936,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-04",
@@ -569,22 +575,22 @@
    },
    {
     "dia": "2026-12-18",
-    "n": 40
+    "n": 42
    }
   ],
   "a_staging_7d": 9
  },
  "qa_total": {
-  "listo": 446,
-  "en_qa": 35
+  "listo": 443,
+  "en_qa": 32
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 300,
-   "en_qa": 26,
-   "por_entrar": 78,
+   "listo": 297,
+   "en_qa": 24,
+   "por_entrar": 80,
    "pendientes": 1,
    "bloqueados": 30
   }
