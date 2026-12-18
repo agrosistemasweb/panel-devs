@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-18T19:16:40+00:00",
+ "actualizado": "2026-12-18T19:26:13+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 27,
-  "bloqueados": 52,
-  "en_development": 24,
+  "total": 26,
+  "bloqueados": 53,
+  "en_development": 25,
   "sin_dev": 3,
   "modulos": [
    {
@@ -17,7 +17,7 @@
    },
    {
     "nombre": "Insumos",
-    "n": 4
+    "n": 3
    },
    {
     "nombre": "Fletes",
@@ -44,10 +44,6 @@
    {
     "nombre": "Generales Agrosys",
     "n": 5
-   },
-   {
-    "nombre": "Bugs VB6",
-    "n": 1
    },
    {
     "nombre": "Actualizaciones",
@@ -145,9 +141,9 @@
    "total": 23,
    "todo": 23,
    "en_curso": 0,
-   "en_development": 40,
+   "en_development": 41,
    "bugs": 0,
-   "revision": 153,
+   "revision": 152,
    "prs": 1,
    "borradores": 0,
    "grupos": [
@@ -248,13 +244,13 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 28,
+   "total": 26,
    "todo": 4,
-   "en_curso": 24,
+   "en_curso": 22,
    "en_development": 0,
-   "bugs": 22,
+   "bugs": 21,
    "revision": 2,
-   "prs": 12,
+   "prs": 11,
    "borradores": 0,
    "grupos": [
     {
@@ -364,8 +360,6 @@
     {
      "madre": null,
      "tickets": [
-      "PMC-3597",
-      "PMC-3628",
       "PMC-3968",
       "PMC-3983"
      ]
@@ -416,12 +410,12 @@
   }
  ],
  "prs": {
-  "abiertos": 21,
+  "abiertos": 20,
   "borradores": 44,
-  "sin_revisar": 17,
+  "sin_revisar": 16,
   "con_comentarios": 3,
   "aprobados": 1,
-  "pendientes_staging": 24,
+  "pendientes_staging": 25,
   "mergeados_7d": 1000,
   "mergeados_por_dia": [
    {
@@ -482,22 +476,22 @@
    },
    {
     "dia": "2026-12-18",
-    "n": 120
+    "n": 121
    }
   ],
   "a_staging_7d": 13
  },
  "qa_total": {
-  "listo": 427,
-  "en_qa": 28
+  "listo": 407,
+  "en_qa": 29
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 309,
-   "en_qa": 24,
-   "por_entrar": 40,
+   "listo": 292,
+   "en_qa": 25,
+   "por_entrar": 41,
    "pendientes": 2,
    "bloqueados": 30
   }
