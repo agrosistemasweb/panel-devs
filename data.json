@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T20:11:52+00:00",
+ "actualizado": "2026-12-18T20:17:22+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 41,
@@ -532,14 +532,14 @@
   "a_staging_7d": 14
  },
  "qa_total": {
-  "listo": 370,
+  "listo": 369,
   "en_qa": 30
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 259,
+   "listo": 258,
    "en_qa": 26,
    "por_entrar": 48,
    "pendientes": 1,
