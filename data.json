@@ -1,15 +1,15 @@
 {
- "actualizado": "2026-12-18T15:16:56+00:00",
+ "actualizado": "2026-12-18T15:25:21+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 34,
+  "total": 31,
   "bloqueados": 52,
   "en_development": 50,
   "sin_dev": 2,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 6
+    "n": 5
    },
    {
     "nombre": "Contable",
@@ -17,7 +17,7 @@
    },
    {
     "nombre": "Insumos",
-    "n": 9
+    "n": 7
    },
    {
     "nombre": "Fletes",
@@ -301,13 +301,13 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 40,
-   "todo": 7,
-   "en_curso": 33,
+   "total": 37,
+   "todo": 1,
+   "en_curso": 36,
    "en_development": 0,
-   "bugs": 31,
-   "revision": 1,
-   "prs": 9,
+   "bugs": 28,
+   "revision": 5,
+   "prs": 12,
    "borradores": 0,
    "grupos": [
     {
@@ -340,13 +340,6 @@
      "tickets": [
       "PMC-3957",
       "PMC-3958"
-     ]
-    },
-    {
-     "madre": "PMC-1860",
-     "tickets": [
-      "PMC-3700",
-      "PMC-3964"
      ]
     },
     {
@@ -406,6 +399,12 @@
      ]
     },
     {
+     "madre": "PMC-1860",
+     "tickets": [
+      "PMC-3700"
+     ]
+    },
+    {
      "madre": "PMC-1886",
      "tickets": [
       "PMC-2780"
@@ -456,12 +455,10 @@
     {
      "madre": null,
      "tickets": [
-      "PMC-1358",
       "PMC-1399",
       "PMC-2447",
       "PMC-3597",
       "PMC-3628",
-      "PMC-3936",
       "PMC-3937"
      ]
     }
@@ -505,13 +502,13 @@
   }
  ],
  "prs": {
-  "abiertos": 24,
+  "abiertos": 27,
   "borradores": 44,
-  "sin_revisar": 15,
-  "con_comentarios": 6,
-  "aprobados": 3,
-  "pendientes_staging": 14,
-  "mergeados_7d": 952,
+  "sin_revisar": 16,
+  "con_comentarios": 4,
+  "aprobados": 7,
+  "pendientes_staging": 18,
+  "mergeados_7d": 955,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-04",
@@ -571,14 +568,14 @@
    },
    {
     "dia": "2026-12-18",
-    "n": 58
+    "n": 62
    }
   ],
   "a_staging_7d": 10
  },
  "qa_total": {
   "listo": 443,
-  "en_qa": 32
+  "en_qa": 31
  },
  "qa": [
   {
