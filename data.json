@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-18T17:16:47+00:00",
+ "actualizado": "2026-12-18T17:25:33+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 43,
   "bloqueados": 52,
-  "en_development": 50,
+  "en_development": 51,
   "sin_dev": 2,
   "modulos": [
    {
@@ -13,7 +13,7 @@
    },
    {
     "nombre": "Contable",
-    "n": 17
+    "n": 16
    },
    {
     "nombre": "Insumos",
@@ -21,7 +21,7 @@
    },
    {
     "nombre": "Fletes",
-    "n": 4
+    "n": 5
    },
    {
     "nombre": "Sueldos",
@@ -35,7 +35,7 @@
   "otros": [
    {
     "nombre": "Sin proyecto",
-    "n": 40
+    "n": 39
    },
    {
     "nombre": "Seguridad",
@@ -202,9 +202,9 @@
    "total": 26,
    "todo": 26,
    "en_curso": 0,
-   "en_development": 74,
+   "en_development": 76,
    "bugs": 0,
-   "revision": 108,
+   "revision": 106,
    "prs": 0,
    "borradores": 0,
    "grupos": [
@@ -308,12 +308,12 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 46,
+   "total": 45,
    "todo": 15,
-   "en_curso": 31,
+   "en_curso": 30,
    "en_development": 0,
    "bugs": 37,
-   "revision": 1,
+   "revision": 3,
    "prs": 7,
    "borradores": 0,
    "grupos": [
@@ -350,13 +350,6 @@
      "tickets": [
       "AS-595",
       "AS-666"
-     ]
-    },
-    {
-     "madre": "PMC-1713",
-     "tickets": [
-      "PMC-3969",
-      "PMC-3970"
      ]
     },
     {
@@ -405,6 +398,12 @@
      ]
     },
     {
+     "madre": "PMC-1713",
+     "tickets": [
+      "PMC-3969"
+     ]
+    },
+    {
      "madre": "PMC-1764",
      "tickets": [
       "PMC-3920"
@@ -447,12 +446,6 @@
      ]
     },
     {
-     "madre": "PMC-3704",
-     "tickets": [
-      "PMC-3727"
-     ]
-    },
-    {
      "madre": "PMC-3789",
      "tickets": [
       "PMC-3935"
@@ -482,6 +475,7 @@
       "PMC-1399",
       "PMC-2463",
       "PMC-2566",
+      "PMC-3562",
       "PMC-3597",
       "PMC-3628",
       "PMC-3968",
@@ -542,11 +536,11 @@
  "prs": {
   "abiertos": 22,
   "borradores": 44,
-  "sin_revisar": 15,
+  "sin_revisar": 17,
   "con_comentarios": 4,
-  "aprobados": 3,
-  "pendientes_staging": 12,
-  "mergeados_7d": 977,
+  "aprobados": 1,
+  "pendientes_staging": 11,
+  "mergeados_7d": 980,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-04",
@@ -606,22 +600,22 @@
    },
    {
     "dia": "2026-12-18",
-    "n": 83
+    "n": 86
    }
   ],
-  "a_staging_7d": 11
+  "a_staging_7d": 12
  },
  "qa_total": {
-  "listo": 409,
+  "listo": 408,
   "en_qa": 33
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 263,
+   "listo": 262,
    "en_qa": 24,
-   "por_entrar": 74,
+   "por_entrar": 76,
    "pendientes": 1,
    "bloqueados": 30
   }
