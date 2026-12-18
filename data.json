@@ -1,15 +1,15 @@
 {
- "actualizado": "2026-12-18T19:54:35+00:00",
+ "actualizado": "2026-12-18T20:11:52+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 38,
+  "total": 41,
   "bloqueados": 53,
   "en_development": 31,
   "sin_dev": 2,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 16
+    "n": 19
    },
    {
     "nombre": "Contable",
@@ -65,7 +65,7 @@
    "en_development": 0,
    "bugs": 3,
    "revision": 0,
-   "prs": 2,
+   "prs": 0,
    "borradores": 7,
    "grupos": [
     {
@@ -147,8 +147,8 @@
    "en_curso": 0,
    "en_development": 48,
    "bugs": 0,
-   "revision": 146,
-   "prs": 0,
+   "revision": 147,
+   "prs": 1,
    "borradores": 0,
    "grupos": [
     {
@@ -248,13 +248,13 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 39,
-   "todo": 17,
+   "total": 42,
+   "todo": 20,
    "en_curso": 22,
    "en_development": 0,
-   "bugs": 33,
-   "revision": 1,
-   "prs": 4,
+   "bugs": 36,
+   "revision": 0,
+   "prs": 3,
    "borradores": 0,
    "grupos": [
     {
@@ -281,6 +281,14 @@
       "PMC-3893",
       "PMC-3904",
       "PMC-3950"
+     ]
+    },
+    {
+     "madre": "PMC-1795",
+     "tickets": [
+      "PMC-3643",
+      "PMC-3988",
+      "PMC-3989"
      ]
     },
     {
@@ -327,12 +335,6 @@
      "madre": "PMC-1793",
      "tickets": [
       "PMC-3568"
-     ]
-    },
-    {
-     "madre": "PMC-1795",
-     "tickets": [
-      "PMC-3643"
      ]
     },
     {
@@ -408,7 +410,8 @@
       "PMC-3607",
       "PMC-3968",
       "PMC-3983",
-      "PMC-3984"
+      "PMC-3984",
+      "PMC-3990"
      ]
     }
    ]
@@ -457,12 +460,12 @@
   }
  ],
  "prs": {
-  "abiertos": 11,
+  "abiertos": 9,
   "borradores": 44,
   "sin_revisar": 5,
-  "con_comentarios": 4,
-  "aprobados": 2,
-  "pendientes_staging": 35,
+  "con_comentarios": 3,
+  "aprobados": 1,
+  "pendientes_staging": 15,
   "mergeados_7d": 1000,
   "mergeados_por_dia": [
    {
@@ -523,20 +526,20 @@
    },
    {
     "dia": "2026-12-18",
-    "n": 131
+    "n": 136
    }
   ],
-  "a_staging_7d": 13
+  "a_staging_7d": 14
  },
  "qa_total": {
-  "listo": 371,
+  "listo": 370,
   "en_qa": 30
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 260,
+   "listo": 259,
    "en_qa": 26,
    "por_entrar": 48,
    "pendientes": 1,
