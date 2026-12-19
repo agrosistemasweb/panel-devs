@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-19T21:09:16+00:00",
+ "actualizado": "2026-12-19T21:25:12+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 25,
+  "total": 33,
   "modulos": [
    {
     "nombre": "Granos",
@@ -10,15 +10,15 @@
    },
    {
     "nombre": "Contable",
-    "n": 12
+    "n": 16
    },
    {
     "nombre": "Insumos",
-    "n": 7
+    "n": 9
    },
    {
     "nombre": "Fletes",
-    "n": 4
+    "n": 5
    },
    {
     "nombre": "Sueldos",
@@ -26,7 +26,7 @@
    },
    {
     "nombre": "Negocios y Cupos",
-    "n": 0
+    "n": 1
    }
   ],
   "arreglados": [
@@ -99,8 +99,8 @@
   ]
  },
  "prs": {
-  "total": 8,
-  "sin_revisar": 4,
+  "total": 9,
+  "sin_revisar": 5,
   "con_comentarios": 3,
   "aprobados": 1,
   "mergeados": [
@@ -139,9 +139,9 @@
   ]
  },
  "qa": {
-  "total": 343,
-  "listo": 316,
-  "en_qa": 27,
+  "total": 263,
+  "listo": 218,
+  "en_qa": 45,
   "pendientes_staging": 6,
   "aprobados": [
    {
@@ -174,7 +174,7 @@
    },
    {
     "dia": "2026-12-19",
-    "n": 115
+    "n": 184
    }
   ],
   "devueltos": [
@@ -208,7 +208,7 @@
    },
    {
     "dia": "2026-12-19",
-    "n": 46
+    "n": 56
    }
   ]
  },
