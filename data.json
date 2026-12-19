@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T20:17:04+00:00",
+ "actualizado": "2026-12-19T20:26:15+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 24,
@@ -65,7 +65,7 @@
    "en_development": 0,
    "bugs": 3,
    "revision": 0,
-   "prs": 1,
+   "prs": 0,
    "borradores": 7,
    "grupos": [
     {
@@ -317,8 +317,8 @@
    "nombre": "Pablo Muller",
    "ini": "PM",
    "total": 24,
-   "todo": 8,
-   "en_curso": 16,
+   "todo": 3,
+   "en_curso": 21,
    "en_development": 0,
    "bugs": 18,
    "revision": 1,
@@ -425,8 +425,8 @@
    "nombre": "Tiago Roccatagliata",
    "ini": "TR",
    "total": 24,
-   "todo": 6,
-   "en_curso": 18,
+   "todo": 5,
+   "en_curso": 19,
    "en_development": 0,
    "bugs": 2,
    "revision": 0,
@@ -476,12 +476,12 @@
   }
  ],
  "prs": {
-  "abiertos": 9,
+  "abiertos": 8,
   "borradores": 44,
-  "sin_revisar": 5,
+  "sin_revisar": 4,
   "con_comentarios": 3,
   "aprobados": 1,
-  "pendientes_staging": 10,
+  "pendientes_staging": 1,
   "mergeados_7d": 1000,
   "mergeados_por_dia": [
    {
@@ -542,10 +542,10 @@
    },
    {
     "dia": "2026-12-19",
-    "n": 38
+    "n": 40
    }
   ],
-  "a_staging_7d": 23
+  "a_staging_7d": 24
  },
  "qa_total": {
   "listo": 314,
