@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T18:18:54+00:00",
+ "actualizado": "2026-12-19T18:26:47+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 27,
@@ -39,7 +39,7 @@
    },
    {
     "nombre": "Seguridad",
-    "n": 17
+    "n": 24
    },
    {
     "nombre": "Generales Agrosys",
@@ -59,8 +59,8 @@
   {
    "nombre": "Facundo Martín",
    "ini": "FM",
-   "total": 17,
-   "todo": 15,
+   "total": 31,
+   "todo": 29,
    "en_curso": 2,
    "en_development": 0,
    "bugs": 3,
@@ -68,6 +68,33 @@
    "prs": 0,
    "borradores": 7,
    "grupos": [
+    {
+     "madre": "AS-646",
+     "tickets": [
+      "AS-649",
+      "AS-651",
+      "AS-652",
+      "AS-655",
+      "AS-658",
+      "AS-660",
+      "AS-661",
+      "AS-662",
+      "AS-663",
+      "AS-664"
+     ]
+    },
+    {
+     "madre": "AS-255",
+     "tickets": [
+      "AS-555"
+     ]
+    },
+    {
+     "madre": "AS-282",
+     "tickets": [
+      "AS-306"
+     ]
+    },
     {
      "madre": "AS-344",
      "tickets": [
@@ -78,6 +105,12 @@
      "madre": "AS-448",
      "tickets": [
       "AS-450"
+     ]
+    },
+    {
+     "madre": "AS-594",
+     "tickets": [
+      "AS-672"
      ]
     },
     {
@@ -111,6 +144,7 @@
       "AS-593",
       "AS-642",
       "AS-643",
+      "AS-673",
       "PMC-3603",
       "PMC-3682"
      ]
@@ -120,8 +154,8 @@
   {
    "nombre": "Ignacio Martín",
    "ini": "IM",
-   "total": 7,
-   "todo": 6,
+   "total": 12,
+   "todo": 11,
    "en_curso": 1,
    "en_development": 0,
    "bugs": 1,
@@ -138,6 +172,13 @@
      ]
     },
     {
+     "madre": "AS-316",
+     "tickets": [
+      "AS-336",
+      "AS-338"
+     ]
+    },
+    {
      "madre": "AS-254",
      "tickets": [
       "AS-353"
@@ -147,6 +188,9 @@
      "madre": null,
      "tickets": [
       "AS-428",
+      "AS-543",
+      "AS-577",
+      "AS-671",
       "PMC-3941",
       "PMC-458"
      ]
@@ -156,8 +200,8 @@
   {
    "nombre": "Matías Gummá",
    "ini": "MG",
-   "total": 25,
-   "todo": 25,
+   "total": 28,
+   "todo": 28,
    "en_curso": 0,
    "en_development": 43,
    "bugs": 0,
@@ -185,6 +229,12 @@
      ]
     },
     {
+     "madre": "AS-255",
+     "tickets": [
+      "AS-553"
+     ]
+    },
+    {
      "madre": "AS-545",
      "tickets": [
       "AS-667"
@@ -200,7 +250,9 @@
       "PMC-1443",
       "PMC-2253",
       "PMC-2258",
+      "PMC-2259",
       "PMC-2265",
+      "PMC-2268",
       "PMC-2270",
       "PMC-2275",
       "PMC-2276",
@@ -411,8 +463,8 @@
   {
    "nombre": "Tiago Roccatagliata",
    "ini": "TR",
-   "total": 19,
-   "todo": 1,
+   "total": 24,
+   "todo": 6,
    "en_curso": 18,
    "en_development": 0,
    "bugs": 2,
@@ -451,7 +503,12 @@
     {
      "madre": null,
      "tickets": [
-      "PMC-162"
+      "PMC-162",
+      "PMC-2244",
+      "PMC-2249",
+      "PMC-2264",
+      "PMC-2272",
+      "PMC-2274"
      ]
     }
    ]
@@ -463,7 +520,7 @@
   "sin_revisar": 4,
   "con_comentarios": 2,
   "aprobados": 1,
-  "pendientes_staging": 3,
+  "pendientes_staging": 0,
   "mergeados_7d": 1000,
   "mergeados_por_dia": [
    {
@@ -524,14 +581,14 @@
    },
    {
     "dia": "2026-12-19",
-    "n": 27
+    "n": 28
    }
   ],
-  "a_staging_7d": 22
+  "a_staging_7d": 23
  },
  "qa_total": {
   "listo": 294,
-  "en_qa": 86
+  "en_qa": 28
  },
  "qa": [
   {
