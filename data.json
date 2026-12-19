@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T19:09:44+00:00",
+ "actualizado": "2026-12-19T19:16:51+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 26,
@@ -317,12 +317,12 @@
    "nombre": "Pablo Muller",
    "ini": "PM",
    "total": 27,
-   "todo": 9,
-   "en_curso": 18,
+   "todo": 8,
+   "en_curso": 19,
    "en_development": 0,
    "bugs": 20,
    "revision": 4,
-   "prs": 8,
+   "prs": 9,
    "borradores": 0,
    "grupos": [
     {
@@ -484,11 +484,11 @@
   }
  ],
  "prs": {
-  "abiertos": 13,
+  "abiertos": 14,
   "borradores": 44,
-  "sin_revisar": 10,
+  "sin_revisar": 7,
   "con_comentarios": 2,
-  "aprobados": 1,
+  "aprobados": 5,
   "pendientes_staging": 2,
   "mergeados_7d": 1000,
   "mergeados_por_dia": [
