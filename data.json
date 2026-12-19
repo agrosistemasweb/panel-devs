@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-19T18:11:38+00:00",
+ "actualizado": "2026-12-19T18:18:54+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 22,
+  "total": 27,
   "bloqueados": 53,
   "en_development": 32,
   "sin_dev": 2,
@@ -17,7 +17,7 @@
    },
    {
     "nombre": "Insumos",
-    "n": 3
+    "n": 8
    },
    {
     "nombre": "Fletes",
@@ -35,7 +35,7 @@
   "otros": [
    {
     "nombre": "Sin proyecto",
-    "n": 42
+    "n": 43
    },
    {
     "nombre": "Seguridad",
@@ -59,8 +59,8 @@
   {
    "nombre": "Facundo Martín",
    "ini": "FM",
-   "total": 15,
-   "todo": 13,
+   "total": 17,
+   "todo": 15,
    "en_curso": 2,
    "en_development": 0,
    "bugs": 3,
@@ -68,6 +68,18 @@
    "prs": 0,
    "borradores": 7,
    "grupos": [
+    {
+     "madre": "AS-344",
+     "tickets": [
+      "AS-495"
+     ]
+    },
+    {
+     "madre": "AS-448",
+     "tickets": [
+      "AS-450"
+     ]
+    },
     {
      "madre": "PMC-358",
      "tickets": [
@@ -144,8 +156,8 @@
   {
    "nombre": "Matías Gummá",
    "ini": "MG",
-   "total": 24,
-   "todo": 24,
+   "total": 25,
+   "todo": 25,
    "en_curso": 0,
    "en_development": 43,
    "bugs": 0,
@@ -182,6 +194,7 @@
      "madre": null,
      "tickets": [
       "AS-601",
+      "AS-644",
       "PMC-1423",
       "PMC-1430",
       "PMC-1443",
@@ -251,11 +264,11 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 27,
-   "todo": 10,
+   "total": 33,
+   "todo": 16,
    "en_curso": 17,
    "en_development": 0,
-   "bugs": 16,
+   "bugs": 21,
    "revision": 0,
    "prs": 2,
    "borradores": 0,
@@ -289,6 +302,24 @@
      "tickets": [
       "PMC-3828",
       "PMC-3837"
+     ]
+    },
+    {
+     "madre": "PMC-1356",
+     "tickets": [
+      "PMC-2068"
+     ]
+    },
+    {
+     "madre": "PMC-1359",
+     "tickets": [
+      "PMC-1952"
+     ]
+    },
+    {
+     "madre": "PMC-1360",
+     "tickets": [
+      "PMC-2042"
      ]
     },
     {
@@ -334,6 +365,12 @@
      ]
     },
     {
+     "madre": "PMC-3801",
+     "tickets": [
+      "PMC-3813"
+     ]
+    },
+    {
      "madre": "PMC-3802",
      "tickets": [
       "PMC-3814"
@@ -360,9 +397,11 @@
     {
      "madre": null,
      "tickets": [
+      "PMC-1399",
       "PMC-2534",
       "PMC-3562",
       "PMC-3701",
+      "PMC-3937",
       "PMC-3968",
       "PMC-3992"
      ]
@@ -492,7 +531,7 @@
  },
  "qa_total": {
   "listo": 294,
-  "en_qa": 146
+  "en_qa": 86
  },
  "qa": [
   {
