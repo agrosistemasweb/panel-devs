@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-19T21:24:31+00:00",
+ "actualizado": "2026-12-19T21:35:43+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 33,
+  "total": 36,
   "bloqueados": 53,
   "en_development": 14,
-  "sin_dev": 2,
+  "sin_dev": 3,
   "modulos": [
    {
     "nombre": "Granos",
@@ -29,7 +29,7 @@
    },
    {
     "nombre": "Negocios y Cupos",
-    "n": 1
+    "n": 4
    }
   ],
   "otros": [
@@ -318,11 +318,11 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 36,
-   "todo": 15,
+   "total": 39,
+   "todo": 18,
    "en_curso": 21,
    "en_development": 0,
-   "bugs": 27,
+   "bugs": 30,
    "revision": 1,
    "prs": 3,
    "borradores": 0,
@@ -382,6 +382,12 @@
      "madre": "PMC-1360",
      "tickets": [
       "PMC-2042"
+     ]
+    },
+    {
+     "madre": "PMC-14",
+     "tickets": [
+      "PMC-43"
      ]
     },
     {
@@ -448,6 +454,18 @@
      "madre": "PMC-416",
      "tickets": [
       "PMC-1230"
+     ]
+    },
+    {
+     "madre": "PMC-6",
+     "tickets": [
+      "PMC-66"
+     ]
+    },
+    {
+     "madre": "PMC-9",
+     "tickets": [
+      "PMC-71"
      ]
     },
     {
@@ -523,10 +541,10 @@
  "prs": {
   "abiertos": 9,
   "borradores": 44,
-  "sin_revisar": 5,
-  "con_comentarios": 3,
+  "sin_revisar": 4,
+  "con_comentarios": 4,
   "aprobados": 1,
-  "pendientes_staging": 6,
+  "pendientes_staging": 7,
   "mergeados_7d": 1000,
   "mergeados_por_dia": [
    {
@@ -587,14 +605,14 @@
    },
    {
     "dia": "2026-12-19",
-    "n": 45
+    "n": 46
    }
   ],
   "a_staging_7d": 24
  },
  "qa_total": {
   "listo": 218,
-  "en_qa": 45
+  "en_qa": 28
  },
  "qa": [
   {
@@ -618,7 +636,7 @@
   },
   {
    "nombre": "capacitacion",
-   "n": 2
+   "n": 3
   },
   {
    "nombre": "lorena.ruiz",
