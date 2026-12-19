@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-19T21:44:57+00:00",
+ "actualizado": "2026-12-19T21:54:57+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 36,
+  "total": 40,
   "bloqueados": 53,
   "en_development": 14,
   "sin_dev": 3,
@@ -13,7 +13,7 @@
    },
    {
     "nombre": "Contable",
-    "n": 16
+    "n": 20
    },
    {
     "nombre": "Insumos",
@@ -208,7 +208,7 @@
    "en_curso": 0,
    "en_development": 25,
    "bugs": 0,
-   "revision": 97,
+   "revision": 96,
    "prs": 0,
    "borradores": 0,
    "grupos": [
@@ -318,11 +318,11 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 39,
-   "todo": 18,
+   "total": 43,
+   "todo": 22,
    "en_curso": 21,
    "en_development": 0,
-   "bugs": 30,
+   "bugs": 34,
    "revision": 1,
    "prs": 3,
    "borradores": 0,
@@ -334,6 +334,15 @@
       "PMC-942",
       "PMC-943",
       "PMC-953"
+     ]
+    },
+    {
+     "madre": "PMC-436",
+     "tickets": [
+      "PMC-3994",
+      "PMC-3995",
+      "PMC-3996",
+      "PMC-3997"
      ]
     },
     {
