@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T23:54:47+00:00",
+ "actualizado": "2026-12-19T00:26:29+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 41,
@@ -39,7 +39,7 @@
    },
    {
     "nombre": "Seguridad",
-    "n": 16
+    "n": 17
    },
    {
     "nombre": "Generales Agrosys",
@@ -141,8 +141,8 @@
   {
    "nombre": "Matías Gummá",
    "ini": "MG",
-   "total": 23,
-   "todo": 23,
+   "total": 24,
+   "todo": 24,
    "en_curso": 0,
    "en_development": 23,
    "bugs": 0,
@@ -190,7 +190,8 @@
       "PMC-2276",
       "PMC-2289",
       "PMC-2290",
-      "PMC-3642"
+      "PMC-3642",
+      "PMC-3991"
      ]
     }
    ]
