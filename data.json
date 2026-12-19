@@ -1,15 +1,15 @@
 {
- "actualizado": "2026-12-19T15:09:35+00:00",
+ "actualizado": "2026-12-19T15:15:49+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 29,
+  "total": 26,
   "bloqueados": 53,
-  "en_development": 17,
+  "en_development": 19,
   "sin_dev": 2,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 9
+    "n": 6
    },
    {
     "nombre": "Contable",
@@ -144,9 +144,9 @@
    "total": 24,
    "todo": 24,
    "en_curso": 0,
-   "en_development": 26,
+   "en_development": 28,
    "bugs": 0,
-   "revision": 96,
+   "revision": 101,
    "prs": 0,
    "borradores": 0,
    "grupos": [
@@ -248,13 +248,13 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 30,
-   "todo": 8,
+   "total": 27,
+   "todo": 5,
    "en_curso": 22,
    "en_development": 0,
-   "bugs": 24,
-   "revision": 7,
-   "prs": 10,
+   "bugs": 21,
+   "revision": 3,
+   "prs": 11,
    "borradores": 0,
    "grupos": [
     {
@@ -320,18 +320,6 @@
      ]
     },
     {
-     "madre": "PMC-1795",
-     "tickets": [
-      "PMC-3643"
-     ]
-    },
-    {
-     "madre": "PMC-1796",
-     "tickets": [
-      "PMC-3584"
-     ]
-    },
-    {
      "madre": "PMC-1797",
      "tickets": [
       "PMC-3876"
@@ -341,12 +329,6 @@
      "madre": "PMC-1798",
      "tickets": [
       "PMC-3902"
-     ]
-    },
-    {
-     "madre": "PMC-1808",
-     "tickets": [
-      "PMC-3570"
      ]
     },
     {
@@ -438,12 +420,12 @@
   }
  ],
  "prs": {
-  "abiertos": 15,
+  "abiertos": 16,
   "borradores": 44,
-  "sin_revisar": 10,
+  "sin_revisar": 12,
   "con_comentarios": 3,
-  "aprobados": 2,
-  "pendientes_staging": 3,
+  "aprobados": 1,
+  "pendientes_staging": 5,
   "mergeados_7d": 1000,
   "mergeados_por_dia": [
    {
@@ -504,7 +486,7 @@
    },
    {
     "dia": "2026-12-19",
-    "n": 9
+    "n": 11
    }
   ],
   "a_staging_7d": 21
@@ -517,9 +499,9 @@
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 319,
+   "listo": 321,
    "en_qa": 26,
-   "por_entrar": 26,
+   "por_entrar": 28,
    "pendientes": 1,
    "bloqueados": 30
   }
