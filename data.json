@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-19T22:15:43+00:00",
+ "actualizado": "2026-12-19T22:25:20+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 39,
+  "total": 36,
   "bloqueados": 53,
   "en_development": 14,
   "sin_dev": 3,
@@ -13,7 +13,7 @@
    },
    {
     "nombre": "Contable",
-    "n": 19
+    "n": 17
    },
    {
     "nombre": "Insumos",
@@ -29,13 +29,13 @@
    },
    {
     "nombre": "Negocios y Cupos",
-    "n": 4
+    "n": 3
    }
   ],
   "otros": [
    {
     "nombre": "Sin proyecto",
-    "n": 41
+    "n": 40
    },
    {
     "nombre": "Seguridad",
@@ -69,7 +69,7 @@
    "en_development": 0,
    "bugs": 3,
    "revision": 0,
-   "prs": 1,
+   "prs": 0,
    "borradores": 7,
    "grupos": [
     {
@@ -318,13 +318,13 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 42,
-   "todo": 21,
-   "en_curso": 21,
+   "total": 38,
+   "todo": 16,
+   "en_curso": 22,
    "en_development": 0,
-   "bugs": 33,
-   "revision": 2,
-   "prs": 4,
+   "bugs": 30,
+   "revision": 6,
+   "prs": 7,
    "borradores": 0,
    "grupos": [
     {
@@ -358,13 +358,6 @@
      "tickets": [
       "AS-595",
       "AS-666"
-     ]
-    },
-    {
-     "madre": "PMC-1877",
-     "tickets": [
-      "PMC-2742",
-      "PMC-2743"
      ]
     },
     {
@@ -447,12 +440,6 @@
      ]
     },
     {
-     "madre": "PMC-3852",
-     "tickets": [
-      "PMC-3943"
-     ]
-    },
-    {
      "madre": "PMC-402",
      "tickets": [
       "PMC-1195"
@@ -480,7 +467,6 @@
      "madre": null,
      "tickets": [
       "PMC-1399",
-      "PMC-18",
       "PMC-2534",
       "PMC-3562",
       "PMC-3701",
@@ -547,12 +533,12 @@
   }
  ],
  "prs": {
-  "abiertos": 10,
+  "abiertos": 12,
   "borradores": 44,
-  "sin_revisar": 6,
-  "con_comentarios": 3,
+  "sin_revisar": 7,
+  "con_comentarios": 4,
   "aprobados": 1,
-  "pendientes_staging": 8,
+  "pendientes_staging": 9,
   "mergeados_7d": 1000,
   "mergeados_por_dia": [
    {
@@ -613,7 +599,7 @@
    },
    {
     "dia": "2026-12-19",
-    "n": 47
+    "n": 48
    }
   ],
   "a_staging_7d": 24
