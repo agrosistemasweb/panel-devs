@@ -1,15 +1,15 @@
 {
- "actualizado": "2026-12-19T15:15:49+00:00",
+ "actualizado": "2026-12-19T15:25:14+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 26,
+  "total": 22,
   "bloqueados": 53,
   "en_development": 19,
   "sin_dev": 2,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 6
+    "n": 3
    },
    {
     "nombre": "Contable",
@@ -17,7 +17,7 @@
    },
    {
     "nombre": "Insumos",
-    "n": 3
+    "n": 2
    },
    {
     "nombre": "Fletes",
@@ -47,10 +47,6 @@
    },
    {
     "nombre": "Actualizaciones",
-    "n": 1
-   },
-   {
-    "nombre": "Reglas UI",
     "n": 1
    }
   ]
@@ -146,7 +142,7 @@
    "en_curso": 0,
    "en_development": 28,
    "bugs": 0,
-   "revision": 101,
+   "revision": 100,
    "prs": 0,
    "borradores": 0,
    "grupos": [
@@ -248,13 +244,13 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 27,
-   "todo": 5,
+   "total": 22,
+   "todo": 0,
    "en_curso": 22,
    "en_development": 0,
-   "bugs": 21,
-   "revision": 3,
-   "prs": 11,
+   "bugs": 17,
+   "revision": 8,
+   "prs": 16,
    "borradores": 0,
    "grupos": [
     {
@@ -296,12 +292,6 @@
      ]
     },
     {
-     "madre": "PMC-1360",
-     "tickets": [
-      "PMC-3982"
-     ]
-    },
-    {
      "madre": "PMC-1766",
      "tickets": [
       "PMC-3443"
@@ -311,24 +301,6 @@
      "madre": "PMC-1774",
      "tickets": [
       "PMC-3980"
-     ]
-    },
-    {
-     "madre": "PMC-1793",
-     "tickets": [
-      "PMC-3568"
-     ]
-    },
-    {
-     "madre": "PMC-1797",
-     "tickets": [
-      "PMC-3876"
-     ]
-    },
-    {
-     "madre": "PMC-1798",
-     "tickets": [
-      "PMC-3902"
      ]
     },
     {
@@ -370,7 +342,6 @@
     {
      "madre": null,
      "tickets": [
-      "PMC-2199",
       "PMC-3968"
      ]
     }
@@ -420,9 +391,9 @@
   }
  ],
  "prs": {
-  "abiertos": 16,
+  "abiertos": 21,
   "borradores": 44,
-  "sin_revisar": 12,
+  "sin_revisar": 17,
   "con_comentarios": 3,
   "aprobados": 1,
   "pendientes_staging": 5,
@@ -492,7 +463,7 @@
   "a_staging_7d": 21
  },
  "qa_total": {
-  "listo": 447,
+  "listo": 448,
   "en_qa": 30
  },
  "qa": [
