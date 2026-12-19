@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T20:44:51+00:00",
+ "actualizado": "2026-12-19T20:54:27+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 25,
@@ -39,7 +39,7 @@
    },
    {
     "nombre": "Seguridad",
-    "n": 24
+    "n": 23
    },
    {
     "nombre": "Generales Agrosys",
@@ -65,7 +65,7 @@
    "en_development": 0,
    "bugs": 3,
    "revision": 0,
-   "prs": 1,
+   "prs": 0,
    "borradores": 7,
    "grupos": [
     {
@@ -154,8 +154,8 @@
   {
    "nombre": "Ignacio Martín",
    "ini": "IM",
-   "total": 12,
-   "todo": 11,
+   "total": 11,
+   "todo": 10,
    "en_curso": 1,
    "en_development": 0,
    "bugs": 1,
@@ -189,7 +189,6 @@
      "tickets": [
       "AS-428",
       "AS-543",
-      "AS-577",
       "AS-671",
       "PMC-3941",
       "PMC-458"
@@ -200,8 +199,8 @@
   {
    "nombre": "Matías Gummá",
    "ini": "MG",
-   "total": 28,
-   "todo": 28,
+   "total": 27,
+   "todo": 27,
    "en_curso": 0,
    "en_development": 25,
    "bugs": 0,
@@ -244,7 +243,6 @@
      "madre": null,
      "tickets": [
       "AS-601",
-      "AS-644",
       "PMC-1423",
       "PMC-1430",
       "PMC-1443",
@@ -418,8 +416,8 @@
   {
    "nombre": "Tiago Roccatagliata",
    "ini": "TR",
-   "total": 24,
-   "todo": 5,
+   "total": 23,
+   "todo": 4,
    "en_curso": 19,
    "en_development": 0,
    "bugs": 2,
@@ -462,20 +460,19 @@
       "PMC-2244",
       "PMC-2249",
       "PMC-2264",
-      "PMC-2272",
-      "PMC-2274"
+      "PMC-2272"
      ]
     }
    ]
   }
  ],
  "prs": {
-  "abiertos": 9,
+  "abiertos": 8,
   "borradores": 44,
-  "sin_revisar": 5,
+  "sin_revisar": 4,
   "con_comentarios": 3,
   "aprobados": 1,
-  "pendientes_staging": 3,
+  "pendientes_staging": 5,
   "mergeados_7d": 1000,
   "mergeados_por_dia": [
    {
@@ -536,20 +533,20 @@
    },
    {
     "dia": "2026-12-19",
-    "n": 42
+    "n": 44
    }
   ],
   "a_staging_7d": 24
  },
  "qa_total": {
-  "listo": 320,
+  "listo": 316,
   "en_qa": 27
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 201,
+   "listo": 197,
    "en_qa": 26,
    "por_entrar": 25,
    "pendientes": 1,
