@@ -72,12 +72,15 @@ def series(issues):
     """Por día, los tickets que cambiaron de estado. Un ticket cuenta una vez por día en cada serie.
 
     Reabierto: un arreglado que ya había estado en «reabierta» o que QA ya había devuelto antes.
+    Devuelto por error: si QA lo pasa a Done desde un estado de dev sin que vuelva a pasar por QA,
+    la devolución anterior no cuenta.
     """
     dias = {s: defaultdict(set) for s in ("arreglados", "reabiertos", "aprobados", "devueltos")}
     for i in issues:
         if es_madre(i):
             continue
         volvio = False
+        devuelto_el = None
         for h in sorted(i["history"]["nodes"], key=lambda h: h["createdAt"]):
             if not h["fromState"] or not h["toState"]:
                 continue
@@ -92,6 +95,11 @@ def series(issues):
                 dias["aprobados"][dia].add(i["identifier"])
             if movio_qa and antes in ESTADOS_QA and despues in ESTADOS_DEV:
                 dias["devueltos"][dia].add(i["identifier"])
+                devuelto_el = dia
+            if movio_qa and antes in ESTADOS_DEV and despues == "done" and devuelto_el:
+                dias["devueltos"][devuelto_el].discard(i["identifier"])
+            if despues in ESTADOS_QA:
+                devuelto_el = None
             volvio = volvio or despues == "reabierta" or (antes in ESTADOS_QA and despues in ESTADOS_DEV)
     return dias
 
