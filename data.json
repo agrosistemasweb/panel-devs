@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T20:26:15+00:00",
+ "actualizado": "2026-12-19T20:35:43+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 24,
@@ -35,7 +35,7 @@
   "otros": [
    {
     "nombre": "Sin proyecto",
-    "n": 37
+    "n": 36
    },
    {
     "nombre": "Seguridad",
@@ -43,7 +43,7 @@
    },
    {
     "nombre": "Generales Agrosys",
-    "n": 6
+    "n": 5
    },
    {
     "nombre": "Backlog de bugs",
@@ -316,13 +316,13 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 24,
-   "todo": 3,
+   "total": 22,
+   "todo": 1,
    "en_curso": 21,
    "en_development": 0,
    "bugs": 18,
-   "revision": 1,
-   "prs": 3,
+   "revision": 3,
+   "prs": 5,
    "borradores": 0,
    "grupos": [
     {
@@ -385,12 +385,6 @@
      ]
     },
     {
-     "madre": "PMC-3707",
-     "tickets": [
-      "PMC-3766"
-     ]
-    },
-    {
      "madre": "PMC-402",
      "tickets": [
       "PMC-1195"
@@ -400,12 +394,6 @@
      "madre": "PMC-416",
      "tickets": [
       "PMC-1230"
-     ]
-    },
-    {
-     "madre": "PMC-436",
-     "tickets": [
-      "PMC-1299"
      ]
     },
     {
@@ -476,10 +464,10 @@
   }
  ],
  "prs": {
-  "abiertos": 8,
+  "abiertos": 10,
   "borradores": 44,
-  "sin_revisar": 4,
-  "con_comentarios": 3,
+  "sin_revisar": 5,
+  "con_comentarios": 4,
   "aprobados": 1,
   "pendientes_staging": 1,
   "mergeados_7d": 1000,
