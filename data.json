@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T20:54:27+00:00",
+ "actualizado": "2026-12-19T21:03:35+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 25,
@@ -39,7 +39,7 @@
    },
    {
     "nombre": "Seguridad",
-    "n": 23
+    "n": 24
    },
    {
     "nombre": "Generales Agrosys",
@@ -65,7 +65,7 @@
    "en_development": 0,
    "bugs": 3,
    "revision": 0,
-   "prs": 0,
+   "prs": 1,
    "borradores": 7,
    "grupos": [
     {
@@ -416,8 +416,8 @@
   {
    "nombre": "Tiago Roccatagliata",
    "ini": "TR",
-   "total": 23,
-   "todo": 4,
+   "total": 24,
+   "todo": 5,
    "en_curso": 19,
    "en_development": 0,
    "bugs": 2,
@@ -460,17 +460,18 @@
       "PMC-2244",
       "PMC-2249",
       "PMC-2264",
-      "PMC-2272"
+      "PMC-2272",
+      "PMC-3993"
      ]
     }
    ]
   }
  ],
  "prs": {
-  "abiertos": 8,
+  "abiertos": 9,
   "borradores": 44,
   "sin_revisar": 4,
-  "con_comentarios": 3,
+  "con_comentarios": 4,
   "aprobados": 1,
   "pendientes_staging": 5,
   "mergeados_7d": 1000,
