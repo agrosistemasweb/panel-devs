@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-20T19:15:32+00:00",
+ "actualizado": "2026-12-20T19:25:50+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 35,
   "bloqueados": 53,
-  "en_development": 18,
+  "en_development": 16,
   "sin_dev": 1,
   "modulos": [
    {
@@ -63,13 +63,13 @@
   {
    "nombre": "Facundo Martín",
    "ini": "FM",
-   "total": 42,
-   "todo": 40,
+   "total": 36,
+   "todo": 34,
    "en_curso": 2,
    "en_development": 0,
    "bugs": 2,
    "revision": 0,
-   "prs": 0,
+   "prs": 2,
    "borradores": 7,
    "grupos": [
     {
@@ -81,11 +81,8 @@
       "AS-617",
       "AS-618",
       "AS-619",
-      "AS-622",
       "AS-624",
-      "AS-625",
       "AS-630",
-      "AS-634",
       "AS-679"
      ]
     },
@@ -95,10 +92,7 @@
       "AS-649",
       "AS-651",
       "AS-660",
-      "AS-661",
-      "AS-662",
-      "AS-663",
-      "AS-664"
+      "AS-663"
      ]
     },
     {
@@ -217,10 +211,10 @@
    "total": 26,
    "todo": 26,
    "en_curso": 0,
-   "en_development": 42,
+   "en_development": 30,
    "bugs": 0,
    "revision": 102,
-   "prs": 1,
+   "prs": 0,
    "borradores": 0,
    "grupos": [
     {
@@ -285,7 +279,7 @@
    "en_development": 0,
    "bugs": 6,
    "revision": 0,
-   "prs": 10,
+   "prs": 9,
    "borradores": 6,
    "grupos": [
     {
@@ -358,7 +352,7 @@
    "en_curso": 22,
    "en_development": 0,
    "bugs": 23,
-   "revision": 12,
+   "revision": 9,
    "prs": 11,
    "borradores": 0,
    "grupos": [
@@ -531,10 +525,10 @@
  "prs": {
   "abiertos": 25,
   "borradores": 44,
-  "sin_revisar": 16,
-  "con_comentarios": 8,
-  "aprobados": 1,
-  "pendientes_staging": 9,
+  "sin_revisar": 13,
+  "con_comentarios": 10,
+  "aprobados": 2,
+  "pendientes_staging": 11,
   "mergeados_7d": 1000,
   "mergeados_por_dia": [
    {
@@ -595,22 +589,22 @@
    },
    {
     "dia": "2026-12-20",
-    "n": 93
+    "n": 95
    }
   ],
   "a_staging_7d": 33
  },
  "qa_total": {
-  "listo": 2,
+  "listo": 23,
   "en_qa": 43
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 1,
+   "listo": 14,
    "en_qa": 30,
-   "por_entrar": 42,
+   "por_entrar": 30,
    "pendientes": 0,
    "bloqueados": 27
   }
