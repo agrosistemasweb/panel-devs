@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-20T16:29:12+00:00",
+ "actualizado": "2026-12-20T16:38:51+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 36,
   "bloqueados": 53,
-  "en_development": 30,
+  "en_development": 31,
   "sin_dev": 1,
   "modulos": [
    {
@@ -69,7 +69,7 @@
    "en_development": 0,
    "bugs": 2,
    "revision": 0,
-   "prs": 4,
+   "prs": 5,
    "borradores": 7,
    "grupos": [
     {
@@ -218,9 +218,9 @@
    "total": 26,
    "todo": 26,
    "en_curso": 0,
-   "en_development": 52,
+   "en_development": 54,
    "bugs": 0,
-   "revision": 100,
+   "revision": 99,
    "prs": 0,
    "borradores": 0,
    "grupos": [
@@ -286,7 +286,7 @@
    "en_development": 0,
    "bugs": 9,
    "revision": 0,
-   "prs": 6,
+   "prs": 5,
    "borradores": 6,
    "grupos": [
     {
@@ -379,8 +379,8 @@
    "en_curso": 22,
    "en_development": 0,
    "bugs": 20,
-   "revision": 16,
-   "prs": 20,
+   "revision": 15,
+   "prs": 19,
    "borradores": 0,
    "grupos": [
     {
@@ -493,8 +493,8 @@
    "nombre": "Tiago Roccatagliata",
    "ini": "TR",
    "total": 26,
-   "todo": 6,
-   "en_curso": 20,
+   "todo": 2,
+   "en_curso": 24,
    "en_development": 0,
    "bugs": 4,
    "revision": 0,
@@ -556,12 +556,12 @@
   }
  ],
  "prs": {
-  "abiertos": 32,
+  "abiertos": 31,
   "borradores": 44,
-  "sin_revisar": 25,
-  "con_comentarios": 6,
+  "sin_revisar": 23,
+  "con_comentarios": 7,
   "aprobados": 1,
-  "pendientes_staging": 33,
+  "pendientes_staging": 35,
   "mergeados_7d": 1000,
   "mergeados_por_dia": [
    {
@@ -622,7 +622,7 @@
    },
    {
     "dia": "2026-12-20",
-    "n": 61
+    "n": 63
    }
   ],
   "a_staging_7d": 32
@@ -637,7 +637,7 @@
    "ini": "LM",
    "listo": 0,
    "en_qa": 29,
-   "por_entrar": 52,
+   "por_entrar": 54,
    "pendientes": 0,
    "bloqueados": 27
   }
