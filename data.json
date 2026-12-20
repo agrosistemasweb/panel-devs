@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-20T03:27:11+00:00",
+ "actualizado": "2026-12-20T03:36:38+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 31,
+  "total": 33,
   "bloqueados": 53,
   "en_development": 14,
   "sin_dev": 1,
@@ -17,7 +17,7 @@
    },
    {
     "nombre": "Insumos",
-    "n": 8
+    "n": 10
    },
    {
     "nombre": "Fletes",
@@ -35,7 +35,7 @@
   "otros": [
    {
     "nombre": "Sin proyecto",
-    "n": 36
+    "n": 37
    },
    {
     "nombre": "Seguridad",
@@ -63,8 +63,8 @@
   {
    "nombre": "Facundo Martín",
    "ini": "FM",
-   "total": 31,
-   "todo": 29,
+   "total": 32,
+   "todo": 30,
    "en_curso": 2,
    "en_development": 0,
    "bugs": 3,
@@ -85,6 +85,13 @@
       "AS-662",
       "AS-663",
       "AS-664"
+     ]
+    },
+    {
+     "madre": "AS-594",
+     "tickets": [
+      "AS-672",
+      "AS-678"
      ]
     },
     {
@@ -109,12 +116,6 @@
      "madre": "AS-448",
      "tickets": [
       "AS-450"
-     ]
-    },
-    {
-     "madre": "AS-594",
-     "tickets": [
-      "AS-672"
      ]
     },
     {
@@ -317,11 +318,11 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 37,
-   "todo": 15,
+   "total": 40,
+   "todo": 18,
    "en_curso": 22,
    "en_development": 0,
-   "bugs": 25,
+   "bugs": 27,
    "revision": 3,
    "prs": 3,
    "borradores": 0,
@@ -371,9 +372,21 @@
      ]
     },
     {
+     "madre": "PMC-1359",
+     "tickets": [
+      "PMC-1952"
+     ]
+    },
+    {
      "madre": "PMC-1362",
      "tickets": [
       "PMC-2571"
+     ]
+    },
+    {
+     "madre": "PMC-1402",
+     "tickets": [
+      "PMC-2597"
      ]
     },
     {
@@ -410,6 +423,12 @@
      "madre": "PMC-2521",
      "tickets": [
       "PMC-3440"
+     ]
+    },
+    {
+     "madre": "PMC-3852",
+     "tickets": [
+      "PMC-3943"
      ]
     },
     {
@@ -579,13 +598,13 @@
  },
  "qa_total": {
   "listo": 218,
-  "en_qa": 30
+  "en_qa": 27
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 99,
+   "listo": 92,
    "en_qa": 26,
    "por_entrar": 23,
    "pendientes": 0,
