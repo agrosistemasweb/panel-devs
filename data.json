@@ -1,15 +1,15 @@
 {
- "actualizado": "2026-12-20T18:28:37+00:00",
+ "actualizado": "2026-12-20T18:37:47+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 34,
+  "total": 33,
   "bloqueados": 53,
   "en_development": 18,
   "sin_dev": 1,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 5
+    "n": 4
    },
    {
     "nombre": "Contable",
@@ -35,7 +35,7 @@
   "otros": [
    {
     "nombre": "Sin proyecto",
-    "n": 32
+    "n": 31
    },
    {
     "nombre": "Seguridad",
@@ -47,7 +47,7 @@
    },
    {
     "nombre": "Backlog de bugs",
-    "n": 3
+    "n": 2
    },
    {
     "nombre": "Actualizaciones",
@@ -216,7 +216,7 @@
    "en_curso": 0,
    "en_development": 40,
    "bugs": 0,
-   "revision": 99,
+   "revision": 102,
    "prs": 0,
    "borradores": 0,
    "grupos": [
@@ -276,13 +276,13 @@
   {
    "nombre": "Matías Martín",
    "ini": "MM",
-   "total": 20,
-   "todo": 15,
-   "en_curso": 5,
+   "total": 17,
+   "todo": 14,
+   "en_curso": 3,
    "en_development": 0,
-   "bugs": 9,
+   "bugs": 8,
    "revision": 0,
-   "prs": 6,
+   "prs": 10,
    "borradores": 6,
    "grupos": [
     {
@@ -346,10 +346,7 @@
       "PMC-1883",
       "PMC-3682",
       "PMC-3706",
-      "PMC-4255",
       "PMC-4256",
-      "PMC-4258",
-      "PMC-5852",
       "PMC-5855",
       "PMC-5856",
       "PMC-5857"
@@ -521,10 +518,10 @@
   }
  ],
  "prs": {
-  "abiertos": 22,
+  "abiertos": 26,
   "borradores": 44,
-  "sin_revisar": 14,
-  "con_comentarios": 6,
+  "sin_revisar": 16,
+  "con_comentarios": 8,
   "aprobados": 2,
   "pendientes_staging": 27,
   "mergeados_7d": 1000,
