@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T16:55:14+00:00",
+ "actualizado": "2026-12-20T17:13:45+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 35,
@@ -35,11 +35,11 @@
   "otros": [
    {
     "nombre": "Sin proyecto",
-    "n": 36
+    "n": 32
    },
    {
     "nombre": "Seguridad",
-    "n": 17
+    "n": 16
    },
    {
     "nombre": "Generales Agrosys",
@@ -220,7 +220,7 @@
    "en_curso": 0,
    "en_development": 56,
    "bugs": 0,
-   "revision": 99,
+   "revision": 103,
    "prs": 0,
    "borradores": 0,
    "grupos": [
@@ -280,23 +280,15 @@
   {
    "nombre": "Matías Martín",
    "ini": "MM",
-   "total": 24,
-   "todo": 13,
-   "en_curso": 11,
+   "total": 20,
+   "todo": 15,
+   "en_curso": 5,
    "en_development": 0,
    "bugs": 9,
    "revision": 0,
-   "prs": 5,
+   "prs": 9,
    "borradores": 6,
    "grupos": [
-    {
-     "madre": "PMC-3803",
-     "tickets": [
-      "PMC-3836",
-      "PMC-3839",
-      "PMC-3840"
-     ]
-    },
     {
      "madre": "PMC-2557",
      "tickets": [
@@ -326,12 +318,6 @@
      "madre": "PMC-334",
      "tickets": [
       "PMC-2585"
-     ]
-    },
-    {
-     "madre": "PMC-3802",
-     "tickets": [
-      "PMC-3826"
      ]
     },
     {
@@ -490,13 +476,13 @@
   {
    "nombre": "Tiago Roccatagliata",
    "ini": "TR",
-   "total": 25,
+   "total": 24,
    "todo": 2,
-   "en_curso": 23,
+   "en_curso": 22,
    "en_development": 0,
    "bugs": 3,
-   "revision": 0,
-   "prs": 3,
+   "revision": 1,
+   "prs": 4,
    "borradores": 16,
    "grupos": [
     {
@@ -540,20 +526,19 @@
       "PMC-2244",
       "PMC-2249",
       "PMC-2264",
-      "PMC-2272",
-      "PMC-3993"
+      "PMC-2272"
      ]
     }
    ]
   }
  ],
  "prs": {
-  "abiertos": 30,
+  "abiertos": 35,
   "borradores": 44,
-  "sin_revisar": 23,
+  "sin_revisar": 26,
   "con_comentarios": 6,
-  "aprobados": 1,
-  "pendientes_staging": 39,
+  "aprobados": 3,
+  "pendientes_staging": 42,
   "mergeados_7d": 1000,
   "mergeados_por_dia": [
    {
@@ -614,7 +599,7 @@
    },
    {
     "dia": "2026-12-20",
-    "n": 67
+    "n": 70
    }
   ],
   "a_staging_7d": 32
