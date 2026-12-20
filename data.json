@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T04:45:02+00:00",
+ "actualizado": "2026-12-20T04:54:52+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 50,
@@ -46,12 +46,12 @@
     "n": 6
    },
    {
-    "nombre": "Actualizaciones",
+    "nombre": "Backlog de bugs",
     "n": 3
    },
    {
-    "nombre": "Backlog de bugs",
-    "n": 2
+    "nombre": "Actualizaciones",
+    "n": 3
    },
    {
     "nombre": "Automation QA",
@@ -289,8 +289,8 @@
   {
    "nombre": "Matías Martín",
    "ini": "MM",
-   "total": 13,
-   "todo": 4,
+   "total": 14,
+   "todo": 5,
    "en_curso": 9,
    "en_development": 0,
    "bugs": 0,
@@ -343,7 +343,8 @@
      "madre": null,
      "tickets": [
       "PMC-4255",
-      "PMC-4256"
+      "PMC-4256",
+      "PMC-4258"
      ]
     }
    ]
@@ -713,14 +714,14 @@
   "a_staging_7d": 27
  },
  "qa_total": {
-  "listo": 76,
+  "listo": 57,
   "en_qa": 30
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 46,
+   "listo": 44,
    "en_qa": 29,
    "por_entrar": 23,
    "pendientes": 0,
