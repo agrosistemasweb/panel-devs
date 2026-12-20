@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-20T02:55:02+00:00",
+ "actualizado": "2026-12-20T03:27:11+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 27,
+  "total": 31,
   "bloqueados": 53,
   "en_development": 14,
-  "sin_dev": 3,
+  "sin_dev": 1,
   "modulos": [
    {
     "nombre": "Granos",
@@ -13,11 +13,11 @@
    },
    {
     "nombre": "Contable",
-    "n": 12
+    "n": 15
    },
    {
     "nombre": "Insumos",
-    "n": 7
+    "n": 8
    },
    {
     "nombre": "Fletes",
@@ -43,7 +43,7 @@
    },
    {
     "nombre": "Generales Agrosys",
-    "n": 5
+    "n": 6
    },
    {
     "nombre": "Backlog de bugs",
@@ -317,11 +317,11 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 25,
-   "todo": 1,
-   "en_curso": 24,
+   "total": 37,
+   "todo": 15,
+   "en_curso": 22,
    "en_development": 0,
-   "bugs": 21,
+   "bugs": 25,
    "revision": 3,
    "prs": 3,
    "borradores": 0,
@@ -333,6 +333,15 @@
       "PMC-942",
       "PMC-943",
       "PMC-953"
+     ]
+    },
+    {
+     "madre": "PMC-436",
+     "tickets": [
+      "PMC-1299",
+      "PMC-3994",
+      "PMC-3995",
+      "PMC-3996"
      ]
     },
     {
@@ -350,15 +359,21 @@
      ]
     },
     {
+     "madre": "PMC-1348",
+     "tickets": [
+      "PMC-1547"
+     ]
+    },
+    {
      "madre": "PMC-1356",
      "tickets": [
       "PMC-2068"
      ]
     },
     {
-     "madre": "PMC-1360",
+     "madre": "PMC-1362",
      "tickets": [
-      "PMC-2042"
+      "PMC-2571"
      ]
     },
     {
@@ -418,10 +433,17 @@
     {
      "madre": null,
      "tickets": [
+      "AS-675",
+      "AS-676",
+      "PMC-1360",
       "PMC-1399",
       "PMC-2534",
       "PMC-3562",
-      "PMC-3937",
+      "PMC-3959",
+      "PMC-3960",
+      "PMC-3961",
+      "PMC-3962",
+      "PMC-3963",
       "PMC-3968",
       "PMC-3992"
      ]
@@ -489,13 +511,9 @@
   "sin_revisar": 4,
   "con_comentarios": 3,
   "aprobados": 1,
-  "pendientes_staging": 1,
+  "pendientes_staging": 2,
   "mergeados_7d": 1000,
   "mergeados_por_dia": [
-   {
-    "dia": "2026-12-05",
-    "n": 12
-   },
    {
     "dia": "2026-12-06",
     "n": 26
@@ -551,30 +569,30 @@
    {
     "dia": "2026-12-19",
     "n": 75
+   },
+   {
+    "dia": "2026-12-20",
+    "n": 1
    }
   ],
-  "a_staging_7d": 27
+  "a_staging_7d": 26
  },
  "qa_total": {
-  "listo": 236,
-  "en_qa": 28
+  "listo": 218,
+  "en_qa": 30
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 117,
+   "listo": 99,
    "en_qa": 26,
    "por_entrar": 23,
-   "pendientes": 1,
-   "bloqueados": 30
+   "pendientes": 0,
+   "bloqueados": 27
   }
  ],
  "fuera": [
-  {
-   "nombre": "Sin asignar",
-   "n": 7
-  },
   {
    "nombre": "lucia.martin",
    "n": 4
@@ -582,10 +600,6 @@
   {
    "nombre": "capacitacion",
    "n": 3
-  },
-  {
-   "nombre": "lorena.ruiz",
-   "n": 1
   }
  ]
 }
