@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-20T21:18:02+00:00",
+ "actualizado": "2026-12-20T21:26:55+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 36,
+  "total": 34,
   "bloqueados": 53,
   "en_development": 19,
   "sin_dev": 1,
@@ -13,7 +13,7 @@
    },
    {
     "nombre": "Contable",
-    "n": 22
+    "n": 20
    },
    {
     "nombre": "Insumos",
@@ -35,7 +35,7 @@
   "otros": [
    {
     "nombre": "Sin proyecto",
-    "n": 35
+    "n": 31
    },
    {
     "nombre": "Seguridad",
@@ -47,7 +47,7 @@
    },
    {
     "nombre": "Backlog de bugs",
-    "n": 2
+    "n": 1
    },
    {
     "nombre": "Actualizaciones",
@@ -69,7 +69,7 @@
    "en_development": 0,
    "bugs": 2,
    "revision": 0,
-   "prs": 1,
+   "prs": 2,
    "borradores": 7,
    "grupos": [
     {
@@ -216,7 +216,7 @@
    "en_curso": 0,
    "en_development": 33,
    "bugs": 0,
-   "revision": 100,
+   "revision": 107,
    "prs": 0,
    "borradores": 0,
    "grupos": [
@@ -274,13 +274,13 @@
   {
    "nombre": "Matías Martín",
    "ini": "MM",
-   "total": 18,
+   "total": 12,
    "todo": 12,
-   "en_curso": 6,
+   "en_curso": 0,
    "en_development": 0,
-   "bugs": 6,
+   "bugs": 5,
    "revision": 0,
-   "prs": 6,
+   "prs": 13,
    "borradores": 6,
    "grupos": [
     {
@@ -308,12 +308,6 @@
      ]
     },
     {
-     "madre": "PMC-412",
-     "tickets": [
-      "PMC-1325"
-     ]
-    },
-    {
      "madre": "PMC-420",
      "tickets": [
       "PMC-1225"
@@ -326,21 +320,11 @@
      ]
     },
     {
-     "madre": "PMC-5854",
-     "tickets": [
-      "PMC-5862"
-     ]
-    },
-    {
      "madre": null,
      "tickets": [
       "PMC-1883",
       "PMC-3682",
       "PMC-3706",
-      "PMC-4256",
-      "PMC-5855",
-      "PMC-5856",
-      "PMC-5857",
       "PMC-5866",
       "PMC-5867",
       "PMC-5868"
@@ -476,11 +460,11 @@
   {
    "nombre": "Tiago Roccatagliata",
    "ini": "TR",
-   "total": 24,
+   "total": 23,
    "todo": 3,
-   "en_curso": 21,
+   "en_curso": 20,
    "en_development": 0,
-   "bugs": 4,
+   "bugs": 3,
    "revision": 1,
    "prs": 3,
    "borradores": 16,
@@ -508,12 +492,6 @@
      ]
     },
     {
-     "madre": "PMC-409",
-     "tickets": [
-      "PMC-852"
-     ]
-    },
-    {
      "madre": "PMC-416",
      "tickets": [
       "PMC-1236"
@@ -538,12 +516,12 @@
   }
  ],
  "prs": {
-  "abiertos": 21,
+  "abiertos": 29,
   "borradores": 44,
-  "sin_revisar": 12,
-  "con_comentarios": 8,
+  "sin_revisar": 19,
+  "con_comentarios": 9,
   "aprobados": 1,
-  "pendientes_staging": 9,
+  "pendientes_staging": 10,
   "mergeados_7d": 1000,
   "mergeados_por_dia": [
    {
@@ -604,7 +582,7 @@
    },
    {
     "dia": "2026-12-20",
-    "n": 110
+    "n": 111
    }
   ],
   "a_staging_7d": 34
