@@ -1,15 +1,15 @@
 {
- "actualizado": "2026-12-20T18:45:08+00:00",
+ "actualizado": "2026-12-20T18:55:21+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 33,
+  "total": 31,
   "bloqueados": 53,
   "en_development": 18,
   "sin_dev": 1,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 4
+    "n": 2
    },
    {
     "nombre": "Contable",
@@ -63,8 +63,8 @@
   {
    "nombre": "Facundo Martín",
    "ini": "FM",
-   "total": 40,
-   "todo": 38,
+   "total": 42,
+   "todo": 40,
    "en_curso": 2,
    "en_development": 0,
    "bugs": 2,
@@ -79,6 +79,7 @@
       "AS-614",
       "AS-616",
       "AS-617",
+      "AS-618",
       "AS-619",
       "AS-622",
       "AS-624",
@@ -159,6 +160,7 @@
       "AS-643",
       "AS-673",
       "AS-680",
+      "AS-683",
       "PMC-3603"
      ]
     }
@@ -216,7 +218,7 @@
    "en_curso": 0,
    "en_development": 40,
    "bugs": 0,
-   "revision": 102,
+   "revision": 104,
    "prs": 0,
    "borradores": 0,
    "grupos": [
@@ -276,32 +278,19 @@
   {
    "nombre": "Matías Martín",
    "ini": "MM",
-   "total": 17,
-   "todo": 14,
-   "en_curso": 3,
+   "total": 15,
+   "todo": 10,
+   "en_curso": 5,
    "en_development": 0,
-   "bugs": 8,
+   "bugs": 6,
    "revision": 0,
-   "prs": 10,
+   "prs": 13,
    "borradores": 6,
    "grupos": [
-    {
-     "madre": "PMC-2557",
-     "tickets": [
-      "PMC-3480",
-      "PMC-3491"
-     ]
-    },
     {
      "madre": "PMC-1362",
      "tickets": [
       "PMC-2571"
-     ]
-    },
-    {
-     "madre": "PMC-1699",
-     "tickets": [
-      "PMC-3588"
      ]
     },
     {
@@ -314,6 +303,12 @@
      "madre": "PMC-334",
      "tickets": [
       "PMC-2585"
+     ]
+    },
+    {
+     "madre": "PMC-3588",
+     "tickets": [
+      "PMC-5863"
      ]
     },
     {
@@ -464,8 +459,8 @@
    "nombre": "Tiago Roccatagliata",
    "ini": "TR",
    "total": 22,
-   "todo": 2,
-   "en_curso": 20,
+   "todo": 1,
+   "en_curso": 21,
    "en_development": 0,
    "bugs": 3,
    "revision": 1,
@@ -518,11 +513,11 @@
   }
  ],
  "prs": {
-  "abiertos": 26,
+  "abiertos": 29,
   "borradores": 44,
-  "sin_revisar": 15,
-  "con_comentarios": 9,
-  "aprobados": 2,
+  "sin_revisar": 17,
+  "con_comentarios": 8,
+  "aprobados": 4,
   "pendientes_staging": 27,
   "mergeados_7d": 1000,
   "mergeados_por_dia": [
@@ -590,14 +585,14 @@
   "a_staging_7d": 33
  },
  "qa_total": {
-  "listo": 30,
-  "en_qa": 30
+  "listo": 0,
+  "en_qa": 59
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 25,
+   "listo": 0,
    "en_qa": 29,
    "por_entrar": 40,
    "pendientes": 0,
