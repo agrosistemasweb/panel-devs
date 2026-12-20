@@ -1,19 +1,19 @@
 {
- "actualizado": "2026-12-20T20:27:39+00:00",
+ "actualizado": "2026-12-20T20:39:26+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 35,
+  "total": 36,
   "bloqueados": 53,
   "en_development": 18,
   "sin_dev": 1,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 4
+    "n": 2
    },
    {
     "nombre": "Contable",
-    "n": 19
+    "n": 22
    },
    {
     "nombre": "Insumos",
@@ -63,13 +63,13 @@
   {
    "nombre": "Facundo Martín",
    "ini": "FM",
-   "total": 36,
-   "todo": 34,
+   "total": 37,
+   "todo": 35,
    "en_curso": 2,
    "en_development": 0,
    "bugs": 2,
    "revision": 0,
-   "prs": 1,
+   "prs": 2,
    "borradores": 7,
    "grupos": [
     {
@@ -91,6 +91,7 @@
      "tickets": [
       "AS-649",
       "AS-651",
+      "AS-655",
       "AS-660",
       "AS-663"
      ]
@@ -347,13 +348,13 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 27,
-   "todo": 5,
+   "total": 28,
+   "todo": 6,
    "en_curso": 22,
    "en_development": 0,
-   "bugs": 23,
-   "revision": 9,
-   "prs": 12,
+   "bugs": 24,
+   "revision": 11,
+   "prs": 13,
    "borradores": 0,
    "grupos": [
     {
@@ -366,11 +367,11 @@
      ]
     },
     {
-     "madre": "PMC-1774",
+     "madre": "PMC-1677",
      "tickets": [
-      "PMC-3498",
-      "PMC-3975",
-      "PMC-3980"
+      "PMC-3893",
+      "PMC-3897",
+      "PMC-3904"
      ]
     },
     {
@@ -378,13 +379,6 @@
      "tickets": [
       "AS-595",
       "AS-666"
-     ]
-    },
-    {
-     "madre": "PMC-1677",
-     "tickets": [
-      "PMC-3893",
-      "PMC-3904"
      ]
     },
     {
@@ -403,6 +397,18 @@
      "madre": "PMC-1766",
      "tickets": [
       "PMC-3443"
+     ]
+    },
+    {
+     "madre": "PMC-1774",
+     "tickets": [
+      "PMC-3980"
+     ]
+    },
+    {
+     "madre": "PMC-1884",
+     "tickets": [
+      "PMC-2796"
      ]
     },
     {
@@ -433,6 +439,12 @@
      "madre": "PMC-376",
      "tickets": [
       "PMC-3662"
+     ]
+    },
+    {
+     "madre": "PMC-388",
+     "tickets": [
+      "PMC-3635"
      ]
     },
     {
@@ -523,9 +535,9 @@
   }
  ],
  "prs": {
-  "abiertos": 22,
+  "abiertos": 24,
   "borradores": 44,
-  "sin_revisar": 12,
+  "sin_revisar": 14,
   "con_comentarios": 8,
   "aprobados": 2,
   "pendientes_staging": 16,
@@ -595,14 +607,14 @@
   "a_staging_7d": 33
  },
  "qa_total": {
-  "listo": 23,
-  "en_qa": 43
+  "listo": 26,
+  "en_qa": 31
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 14,
+   "listo": 16,
    "en_qa": 30,
    "por_entrar": 32,
    "pendientes": 0,
