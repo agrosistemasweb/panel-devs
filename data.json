@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-20T00:55:57+00:00",
+ "actualizado": "2026-12-20T01:12:30+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 28,
+  "total": 27,
   "bloqueados": 53,
-  "en_development": 24,
+  "en_development": 14,
   "sin_dev": 3,
   "modulos": [
    {
@@ -29,7 +29,7 @@
    },
    {
     "nombre": "Negocios y Cupos",
-    "n": 2
+    "n": 1
    }
   ],
   "otros": [
@@ -69,7 +69,7 @@
    "en_development": 0,
    "bugs": 3,
    "revision": 0,
-   "prs": 0,
+   "prs": 1,
    "borradores": 7,
    "grupos": [
     {
@@ -205,7 +205,7 @@
    "total": 27,
    "todo": 27,
    "en_curso": 0,
-   "en_development": 39,
+   "en_development": 23,
    "bugs": 0,
    "revision": 97,
    "prs": 0,
@@ -317,13 +317,13 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 26,
-   "todo": 2,
+   "total": 25,
+   "todo": 1,
    "en_curso": 24,
    "en_development": 0,
-   "bugs": 22,
-   "revision": 3,
-   "prs": 3,
+   "bugs": 21,
+   "revision": 4,
+   "prs": 4,
    "borradores": 0,
    "grupos": [
     {
@@ -416,12 +416,6 @@
      ]
     },
     {
-     "madre": "PMC-9",
-     "tickets": [
-      "PMC-71"
-     ]
-    },
-    {
      "madre": null,
      "tickets": [
       "PMC-1399",
@@ -490,9 +484,9 @@
   }
  ],
  "prs": {
-  "abiertos": 8,
+  "abiertos": 10,
   "borradores": 44,
-  "sin_revisar": 4,
+  "sin_revisar": 6,
   "con_comentarios": 3,
   "aprobados": 1,
   "pendientes_staging": 1,
@@ -562,16 +556,16 @@
   "a_staging_7d": 26
  },
  "qa_total": {
-  "listo": 219,
+  "listo": 235,
   "en_qa": 28
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 100,
+   "listo": 116,
    "en_qa": 26,
-   "por_entrar": 39,
+   "por_entrar": 23,
    "pendientes": 1,
    "bloqueados": 30
   }
