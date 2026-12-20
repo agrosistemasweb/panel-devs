@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-20T15:45:33+00:00",
+ "actualizado": "2026-12-20T15:54:47+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 36,
   "bloqueados": 53,
-  "en_development": 27,
+  "en_development": 29,
   "sin_dev": 1,
   "modulos": [
    {
@@ -35,7 +35,7 @@
   "otros": [
    {
     "nombre": "Sin proyecto",
-    "n": 37
+    "n": 39
    },
    {
     "nombre": "Seguridad",
@@ -63,11 +63,11 @@
   {
    "nombre": "Facundo Martín",
    "ini": "FM",
-   "total": 42,
-   "todo": 40,
+   "total": 44,
+   "todo": 42,
    "en_curso": 2,
    "en_development": 0,
-   "bugs": 0,
+   "bugs": 2,
    "revision": 0,
    "prs": 2,
    "borradores": 7,
@@ -133,6 +133,18 @@
      "madre": "AS-448",
      "tickets": [
       "AS-450"
+     ]
+    },
+    {
+     "madre": "PMC-358",
+     "tickets": [
+      "PMC-733"
+     ]
+    },
+    {
+     "madre": "PMC-404",
+     "tickets": [
+      "PMC-3952"
      ]
     },
     {
@@ -203,10 +215,10 @@
   {
    "nombre": "Matías Gummá",
    "ini": "MG",
-   "total": 25,
-   "todo": 25,
+   "total": 26,
+   "todo": 26,
    "en_curso": 0,
-   "en_development": 45,
+   "en_development": 48,
    "bugs": 0,
    "revision": 102,
    "prs": 0,
@@ -247,6 +259,7 @@
      "madre": null,
      "tickets": [
       "AS-601",
+      "AS-681",
       "PMC-1423",
       "PMC-1430",
       "PMC-1443",
@@ -267,11 +280,11 @@
   {
    "nombre": "Matías Martín",
    "ini": "MM",
-   "total": 27,
-   "todo": 23,
-   "en_curso": 4,
+   "total": 25,
+   "todo": 16,
+   "en_curso": 9,
    "en_development": 0,
-   "bugs": 11,
+   "bugs": 9,
    "revision": 0,
    "prs": 8,
    "borradores": 6,
@@ -316,21 +329,9 @@
      ]
     },
     {
-     "madre": "PMC-358",
-     "tickets": [
-      "PMC-733"
-     ]
-    },
-    {
      "madre": "PMC-3802",
      "tickets": [
       "PMC-3826"
-     ]
-    },
-    {
-     "madre": "PMC-404",
-     "tickets": [
-      "PMC-3952"
      ]
     },
     {
@@ -373,12 +374,12 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 25,
-   "todo": 2,
+   "total": 27,
+   "todo": 4,
    "en_curso": 23,
    "en_development": 0,
    "bugs": 20,
-   "revision": 16,
+   "revision": 14,
    "prs": 16,
    "borradores": 0,
    "grupos": [
@@ -484,7 +485,9 @@
       "PMC-3562",
       "PMC-3959",
       "PMC-3968",
-      "PMC-3992"
+      "PMC-3992",
+      "PMC-5858",
+      "PMC-5859"
      ]
     }
    ]
@@ -558,10 +561,10 @@
  "prs": {
   "abiertos": 28,
   "borradores": 44,
-  "sin_revisar": 20,
+  "sin_revisar": 23,
   "con_comentarios": 4,
-  "aprobados": 4,
-  "pendientes_staging": 28,
+  "aprobados": 1,
+  "pendientes_staging": 29,
   "mergeados_7d": 1000,
   "mergeados_por_dia": [
    {
@@ -622,7 +625,7 @@
    },
    {
     "dia": "2026-12-20",
-    "n": 56
+    "n": 57
    }
   ],
   "a_staging_7d": 32
@@ -637,7 +640,7 @@
    "ini": "LM",
    "listo": 0,
    "en_qa": 29,
-   "por_entrar": 45,
+   "por_entrar": 48,
    "pendientes": 0,
    "bloqueados": 27
   }
