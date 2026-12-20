@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-20T03:54:43+00:00",
+ "actualizado": "2026-12-20T04:12:28+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 33,
+  "total": 34,
   "bloqueados": 53,
   "en_development": 14,
   "sin_dev": 1,
@@ -13,7 +13,7 @@
    },
    {
     "nombre": "Contable",
-    "n": 15
+    "n": 16
    },
    {
     "nombre": "Insumos",
@@ -46,11 +46,11 @@
     "n": 6
    },
    {
-    "nombre": "Backlog de bugs",
-    "n": 1
+    "nombre": "Actualizaciones",
+    "n": 2
    },
    {
-    "nombre": "Actualizaciones",
+    "nombre": "Backlog de bugs",
     "n": 1
    },
    {
@@ -69,7 +69,7 @@
    "en_development": 0,
    "bugs": 3,
    "revision": 0,
-   "prs": 0,
+   "prs": 1,
    "borradores": 7,
    "grupos": [
     {
@@ -318,11 +318,11 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 40,
-   "todo": 18,
+   "total": 42,
+   "todo": 20,
    "en_curso": 22,
    "en_development": 0,
-   "bugs": 27,
+   "bugs": 28,
    "revision": 3,
    "prs": 3,
    "borradores": 0,
@@ -346,17 +346,18 @@
      ]
     },
     {
+     "madre": "PMC-1677",
+     "tickets": [
+      "PMC-3893",
+      "PMC-3897",
+      "PMC-3904"
+     ]
+    },
+    {
      "madre": "AS-545",
      "tickets": [
       "AS-595",
       "AS-666"
-     ]
-    },
-    {
-     "madre": "PMC-1677",
-     "tickets": [
-      "PMC-3893",
-      "PMC-3904"
      ]
     },
     {
@@ -456,6 +457,7 @@
       "AS-676",
       "PMC-1360",
       "PMC-1399",
+      "PMC-2457",
       "PMC-2534",
       "PMC-3562",
       "PMC-3959",
@@ -525,9 +527,9 @@
   }
  ],
  "prs": {
-  "abiertos": 8,
+  "abiertos": 9,
   "borradores": 44,
-  "sin_revisar": 4,
+  "sin_revisar": 5,
   "con_comentarios": 3,
   "aprobados": 1,
   "pendientes_staging": 2,
@@ -597,14 +599,14 @@
   "a_staging_7d": 26
  },
  "qa_total": {
-  "listo": 218,
-  "en_qa": 27
+  "listo": 58,
+  "en_qa": 167
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 92,
+   "listo": 44,
    "en_qa": 26,
    "por_entrar": 23,
    "pendientes": 0,
