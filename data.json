@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-20T21:44:41+00:00",
+ "actualizado": "2026-12-20T21:54:23+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 34,
+  "total": 33,
   "bloqueados": 53,
-  "en_development": 19,
+  "en_development": 21,
   "sin_dev": 1,
   "modulos": [
    {
@@ -13,7 +13,7 @@
    },
    {
     "nombre": "Contable",
-    "n": 20
+    "n": 19
    },
    {
     "nombre": "Insumos",
@@ -214,9 +214,9 @@
    "total": 24,
    "todo": 24,
    "en_curso": 0,
-   "en_development": 34,
+   "en_development": 37,
    "bugs": 0,
-   "revision": 106,
+   "revision": 103,
    "prs": 0,
    "borradores": 0,
    "grupos": [
@@ -280,7 +280,7 @@
    "en_development": 0,
    "bugs": 5,
    "revision": 0,
-   "prs": 12,
+   "prs": 9,
    "borradores": 6,
    "grupos": [
     {
@@ -335,12 +335,12 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 26,
-   "todo": 2,
+   "total": 25,
+   "todo": 1,
    "en_curso": 24,
    "en_development": 0,
-   "bugs": 23,
-   "revision": 11,
+   "bugs": 22,
+   "revision": 12,
    "prs": 11,
    "borradores": 0,
    "grupos": [
@@ -365,13 +365,6 @@
      "tickets": [
       "PMC-3893",
       "PMC-3904"
-     ]
-    },
-    {
-     "madre": "PMC-436",
-     "tickets": [
-      "PMC-3994",
-      "PMC-3996"
      ]
     },
     {
@@ -438,6 +431,12 @@
      "madre": "PMC-416",
      "tickets": [
       "PMC-1230"
+     ]
+    },
+    {
+     "madre": "PMC-436",
+     "tickets": [
+      "PMC-3996"
      ]
     },
     {
@@ -516,12 +515,12 @@
   }
  ],
  "prs": {
-  "abiertos": 27,
+  "abiertos": 24,
   "borradores": 44,
-  "sin_revisar": 16,
-  "con_comentarios": 9,
-  "aprobados": 2,
-  "pendientes_staging": 12,
+  "sin_revisar": 12,
+  "con_comentarios": 8,
+  "aprobados": 4,
+  "pendientes_staging": 15,
   "mergeados_7d": 1000,
   "mergeados_por_dia": [
    {
@@ -582,7 +581,7 @@
    },
    {
     "dia": "2026-12-20",
-    "n": 113
+    "n": 116
    }
   ],
   "a_staging_7d": 34
@@ -597,7 +596,7 @@
    "ini": "LM",
    "listo": 6,
    "en_qa": 30,
-   "por_entrar": 34,
+   "por_entrar": 37,
    "pendientes": 0,
    "bloqueados": 27
   }
