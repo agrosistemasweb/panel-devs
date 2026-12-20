@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-20T20:39:26+00:00",
+ "actualizado": "2026-12-20T20:46:06+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 36,
+  "total": 33,
   "bloqueados": 53,
   "en_development": 18,
   "sin_dev": 1,
@@ -13,7 +13,7 @@
    },
    {
     "nombre": "Contable",
-    "n": 22
+    "n": 19
    },
    {
     "nombre": "Insumos",
@@ -39,7 +39,7 @@
    },
    {
     "nombre": "Seguridad",
-    "n": 15
+    "n": 12
    },
    {
     "nombre": "Generales Agrosys",
@@ -209,10 +209,10 @@
   {
    "nombre": "Matías Gummá",
    "ini": "MG",
-   "total": 26,
-   "todo": 26,
+   "total": 24,
+   "todo": 24,
    "en_curso": 0,
-   "en_development": 32,
+   "en_development": 34,
    "bugs": 0,
    "revision": 100,
    "prs": 0,
@@ -264,9 +264,7 @@
       "PMC-2268",
       "PMC-2270",
       "PMC-2276",
-      "PMC-2289",
-      "PMC-3642",
-      "PMC-3991"
+      "PMC-3642"
      ]
     }
    ]
@@ -348,13 +346,13 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 28,
-   "todo": 6,
-   "en_curso": 22,
+   "total": 24,
+   "todo": 0,
+   "en_curso": 24,
    "en_development": 0,
-   "bugs": 24,
-   "revision": 11,
-   "prs": 13,
+   "bugs": 21,
+   "revision": 15,
+   "prs": 17,
    "borradores": 0,
    "grupos": [
     {
@@ -367,14 +365,6 @@
      ]
     },
     {
-     "madre": "PMC-1677",
-     "tickets": [
-      "PMC-3893",
-      "PMC-3897",
-      "PMC-3904"
-     ]
-    },
-    {
      "madre": "AS-545",
      "tickets": [
       "AS-595",
@@ -382,15 +372,16 @@
      ]
     },
     {
-     "madre": "PMC-1356",
+     "madre": "PMC-1677",
      "tickets": [
-      "PMC-2068"
+      "PMC-3893",
+      "PMC-3904"
      ]
     },
     {
-     "madre": "PMC-1712",
+     "madre": "PMC-1356",
      "tickets": [
-      "PMC-2620"
+      "PMC-2068"
      ]
     },
     {
@@ -442,12 +433,6 @@
      ]
     },
     {
-     "madre": "PMC-388",
-     "tickets": [
-      "PMC-3635"
-     ]
-    },
-    {
      "madre": "PMC-402",
      "tickets": [
       "PMC-1195"
@@ -470,7 +455,6 @@
      "tickets": [
       "PMC-1399",
       "PMC-3562",
-      "PMC-3963",
       "PMC-3968",
       "PMC-3992"
      ]
@@ -535,9 +519,9 @@
   }
  ],
  "prs": {
-  "abiertos": 24,
+  "abiertos": 28,
   "borradores": 44,
-  "sin_revisar": 14,
+  "sin_revisar": 18,
   "con_comentarios": 8,
   "aprobados": 2,
   "pendientes_staging": 16,
@@ -616,7 +600,7 @@
    "ini": "LM",
    "listo": 16,
    "en_qa": 30,
-   "por_entrar": 32,
+   "por_entrar": 34,
    "pendientes": 0,
    "bloqueados": 27
   }
