@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T17:13:45+00:00",
+ "actualizado": "2026-12-20T17:27:47+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 35,
@@ -39,7 +39,7 @@
    },
    {
     "nombre": "Seguridad",
-    "n": 16
+    "n": 14
    },
    {
     "nombre": "Generales Agrosys",
@@ -69,7 +69,7 @@
    "en_development": 0,
    "bugs": 2,
    "revision": 0,
-   "prs": 5,
+   "prs": 4,
    "borradores": 7,
    "grupos": [
     {
@@ -218,7 +218,7 @@
    "total": 26,
    "todo": 26,
    "en_curso": 0,
-   "en_development": 56,
+   "en_development": 58,
    "bugs": 0,
    "revision": 103,
    "prs": 0,
@@ -369,8 +369,8 @@
    "en_curso": 22,
    "en_development": 0,
    "bugs": 20,
-   "revision": 15,
-   "prs": 17,
+   "revision": 13,
+   "prs": 13,
    "borradores": 0,
    "grupos": [
     {
@@ -476,13 +476,13 @@
   {
    "nombre": "Tiago Roccatagliata",
    "ini": "TR",
-   "total": 24,
+   "total": 22,
    "todo": 2,
-   "en_curso": 22,
+   "en_curso": 20,
    "en_development": 0,
    "bugs": 3,
-   "revision": 1,
-   "prs": 4,
+   "revision": 3,
+   "prs": 5,
    "borradores": 16,
    "grupos": [
     {
@@ -524,21 +524,19 @@
      "tickets": [
       "PMC-162",
       "PMC-2244",
-      "PMC-2249",
-      "PMC-2264",
-      "PMC-2272"
+      "PMC-2264"
      ]
     }
    ]
   }
  ],
  "prs": {
-  "abiertos": 35,
+  "abiertos": 31,
   "borradores": 44,
-  "sin_revisar": 26,
+  "sin_revisar": 24,
   "con_comentarios": 6,
-  "aprobados": 3,
-  "pendientes_staging": 42,
+  "aprobados": 1,
+  "pendientes_staging": 46,
   "mergeados_7d": 1000,
   "mergeados_por_dia": [
    {
@@ -599,7 +597,7 @@
    },
    {
     "dia": "2026-12-20",
-    "n": 70
+    "n": 74
    }
   ],
   "a_staging_7d": 32
@@ -614,7 +612,7 @@
    "ini": "LM",
    "listo": 0,
    "en_qa": 29,
-   "por_entrar": 56,
+   "por_entrar": 58,
    "pendientes": 0,
    "bloqueados": 27
   }
