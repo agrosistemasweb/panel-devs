@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-20T15:09:52+00:00",
+ "actualizado": "2026-12-20T15:16:30+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 42,
+  "total": 41,
   "bloqueados": 53,
-  "en_development": 23,
+  "en_development": 26,
   "sin_dev": 1,
   "modulos": [
    {
@@ -17,7 +17,7 @@
    },
    {
     "nombre": "Insumos",
-    "n": 9
+    "n": 8
    },
    {
     "nombre": "Fletes",
@@ -39,7 +39,7 @@
    },
    {
     "nombre": "Seguridad",
-    "n": 21
+    "n": 18
    },
    {
     "nombre": "Generales Agrosys",
@@ -67,8 +67,8 @@
   {
    "nombre": "Facundo Martín",
    "ini": "FM",
-   "total": 36,
-   "todo": 34,
+   "total": 37,
+   "todo": 35,
    "en_curso": 2,
    "en_development": 0,
    "bugs": 3,
@@ -96,7 +96,8 @@
       "AS-614",
       "AS-617",
       "AS-619",
-      "AS-624"
+      "AS-624",
+      "AS-679"
      ]
     },
     {
@@ -219,7 +220,7 @@
    "total": 25,
    "todo": 25,
    "en_curso": 0,
-   "en_development": 36,
+   "en_development": 40,
    "bugs": 0,
    "revision": 97,
    "prs": 0,
@@ -338,11 +339,11 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 48,
-   "todo": 26,
+   "total": 44,
+   "todo": 22,
    "en_curso": 22,
    "en_development": 0,
-   "bugs": 34,
+   "bugs": 33,
    "revision": 9,
    "prs": 9,
    "borradores": 0,
@@ -391,12 +392,6 @@
      "tickets": [
       "PMC-3480",
       "PMC-3491"
-     ]
-    },
-    {
-     "madre": "PMC-1348",
-     "tickets": [
-      "PMC-1547"
      ]
     },
     {
@@ -508,9 +503,6 @@
       "PMC-2457",
       "PMC-3562",
       "PMC-3959",
-      "PMC-3960",
-      "PMC-3962",
-      "PMC-3963",
       "PMC-3968",
       "PMC-3992"
      ]
@@ -587,10 +579,10 @@
  "prs": {
   "abiertos": 15,
   "borradores": 44,
-  "sin_revisar": 11,
-  "con_comentarios": 3,
+  "sin_revisar": 10,
+  "con_comentarios": 4,
   "aprobados": 1,
-  "pendientes_staging": 15,
+  "pendientes_staging": 19,
   "mergeados_7d": 1000,
   "mergeados_por_dia": [
    {
@@ -651,14 +643,14 @@
    },
    {
     "dia": "2026-12-20",
-    "n": 43
+    "n": 47
    }
   ],
   "a_staging_7d": 32
  },
  "qa_total": {
-  "listo": 13,
-  "en_qa": 30
+  "listo": 0,
+  "en_qa": 43
  },
  "qa": [
   {
@@ -666,7 +658,7 @@
    "ini": "LM",
    "listo": 0,
    "en_qa": 29,
-   "por_entrar": 36,
+   "por_entrar": 40,
    "pendientes": 0,
    "bloqueados": 27
   }
