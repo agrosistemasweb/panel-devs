@@ -1,15 +1,15 @@
 {
- "actualizado": "2026-12-20T05:17:20+00:00",
+ "actualizado": "2026-12-20T05:25:34+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 52,
+  "total": 53,
   "bloqueados": 53,
   "en_development": 14,
   "sin_dev": 1,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 6
+    "n": 7
    },
    {
     "nombre": "Contable",
@@ -357,11 +357,11 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 62,
-   "todo": 40,
+   "total": 63,
+   "todo": 41,
    "en_curso": 22,
    "en_development": 0,
-   "bugs": 44,
+   "bugs": 45,
    "revision": 3,
    "prs": 3,
    "borradores": 0,
@@ -503,6 +503,12 @@
      "madre": "PMC-2521",
      "tickets": [
       "PMC-3440"
+     ]
+    },
+    {
+     "madre": "PMC-2557",
+     "tickets": [
+      "PMC-3480"
      ]
     },
     {
@@ -736,7 +742,7 @@
  },
  "qa_total": {
   "listo": 2,
-  "en_qa": 43
+  "en_qa": 36
  },
  "qa": [
   {
