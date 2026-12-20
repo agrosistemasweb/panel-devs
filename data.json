@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T17:37:15+00:00",
+ "actualizado": "2026-12-20T17:45:25+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 35,
@@ -69,7 +69,7 @@
    "en_development": 0,
    "bugs": 2,
    "revision": 0,
-   "prs": 5,
+   "prs": 4,
    "borradores": 7,
    "grupos": [
     {
@@ -531,12 +531,12 @@
   }
  ],
  "prs": {
-  "abiertos": 32,
+  "abiertos": 31,
   "borradores": 44,
-  "sin_revisar": 25,
+  "sin_revisar": 24,
   "con_comentarios": 6,
   "aprobados": 1,
-  "pendientes_staging": 46,
+  "pendientes_staging": 47,
   "mergeados_7d": 1000,
   "mergeados_por_dia": [
    {
@@ -597,7 +597,7 @@
    },
    {
     "dia": "2026-12-20",
-    "n": 74
+    "n": 75
    }
   ],
   "a_staging_7d": 32
