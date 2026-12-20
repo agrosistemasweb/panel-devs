@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-20T20:46:06+00:00",
+ "actualizado": "2026-12-20T20:55:16+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 33,
+  "total": 34,
   "bloqueados": 53,
   "en_development": 18,
   "sin_dev": 1,
@@ -13,7 +13,7 @@
    },
    {
     "nombre": "Contable",
-    "n": 19
+    "n": 20
    },
    {
     "nombre": "Insumos",
@@ -69,7 +69,7 @@
    "en_development": 0,
    "bugs": 2,
    "revision": 0,
-   "prs": 2,
+   "prs": 0,
    "borradores": 7,
    "grupos": [
     {
@@ -273,12 +273,12 @@
    "nombre": "Matías Martín",
    "ini": "MM",
    "total": 15,
-   "todo": 8,
-   "en_curso": 7,
+   "todo": 9,
+   "en_curso": 6,
    "en_development": 0,
    "bugs": 6,
    "revision": 0,
-   "prs": 6,
+   "prs": 7,
    "borradores": 6,
    "grupos": [
     {
@@ -351,7 +351,7 @@
    "en_curso": 24,
    "en_development": 0,
    "bugs": 21,
-   "revision": 15,
+   "revision": 16,
    "prs": 17,
    "borradores": 0,
    "grupos": [
@@ -464,11 +464,11 @@
   {
    "nombre": "Tiago Roccatagliata",
    "ini": "TR",
-   "total": 22,
-   "todo": 1,
+   "total": 23,
+   "todo": 2,
    "en_curso": 21,
    "en_development": 0,
-   "bugs": 3,
+   "bugs": 4,
    "revision": 1,
    "prs": 3,
    "borradores": 16,
@@ -502,6 +502,12 @@
      ]
     },
     {
+     "madre": "PMC-416",
+     "tickets": [
+      "PMC-1236"
+     ]
+    },
+    {
      "madre": "PMC-99",
      "tickets": [
       "PMC-232"
@@ -519,12 +525,12 @@
   }
  ],
  "prs": {
-  "abiertos": 28,
+  "abiertos": 27,
   "borradores": 44,
-  "sin_revisar": 18,
+  "sin_revisar": 17,
   "con_comentarios": 8,
   "aprobados": 2,
-  "pendientes_staging": 16,
+  "pendientes_staging": 2,
   "mergeados_7d": 1000,
   "mergeados_por_dia": [
    {
@@ -585,20 +591,20 @@
    },
    {
     "dia": "2026-12-20",
-    "n": 100
+    "n": 103
    }
   ],
-  "a_staging_7d": 33
+  "a_staging_7d": 34
  },
  "qa_total": {
-  "listo": 26,
-  "en_qa": 31
+  "listo": 1,
+  "en_qa": 49
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 16,
+   "listo": 1,
    "en_qa": 30,
    "por_entrar": 34,
    "pendientes": 0,
