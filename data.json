@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-21T17:16:28+00:00",
+ "actualizado": "2026-12-21T17:25:03+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 26,
+  "total": 25,
   "bloqueados": 46,
   "en_development": 25,
   "sin_dev": 3,
@@ -13,11 +13,11 @@
    },
    {
     "nombre": "Contable",
-    "n": 16
+    "n": 14
    },
    {
     "nombre": "Insumos",
-    "n": 4
+    "n": 5
    },
    {
     "nombre": "Fletes",
@@ -165,7 +165,7 @@
    "en_curso": 0,
    "en_development": 40,
    "bugs": 0,
-   "revision": 148,
+   "revision": 147,
    "prs": 0,
    "borradores": 0,
    "grupos": [
@@ -219,11 +219,11 @@
   {
    "nombre": "Matías Martín",
    "ini": "MM",
-   "total": 13,
-   "todo": 13,
+   "total": 11,
+   "todo": 11,
    "en_curso": 0,
    "en_development": 0,
-   "bugs": 5,
+   "bugs": 3,
    "revision": 0,
    "prs": 4,
    "borradores": 6,
@@ -247,12 +247,6 @@
      ]
     },
     {
-     "madre": "PMC-334",
-     "tickets": [
-      "PMC-2585"
-     ]
-    },
-    {
      "madre": "PMC-3588",
      "tickets": [
       "PMC-5863"
@@ -262,12 +256,6 @@
      "madre": "PMC-420",
      "tickets": [
       "PMC-1225"
-     ]
-    },
-    {
-     "madre": "PMC-444",
-     "tickets": [
-      "PMC-3593"
      ]
     },
     {
@@ -286,11 +274,11 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 22,
-   "todo": 0,
+   "total": 23,
+   "todo": 1,
    "en_curso": 22,
    "en_development": 0,
-   "bugs": 19,
+   "bugs": 20,
    "revision": 0,
    "prs": 18,
    "borradores": 0,
@@ -323,6 +311,12 @@
      "tickets": [
       "PMC-5882",
       "PMC-5893"
+     ]
+    },
+    {
+     "madre": "PMC-1359",
+     "tickets": [
+      "PMC-2043"
      ]
     },
     {
@@ -393,8 +387,8 @@
    "en_development": 0,
    "bugs": 0,
    "revision": 0,
-   "prs": 2,
-   "borradores": 14,
+   "prs": 3,
+   "borradores": 0,
    "grupos": [
     {
      "madre": "PMC-3853",
@@ -413,9 +407,9 @@
   }
  ],
  "prs": {
-  "abiertos": 31,
-  "borradores": 41,
-  "sin_revisar": 22,
+  "abiertos": 32,
+  "borradores": 27,
+  "sin_revisar": 23,
   "con_comentarios": 7,
   "aprobados": 2,
   "pendientes_staging": 19,
@@ -486,14 +480,14 @@
  },
  "qa_total": {
   "listo": 28,
-  "en_qa": 4
+  "en_qa": 1
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
    "listo": 28,
-   "en_qa": 3,
+   "en_qa": 0,
    "por_entrar": 40,
    "pendientes": 0,
    "bloqueados": 21
