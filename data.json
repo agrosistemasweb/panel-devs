@@ -1,15 +1,15 @@
 {
- "actualizado": "2026-12-21T20:11:45+00:00",
+ "actualizado": "2026-12-21T20:18:59+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 26,
+  "total": 25,
   "bloqueados": 45,
   "en_development": 19,
   "sin_dev": 3,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 3
+    "n": 2
    },
    {
     "nombre": "Contable",
@@ -34,12 +34,12 @@
   ],
   "otros": [
    {
-    "nombre": "Seguridad",
+    "nombre": "Sin proyecto",
     "n": 12
    },
    {
-    "nombre": "Sin proyecto",
-    "n": 11
+    "nombre": "Seguridad",
+    "n": 12
    },
    {
     "nombre": "Generales Agrosys",
@@ -146,7 +146,7 @@
    "en_curso": 0,
    "en_development": 34,
    "bugs": 0,
-   "revision": 140,
+   "revision": 142,
    "prs": 0,
    "borradores": 0,
    "grupos": [
@@ -207,7 +207,7 @@
    "en_development": 0,
    "bugs": 3,
    "revision": 0,
-   "prs": 7,
+   "prs": 5,
    "borradores": 6,
    "grupos": [
     {
@@ -250,12 +250,12 @@
    "nombre": "Pablo Muller",
    "ini": "PM",
    "total": 24,
-   "todo": 3,
-   "en_curso": 21,
+   "todo": 2,
+   "en_curso": 22,
    "en_development": 0,
-   "bugs": 21,
-   "revision": 2,
-   "prs": 18,
+   "bugs": 20,
+   "revision": 1,
+   "prs": 19,
    "borradores": 0,
    "grupos": [
     {
@@ -265,14 +265,6 @@
       "PMC-942",
       "PMC-943",
       "PMC-953"
-     ]
-    },
-    {
-     "madre": "PMC-1774",
-     "tickets": [
-      "PMC-5904",
-      "PMC-5905",
-      "PMC-5909"
      ]
     },
     {
@@ -287,6 +279,13 @@
      "tickets": [
       "PMC-3893",
       "PMC-3904"
+     ]
+    },
+    {
+     "madre": "PMC-1774",
+     "tickets": [
+      "PMC-5905",
+      "PMC-5909"
      ]
     },
     {
@@ -349,7 +348,8 @@
       "PMC-1399",
       "PMC-162",
       "PMC-3968",
-      "PMC-3992"
+      "PMC-3992",
+      "PMC-5910"
      ]
     }
    ]
@@ -382,11 +382,11 @@
   }
  ],
  "prs": {
-  "abiertos": 46,
+  "abiertos": 45,
   "borradores": 15,
   "sin_revisar": 34,
   "con_comentarios": 7,
-  "aprobados": 5,
+  "aprobados": 4,
   "pendientes_staging": 17,
   "mergeados_7d": 1000,
   "mergeados_por_dia": [
@@ -461,7 +461,7 @@
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 55,
+   "listo": 59,
    "en_qa": 0,
    "por_entrar": 34,
    "pendientes": 0,
