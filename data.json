@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T11:54:46+00:00",
+ "actualizado": "2026-12-21T12:16:23+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 36,
@@ -35,7 +35,7 @@
   "otros": [
    {
     "nombre": "Sin proyecto",
-    "n": 18
+    "n": 17
    },
    {
     "nombre": "Seguridad",
@@ -166,8 +166,8 @@
   {
    "nombre": "Ignacio Martín",
    "ini": "IM",
-   "total": 13,
-   "todo": 12,
+   "total": 12,
+   "todo": 11,
    "en_curso": 1,
    "en_development": 0,
    "bugs": 2,
@@ -206,7 +206,6 @@
      "madre": null,
      "tickets": [
       "AS-428",
-      "AS-543",
       "AS-671",
       "AS-684",
       "PMC-3941",
@@ -221,10 +220,10 @@
    "total": 27,
    "todo": 27,
    "en_curso": 0,
-   "en_development": 27,
+   "en_development": 28,
    "bugs": 0,
    "revision": 114,
-   "prs": 1,
+   "prs": 2,
    "borradores": 0,
    "grupos": [
     {
@@ -513,8 +512,8 @@
   {
    "nombre": "Tiago Roccatagliata",
    "ini": "TR",
-   "total": 3,
-   "todo": 2,
+   "total": 2,
+   "todo": 1,
    "en_curso": 1,
    "en_development": 0,
    "bugs": 0,
@@ -531,20 +530,19 @@
     {
      "madre": null,
      "tickets": [
-      "AS-685",
-      "PMC-5865"
+      "AS-685"
      ]
     }
    ]
   }
  ],
  "prs": {
-  "abiertos": 18,
+  "abiertos": 19,
   "borradores": 42,
-  "sin_revisar": 11,
+  "sin_revisar": 12,
   "con_comentarios": 6,
   "aprobados": 1,
-  "pendientes_staging": 0,
+  "pendientes_staging": 1,
   "mergeados_7d": 1000,
   "mergeados_por_dia": [
    {
@@ -605,13 +603,13 @@
    },
    {
     "dia": "2026-12-21",
-    "n": 8
+    "n": 9
    }
   ],
   "a_staging_7d": 40
  },
  "qa_total": {
-  "listo": 9,
+  "listo": 8,
   "en_qa": 31
  },
  "qa": [
@@ -620,7 +618,7 @@
    "ini": "LM",
    "listo": 3,
    "en_qa": 30,
-   "por_entrar": 27,
+   "por_entrar": 28,
    "pendientes": 0,
    "bloqueados": 27
   }
