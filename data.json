@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-21T16:26:59+00:00",
+ "actualizado": "2026-12-21T16:36:56+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 31,
-  "bloqueados": 50,
+  "bloqueados": 49,
   "en_development": 23,
   "sin_dev": 3,
   "modulos": [
@@ -495,10 +495,10 @@
    },
    {
     "dia": "2026-12-21",
-    "n": 47
+    "n": 48
    }
   ],
-  "a_staging_7d": 41
+  "a_staging_7d": 42
  },
  "qa_total": {
   "listo": 29,
@@ -512,7 +512,7 @@
    "en_qa": 4,
    "por_entrar": 40,
    "pendientes": 0,
-   "bloqueados": 24
+   "bloqueados": 23
   }
  ],
  "fuera": [
