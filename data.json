@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T21:44:34+00:00",
+ "actualizado": "2026-12-21T21:54:43+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 26,
@@ -69,7 +69,7 @@
    "en_development": 0,
    "bugs": 4,
    "revision": 0,
-   "prs": 9,
+   "prs": 5,
    "borradores": 9,
    "grupos": [
     {
@@ -154,9 +154,9 @@
    "total": 26,
    "todo": 26,
    "en_curso": 0,
-   "en_development": 45,
+   "en_development": 47,
    "bugs": 0,
-   "revision": 143,
+   "revision": 141,
    "prs": 0,
    "borradores": 0,
    "grupos": [
@@ -260,12 +260,12 @@
    "nombre": "Pablo Muller",
    "ini": "PM",
    "total": 24,
-   "todo": 2,
-   "en_curso": 22,
+   "todo": 1,
+   "en_curso": 23,
    "en_development": 0,
    "bugs": 19,
    "revision": 0,
-   "prs": 13,
+   "prs": 12,
    "borradores": 0,
    "grupos": [
     {
@@ -392,12 +392,12 @@
   }
  ],
  "prs": {
-  "abiertos": 43,
+  "abiertos": 38,
   "borradores": 15,
-  "sin_revisar": 28,
+  "sin_revisar": 24,
   "con_comentarios": 9,
-  "aprobados": 6,
-  "pendientes_staging": 16,
+  "aprobados": 5,
+  "pendientes_staging": 20,
   "mergeados_7d": 1000,
   "mergeados_por_dia": [
    {
@@ -458,7 +458,7 @@
    },
    {
     "dia": "2026-12-21",
-    "n": 89
+    "n": 93
    }
   ],
   "a_staging_7d": 45
@@ -473,7 +473,7 @@
    "ini": "LM",
    "listo": 42,
    "en_qa": 0,
-   "por_entrar": 45,
+   "por_entrar": 47,
    "pendientes": 0,
    "bloqueados": 20
   }
