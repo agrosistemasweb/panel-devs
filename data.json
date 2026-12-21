@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-21T03:29:59+00:00",
+ "actualizado": "2026-12-21T03:38:38+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 33,
+  "total": 35,
   "bloqueados": 53,
   "en_development": 14,
   "sin_dev": 1,
@@ -13,11 +13,11 @@
    },
    {
     "nombre": "Contable",
-    "n": 19
+    "n": 20
    },
    {
     "nombre": "Insumos",
-    "n": 6
+    "n": 7
    },
    {
     "nombre": "Fletes",
@@ -47,7 +47,7 @@
    },
    {
     "nombre": "Backlog de bugs",
-    "n": 1
+    "n": 2
    },
    {
     "nombre": "Actualizaciones",
@@ -216,8 +216,8 @@
   {
    "nombre": "Matías Gummá",
    "ini": "MG",
-   "total": 26,
-   "todo": 26,
+   "total": 27,
+   "todo": 27,
    "en_curso": 0,
    "en_development": 27,
    "bugs": 0,
@@ -278,7 +278,8 @@
       "PMC-2268",
       "PMC-2270",
       "PMC-2276",
-      "PMC-3642"
+      "PMC-3642",
+      "PMC-4258"
      ]
     }
    ]
@@ -357,11 +358,11 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 32,
-   "todo": 6,
+   "total": 34,
+   "todo": 8,
    "en_curso": 26,
    "en_development": 0,
-   "bugs": 25,
+   "bugs": 27,
    "revision": 8,
    "prs": 10,
    "borradores": 0,
@@ -393,6 +394,18 @@
      "madre": "PMC-1356",
      "tickets": [
       "PMC-2068"
+     ]
+    },
+    {
+     "madre": "PMC-1402",
+     "tickets": [
+      "PMC-2597"
+     ]
+    },
+    {
+     "madre": "PMC-1712",
+     "tickets": [
+      "PMC-2620"
      ]
     },
     {
@@ -596,15 +609,15 @@
   "a_staging_7d": 37
  },
  "qa_total": {
-  "listo": 3,
-  "en_qa": 37
+  "listo": 4,
+  "en_qa": 32
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
    "listo": 3,
-   "en_qa": 30,
+   "en_qa": 31,
    "por_entrar": 27,
    "pendientes": 0,
    "bloqueados": 27
