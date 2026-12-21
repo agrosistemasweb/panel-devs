@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-21T11:17:14+00:00",
+ "actualizado": "2026-12-21T11:25:28+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 35,
+  "total": 36,
   "bloqueados": 53,
   "en_development": 14,
   "sin_dev": 1,
@@ -13,7 +13,7 @@
    },
    {
     "nombre": "Contable",
-    "n": 20
+    "n": 21
    },
    {
     "nombre": "Insumos",
@@ -166,11 +166,11 @@
   {
    "nombre": "Ignacio Martín",
    "ini": "IM",
-   "total": 12,
-   "todo": 11,
+   "total": 13,
+   "todo": 12,
    "en_curso": 1,
    "en_development": 0,
-   "bugs": 1,
+   "bugs": 2,
    "revision": 0,
    "prs": 0,
    "borradores": 15,
@@ -194,6 +194,12 @@
      "madre": "AS-254",
      "tickets": [
       "AS-353"
+     ]
+    },
+    {
+     "madre": "PMC-438",
+     "tickets": [
+      "PMC-3627"
      ]
     },
     {
