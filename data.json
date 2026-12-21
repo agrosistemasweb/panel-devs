@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T21:36:37+00:00",
+ "actualizado": "2026-12-21T21:44:34+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 26,
@@ -47,7 +47,7 @@
    },
    {
     "nombre": "Backlog de bugs",
-    "n": 3
+    "n": 4
    },
    {
     "nombre": "Actualizaciones",
@@ -69,7 +69,7 @@
    "en_development": 0,
    "bugs": 4,
    "revision": 0,
-   "prs": 8,
+   "prs": 9,
    "borradores": 9,
    "grupos": [
     {
@@ -259,8 +259,8 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 23,
-   "todo": 1,
+   "total": 24,
+   "todo": 2,
    "en_curso": 22,
    "en_development": 0,
    "bugs": 19,
@@ -358,7 +358,8 @@
       "PMC-162",
       "PMC-3968",
       "PMC-3992",
-      "PMC-5912"
+      "PMC-5912",
+      "PMC-5913"
      ]
     }
    ]
@@ -391,12 +392,12 @@
   }
  ],
  "prs": {
-  "abiertos": 42,
+  "abiertos": 43,
   "borradores": 15,
-  "sin_revisar": 29,
+  "sin_revisar": 28,
   "con_comentarios": 9,
-  "aprobados": 4,
-  "pendientes_staging": 15,
+  "aprobados": 6,
+  "pendientes_staging": 16,
   "mergeados_7d": 1000,
   "mergeados_por_dia": [
    {
@@ -457,7 +458,7 @@
    },
    {
     "dia": "2026-12-21",
-    "n": 88
+    "n": 89
    }
   ],
   "a_staging_7d": 45
