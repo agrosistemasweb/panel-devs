@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T02:55:04+00:00",
+ "actualizado": "2026-12-21T03:15:38+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 31,
@@ -39,7 +39,7 @@
    },
    {
     "nombre": "Seguridad",
-    "n": 10
+    "n": 12
    },
    {
     "nombre": "Generales Agrosys",
@@ -162,8 +162,8 @@
   {
    "nombre": "Ignacio Martín",
    "ini": "IM",
-   "total": 11,
-   "todo": 10,
+   "total": 12,
+   "todo": 11,
    "en_curso": 1,
    "en_development": 0,
    "bugs": 1,
@@ -198,6 +198,7 @@
       "AS-428",
       "AS-543",
       "AS-671",
+      "AS-684",
       "PMC-3941",
       "PMC-458"
      ]
@@ -270,8 +271,8 @@
   {
    "nombre": "Matías Martín",
    "ini": "MM",
-   "total": 12,
-   "todo": 9,
+   "total": 13,
+   "todo": 10,
    "en_curso": 3,
    "en_development": 0,
    "bugs": 5,
@@ -318,6 +319,7 @@
     {
      "madre": null,
      "tickets": [
+      "AS-686",
       "PMC-1883",
       "PMC-3682",
       "PMC-3706",
@@ -331,8 +333,8 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 26,
-   "todo": 0,
+   "total": 28,
+   "todo": 2,
    "en_curso": 26,
    "en_development": 0,
    "bugs": 23,
@@ -446,6 +448,8 @@
      "tickets": [
       "PMC-1399",
       "PMC-162",
+      "PMC-2244",
+      "PMC-2272",
       "PMC-3562",
       "PMC-3968",
       "PMC-3992"
@@ -456,8 +460,8 @@
   {
    "nombre": "Tiago Roccatagliata",
    "ini": "TR",
-   "total": 2,
-   "todo": 1,
+   "total": 3,
+   "todo": 2,
    "en_curso": 1,
    "en_development": 0,
    "bugs": 0,
@@ -474,6 +478,7 @@
     {
      "madre": null,
      "tickets": [
+      "AS-685",
       "PMC-5865"
      ]
     }
@@ -489,10 +494,6 @@
   "pendientes_staging": 0,
   "mergeados_7d": 1000,
   "mergeados_por_dia": [
-   {
-    "dia": "2026-12-06",
-    "n": 26
-   },
    {
     "dia": "2026-12-07",
     "n": 8
@@ -548,13 +549,17 @@
    {
     "dia": "2026-12-20",
     "n": 137
+   },
+   {
+    "dia": "2026-12-21",
+    "n": 0
    }
   ],
   "a_staging_7d": 37
  },
  "qa_total": {
   "listo": 2,
-  "en_qa": 65
+  "en_qa": 61
  },
  "qa": [
   {
