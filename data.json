@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T19:55:03+00:00",
+ "actualizado": "2026-12-21T20:11:45+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 26,
@@ -34,12 +34,12 @@
   ],
   "otros": [
    {
-    "nombre": "Sin proyecto",
+    "nombre": "Seguridad",
     "n": 12
    },
    {
-    "nombre": "Seguridad",
-    "n": 12
+    "nombre": "Sin proyecto",
+    "n": 11
    },
    {
     "nombre": "Generales Agrosys",
@@ -63,13 +63,13 @@
   {
    "nombre": "Facundo Martín",
    "ini": "FM",
-   "total": 14,
-   "todo": 12,
+   "total": 13,
+   "todo": 11,
    "en_curso": 2,
    "en_development": 0,
    "bugs": 2,
    "revision": 0,
-   "prs": 5,
+   "prs": 6,
    "borradores": 9,
    "grupos": [
     {
@@ -106,7 +106,6 @@
       "AS-482",
       "AS-514",
       "AS-562",
-      "AS-642",
       "AS-680",
       "PMC-3603"
      ]
@@ -122,8 +121,8 @@
    "en_development": 0,
    "bugs": 0,
    "revision": 0,
-   "prs": 3,
-   "borradores": 11,
+   "prs": 13,
+   "borradores": 0,
    "grupos": [
     {
      "madre": "AS-545",
@@ -145,9 +144,9 @@
    "total": 26,
    "todo": 26,
    "en_curso": 0,
-   "en_development": 33,
+   "en_development": 34,
    "bugs": 0,
-   "revision": 139,
+   "revision": 140,
    "prs": 0,
    "borradores": 0,
    "grupos": [
@@ -358,20 +357,19 @@
   {
    "nombre": "Tiago Roccatagliata",
    "ini": "TR",
-   "total": 3,
+   "total": 2,
    "todo": 1,
-   "en_curso": 2,
+   "en_curso": 1,
    "en_development": 0,
    "bugs": 0,
    "revision": 0,
-   "prs": 3,
+   "prs": 2,
    "borradores": 0,
    "grupos": [
     {
      "madre": "PMC-3853",
      "tickets": [
-      "PMC-3869",
-      "PMC-5891"
+      "PMC-3869"
      ]
     },
     {
@@ -384,12 +382,12 @@
   }
  ],
  "prs": {
-  "abiertos": 36,
-  "borradores": 26,
-  "sin_revisar": 26,
+  "abiertos": 46,
+  "borradores": 15,
+  "sin_revisar": 34,
   "con_comentarios": 7,
-  "aprobados": 3,
-  "pendientes_staging": 12,
+  "aprobados": 5,
+  "pendientes_staging": 17,
   "mergeados_7d": 1000,
   "mergeados_por_dia": [
    {
@@ -450,7 +448,7 @@
    },
    {
     "dia": "2026-12-21",
-    "n": 69
+    "n": 74
    }
   ],
   "a_staging_7d": 44
@@ -465,7 +463,7 @@
    "ini": "LM",
    "listo": 55,
    "en_qa": 0,
-   "por_entrar": 33,
+   "por_entrar": 34,
    "pendientes": 0,
    "bloqueados": 20
   }
