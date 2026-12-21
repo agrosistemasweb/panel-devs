@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T23:56:28+00:00",
+ "actualizado": "2026-12-21T00:33:30+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 31,
@@ -35,7 +35,7 @@
   "otros": [
    {
     "nombre": "Sin proyecto",
-    "n": 31
+    "n": 15
    },
    {
     "nombre": "Seguridad",
@@ -69,7 +69,7 @@
    "en_development": 0,
    "bugs": 2,
    "revision": 0,
-   "prs": 1,
+   "prs": 0,
    "borradores": 7,
    "grupos": [
     {
@@ -459,35 +459,19 @@
   {
    "nombre": "Tiago Roccatagliata",
    "ini": "TR",
-   "total": 18,
+   "total": 2,
    "todo": 1,
-   "en_curso": 17,
+   "en_curso": 1,
    "en_development": 0,
    "bugs": 0,
-   "revision": 0,
-   "prs": 2,
-   "borradores": 16,
+   "revision": 16,
+   "prs": 3,
+   "borradores": 15,
    "grupos": [
     {
      "madre": "PMC-3853",
      "tickets": [
-      "PMC-3854",
-      "PMC-3855",
-      "PMC-3856",
-      "PMC-3857",
-      "PMC-3858",
-      "PMC-3859",
-      "PMC-3860",
-      "PMC-3861",
-      "PMC-3862",
-      "PMC-3863",
-      "PMC-3864",
-      "PMC-3865",
-      "PMC-3866",
-      "PMC-3867",
-      "PMC-3868",
-      "PMC-3869",
-      "PMC-3942"
+      "PMC-3869"
      ]
     },
     {
@@ -501,11 +485,11 @@
  ],
  "prs": {
   "abiertos": 18,
-  "borradores": 44,
-  "sin_revisar": 12,
-  "con_comentarios": 5,
+  "borradores": 43,
+  "sin_revisar": 11,
+  "con_comentarios": 6,
   "aprobados": 1,
-  "pendientes_staging": 10,
+  "pendientes_staging": 13,
   "mergeados_7d": 1000,
   "mergeados_por_dia": [
    {
@@ -566,7 +550,7 @@
    },
    {
     "dia": "2026-12-20",
-    "n": 130
+    "n": 133
    }
   ],
   "a_staging_7d": 35
