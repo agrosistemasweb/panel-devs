@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-21T21:54:43+00:00",
+ "actualizado": "2026-12-21T22:10:51+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 26,
+  "total": 25,
   "bloqueados": 45,
-  "en_development": 28,
+  "en_development": 21,
   "sin_dev": 1,
   "modulos": [
    {
@@ -13,7 +13,7 @@
    },
    {
     "nombre": "Contable",
-    "n": 14
+    "n": 13
    },
    {
     "nombre": "Insumos",
@@ -39,7 +39,7 @@
    },
    {
     "nombre": "Sin proyecto",
-    "n": 11
+    "n": 10
    },
    {
     "nombre": "Generales Agrosys",
@@ -47,14 +47,10 @@
    },
    {
     "nombre": "Backlog de bugs",
-    "n": 4
+    "n": 3
    },
    {
     "nombre": "Actualizaciones",
-    "n": 1
-   },
-   {
-    "nombre": "Automation QA",
     "n": 1
    }
   ]
@@ -69,7 +65,7 @@
    "en_development": 0,
    "bugs": 4,
    "revision": 0,
-   "prs": 5,
+   "prs": 3,
    "borradores": 9,
    "grupos": [
     {
@@ -131,7 +127,7 @@
    "en_development": 0,
    "bugs": 0,
    "revision": 1,
-   "prs": 14,
+   "prs": 13,
    "borradores": 0,
    "grupos": [
     {
@@ -154,9 +150,9 @@
    "total": 26,
    "todo": 26,
    "en_curso": 0,
-   "en_development": 47,
+   "en_development": 40,
    "bugs": 0,
-   "revision": 141,
+   "revision": 120,
    "prs": 0,
    "borradores": 0,
    "grupos": [
@@ -211,31 +207,19 @@
   {
    "nombre": "Matías Martín",
    "ini": "MM",
-   "total": 9,
-   "todo": 5,
-   "en_curso": 4,
+   "total": 5,
+   "todo": 2,
+   "en_curso": 3,
    "en_development": 0,
-   "bugs": 3,
+   "bugs": 2,
    "revision": 0,
-   "prs": 5,
+   "prs": 4,
    "borradores": 6,
    "grupos": [
     {
      "madre": "PMC-1362",
      "tickets": [
       "PMC-2571"
-     ]
-    },
-    {
-     "madre": "PMC-2534",
-     "tickets": [
-      "PMC-4257"
-     ]
-    },
-    {
-     "madre": "PMC-3588",
-     "tickets": [
-      "PMC-5863"
      ]
     },
     {
@@ -247,9 +231,7 @@
     {
      "madre": null,
      "tickets": [
-      "PMC-1883",
       "PMC-3682",
-      "PMC-3706",
       "PMC-5869",
       "PMC-5870"
      ]
@@ -260,8 +242,8 @@
    "nombre": "Pablo Muller",
    "ini": "PM",
    "total": 24,
-   "todo": 1,
-   "en_curso": 23,
+   "todo": 0,
+   "en_curso": 24,
    "en_development": 0,
    "bugs": 19,
    "revision": 0,
@@ -392,12 +374,12 @@
   }
  ],
  "prs": {
-  "abiertos": 38,
+  "abiertos": 34,
   "borradores": 15,
-  "sin_revisar": 24,
-  "con_comentarios": 9,
+  "sin_revisar": 21,
+  "con_comentarios": 8,
   "aprobados": 5,
-  "pendientes_staging": 20,
+  "pendientes_staging": 24,
   "mergeados_7d": 1000,
   "mergeados_por_dia": [
    {
@@ -458,22 +440,22 @@
    },
    {
     "dia": "2026-12-21",
-    "n": 93
+    "n": 97
    }
   ],
   "a_staging_7d": 45
  },
  "qa_total": {
-  "listo": 42,
+  "listo": 71,
   "en_qa": 1
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 42,
+   "listo": 64,
    "en_qa": 0,
-   "por_entrar": 47,
+   "por_entrar": 40,
    "pendientes": 0,
    "bloqueados": 20
   }
