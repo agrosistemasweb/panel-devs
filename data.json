@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-21T20:36:28+00:00",
+ "actualizado": "2026-12-21T20:44:47+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 24,
   "bloqueados": 45,
-  "en_development": 20,
+  "en_development": 21,
   "sin_dev": 3,
   "modulos": [
    {
@@ -34,12 +34,12 @@
   ],
   "otros": [
    {
-    "nombre": "Sin proyecto",
+    "nombre": "Seguridad",
     "n": 12
    },
    {
-    "nombre": "Seguridad",
-    "n": 12
+    "nombre": "Sin proyecto",
+    "n": 11
    },
    {
     "nombre": "Generales Agrosys",
@@ -69,7 +69,7 @@
    "en_development": 0,
    "bugs": 2,
    "revision": 0,
-   "prs": 9,
+   "prs": 10,
    "borradores": 9,
    "grupos": [
     {
@@ -150,9 +150,9 @@
    "total": 26,
    "todo": 26,
    "en_curso": 0,
-   "en_development": 35,
+   "en_development": 37,
    "bugs": 0,
-   "revision": 150,
+   "revision": 148,
    "prs": 0,
    "borradores": 0,
    "grupos": [
@@ -255,13 +255,13 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 23,
-   "todo": 1,
+   "total": 22,
+   "todo": 0,
    "en_curso": 22,
    "en_development": 0,
    "bugs": 19,
-   "revision": 2,
-   "prs": 20,
+   "revision": 3,
+   "prs": 19,
    "borradores": 0,
    "grupos": [
     {
@@ -353,8 +353,7 @@
       "PMC-1399",
       "PMC-162",
       "PMC-3968",
-      "PMC-3992",
-      "PMC-5910"
+      "PMC-3992"
      ]
     }
    ]
@@ -389,10 +388,10 @@
  "prs": {
   "abiertos": 49,
   "borradores": 15,
-  "sin_revisar": 37,
+  "sin_revisar": 38,
   "con_comentarios": 8,
-  "aprobados": 4,
-  "pendientes_staging": 19,
+  "aprobados": 3,
+  "pendientes_staging": 21,
   "mergeados_7d": 1000,
   "mergeados_por_dia": [
    {
@@ -453,7 +452,7 @@
    },
    {
     "dia": "2026-12-21",
-    "n": 76
+    "n": 78
    }
   ],
   "a_staging_7d": 44
@@ -468,7 +467,7 @@
    "ini": "LM",
    "listo": 42,
    "en_qa": 0,
-   "por_entrar": 35,
+   "por_entrar": 37,
    "pendientes": 0,
    "bloqueados": 20
   }
