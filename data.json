@@ -1,15 +1,15 @@
 {
- "actualizado": "2026-12-21T15:54:35+00:00",
+ "actualizado": "2026-12-21T16:12:04+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 31,
+  "total": 32,
   "bloqueados": 50,
-  "en_development": 19,
+  "en_development": 21,
   "sin_dev": 3,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 4
+    "n": 7
    },
    {
     "nombre": "Contable",
@@ -17,7 +17,7 @@
    },
    {
     "nombre": "Insumos",
-    "n": 6
+    "n": 4
    },
    {
     "nombre": "Fletes",
@@ -51,7 +51,7 @@
    },
    {
     "nombre": "Actualizaciones",
-    "n": 1
+    "n": 2
    },
    {
     "nombre": "Automation QA",
@@ -68,8 +68,8 @@
    "en_curso": 2,
    "en_development": 0,
    "bugs": 2,
-   "revision": 6,
-   "prs": 3,
+   "revision": 5,
+   "prs": 2,
    "borradores": 9,
    "grupos": [
     {
@@ -138,7 +138,7 @@
    "en_development": 0,
    "bugs": 0,
    "revision": 0,
-   "prs": 2,
+   "prs": 0,
    "borradores": 15,
    "grupos": [
     {
@@ -288,15 +288,26 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 27,
-   "todo": 1,
-   "en_curso": 26,
+   "total": 29,
+   "todo": 5,
+   "en_curso": 24,
    "en_development": 0,
-   "bugs": 24,
-   "revision": 3,
-   "prs": 18,
+   "bugs": 25,
+   "revision": 2,
+   "prs": 16,
    "borradores": 0,
    "grupos": [
+    {
+     "madre": "PMC-1774",
+     "tickets": [
+      "PMC-5879",
+      "PMC-5882",
+      "PMC-5892",
+      "PMC-5893",
+      "PMC-5894",
+      "PMC-5895"
+     ]
+    },
     {
      "madre": "PMC-391",
      "tickets": [
@@ -307,25 +318,10 @@
      ]
     },
     {
-     "madre": "PMC-1774",
-     "tickets": [
-      "PMC-5879",
-      "PMC-5882",
-      "PMC-5892"
-     ]
-    },
-    {
      "madre": "AS-545",
      "tickets": [
       "AS-595",
       "AS-666"
-     ]
-    },
-    {
-     "madre": "PMC-1359",
-     "tickets": [
-      "PMC-1954",
-      "PMC-1956"
      ]
     },
     {
@@ -344,7 +340,7 @@
     {
      "madre": "PMC-1884",
      "tickets": [
-      "PMC-2796"
+      "PMC-5896"
      ]
     },
     {
@@ -400,6 +396,7 @@
      "tickets": [
       "PMC-1399",
       "PMC-162",
+      "PMC-2439",
       "PMC-3968",
       "PMC-3992"
      ]
@@ -435,12 +432,12 @@
   }
  ],
  "prs": {
-  "abiertos": 29,
+  "abiertos": 24,
   "borradores": 44,
-  "sin_revisar": 21,
-  "con_comentarios": 6,
-  "aprobados": 2,
-  "pendientes_staging": 10,
+  "sin_revisar": 16,
+  "con_comentarios": 5,
+  "aprobados": 3,
+  "pendientes_staging": 15,
   "mergeados_7d": 1000,
   "mergeados_por_dia": [
    {
@@ -501,7 +498,7 @@
    },
    {
     "dia": "2026-12-21",
-    "n": 39
+    "n": 44
    }
   ],
   "a_staging_7d": 41
