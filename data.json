@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T14:20:38+00:00",
+ "actualizado": "2026-12-21T14:27:13+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 29,
@@ -162,13 +162,13 @@
   {
    "nombre": "Ignacio Martín",
    "ini": "IM",
-   "total": 10,
-   "todo": 9,
+   "total": 6,
+   "todo": 5,
    "en_curso": 1,
    "en_development": 0,
    "bugs": 0,
    "revision": 0,
-   "prs": 0,
+   "prs": 1,
    "borradores": 15,
    "grupos": [
     {
@@ -180,13 +180,6 @@
      ]
     },
     {
-     "madre": "AS-316",
-     "tickets": [
-      "AS-336",
-      "AS-338"
-     ]
-    },
-    {
      "madre": "AS-254",
      "tickets": [
       "AS-353"
@@ -195,8 +188,6 @@
     {
      "madre": null,
      "tickets": [
-      "AS-428",
-      "AS-671",
       "AS-684",
       "PMC-458"
      ]
@@ -211,7 +202,7 @@
    "en_curso": 0,
    "en_development": 40,
    "bugs": 0,
-   "revision": 114,
+   "revision": 125,
    "prs": 0,
    "borradores": 0,
    "grupos": [
@@ -344,7 +335,7 @@
    "en_curso": 25,
    "en_development": 0,
    "bugs": 22,
-   "revision": 8,
+   "revision": 0,
    "prs": 10,
    "borradores": 0,
    "grupos": [
@@ -483,9 +474,9 @@
   }
  ],
  "prs": {
-  "abiertos": 16,
+  "abiertos": 17,
   "borradores": 43,
-  "sin_revisar": 9,
+  "sin_revisar": 10,
   "con_comentarios": 5,
   "aprobados": 2,
   "pendientes_staging": 18,
@@ -562,7 +553,7 @@
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 4,
+   "listo": 10,
    "en_qa": 30,
    "por_entrar": 40,
    "pendientes": 0,
