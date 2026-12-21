@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-21T12:55:05+00:00",
+ "actualizado": "2026-12-21T13:12:16+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 36,
+  "total": 32,
   "bloqueados": 53,
   "en_development": 15,
   "sin_dev": 1,
@@ -13,7 +13,7 @@
    },
    {
     "nombre": "Contable",
-    "n": 21
+    "n": 17
    },
    {
     "nombre": "Insumos",
@@ -39,7 +39,7 @@
    },
    {
     "nombre": "Seguridad",
-    "n": 15
+    "n": 12
    },
    {
     "nombre": "Generales Agrosys",
@@ -166,13 +166,13 @@
   {
    "nombre": "Ignacio Martín",
    "ini": "IM",
-   "total": 11,
-   "todo": 10,
+   "total": 10,
+   "todo": 9,
    "en_curso": 1,
    "en_development": 0,
-   "bugs": 1,
+   "bugs": 0,
    "revision": 0,
-   "prs": 0,
+   "prs": 1,
    "borradores": 15,
    "grupos": [
     {
@@ -197,12 +197,6 @@
      ]
     },
     {
-     "madre": "PMC-438",
-     "tickets": [
-      "PMC-3627"
-     ]
-    },
-    {
      "madre": null,
      "tickets": [
       "AS-428",
@@ -219,9 +213,9 @@
    "total": 26,
    "todo": 26,
    "en_curso": 0,
-   "en_development": 28,
+   "en_development": 29,
    "bugs": 0,
-   "revision": 114,
+   "revision": 115,
    "prs": 2,
    "borradores": 0,
    "grupos": [
@@ -287,7 +281,7 @@
    "en_development": 0,
    "bugs": 5,
    "revision": 0,
-   "prs": 4,
+   "prs": 5,
    "borradores": 6,
    "grupos": [
     {
@@ -352,13 +346,13 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 35,
-   "todo": 9,
+   "total": 29,
+   "todo": 3,
    "en_curso": 26,
    "en_development": 0,
-   "bugs": 28,
-   "revision": 8,
-   "prs": 10,
+   "bugs": 25,
+   "revision": 13,
+   "prs": 15,
    "borradores": 0,
    "grupos": [
     {
@@ -400,12 +394,6 @@
      "madre": "PMC-1441",
      "tickets": [
       "PMC-2546"
-     ]
-    },
-    {
-     "madre": "PMC-1712",
-     "tickets": [
-      "PMC-2620"
      ]
     },
     {
@@ -457,12 +445,6 @@
      ]
     },
     {
-     "madre": "PMC-388",
-     "tickets": [
-      "PMC-3635"
-     ]
-    },
-    {
      "madre": "PMC-402",
      "tickets": [
       "PMC-1195"
@@ -472,12 +454,6 @@
      "madre": "PMC-416",
      "tickets": [
       "PMC-1230"
-     ]
-    },
-    {
-     "madre": "PMC-436",
-     "tickets": [
-      "PMC-3996"
      ]
     },
     {
@@ -498,9 +474,6 @@
       "PMC-1399",
       "PMC-162",
       "PMC-2199",
-      "PMC-2244",
-      "PMC-2264",
-      "PMC-2272",
       "PMC-3562",
       "PMC-3968",
       "PMC-3992"
@@ -536,12 +509,12 @@
   }
  ],
  "prs": {
-  "abiertos": 18,
+  "abiertos": 25,
   "borradores": 43,
-  "sin_revisar": 11,
+  "sin_revisar": 18,
   "con_comentarios": 6,
   "aprobados": 1,
-  "pendientes_staging": 1,
+  "pendientes_staging": 2,
   "mergeados_7d": 1000,
   "mergeados_por_dia": [
    {
@@ -602,7 +575,7 @@
    },
    {
     "dia": "2026-12-21",
-    "n": 11
+    "n": 12
    }
   ],
   "a_staging_7d": 41
@@ -617,7 +590,7 @@
    "ini": "LM",
    "listo": 4,
    "en_qa": 30,
-   "por_entrar": 28,
+   "por_entrar": 29,
    "pendientes": 0,
    "bloqueados": 27
   }
