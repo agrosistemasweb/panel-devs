@@ -1,20 +1,20 @@
 {
- "actualizado": "2026-12-21T15:18:22+00:00",
+ "actualizado": "2026-12-21T15:25:58+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 34,
+  "total": 30,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 5
+    "n": 3
    },
    {
     "nombre": "Contable",
-    "n": 18
+    "n": 17
    },
    {
     "nombre": "Insumos",
-    "n": 7
+    "n": 6
    },
    {
     "nombre": "Fletes",
@@ -60,7 +60,7 @@
    },
    {
     "dia": "2026-12-21",
-    "n": 15
+    "n": 20
    }
   ],
   "reabiertos": [
@@ -94,14 +94,14 @@
    },
    {
     "dia": "2026-12-21",
-    "n": 7
+    "n": 8
    }
   ]
  },
  "prs": {
-  "total": 25,
-  "sin_revisar": 18,
-  "con_comentarios": 5,
+  "total": 30,
+  "sin_revisar": 22,
+  "con_comentarios": 6,
   "aprobados": 2,
   "mergeados": [
    {
@@ -134,7 +134,7 @@
    },
    {
     "dia": "2026-12-21",
-    "n": 31
+    "n": 32
    }
   ]
  },
@@ -142,7 +142,7 @@
   "total": 25,
   "listo": 12,
   "en_qa": 13,
-  "pendientes_staging": 21,
+  "pendientes_staging": 3,
   "aprobados": [
    {
     "dia": "2026-12-14",
@@ -253,17 +253,13 @@
    "madre": "AS-254",
    "etapas": {
     "por_hacer": 1,
-    "en_curso": 1,
-    "hecho": 18
+    "en_curso": 0,
+    "hecho": 19
    },
    "faltan": [
     {
      "id": "AS-368",
      "etapa": "por_hacer"
-    },
-    {
-     "id": "AS-353",
-     "etapa": "en_curso"
     }
    ]
   },
