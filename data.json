@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T19:09:15+00:00",
+ "actualizado": "2026-12-21T19:15:52+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 28,
@@ -148,7 +148,7 @@
    "en_development": 40,
    "bugs": 0,
    "revision": 141,
-   "prs": 1,
+   "prs": 0,
    "borradores": 0,
    "grupos": [
     {
@@ -258,8 +258,8 @@
    "nombre": "Pablo Muller",
    "ini": "PM",
    "total": 26,
-   "todo": 6,
-   "en_curso": 20,
+   "todo": 5,
+   "en_curso": 21,
    "en_development": 0,
    "bugs": 23,
    "revision": 0,
@@ -393,9 +393,9 @@
   }
  ],
  "prs": {
-  "abiertos": 31,
+  "abiertos": 30,
   "borradores": 26,
-  "sin_revisar": 20,
+  "sin_revisar": 19,
   "con_comentarios": 8,
   "aprobados": 3,
   "pendientes_staging": 18,
@@ -459,7 +459,7 @@
    },
    {
     "dia": "2026-12-21",
-    "n": 64
+    "n": 65
    }
   ],
   "a_staging_7d": 43
@@ -472,7 +472,7 @@
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 45,
+   "listo": 48,
    "en_qa": 0,
    "por_entrar": 40,
    "pendientes": 0,
