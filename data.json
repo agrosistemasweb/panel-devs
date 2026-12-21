@@ -1,15 +1,15 @@
 {
- "actualizado": "2026-12-21T18:36:30+00:00",
+ "actualizado": "2026-12-21T18:45:25+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 24,
+  "total": 28,
   "bloqueados": 46,
-  "en_development": 22,
+  "en_development": 23,
   "sin_dev": 3,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 2
+    "n": 4
    },
    {
     "nombre": "Contable",
@@ -17,7 +17,7 @@
    },
    {
     "nombre": "Insumos",
-    "n": 4
+    "n": 6
    },
    {
     "nombre": "Fletes",
@@ -69,7 +69,7 @@
    "en_development": 0,
    "bugs": 2,
    "revision": 0,
-   "prs": 5,
+   "prs": 4,
    "borradores": 9,
    "grupos": [
     {
@@ -145,9 +145,9 @@
    "total": 26,
    "todo": 26,
    "en_curso": 0,
-   "en_development": 38,
+   "en_development": 39,
    "bugs": 0,
-   "revision": 146,
+   "revision": 145,
    "prs": 1,
    "borradores": 0,
    "grupos": [
@@ -257,15 +257,24 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 22,
-   "todo": 2,
+   "total": 26,
+   "todo": 6,
    "en_curso": 20,
    "en_development": 0,
-   "bugs": 19,
+   "bugs": 23,
    "revision": 0,
-   "prs": 18,
+   "prs": 17,
    "borradores": 0,
    "grupos": [
+    {
+     "madre": "PMC-1774",
+     "tickets": [
+      "PMC-5904",
+      "PMC-5905",
+      "PMC-5908",
+      "PMC-5909"
+     ]
+    },
     {
      "madre": "PMC-391",
      "tickets": [
@@ -283,17 +292,17 @@
      ]
     },
     {
+     "madre": "PMC-1348",
+     "tickets": [
+      "PMC-5906",
+      "PMC-5907"
+     ]
+    },
+    {
      "madre": "PMC-1677",
      "tickets": [
       "PMC-3893",
       "PMC-3904"
-     ]
-    },
-    {
-     "madre": "PMC-1774",
-     "tickets": [
-      "PMC-5904",
-      "PMC-5905"
      ]
     },
     {
@@ -384,12 +393,12 @@
   }
  ],
  "prs": {
-  "abiertos": 34,
+  "abiertos": 32,
   "borradores": 26,
   "sin_revisar": 22,
-  "con_comentarios": 8,
-  "aprobados": 4,
-  "pendientes_staging": 15,
+  "con_comentarios": 7,
+  "aprobados": 3,
+  "pendientes_staging": 17,
   "mergeados_7d": 1000,
   "mergeados_por_dia": [
    {
@@ -450,7 +459,7 @@
    },
    {
     "dia": "2026-12-21",
-    "n": 61
+    "n": 63
    }
   ],
   "a_staging_7d": 43
@@ -465,7 +474,7 @@
    "ini": "LM",
    "listo": 45,
    "en_qa": 0,
-   "por_entrar": 38,
+   "por_entrar": 39,
    "pendientes": 0,
    "bloqueados": 21
   }
