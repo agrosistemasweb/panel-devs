@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-21T22:10:51+00:00",
+ "actualizado": "2026-12-21T22:17:22+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 25,
+  "total": 24,
   "bloqueados": 45,
   "en_development": 21,
   "sin_dev": 1,
@@ -17,7 +17,7 @@
    },
    {
     "nombre": "Insumos",
-    "n": 5
+    "n": 4
    },
    {
     "nombre": "Fletes",
@@ -39,7 +39,7 @@
    },
    {
     "nombre": "Sin proyecto",
-    "n": 10
+    "n": 9
    },
    {
     "nombre": "Generales Agrosys",
@@ -65,7 +65,7 @@
    "en_development": 0,
    "bugs": 4,
    "revision": 0,
-   "prs": 3,
+   "prs": 4,
    "borradores": 9,
    "grupos": [
     {
@@ -126,7 +126,7 @@
    "en_curso": 0,
    "en_development": 0,
    "bugs": 0,
-   "revision": 1,
+   "revision": 0,
    "prs": 13,
    "borradores": 0,
    "grupos": [
@@ -150,9 +150,9 @@
    "total": 26,
    "todo": 26,
    "en_curso": 0,
-   "en_development": 40,
+   "en_development": 41,
    "bugs": 0,
-   "revision": 120,
+   "revision": 122,
    "prs": 0,
    "borradores": 0,
    "grupos": [
@@ -207,21 +207,15 @@
   {
    "nombre": "Matías Martín",
    "ini": "MM",
-   "total": 5,
+   "total": 3,
    "todo": 2,
-   "en_curso": 3,
+   "en_curso": 1,
    "en_development": 0,
-   "bugs": 2,
+   "bugs": 1,
    "revision": 0,
    "prs": 4,
    "borradores": 6,
    "grupos": [
-    {
-     "madre": "PMC-1362",
-     "tickets": [
-      "PMC-2571"
-     ]
-    },
     {
      "madre": "PMC-420",
      "tickets": [
@@ -231,7 +225,6 @@
     {
      "madre": null,
      "tickets": [
-      "PMC-3682",
       "PMC-5869",
       "PMC-5870"
      ]
@@ -374,9 +367,9 @@
   }
  ],
  "prs": {
-  "abiertos": 34,
+  "abiertos": 35,
   "borradores": 15,
-  "sin_revisar": 21,
+  "sin_revisar": 22,
   "con_comentarios": 8,
   "aprobados": 5,
   "pendientes_staging": 24,
@@ -453,9 +446,9 @@
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 64,
+   "listo": 71,
    "en_qa": 0,
-   "por_entrar": 40,
+   "por_entrar": 41,
    "pendientes": 0,
    "bloqueados": 20
   }
