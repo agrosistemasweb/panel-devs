@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T14:12:51+00:00",
+ "actualizado": "2026-12-21T14:21:18+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 29,
@@ -217,9 +217,9 @@
    "nombre": "Conciliación bancaria automática",
    "madre": "AS-316",
    "etapas": {
-    "por_hacer": 8,
+    "por_hacer": 6,
     "en_curso": 0,
-    "hecho": 6
+    "hecho": 8
    },
    "faltan": [
     {
@@ -240,14 +240,6 @@
     },
     {
      "id": "AS-339",
-     "etapa": "por_hacer"
-    },
-    {
-     "id": "AS-338",
-     "etapa": "por_hacer"
-    },
-    {
-     "id": "AS-336",
      "etapa": "por_hacer"
     },
     {
