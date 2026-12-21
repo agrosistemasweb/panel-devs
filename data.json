@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T12:30:31+00:00",
+ "actualizado": "2026-12-21T12:40:18+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 36,
@@ -35,7 +35,7 @@
   "otros": [
    {
     "nombre": "Sin proyecto",
-    "n": 17
+    "n": 16
    },
    {
     "nombre": "Seguridad",
@@ -166,13 +166,13 @@
   {
    "nombre": "Ignacio Martín",
    "ini": "IM",
-   "total": 12,
-   "todo": 11,
+   "total": 11,
+   "todo": 10,
    "en_curso": 1,
    "en_development": 0,
-   "bugs": 2,
+   "bugs": 1,
    "revision": 0,
-   "prs": 0,
+   "prs": 1,
    "borradores": 15,
    "grupos": [
     {
@@ -208,7 +208,6 @@
       "AS-428",
       "AS-671",
       "AS-684",
-      "PMC-3941",
       "PMC-458"
      ]
     }
@@ -217,12 +216,12 @@
   {
    "nombre": "Matías Gummá",
    "ini": "MG",
-   "total": 27,
-   "todo": 27,
+   "total": 26,
+   "todo": 26,
    "en_curso": 0,
    "en_development": 28,
    "bugs": 0,
-   "revision": 114,
+   "revision": 115,
    "prs": 2,
    "borradores": 0,
    "grupos": [
@@ -258,12 +257,6 @@
      ]
     },
     {
-     "madre": "PMC-3802",
-     "tickets": [
-      "PMC-3826"
-     ]
-    },
-    {
      "madre": null,
      "tickets": [
       "AS-601",
@@ -294,7 +287,7 @@
    "en_development": 0,
    "bugs": 5,
    "revision": 0,
-   "prs": 5,
+   "prs": 4,
    "borradores": 6,
    "grupos": [
     {
@@ -359,11 +352,11 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 34,
-   "todo": 8,
+   "total": 35,
+   "todo": 9,
    "en_curso": 26,
    "en_development": 0,
-   "bugs": 27,
+   "bugs": 28,
    "revision": 8,
    "prs": 10,
    "borradores": 0,
@@ -401,6 +394,12 @@
      "madre": "PMC-1402",
      "tickets": [
       "PMC-2597"
+     ]
+    },
+    {
+     "madre": "PMC-1441",
+     "tickets": [
+      "PMC-2546"
      ]
     },
     {
