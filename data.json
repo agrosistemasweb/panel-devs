@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-21T13:36:40+00:00",
+ "actualizado": "2026-12-21T13:45:18+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 29,
-  "bloqueados": 53,
+  "bloqueados": 52,
   "en_development": 17,
   "sin_dev": 1,
   "modulos": [
@@ -43,7 +43,7 @@
    },
    {
     "nombre": "Generales Agrosys",
-    "n": 6
+    "n": 7
    },
    {
     "nombre": "Backlog de bugs",
@@ -212,7 +212,7 @@
    "en_development": 33,
    "bugs": 0,
    "revision": 118,
-   "prs": 2,
+   "prs": 0,
    "borradores": 0,
    "grupos": [
     {
@@ -483,12 +483,12 @@
   }
  ],
  "prs": {
-  "abiertos": 27,
+  "abiertos": 25,
   "borradores": 43,
-  "sin_revisar": 20,
-  "con_comentarios": 6,
-  "aprobados": 1,
-  "pendientes_staging": 7,
+  "sin_revisar": 11,
+  "con_comentarios": 7,
+  "aprobados": 7,
+  "pendientes_staging": 9,
   "mergeados_7d": 1000,
   "mergeados_por_dia": [
    {
@@ -549,24 +549,24 @@
    },
    {
     "dia": "2026-12-21",
-    "n": 17
+    "n": 19
    }
   ],
   "a_staging_7d": 40
  },
  "qa_total": {
-  "listo": 9,
+  "listo": 10,
   "en_qa": 31
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 4,
+   "listo": 5,
    "en_qa": 30,
    "por_entrar": 33,
    "pendientes": 0,
-   "bloqueados": 27
+   "bloqueados": 26
   }
  ],
  "fuera": [
@@ -580,7 +580,7 @@
   },
   {
    "nombre": "Sin asignar",
-   "n": 1
+   "n": 2
   }
  ]
 }
