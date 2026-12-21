@@ -1,15 +1,15 @@
 {
- "actualizado": "2026-12-21T16:19:42+00:00",
+ "actualizado": "2026-12-21T16:26:59+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 32,
+  "total": 31,
   "bloqueados": 50,
-  "en_development": 21,
+  "en_development": 23,
   "sin_dev": 3,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 7
+    "n": 6
    },
    {
     "nombre": "Contable",
@@ -35,7 +35,7 @@
   "otros": [
    {
     "nombre": "Sin proyecto",
-    "n": 14
+    "n": 13
    },
    {
     "nombre": "Seguridad",
@@ -51,7 +51,7 @@
    },
    {
     "nombre": "Actualizaciones",
-    "n": 2
+    "n": 1
    },
    {
     "nombre": "Automation QA",
@@ -164,9 +164,9 @@
    "total": 25,
    "todo": 25,
    "en_curso": 0,
-   "en_development": 38,
+   "en_development": 40,
    "bugs": 0,
-   "revision": 141,
+   "revision": 139,
    "prs": 0,
    "borradores": 0,
    "grupos": [
@@ -220,12 +220,12 @@
   {
    "nombre": "Matías Martín",
    "ini": "MM",
-   "total": 14,
-   "todo": 14,
+   "total": 13,
+   "todo": 13,
    "en_curso": 0,
    "en_development": 0,
    "bugs": 5,
-   "revision": 0,
+   "revision": 1,
    "prs": 4,
    "borradores": 6,
    "grupos": [
@@ -279,8 +279,7 @@
       "PMC-3706",
       "PMC-5869",
       "PMC-5870",
-      "PMC-5871",
-      "PMC-5872"
+      "PMC-5871"
      ]
     }
    ]
@@ -288,13 +287,13 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 29,
-   "todo": 5,
-   "en_curso": 24,
+   "total": 27,
+   "todo": 4,
+   "en_curso": 23,
    "en_development": 0,
-   "bugs": 25,
-   "revision": 0,
-   "prs": 16,
+   "bugs": 24,
+   "revision": 2,
+   "prs": 14,
    "borradores": 0,
    "grupos": [
     {
@@ -302,7 +301,6 @@
      "tickets": [
       "PMC-5879",
       "PMC-5882",
-      "PMC-5892",
       "PMC-5893",
       "PMC-5894",
       "PMC-5895"
@@ -396,7 +394,6 @@
      "tickets": [
       "PMC-1399",
       "PMC-162",
-      "PMC-2439",
       "PMC-3968",
       "PMC-3992"
      ]
@@ -432,12 +429,12 @@
   }
  ],
  "prs": {
-  "abiertos": 28,
+  "abiertos": 26,
   "borradores": 41,
-  "sin_revisar": 17,
+  "sin_revisar": 18,
   "con_comentarios": 6,
-  "aprobados": 5,
-  "pendientes_staging": 15,
+  "aprobados": 2,
+  "pendientes_staging": 16,
   "mergeados_7d": 1000,
   "mergeados_por_dia": [
    {
@@ -498,7 +495,7 @@
    },
    {
     "dia": "2026-12-21",
-    "n": 44
+    "n": 47
    }
   ],
   "a_staging_7d": 41
@@ -513,7 +510,7 @@
    "ini": "LM",
    "listo": 29,
    "en_qa": 4,
-   "por_entrar": 38,
+   "por_entrar": 40,
    "pendientes": 0,
    "bloqueados": 24
   }
