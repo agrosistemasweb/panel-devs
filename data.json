@@ -1,15 +1,15 @@
 {
- "actualizado": "2026-12-21T21:17:27+00:00",
+ "actualizado": "2026-12-21T21:24:34+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 24,
+  "total": 26,
   "bloqueados": 45,
-  "en_development": 21,
-  "sin_dev": 3,
+  "en_development": 28,
+  "sin_dev": 1,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 1
+    "n": 3
    },
    {
     "nombre": "Contable",
@@ -63,13 +63,13 @@
   {
    "nombre": "Facundo Martín",
    "ini": "FM",
-   "total": 14,
+   "total": 18,
    "todo": 11,
-   "en_curso": 3,
+   "en_curso": 7,
    "en_development": 0,
-   "bugs": 2,
+   "bugs": 4,
    "revision": 0,
-   "prs": 9,
+   "prs": 8,
    "borradores": 9,
    "grupos": [
     {
@@ -113,7 +113,11 @@
       "AS-514",
       "AS-562",
       "AS-680",
-      "PMC-3603"
+      "PMC-3603",
+      "PMC-5864",
+      "PMC-5874",
+      "PMC-5887",
+      "PMC-5890"
      ]
     }
    ]
@@ -121,13 +125,13 @@
   {
    "nombre": "Ignacio Martín",
    "ini": "IM",
-   "total": 3,
+   "total": 2,
    "todo": 2,
-   "en_curso": 1,
+   "en_curso": 0,
    "en_development": 0,
    "bugs": 0,
-   "revision": 0,
-   "prs": 13,
+   "revision": 1,
+   "prs": 14,
    "borradores": 0,
    "grupos": [
     {
@@ -139,7 +143,6 @@
     {
      "madre": null,
      "tickets": [
-      "AS-705",
       "PMC-458"
      ]
     }
@@ -151,9 +154,9 @@
    "total": 26,
    "todo": 26,
    "en_curso": 0,
-   "en_development": 38,
+   "en_development": 45,
    "bugs": 0,
-   "revision": 150,
+   "revision": 143,
    "prs": 0,
    "borradores": 0,
    "grupos": [
@@ -262,7 +265,7 @@
    "en_development": 0,
    "bugs": 19,
    "revision": 0,
-   "prs": 19,
+   "prs": 13,
    "borradores": 0,
    "grupos": [
     {
@@ -387,12 +390,12 @@
   }
  ],
  "prs": {
-  "abiertos": 48,
+  "abiertos": 42,
   "borradores": 15,
-  "sin_revisar": 34,
-  "con_comentarios": 11,
+  "sin_revisar": 30,
+  "con_comentarios": 9,
   "aprobados": 3,
-  "pendientes_staging": 23,
+  "pendientes_staging": 30,
   "mergeados_7d": 1000,
   "mergeados_por_dia": [
    {
@@ -453,7 +456,7 @@
    },
    {
     "dia": "2026-12-21",
-    "n": 80
+    "n": 87
    }
   ],
   "a_staging_7d": 44
@@ -468,7 +471,7 @@
    "ini": "LM",
    "listo": 42,
    "en_qa": 0,
-   "por_entrar": 38,
+   "por_entrar": 45,
    "pendientes": 0,
    "bloqueados": 20
   }
@@ -477,10 +480,6 @@
   {
    "nombre": "lucia.martin",
    "n": 5
-  },
-  {
-   "nombre": "Sin asignar",
-   "n": 4
   },
   {
    "nombre": "capacitacion",
