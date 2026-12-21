@@ -1,15 +1,15 @@
 {
- "actualizado": "2026-12-21T15:44:52+00:00",
+ "actualizado": "2026-12-21T15:54:35+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 30,
-  "bloqueados": 51,
+  "total": 31,
+  "bloqueados": 50,
   "en_development": 19,
   "sin_dev": 3,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 3
+    "n": 4
    },
    {
     "nombre": "Contable",
@@ -68,9 +68,9 @@
    "en_curso": 2,
    "en_development": 0,
    "bugs": 2,
-   "revision": 0,
-   "prs": 2,
-   "borradores": 8,
+   "revision": 6,
+   "prs": 3,
+   "borradores": 9,
    "grupos": [
     {
      "madre": "AS-594",
@@ -166,7 +166,7 @@
    "en_curso": 0,
    "en_development": 38,
    "bugs": 0,
-   "revision": 139,
+   "revision": 134,
    "prs": 0,
    "borradores": 0,
    "grupos": [
@@ -288,13 +288,13 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "total": 26,
-   "todo": 0,
+   "total": 27,
+   "todo": 1,
    "en_curso": 26,
    "en_development": 0,
-   "bugs": 23,
-   "revision": 4,
-   "prs": 24,
+   "bugs": 24,
+   "revision": 3,
+   "prs": 18,
    "borradores": 0,
    "grupos": [
     {
@@ -304,6 +304,14 @@
       "PMC-942",
       "PMC-943",
       "PMC-953"
+     ]
+    },
+    {
+     "madre": "PMC-1774",
+     "tickets": [
+      "PMC-5879",
+      "PMC-5882",
+      "PMC-5892"
      ]
     },
     {
@@ -325,13 +333,6 @@
      "tickets": [
       "PMC-3893",
       "PMC-3904"
-     ]
-    },
-    {
-     "madre": "PMC-1774",
-     "tickets": [
-      "PMC-5879",
-      "PMC-5882"
      ]
     },
     {
@@ -434,12 +435,12 @@
   }
  ],
  "prs": {
-  "abiertos": 34,
-  "borradores": 43,
-  "sin_revisar": 24,
-  "con_comentarios": 7,
-  "aprobados": 3,
-  "pendientes_staging": 4,
+  "abiertos": 29,
+  "borradores": 44,
+  "sin_revisar": 21,
+  "con_comentarios": 6,
+  "aprobados": 2,
+  "pendientes_staging": 10,
   "mergeados_7d": 1000,
   "mergeados_por_dia": [
    {
@@ -500,7 +501,7 @@
    },
    {
     "dia": "2026-12-21",
-    "n": 33
+    "n": 39
    }
   ],
   "a_staging_7d": 41
@@ -517,7 +518,7 @@
    "en_qa": 4,
    "por_entrar": 38,
    "pendientes": 0,
-   "bloqueados": 25
+   "bloqueados": 24
   }
  ],
  "fuera": [
