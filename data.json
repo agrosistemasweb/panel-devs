@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T17:36:38+00:00",
+ "actualizado": "2026-12-22T17:44:33+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 154,
@@ -39,7 +39,7 @@
    },
    {
     "nombre": "Generales Agrosys",
-    "n": 36
+    "n": 35
    },
    {
     "nombre": "Seguridad",
@@ -60,13 +60,13 @@
    "nombre": "Facundo Martín",
    "ini": "FM",
    "backlog": 34,
-   "total": 20,
+   "total": 19,
    "todo": 17,
-   "en_curso": 3,
+   "en_curso": 2,
    "en_development": 0,
    "bugs": 2,
    "revision": 0,
-   "prs": 0,
+   "prs": 3,
    "borradores": 10
   },
   {
@@ -86,12 +86,12 @@
    "nombre": "Matías Gummá",
    "ini": "MG",
    "backlog": 1,
-   "total": 59,
-   "todo": 59,
+   "total": 58,
+   "todo": 58,
    "en_curso": 0,
    "en_development": 40,
    "bugs": 16,
-   "revision": 104,
+   "revision": 105,
    "prs": 5,
    "borradores": 0
   },
@@ -113,8 +113,8 @@
    "ini": "PM",
    "backlog": 15,
    "total": 169,
-   "todo": 139,
-   "en_curso": 30,
+   "todo": 138,
+   "en_curso": 31,
    "en_development": 0,
    "bugs": 126,
    "revision": 1,
@@ -136,12 +136,12 @@
   }
  ],
  "prs": {
-  "abiertos": 29,
+  "abiertos": 32,
   "borradores": 12,
-  "sin_revisar": 23,
+  "sin_revisar": 26,
   "con_comentarios": 3,
   "aprobados": 3,
-  "pendientes_staging": 16,
+  "pendientes_staging": 17,
   "mergeados_7d": 1000,
   "mergeados_por_dia": [
    {
@@ -202,7 +202,7 @@
    },
    {
     "dia": "2026-12-22",
-    "n": 43
+    "n": 44
    }
   ],
   "a_staging_7d": 52
