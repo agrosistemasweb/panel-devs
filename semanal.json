@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-22T15:37:38+00:00",
+ "actualizado": "2026-12-22T15:45:45+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 153,
+  "total": 154,
   "modulos": [
    {
     "nombre": "Granos",
@@ -14,7 +14,7 @@
    },
    {
     "nombre": "Insumos",
-    "n": 73
+    "n": 74
    },
    {
     "nombre": "Fletes",
