@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-22T23:09:44+00:00",
+ "actualizado": "2026-12-22T23:16:38+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 142,
+  "total": 141,
   "bloqueados": 44,
-  "en_development": 13,
+  "en_development": 14,
   "sin_dev": 1,
   "modulos": [
    {
@@ -13,7 +13,7 @@
    },
    {
     "nombre": "Contable",
-    "n": 42
+    "n": 41
    },
    {
     "nombre": "Insumos",
@@ -35,7 +35,7 @@
   "otros": [
    {
     "nombre": "Sin proyecto",
-    "n": 36
+    "n": 35
    },
    {
     "nombre": "Generales Agrosys",
@@ -89,9 +89,9 @@
    "total": 58,
    "todo": 58,
    "en_curso": 0,
-   "en_development": 34,
+   "en_development": 35,
    "bugs": 16,
-   "revision": 106,
+   "revision": 109,
    "prs": 2,
    "borradores": 0
   },
@@ -112,13 +112,13 @@
    "nombre": "Pablo Muller",
    "ini": "PM",
    "backlog": 15,
-   "total": 108,
-   "todo": 56,
+   "total": 106,
+   "todo": 54,
    "en_curso": 52,
    "en_development": 0,
-   "bugs": 72,
-   "revision": 2,
-   "prs": 8,
+   "bugs": 71,
+   "revision": 0,
+   "prs": 9,
    "borradores": 0
   },
   {
@@ -136,12 +136,12 @@
   }
  ],
  "prs": {
-  "abiertos": 28,
+  "abiertos": 29,
   "borradores": 10,
   "sin_revisar": 21,
-  "con_comentarios": 4,
+  "con_comentarios": 5,
   "aprobados": 3,
-  "pendientes_staging": 1,
+  "pendientes_staging": 2,
   "mergeados_7d": 1000,
   "mergeados_por_dia": [
    {
@@ -202,7 +202,7 @@
    },
    {
     "dia": "2026-12-22",
-    "n": 76
+    "n": 77
    }
   ],
   "a_staging_7d": 55
@@ -215,9 +215,9 @@
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 73,
+   "listo": 77,
    "en_qa": 0,
-   "por_entrar": 34,
+   "por_entrar": 35,
    "pendientes": 0,
    "bloqueados": 19
   }
