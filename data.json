@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T14:27:33+00:00",
+ "actualizado": "2026-12-22T14:36:27+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 141,
@@ -90,8 +90,8 @@
    "nombre": "Matías Gummá",
    "ini": "MG",
    "backlog": 1,
-   "total": 69,
-   "todo": 69,
+   "total": 68,
+   "todo": 68,
    "en_curso": 0,
    "en_development": 32,
    "bugs": 22,
@@ -142,9 +142,9 @@
  "prs": {
   "abiertos": 25,
   "borradores": 12,
-  "sin_revisar": 19,
+  "sin_revisar": 18,
   "con_comentarios": 2,
-  "aprobados": 4,
+  "aprobados": 5,
   "pendientes_staging": 3,
   "mergeados_7d": 1000,
   "mergeados_por_dia": [
@@ -212,14 +212,14 @@
   "a_staging_7d": 50
  },
  "qa_total": {
-  "listo": 62,
+  "listo": 61,
   "en_qa": 1
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 60,
+   "listo": 59,
    "en_qa": 0,
    "por_entrar": 32,
    "pendientes": 0,
