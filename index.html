@@ -9,7 +9,7 @@
 :root{
   --ease-out:cubic-bezier(0.23,1,0.32,1);
   --t1:#1C1C1E;--t2:#6E6E73;--t3:#8E8E93;--line:#3C3C431F;
-  --rojo:#FF3B30;--verde:#248A3D;--cols:1fr 150px 80px 110px 130px 110px 170px 190px;
+  --rojo:#FF3B30;--verde:#248A3D;--cols:minmax(0,1fr) 80px 110px 80px 110px 130px 110px 170px 190px;
 }
 *{box-sizing:border-box}
 body{margin:0;background:linear-gradient(180deg,#FAFAFC 0%,#F5F5F7 35%,#F0F0F3 100%);background-attachment:fixed;color:var(--t1);
@@ -59,66 +59,45 @@ h1{margin:4px 0 0;font-size:44px;line-height:52px;font-weight:700;letter-spacing
 .mods.suelto{gap:12px 48px;justify-content:flex-start}
 .mod b{display:block;font-size:24px;line-height:30px;font-weight:700}
 .mod>span{display:block;color:var(--t2);font-size:13px;line-height:18px}
-.kpi .nota{margin-top:auto;border-top:1px solid var(--line);padding-top:14px}
+.kpi .nota{border-top:1px solid var(--line);padding-top:14px}
+.kpi>.graf{margin-top:auto}
 
 h2{margin:0;padding:0 20px;font-size:24px;line-height:30px;font-weight:700;letter-spacing:-.01em}
 h2 .sub{color:var(--t2);font-weight:400}
 .seccion{display:flex;flex-direction:column;gap:10px}
-.lista{overflow:hidden}
+.lista{overflow:visible}
 @media (min-width:1301px){.borr{white-space:nowrap}}
 .cols,.dev,.pie{display:grid;grid-template-columns:var(--cols);align-items:center;padding:14px 24px;column-gap:8px}
 .cols{color:var(--t2);font-size:13px;font-weight:590;border-bottom:1px solid var(--line)}
 .cols div:not(:first-child),.n{text-align:right}
 .item{border-bottom:1px solid var(--line)}
-.dev{width:100%;border:0;background:transparent;font:inherit;color:inherit;text-align:left;cursor:pointer;transition:background-color 150ms ease}
-@media (hover:hover) and (pointer:fine){.dev:hover{background:rgba(118,118,128,.06)}}
-.dev:focus-visible,.madre:focus-visible,.boton:focus-visible,.hijo:focus-visible,.mas:focus-visible{outline:2px solid #0A84FF;outline-offset:-2px;border-radius:12px}
-.quien{display:flex;align-items:center;gap:12px;font-size:17px;font-weight:590}
-.chev{width:14px;height:14px;flex-shrink:0;color:var(--t3);transition:transform 240ms var(--ease-out)}
-.abierto>.dev .chev{transform:rotate(90deg);color:#3A3A3C}
+.boton:focus-visible{outline:2px solid #0A84FF;outline-offset:-2px;border-radius:12px}
+.quien{display:flex;align-items:center;gap:12px;min-width:0;overflow-wrap:anywhere;font-size:17px;font-weight:590}
 .avatar{width:40px;height:40px;border-radius:50%;background:rgba(118,118,128,.16);display:grid;place-items:center;color:#3A3A3C;font-size:15px;font-weight:590;flex-shrink:0}
 .n{font-size:17px}
 .n.total{font-size:34px;line-height:42px;font-weight:700;letter-spacing:-.01em}
 .borr{display:block;color:var(--t3);font-size:12px;line-height:14px;font-weight:400;letter-spacing:0}
 .vacio-n{color:var(--t3)}
 .sin{color:var(--t3);font-size:15px}
+.sin.meta{position:relative;color:var(--t1);line-height:20px}
+.meta-t{border-bottom:1px dashed var(--t3);padding-bottom:1px}
+.tip{position:absolute;left:24px;bottom:calc(100% + 10px);z-index:20;width:max-content;max-width:280px;padding:12px 14px;
+  border-radius:12px;background:var(--t1);color:#fff;font-size:14px;line-height:20px;font-weight:400;text-align:left;text-wrap:pretty;
+  box-shadow:0 10px 30px #0000002e,0 2px 6px #0000001f;opacity:0;transform:translateY(4px);pointer-events:none;
+  transition:opacity 150ms ease,transform 150ms var(--ease-out)}
+.tip::after{content:"";position:absolute;left:18px;top:100%;border:6px solid transparent;border-top-color:var(--t1)}
+.tip-k{display:block;margin-bottom:4px;color:#FFFFFF99;font-size:12px;line-height:16px;font-weight:590}
+.meta:hover .tip{opacity:1;transform:none;transition-delay:120ms}
 .cols .col-obj:not(:first-child),.cols .col-x100:not(:first-child),.sin{text-align:left;padding-left:24px}
 .valor{display:inline-block;transition:opacity 220ms ease,filter 220ms ease,transform 220ms var(--ease-out)}
 .valor.cambiando{transform:translateY(-3px)}
 
-.det{display:grid;grid-template-rows:0fr;transition:grid-template-rows 180ms var(--ease-out)}
-.abierto .det{grid-template-rows:1fr;transition-duration:260ms}
-.det>div{overflow:hidden;min-height:0}
-.det .dentro{padding:2px 24px 16px 92px;background:rgba(118,118,128,.04)}
-.abierto>.dev{background:rgba(118,118,128,.04)}
-.madre{display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:12px;font-size:15px;font-weight:590;border:0;background:transparent;width:100%;font-family:inherit;color:inherit;cursor:pointer;text-align:left;transition:background-color 150ms ease}
-@media (hover:hover) and (pointer:fine){.madre:hover{background:rgba(255,255,255,.7)}}
-.madre .tit{flex:1}
-.madre .cant{text-align:right;color:var(--t2);font-weight:510}
-.madre.abierta{background:rgba(255,255,255,.75)}
-.madre .chev{transition:transform 220ms var(--ease-out)}
-.madre.abierta .chev{transform:rotate(90deg);color:#3A3A3C}
-.ir{color:var(--t3);font-size:13px;font-weight:400;text-decoration:none;padding:2px 6px;border-radius:6px}
-@media (hover:hover) and (pointer:fine){.ir:hover{color:var(--t1);background:rgba(118,118,128,.1)}}
-.hijos{display:grid;grid-template-rows:0fr;transition:grid-template-rows 160ms var(--ease-out)}
-.hijos.abiertos{grid-template-rows:1fr;transition-duration:240ms}
-.hijos>div{overflow:hidden;min-height:0}
-.chips{display:flex;flex-wrap:wrap;gap:6px;padding:6px 14px 10px 38px}
-.hijo{font-size:13px;color:#3A3A3C;text-decoration:none;padding:4px 10px;border-radius:999px;background:rgba(118,118,128,.1);
-  opacity:0;transform:translateY(6px);transition:opacity 200ms var(--ease-out),transform 200ms var(--ease-out),background-color 150ms ease}
-@media (hover:hover) and (pointer:fine){.hijo:hover{background:rgba(118,118,128,.2)}}
-.abiertos .hijo{opacity:1;transform:none}
-.abiertos .hijo:nth-child(2){transition-delay:30ms}
-.abiertos .hijo:nth-child(3){transition-delay:60ms}
-.abiertos .hijo:nth-child(4){transition-delay:90ms}
-.abiertos .hijo:nth-child(5){transition-delay:120ms}
-.abiertos .hijo:nth-child(n+6){transition-delay:150ms}
-.mas{font-size:13px;font-weight:590;color:var(--t1);background:transparent;border:0;cursor:pointer;padding:4px 10px;font-family:inherit}
-.pie{background:rgba(118,118,128,.06);font-size:17px;font-weight:590}
+.pie{border-radius:0 0 23px 23px;background:rgba(118,118,128,.06);font-size:17px;font-weight:590}
 .pie div:not(:first-child){text-align:right}
+.bl:not(.vacio-n){color:var(--t2)}
 .pie .tot{font-size:26px;line-height:32px;font-weight:700}
 
-.graf{padding:24px 28px 22px;display:flex;flex-direction:column;gap:14px}
+.graf{display:flex;flex-direction:column;gap:14px;border-top:1px solid var(--line);padding-top:18px}
 .graf .cab{display:flex;justify-content:space-between;align-items:baseline;gap:0 16px;flex-wrap:wrap}
 .graf .res{color:var(--t2);font-size:15px;line-height:28px}
 .graf .res b{color:var(--verde);font-size:22px;font-weight:700}
@@ -138,23 +117,22 @@ h2 .sub{color:var(--t2);font-weight:400}
 .error{padding:16px 24px;color:var(--rojo);font-size:15px}
 
 @media (max-width:1300px){
-  :root{--cols:1fr 110px 60px 90px 120px 100px 120px 120px}
+  :root{--cols:minmax(0,1fr) 70px 90px 60px 90px 110px 90px 120px 120px}
 }
 @media (max-width:1080px){
-  :root{--cols:1fr 110px 60px 90px 120px 100px 120px}
+  :root{--cols:minmax(0,1fr) 70px 90px 60px 90px 110px 90px 120px}
   .col-obj{display:none}
 }
 @media (max-width:920px){
   :root{--cols:1fr 76px 52px 68px 68px 64px}
-  .col-x100{display:none}
+  .col-x100,.col-bl{display:none}
   .dos{grid-template-columns:minmax(0,1fr)}
-  .kpi,.graf{padding-left:20px;padding-right:20px}
+  .kpi{padding-left:20px;padding-right:20px}
   .pagina{padding:32px 14px 56px}
   h1{font-size:32px;line-height:38px}
   .avatar{display:none}
   .mods:not(.suelto){display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
   .mods.suelto{gap:12px 24px}
-  .det .dentro{padding-left:24px}
 }
 @media (max-width:600px){
   :root{--cols:minmax(0,1fr) 56px 34px 56px 50px}
@@ -166,9 +144,8 @@ h2 .sub{color:var(--t2);font-weight:400}
   .borr{font-size:11px}
 }
 @media (prefers-reduced-motion:reduce){
-  .entra,.hijo{transform:none!important}
-  .chev,.valor{transition:opacity 150ms ease!important}
-  .det,.hijos{transition:none!important}
+  .entra{transform:none!important}
+  .valor{transition:opacity 150ms ease!important}
   .boton.trabajando svg{animation:none}
   .boton:active{transform:none}
 }
@@ -188,16 +165,12 @@ h2 .sub{color:var(--t2);font-weight:400}
   <div id="contenido" style="display:contents"></div>
 </main>
 
-<template id="chev"><svg class="chev" viewBox="0 0 14 14" aria-hidden="true"><path d="M5 3l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></template>
 
 <script>
-const VISIBLES = 12;
 const DIAS = 8;
 const $ = s => document.querySelector(s);
-const chev = () => $('#chev').content.firstElementChild.cloneNode(true);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 let DATOS = null;
-const abiertos = new Set();
 
 async function traer() {
   const leer = async archivo => {
@@ -232,7 +205,7 @@ function numero(n, k, clase = '') {
 
 function render() {
   const d = DATOS;
-  const tot = k => d.devs.reduce((s, x) => s + x[k], 0);
+  const tot = k => d.devs.reduce((s, x) => s + (x[k] || 0), 0);
   const fuera = (d.fuera || []).map(o => `${esc(o.nombre)} ${o.n}`).join(' · ');
   const otros = d.bugs.otros.map(o => `${esc(o.nombre)} ${o.n}`).join(' · ');
   const aparte = [[d.bugs.en_development, 'arreglados, falta subir a staging'], [d.bugs.bloqueados, 'bloqueados'], [d.bugs.sin_dev, 'sin dev']]
@@ -246,6 +219,7 @@ function render() {
         <div class="grande ${d.bugs.total ? 'rojo' : 'cero'}">${numero(d.bugs.total, 'bugs')}</div></div>
       <div class="mods">${modulos.map(m => `<div class="mod"><b>${numero(m.n, 'mod-' + m.nombre)}</b><span>${esc(m.nombre)}</span></div>`).join('')}</div>
       ${aparte ? `<div class="nota">Aparte: ${aparte}</div>` : ''}
+      ${d.bugs_por_dia ? grafico('Bugs arreglados por día', d.bugs_por_dia) : ''}
     </section>
     <section class="card kpi">
       <div><div class="etq">PRs abiertos <span class="obj">Objetivo 0</span></div>
@@ -256,22 +230,18 @@ function render() {
         <div class="mod"><b>${numero(p.aprobados, 'pr-ap')}</b><span>Aprobados, por mergear</span></div>
       </div>
       <div class="nota">Los mueve Matías Gummá · aparte: ${p.borradores} borradores</div>
+      ${grafico('PRs mergeados por día', p.mergeados_por_dia.slice(-DIAS))}
     </section>
   </div>
 
   <section class="seccion entra">
     <h2>Devs</h2>
     <div class="card lista" id="lista">
-      <div class="cols"><div>Dev</div><div>Total</div><div>To Do</div><div>In Progress</div><div>Bugs de Agrosys</div><div class="col-prs">PRs abiertos</div><div class="col-obj">Objetivo semanal</div><div class="col-x100">x100</div></div>
+      <div class="cols"><div>Dev</div><div class="col-bl">Backlog</div><div>Total</div><div>To Do</div><div>In Progress</div><div>Bugs de Agrosys</div><div class="col-prs">PRs abiertos</div><div class="col-obj">Objetivo semanal</div><div class="col-x100">x100</div></div>
     </div>
     ${otros ? `<div class="nota pie-nota">Fuera de los módulos, en Agrosys Módulos: ${otros}</div>` : ''}
     ${fuera ? `<div class="nota pie-nota">Tickets abiertos de personas que no están en el panel: ${fuera}</div>` : ''}
   </section>
-
-  <div class="dos entra">
-    ${d.bugs_por_dia ? grafico('Bugs arreglados por día', d.bugs_por_dia) : ''}
-    ${grafico('PRs mergeados por día', p.mergeados_por_dia.slice(-DIAS))}
-  </div>
 
   <section class="seccion entra">
     <h2>QA</h2>
@@ -282,11 +252,11 @@ function render() {
     </div>
   </section>
 
-  <p class="nota como entra">Cómo se cuenta. Linear, equipos Agrosys y Agrosys Módulos. Total = lo que le falta hacer al dev: To Do más In Progress; Backlog no entra. In Development (mergeado en development, falta staging) no suma al Total ni a Bugs de Agrosys: se muestra aparte, debajo del Total de Matías Gummá, que lo sube a staging. Los tickets en Blocked no suman al Total ni a Bugs de Agrosys. Los tickets en In Review tampoco suman. Duplicate no cuenta. Bugs de Agrosys = tickets en To Do o In Progress asignados a un dev, de Agrosys Módulos, proyectos Granos, Contable, Insumos, Fletes, Sueldos y Negocios y Cupos, o con una etiqueta del grupo «Modulo». El número rojo es siempre la suma de la columna de la tabla; Seguridad, Actualizaciones y Generales Agrosys no entran. Una tarea madre con hijos abiertos no cuenta: cuentan sus hijos. Al tocar un dev se ven sus tickets agrupados por tarea madre; cada uno abre en Linear. «sin usuario: Tiago Roccatagliata» cuenta para Tiago. PRs: repo agrosys, abiertos y sin borradores. Con comentarios = tiene una revisión o un comentario de otra persona y todavía no está aprobado. Bugs arreglados por día = los que pasaron de To Do o In Progress a revisión, development o QA; hay datos desde el 14/12. Mergeados por día = PRs del repo agrosys mergeados a cualquier rama. Los días son en hora argentina.</p>`;
+  <p class="nota como entra">Cómo se cuenta. Linear, equipos Agrosys y Agrosys Módulos. Total = lo que le falta hacer al dev: To Do más In Progress. Backlog = lo que tiene asignado en Backlog; va aparte y no suma al Total. In Development (mergeado en development, falta staging) no suma al Total ni a Bugs de Agrosys: se muestra aparte, debajo del Total de Matías Gummá, que lo sube a staging. Los tickets en Blocked no suman al Total ni a Bugs de Agrosys. Los tickets en In Review tampoco suman. Duplicate no cuenta. Bugs de Agrosys = tickets en To Do o In Progress asignados a un dev, de Agrosys Módulos, proyectos Granos, Contable, Insumos, Fletes, Sueldos y Negocios y Cupos, o con una etiqueta del grupo «Modulo». El número rojo es siempre la suma de la columna de la tabla; Seguridad, Actualizaciones y Generales Agrosys no entran. Una tarea madre con hijos abiertos no cuenta: cuentan sus hijos. «sin usuario: Tiago Roccatagliata» cuenta para Tiago. PRs: repo agrosys, abiertos y sin borradores. Con comentarios = tiene una revisión o un comentario de otra persona y todavía no está aprobado. Bugs arreglados por día = los que pasaron de To Do o In Progress a revisión, development o QA; hay datos desde el 14/12. Mergeados por día = PRs del repo agrosys mergeados a cualquier rama. Los días son en hora argentina.</p>`;
 
   const lista = $('#lista');
   d.devs.forEach((dev, i) => lista.append(filaDev(dev, i)));
-  lista.insertAdjacentHTML('beforeend', `<div class="pie"><div>Total devs</div><div class="tot">${numero(tot('total'), 'tt')}${tot('en_development') ? `<span class="borr">+ ${tot('en_development')} para subir a staging</span>` : ''}</div><div>${tot('todo')}</div><div>${tot('en_curso')}</div><div>${tot('bugs')}</div><div class="col-prs">${tot('prs')}</div><div class="col-obj"></div><div class="col-x100"></div></div>`);
+  lista.insertAdjacentHTML('beforeend', `<div class="pie"><div>Total devs</div><div class="col-bl bl">${tot('backlog')}</div><div class="tot">${numero(tot('total'), 'tt')}${tot('en_development') ? `<span class="borr">+ ${tot('en_development')} para subir a staging</span>` : ''}</div><div>${tot('todo')}</div><div>${tot('en_curso')}</div><div>${tot('bugs')}</div><div class="col-prs">${tot('prs')}</div><div class="col-obj"></div><div class="col-x100"></div></div>`);
 }
 
 function grafico(titulo, dias) {
@@ -295,90 +265,61 @@ function grafico(titulo, dias) {
   const max = Math.max(...dias.map(x => x.n || 0), 1);
   const primero = dias.find(x => x.n !== null);
   const periodo = primero === dias[0] ? `en ${dias.length} días` : `desde el ${semana(primero, 'long')} ${fecha(primero).getDate()}`;
-  return `<section class="card graf">
+  return `<div class="graf">
     <div class="cab"><div class="etq">${titulo}</div><div class="res"><b>${dias.reduce((s, x) => s + (x.n || 0), 0)}</b> ${periodo}</div></div>
     <div class="barras">${dias.map(x => x.n === null
       ? '<div class="dia nada" title="Sin datos">–</div>'
       : `<div class="dia">${x.n}<i style="height:${x.n / max * 110}px"></i></div>`).join('')}</div>
     <div class="ejes">${dias.map((x, k) => { const hoy = k === dias.length - 1;
       return `<div class="${hoy ? 'hoy' : ''}">${hoy ? 'hoy' : semana(x, 'short')}<br>${fecha(x).getDate()}/${fecha(x).getMonth() + 1}</div>`; }).join('')}</div>
-  </section>`;
+  </div>`;
 }
+
+// Objetivos de la semana del 21/12. Se cambian a mano cada lunes: [título, texto completo].
+const METAS = {
+  'Facundo Martín': {
+    obj: ['App de productores', 'Terminar el diseño de la aplicación de productores del MVP.'],
+    x100: ['MCP del primer cliente', 'Mirar cómo usa el MCP el primer cliente, mejorarlo y llevar esa mejora a un x100.'] },
+  'Ignacio Martín': { x100: ['Inicio por perfil', 'El inicio para cada perfil del sistema.'] },
+  'Matías Gummá': {
+    obj: ['Bugs en cero y revisor', 'Dejar los bugs en cero. Mantener el revisor y ver qué mejoras se le pueden hacer para que sea un tamiz cada vez mejor.'],
+    x100: ['Codebase e infraestructura', 'Definir todo lo que hay que mejorar del codebase y de la infraestructura del sistema.'] },
+  'Matías Martín': {
+    obj: ['Producto para productores', 'Planificar el producto para productores.'],
+    x100: ['Menos devoluciones', 'Bajar la cantidad de tickets que vuelven de QA.'] },
+  'Pablo Muller': {
+    obj: ['Bugs en cero', 'Mantener los bugs en cero y mejorar la forma de arreglarlos.'],
+    x100: ['Legacy sin Laura', 'Defender el legacy sin Laura.'] },
+  'Tiago Roccatagliata': { obj: ['Revenue Factory', 'Terminar de subir Revenue Factory para que el área comercial arranque a trabajar ahí la semana que viene.'] },
+};
+const meta = (nombre, k, c) => { const m = (METAS[nombre] || {})[k];
+  if (!m) return `<div class="sin ${c}">Sin definir</div>`;
+  return `<div class="sin meta ${c}"><span class="meta-t">${esc(m[0])}</span>
+    <span class="tip" role="tooltip"><span class="tip-k">${k === 'obj' ? 'Objetivo semanal' : 'x100'}</span>${esc(m[1])}</span></div>`; };
 
 function filaDev(dev, i) {
   const it = document.createElement('div');
-  it.className = 'item' + (abiertos.has(dev.nombre) ? ' abierto' : '');
-  const fila = document.createElement('button');
+  it.className = 'item';
+  const fila = document.createElement('div');
   fila.className = 'dev';
-  fila.setAttribute('aria-expanded', abiertos.has(dev.nombre));
   const borr = dev.borradores ? `<span class="borr">+${dev.borradores} borr.</span>` : '';
   const enDev = dev.en_development ? `<span class="borr">+ ${dev.en_development} para subir a staging</span>` : '';
   const celda = (n, k, c = '') => `<div class="n ${c} ${n ? '' : 'vacio-n'}">${n ? numero(n, k) : '—'}</div>`;
   fila.innerHTML = `<div class="quien"></div>
+    ${celda(dev.backlog, 'bl' + i, 'col-bl bl')}
     <div class="n total">${numero(dev.total, 't' + i)}${enDev}</div>
     ${celda(dev.todo, 'td' + i)}
     ${celda(dev.en_curso, 'ec' + i)}
     ${celda(dev.bugs, 'b' + i)}
     <div class="n col-prs ${dev.prs || dev.borradores ? '' : 'vacio-n'}">${dev.prs || dev.borradores ? numero(dev.prs, 'p' + i) : '—'}${borr}</div>
-    <div class="sin col-obj">Sin definir</div>
-    <div class="sin col-x100">Sin definir</div>`;
+    ${meta(dev.nombre, 'obj', 'col-obj')}
+    ${meta(dev.nombre, 'x100', 'col-x100')}`;
   const q = fila.querySelector('.quien');
-  q.append(chev());
   q.insertAdjacentHTML('beforeend', `<div class="avatar">${esc(dev.ini)}</div>${esc(dev.nombre)}`);
-  const det = document.createElement('div');
-  det.className = 'det';
-  const env = document.createElement('div');
-  const dentro = document.createElement('div');
-  dentro.className = 'dentro';
-  if (!dev.grupos.length) dentro.innerHTML = '<div class="nota" style="padding:12px 14px">Sin tickets en estados de dev.</div>';
-  dev.grupos.forEach(g => dentro.append(...grupo(g)));
-  env.append(dentro);
-  det.append(env);
-  fila.onclick = () => {
-    const a = !it.classList.contains('abierto');
-    it.classList.toggle('abierto', a);
-    fila.setAttribute('aria-expanded', a);
-    a ? abiertos.add(dev.nombre) : abiertos.delete(dev.nombre);
-  };
-  it.append(fila, det);
+  it.append(fila);
   return it;
 }
 
-function grupo(g) {
-  const url = id => DATOS.linear + encodeURIComponent(id);
-  const m = document.createElement('button');
-  m.className = 'madre';
-  m.setAttribute('aria-expanded', 'false');
-  m.append(chev());
-  const n = g.tickets.length;
-  m.insertAdjacentHTML('beforeend', g.madre
-    ? `<span class="tit">${esc(g.madre)} <a class="ir" href="${url(g.madre)}" target="_blank" rel="noopener">abrir en Linear ↗</a></span><span class="cant">${n} ${n === 1 ? 'ticket' : 'tickets'}</span>`
-    : `<span class="tit">Sin tarea madre</span><span class="cant">${n} ${n === 1 ? 'ticket' : 'tickets'}</span>`);
-  m.querySelector('.ir')?.addEventListener('click', e => e.stopPropagation());
-  const h = document.createElement('div');
-  h.className = 'hijos';
-  const env = document.createElement('div');
-  const chips = document.createElement('div');
-  chips.className = 'chips';
-  const poner = ids => ids.forEach(id => chips.insertAdjacentHTML('beforeend', `<a class="hijo" href="${url(id)}" target="_blank" rel="noopener">${esc(id)}</a>`));
-  poner(g.tickets.slice(0, VISIBLES));
-  if (n > VISIBLES) {
-    const mas = document.createElement('button');
-    mas.className = 'mas';
-    mas.textContent = `Ver los ${n - VISIBLES} restantes`;
-    mas.onclick = () => { mas.remove(); poner(g.tickets.slice(VISIBLES)); requestAnimationFrame(() => chips.querySelectorAll('.hijo').forEach(x => x.style.opacity = 1)); };
-    chips.append(mas);
-  }
-  env.append(chips);
-  h.append(env);
-  m.onclick = () => {
-    const a = !h.classList.contains('abiertos');
-    h.classList.toggle('abiertos', a);
-    m.classList.toggle('abierta', a);
-    m.setAttribute('aria-expanded', a);
-  };
-  return [m, h];
-}
 
 function actualizarValores(nuevos) {
   const antes = new Map([...document.querySelectorAll('.valor')].map(v => [v.dataset.k, v.textContent]));

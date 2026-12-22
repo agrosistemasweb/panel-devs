@@ -1,4 +1,4 @@
-"""Genera data.json para el panel de devs: sólo números e IDs de tickets, nunca títulos.
+"""Genera data.json para el panel de devs: sólo números, nunca títulos ni IDs de tickets.
 
 Lee LINEAR_API_KEY (sólo lectura) y AGROSYS_TOKEN (lectura del repo agrosistemasweb/agrosys).
 """
@@ -7,7 +7,7 @@ import json
 import os
 import sys
 import urllib.request
-from collections import Counter, defaultdict
+from collections import Counter
 from datetime import datetime, timedelta, timezone
 
 DEVS = [
@@ -81,7 +81,7 @@ query($equipos: [String!], $despues: String) {
     pageInfo { hasNextPage endCursor }
     nodes {
       identifier
-      state { name }
+      state { name type }
       assignee { displayName }
       project { name }
       team { key }
@@ -198,7 +198,7 @@ def generar(clave_linear, token_github, ahora):
     # La tarjeta cuenta lo mismo que la columna Bugs de la tabla; el resto va aparte.
     bugs_bloqueados = bugs_en_development = bugs_sin_dev = 0
     por_entrar_qa = 0
-    por_dev = {d["linear"]: {"total": 0, "todo": 0, "en_curso": 0, "en_development": 0, "bugs": 0, "revision": 0, "grupos": defaultdict(list)}
+    por_dev = {d["linear"]: {"backlog": 0, "total": 0, "todo": 0, "en_curso": 0, "en_development": 0, "bugs": 0, "revision": 0}
                for d in DEVS}
     por_qa = {q["linear"]: Counter() for q in QA}
     en_qa_todos = Counter()
@@ -208,6 +208,10 @@ def generar(clave_linear, token_github, ahora):
         if es_madre(i):
             continue
         estado = i["state"]["name"].lower()
+        if i["state"]["type"] == "backlog":
+            if dueno(i) in por_dev:
+                por_dev[dueno(i)]["backlog"] += 1
+            continue
         proyecto = (i.get("project") or {}).get("name")
         mod = modulo(i)
         es_bug = mod is not None
@@ -238,7 +242,6 @@ def generar(clave_linear, token_github, ahora):
                 d["todo"] += estado in ESTADOS_TODO
                 d["en_curso"] += estado in ESTADOS_EN_CURSO
                 d["bugs"] += es_bug
-                d["grupos"][(i.get("parent") or {}).get("identifier")].append(i["identifier"])
         elif estado in ESTADOS_BLOQUEADO:
             bugs_bloqueados += es_bug
         elif estado in ESTADOS_REVISION:
@@ -267,10 +270,10 @@ def generar(clave_linear, token_github, ahora):
     devs = []
     for d in DEVS:
         x = por_dev[d["linear"]]
-        grupos = sorted(x["grupos"].items(), key=lambda g: (g[0] is None, -len(g[1]), g[0] or ""))
         devs.append({
             "nombre": d["nombre"],
             "ini": d["ini"],
+            "backlog": x["backlog"],
             "total": x["total"],
             "todo": x["todo"],
             "en_curso": x["en_curso"],
@@ -279,7 +282,6 @@ def generar(clave_linear, token_github, ahora):
             "revision": x["revision"],
             "prs": prs_autor[d["github"]],
             "borradores": borradores_autor[d["github"]],
-            "grupos": [{"madre": madre, "tickets": sorted(ids)} for madre, ids in grupos],
         })
 
     otros = bugs_otros.most_common()
