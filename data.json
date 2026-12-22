@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-22T12:39:04+00:00",
+ "actualizado": "2026-12-22T12:45:31+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 23,
+  "total": 24,
   "bloqueados": 45,
   "en_development": 12,
   "sin_dev": 1,
@@ -17,7 +17,7 @@
    },
    {
     "nombre": "Insumos",
-    "n": 4
+    "n": 5
    },
    {
     "nombre": "Fletes",
@@ -112,11 +112,11 @@
    "nombre": "Pablo Muller",
    "ini": "PM",
    "backlog": 15,
-   "total": 25,
-   "todo": 2,
+   "total": 26,
+   "todo": 3,
    "en_curso": 23,
    "en_development": 0,
-   "bugs": 20,
+   "bugs": 21,
    "revision": 0,
    "prs": 4,
    "borradores": 0
@@ -208,14 +208,14 @@
   "a_staging_7d": 50
  },
  "qa_total": {
-  "listo": 79,
+  "listo": 78,
   "en_qa": 1
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 79,
+   "listo": 78,
    "en_qa": 0,
    "por_entrar": 28,
    "pendientes": 0,
