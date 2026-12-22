@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-22T17:16:24+00:00",
+ "actualizado": "2026-12-22T17:25:29+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 155,
+  "total": 153,
   "bloqueados": 44,
-  "en_development": 15,
+  "en_development": 16,
   "sin_dev": 1,
   "modulos": [
    {
@@ -13,7 +13,7 @@
    },
    {
     "nombre": "Contable",
-    "n": 49
+    "n": 47
    },
    {
     "nombre": "Insumos",
@@ -86,14 +86,14 @@
    "nombre": "Matías Gummá",
    "ini": "MG",
    "backlog": 1,
-   "total": 65,
-   "todo": 65,
+   "total": 63,
+   "todo": 63,
    "en_curso": 0,
-   "en_development": 38,
-   "bugs": 22,
-   "revision": 103,
-   "prs": 4,
-   "borradores": 2
+   "en_development": 39,
+   "bugs": 20,
+   "revision": 104,
+   "prs": 5,
+   "borradores": 0
   },
   {
    "nombre": "Matías Martín",
@@ -113,12 +113,12 @@
    "ini": "PM",
    "backlog": 15,
    "total": 164,
-   "todo": 136,
-   "en_curso": 28,
+   "todo": 135,
+   "en_curso": 29,
    "en_development": 0,
    "bugs": 121,
    "revision": 1,
-   "prs": 6,
+   "prs": 5,
    "borradores": 0
   },
   {
@@ -137,11 +137,11 @@
  ],
  "prs": {
   "abiertos": 30,
-  "borradores": 14,
-  "sin_revisar": 25,
-  "con_comentarios": 2,
+  "borradores": 12,
+  "sin_revisar": 23,
+  "con_comentarios": 4,
   "aprobados": 3,
-  "pendientes_staging": 12,
+  "pendientes_staging": 14,
   "mergeados_7d": 1000,
   "mergeados_por_dia": [
    {
@@ -202,7 +202,7 @@
    },
    {
     "dia": "2026-12-22",
-    "n": 39
+    "n": 41
    }
   ],
   "a_staging_7d": 52
@@ -217,7 +217,7 @@
    "ini": "LM",
    "listo": 48,
    "en_qa": 0,
-   "por_entrar": 38,
+   "por_entrar": 39,
    "pendientes": 0,
    "bloqueados": 19
   }
