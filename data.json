@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-22T19:55:05+00:00",
+ "actualizado": "2026-12-22T20:11:08+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 154,
   "bloqueados": 44,
-  "en_development": 15,
+  "en_development": 16,
   "sin_dev": 1,
   "modulos": [
    {
@@ -79,8 +79,8 @@
    "en_development": 0,
    "bugs": 0,
    "revision": 0,
-   "prs": 12,
-   "borradores": 1
+   "prs": 13,
+   "borradores": 0
   },
   {
    "nombre": "Matías Gummá",
@@ -89,9 +89,9 @@
    "total": 58,
    "todo": 58,
    "en_curso": 0,
-   "en_development": 38,
+   "en_development": 39,
    "bugs": 16,
-   "revision": 105,
+   "revision": 106,
    "prs": 3,
    "borradores": 0
   },
@@ -117,8 +117,8 @@
    "en_curso": 37,
    "en_development": 0,
    "bugs": 126,
-   "revision": 1,
-   "prs": 6,
+   "revision": 0,
+   "prs": 5,
    "borradores": 0
   },
   {
@@ -137,11 +137,11 @@
  ],
  "prs": {
   "abiertos": 27,
-  "borradores": 13,
-  "sin_revisar": 21,
+  "borradores": 12,
+  "sin_revisar": 22,
   "con_comentarios": 2,
-  "aprobados": 4,
-  "pendientes_staging": 11,
+  "aprobados": 3,
+  "pendientes_staging": 12,
   "mergeados_7d": 1000,
   "mergeados_por_dia": [
    {
@@ -202,7 +202,7 @@
    },
    {
     "dia": "2026-12-22",
-    "n": 58
+    "n": 59
    }
   ],
   "a_staging_7d": 53
@@ -217,7 +217,7 @@
    "ini": "LM",
    "listo": 51,
    "en_qa": 0,
-   "por_entrar": 38,
+   "por_entrar": 39,
    "pendientes": 0,
    "bloqueados": 19
   }
