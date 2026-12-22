@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T21:36:20+00:00",
+ "actualizado": "2026-12-22T21:44:36+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 147,
@@ -35,7 +35,7 @@
   "otros": [
    {
     "nombre": "Sin proyecto",
-    "n": 37
+    "n": 36
    },
    {
     "nombre": "Generales Agrosys",
@@ -66,8 +66,8 @@
    "en_development": 0,
    "bugs": 1,
    "revision": 0,
-   "prs": 0,
-   "borradores": 12
+   "prs": 2,
+   "borradores": 10
   },
   {
    "nombre": "Ignacio Martín",
@@ -89,9 +89,9 @@
    "total": 58,
    "todo": 58,
    "en_curso": 0,
-   "en_development": 40,
+   "en_development": 38,
    "bugs": 16,
-   "revision": 108,
+   "revision": 110,
    "prs": 2,
    "borradores": 0
   },
@@ -112,13 +112,13 @@
    "nombre": "Pablo Muller",
    "ini": "PM",
    "backlog": 15,
-   "total": 114,
+   "total": 113,
    "todo": 67,
-   "en_curso": 47,
+   "en_curso": 46,
    "en_development": 0,
    "bugs": 77,
-   "revision": 0,
-   "prs": 6,
+   "revision": 1,
+   "prs": 9,
    "borradores": 0
   },
   {
@@ -136,9 +136,9 @@
   }
  ],
  "prs": {
-  "abiertos": 26,
-  "borradores": 12,
-  "sin_revisar": 20,
+  "abiertos": 31,
+  "borradores": 10,
+  "sin_revisar": 25,
   "con_comentarios": 3,
   "aprobados": 3,
   "pendientes_staging": 8,
@@ -217,7 +217,7 @@
    "ini": "LM",
    "listo": 65,
    "en_qa": 0,
-   "por_entrar": 40,
+   "por_entrar": 38,
    "pendientes": 0,
    "bloqueados": 19
   }
