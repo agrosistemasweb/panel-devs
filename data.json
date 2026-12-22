@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T17:55:15+00:00",
+ "actualizado": "2026-12-22T18:13:01+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 154,
@@ -9,7 +9,7 @@
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 23
+    "n": 24
    },
    {
     "nombre": "Contable",
@@ -17,7 +17,7 @@
    },
    {
     "nombre": "Insumos",
-    "n": 73
+    "n": 72
    },
    {
     "nombre": "Fletes",
@@ -35,7 +35,7 @@
   "otros": [
    {
     "nombre": "Sin proyecto",
-    "n": 38
+    "n": 37
    },
    {
     "nombre": "Generales Agrosys",
@@ -60,14 +60,14 @@
    "nombre": "Facundo Martín",
    "ini": "FM",
    "backlog": 34,
-   "total": 19,
+   "total": 20,
    "todo": 17,
-   "en_curso": 2,
+   "en_curso": 3,
    "en_development": 0,
    "bugs": 2,
    "revision": 0,
-   "prs": 3,
-   "borradores": 10
+   "prs": 2,
+   "borradores": 12
   },
   {
    "nombre": "Ignacio Martín",
@@ -117,31 +117,31 @@
    "en_curso": 31,
    "en_development": 0,
    "bugs": 126,
-   "revision": 1,
-   "prs": 5,
+   "revision": 2,
+   "prs": 6,
    "borradores": 0
   },
   {
    "nombre": "Tiago Roccatagliata",
    "ini": "TR",
    "backlog": 7,
-   "total": 3,
+   "total": 2,
    "todo": 1,
-   "en_curso": 2,
+   "en_curso": 1,
    "en_development": 0,
    "bugs": 0,
-   "revision": 0,
-   "prs": 2,
-   "borradores": 1
+   "revision": 1,
+   "prs": 3,
+   "borradores": 0
   }
  ],
  "prs": {
-  "abiertos": 32,
-  "borradores": 12,
-  "sin_revisar": 26,
+  "abiertos": 33,
+  "borradores": 13,
+  "sin_revisar": 27,
   "con_comentarios": 3,
   "aprobados": 3,
-  "pendientes_staging": 17,
+  "pendientes_staging": 19,
   "mergeados_7d": 1000,
   "mergeados_por_dia": [
    {
@@ -202,20 +202,20 @@
    },
    {
     "dia": "2026-12-22",
-    "n": 44
+    "n": 46
    }
   ],
   "a_staging_7d": 52
  },
  "qa_total": {
-  "listo": 52,
+  "listo": 51,
   "en_qa": 1
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 48,
+   "listo": 47,
    "en_qa": 0,
    "por_entrar": 40,
    "pendientes": 0,
