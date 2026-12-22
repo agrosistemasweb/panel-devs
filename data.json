@@ -1,15 +1,15 @@
 {
- "actualizado": "2026-12-22T13:26:40+00:00",
+ "actualizado": "2026-12-22T13:36:37+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 72,
+  "total": 73,
   "bloqueados": 44,
   "en_development": 14,
   "sin_dev": 1,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 0
+    "n": 1
    },
    {
     "nombre": "Contable",
@@ -76,13 +76,13 @@
   {
    "nombre": "Ignacio Martín",
    "ini": "IM",
-   "backlog": 8,
+   "backlog": 7,
    "total": 3,
    "todo": 3,
    "en_curso": 0,
    "en_development": 0,
    "bugs": 0,
-   "revision": 0,
+   "revision": 1,
    "prs": 13,
    "borradores": 0
   },
@@ -116,14 +116,14 @@
    "nombre": "Pablo Muller",
    "ini": "PM",
    "backlog": 15,
-   "total": 57,
-   "todo": 34,
+   "total": 58,
+   "todo": 35,
    "en_curso": 23,
    "en_development": 0,
-   "bugs": 47,
+   "bugs": 48,
    "revision": 0,
    "prs": 4,
-   "borradores": 0
+   "borradores": 1
   },
   {
    "nombre": "Tiago Roccatagliata",
@@ -141,11 +141,11 @@
  ],
  "prs": {
   "abiertos": 23,
-  "borradores": 10,
+  "borradores": 11,
   "sin_revisar": 18,
   "con_comentarios": 2,
   "aprobados": 3,
-  "pendientes_staging": 1,
+  "pendientes_staging": 2,
   "mergeados_7d": 1000,
   "mergeados_por_dia": [
    {
@@ -206,20 +206,20 @@
    },
    {
     "dia": "2026-12-22",
-    "n": 16
+    "n": 17
    }
   ],
   "a_staging_7d": 50
  },
  "qa_total": {
-  "listo": 65,
+  "listo": 63,
   "en_qa": 1
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 63,
+   "listo": 61,
    "en_qa": 0,
    "por_entrar": 31,
    "pendientes": 0,
