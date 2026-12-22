@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-22T20:54:43+00:00",
+ "actualizado": "2026-12-22T21:09:14+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 148,
   "bloqueados": 44,
-  "en_development": 18,
+  "en_development": 16,
   "sin_dev": 1,
   "modulos": [
    {
@@ -60,8 +60,8 @@
    "nombre": "Facundo Martín",
    "ini": "FM",
    "backlog": 35,
-   "total": 22,
-   "todo": 19,
+   "total": 21,
+   "todo": 18,
    "en_curso": 3,
    "en_development": 0,
    "bugs": 2,
@@ -89,9 +89,9 @@
    "total": 58,
    "todo": 58,
    "en_curso": 0,
-   "en_development": 43,
+   "en_development": 39,
    "bugs": 16,
-   "revision": 108,
+   "revision": 105,
    "prs": 2,
    "borradores": 0
   },
@@ -99,11 +99,11 @@
    "nombre": "Matías Martín",
    "ini": "MM",
    "backlog": 7,
-   "total": 11,
-   "todo": 11,
-   "en_curso": 0,
+   "total": 60,
+   "todo": 53,
+   "en_curso": 7,
    "en_development": 0,
-   "bugs": 10,
+   "bugs": 53,
    "revision": 0,
    "prs": 4,
    "borradores": 0
@@ -112,13 +112,13 @@
    "nombre": "Pablo Muller",
    "ini": "PM",
    "backlog": 15,
-   "total": 163,
-   "todo": 116,
+   "total": 114,
+   "todo": 67,
    "en_curso": 47,
    "en_development": 0,
-   "bugs": 120,
-   "revision": 4,
-   "prs": 8,
+   "bugs": 77,
+   "revision": 2,
+   "prs": 6,
    "borradores": 0
   },
   {
@@ -136,12 +136,12 @@
   }
  ],
  "prs": {
-  "abiertos": 28,
+  "abiertos": 26,
   "borradores": 12,
-  "sin_revisar": 23,
-  "con_comentarios": 2,
+  "sin_revisar": 20,
+  "con_comentarios": 3,
   "aprobados": 3,
-  "pendientes_staging": 4,
+  "pendientes_staging": 7,
   "mergeados_7d": 1000,
   "mergeados_por_dia": [
    {
@@ -202,22 +202,22 @@
    },
    {
     "dia": "2026-12-22",
-    "n": 64
+    "n": 67
    }
   ],
   "a_staging_7d": 54
  },
  "qa_total": {
-  "listo": 60,
+  "listo": 69,
   "en_qa": 1
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 56,
+   "listo": 61,
    "en_qa": 0,
-   "por_entrar": 43,
+   "por_entrar": 39,
    "pendientes": 0,
    "bloqueados": 19
   }
@@ -230,6 +230,10 @@
   {
    "nombre": "capacitacion",
    "n": 3
+  },
+  {
+   "nombre": "Sin asignar",
+   "n": 1
   }
  ]
 }
