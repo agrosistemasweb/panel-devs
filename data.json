@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T01:45:46+00:00",
+ "actualizado": "2026-12-22T01:54:45+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 22,
@@ -59,7 +59,7 @@
   {
    "nombre": "Facundo Martín",
    "ini": "FM",
-   "backlog": 32,
+   "backlog": 33,
    "total": 14,
    "todo": 11,
    "en_curso": 3,
@@ -111,7 +111,7 @@
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
-   "backlog": 23,
+   "backlog": 16,
    "total": 24,
    "todo": 0,
    "en_curso": 24,
