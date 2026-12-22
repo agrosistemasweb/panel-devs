@@ -1,31 +1,31 @@
 {
- "actualizado": "2026-12-22T14:19:53+00:00",
+ "actualizado": "2026-12-22T14:27:33+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 74,
+  "total": 141,
   "bloqueados": 44,
   "en_development": 15,
   "sin_dev": 1,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 1
+    "n": 4
    },
    {
     "nombre": "Contable",
-    "n": 34
+    "n": 53
    },
    {
     "nombre": "Insumos",
-    "n": 33
+    "n": 73
    },
    {
     "nombre": "Fletes",
-    "n": 3
+    "n": 4
    },
    {
     "nombre": "Sueldos",
-    "n": 2
+    "n": 6
    },
    {
     "nombre": "Negocios y Cupos",
@@ -34,12 +34,12 @@
   ],
   "otros": [
    {
-    "nombre": "Sin proyecto",
-    "n": 15
+    "nombre": "Generales Agrosys",
+    "n": 38
    },
    {
-    "nombre": "Generales Agrosys",
-    "n": 11
+    "nombre": "Sin proyecto",
+    "n": 15
    },
    {
     "nombre": "Seguridad",
@@ -90,11 +90,11 @@
    "nombre": "Matías Gummá",
    "ini": "MG",
    "backlog": 1,
-   "total": 41,
-   "todo": 41,
+   "total": 69,
+   "todo": 69,
    "en_curso": 0,
    "en_development": 32,
-   "bugs": 13,
+   "bugs": 22,
    "revision": 104,
    "prs": 0,
    "borradores": 0
@@ -116,11 +116,11 @@
    "nombre": "Pablo Muller",
    "ini": "PM",
    "backlog": 15,
-   "total": 64,
-   "todo": 40,
+   "total": 130,
+   "todo": 106,
    "en_curso": 24,
    "en_development": 0,
-   "bugs": 49,
+   "bugs": 107,
    "revision": 0,
    "prs": 5,
    "borradores": 1
@@ -142,9 +142,9 @@
  "prs": {
   "abiertos": 25,
   "borradores": 12,
-  "sin_revisar": 20,
+  "sin_revisar": 19,
   "con_comentarios": 2,
-  "aprobados": 3,
+  "aprobados": 4,
   "pendientes_staging": 3,
   "mergeados_7d": 1000,
   "mergeados_por_dia": [
