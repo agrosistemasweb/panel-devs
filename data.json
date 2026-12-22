@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-22T21:24:37+00:00",
+ "actualizado": "2026-12-22T21:36:20+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 148,
+  "total": 147,
   "bloqueados": 44,
-  "en_development": 16,
+  "en_development": 17,
   "sin_dev": 1,
   "modulos": [
    {
@@ -13,7 +13,7 @@
    },
    {
     "nombre": "Contable",
-    "n": 45
+    "n": 44
    },
    {
     "nombre": "Insumos",
@@ -60,11 +60,11 @@
    "nombre": "Facundo Martín",
    "ini": "FM",
    "backlog": 35,
-   "total": 21,
-   "todo": 18,
+   "total": 20,
+   "todo": 17,
    "en_curso": 3,
    "en_development": 0,
-   "bugs": 2,
+   "bugs": 1,
    "revision": 0,
    "prs": 0,
    "borradores": 12
@@ -89,7 +89,7 @@
    "total": 58,
    "todo": 58,
    "en_curso": 0,
-   "en_development": 39,
+   "en_development": 40,
    "bugs": 16,
    "revision": 108,
    "prs": 2,
@@ -141,7 +141,7 @@
   "sin_revisar": 20,
   "con_comentarios": 3,
   "aprobados": 3,
-  "pendientes_staging": 7,
+  "pendientes_staging": 8,
   "mergeados_7d": 1000,
   "mergeados_por_dia": [
    {
@@ -202,7 +202,7 @@
    },
    {
     "dia": "2026-12-22",
-    "n": 67
+    "n": 68
    }
   ],
   "a_staging_7d": 54
@@ -217,7 +217,7 @@
    "ini": "LM",
    "listo": 65,
    "en_qa": 0,
-   "por_entrar": 39,
+   "por_entrar": 40,
    "pendientes": 0,
    "bloqueados": 19
   }
