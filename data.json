@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-22T04:55:17+00:00",
+ "actualizado": "2026-12-22T05:11:44+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 22,
   "bloqueados": 45,
-  "en_development": 14,
+  "en_development": 12,
   "sin_dev": 1,
   "modulos": [
    {
@@ -89,10 +89,10 @@
    "total": 26,
    "todo": 26,
    "en_curso": 0,
-   "en_development": 35,
+   "en_development": 27,
    "bugs": 0,
    "revision": 102,
-   "prs": 1,
+   "prs": 0,
    "borradores": 0
   },
   {
@@ -136,12 +136,12 @@
   }
  ],
  "prs": {
-  "abiertos": 24,
+  "abiertos": 23,
   "borradores": 10,
-  "sin_revisar": 19,
+  "sin_revisar": 18,
   "con_comentarios": 2,
   "aprobados": 3,
-  "pendientes_staging": 1,
+  "pendientes_staging": 2,
   "mergeados_7d": 1000,
   "mergeados_por_dia": [
    {
@@ -202,22 +202,22 @@
    },
    {
     "dia": "2026-12-22",
-    "n": 13
+    "n": 14
    }
   ],
   "a_staging_7d": 49
  },
  "qa_total": {
-  "listo": 101,
+  "listo": 109,
   "en_qa": 1
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 101,
+   "listo": 109,
    "en_qa": 0,
-   "por_entrar": 35,
+   "por_entrar": 27,
    "pendientes": 0,
    "bloqueados": 20
   }
