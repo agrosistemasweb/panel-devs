@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-23T17:36:30+00:00",
+ "actualizado": "2026-12-23T17:44:30+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 90,
   "bloqueados": 46,
-  "en_development": 22,
+  "en_development": 23,
   "sin_dev": 2,
   "modulos": [
    {
@@ -39,7 +39,7 @@
    },
    {
     "nombre": "Sin proyecto",
-    "n": 22
+    "n": 21
    },
    {
     "nombre": "Seguridad",
@@ -93,9 +93,9 @@
    "total": 56,
    "todo": 56,
    "en_curso": 0,
-   "en_development": 43,
+   "en_development": 45,
    "bugs": 16,
-   "revision": 119,
+   "revision": 118,
    "prs": 0,
    "borradores": 0
   },
@@ -122,30 +122,30 @@
    "en_development": 0,
    "bugs": 66,
    "revision": 1,
-   "prs": 11,
+   "prs": 10,
    "borradores": 0
   },
   {
    "nombre": "Tiago Roccatagliata",
    "ini": "TR",
    "backlog": 6,
-   "total": 3,
+   "total": 2,
    "todo": 1,
-   "en_curso": 2,
+   "en_curso": 1,
    "en_development": 0,
    "bugs": 0,
    "revision": 0,
-   "prs": 1,
+   "prs": 0,
    "borradores": 0
   }
  ],
  "prs": {
-  "abiertos": 33,
+  "abiertos": 31,
   "borradores": 17,
-  "sin_revisar": 26,
-  "con_comentarios": 4,
-  "aprobados": 3,
-  "pendientes_staging": 14,
+  "sin_revisar": 23,
+  "con_comentarios": 6,
+  "aprobados": 2,
+  "pendientes_staging": 16,
   "mergeados_7d": 1000,
   "mergeados_por_dia": [
    {
@@ -206,7 +206,7 @@
    },
    {
     "dia": "2026-12-23",
-    "n": 103
+    "n": 105
    }
   ],
   "a_staging_7d": 62
@@ -221,7 +221,7 @@
    "ini": "LM",
    "listo": 34,
    "en_qa": 0,
-   "por_entrar": 43,
+   "por_entrar": 45,
    "pendientes": 0,
    "bloqueados": 19
   }
