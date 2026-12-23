@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-23T03:54:54+00:00",
+ "actualizado": "2026-12-23T04:13:08+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 136,
+  "total": 108,
   "bloqueados": 44,
   "en_development": 13,
   "sin_dev": 1,
@@ -13,11 +13,11 @@
    },
    {
     "nombre": "Contable",
-    "n": 38
+    "n": 36
    },
    {
     "nombre": "Insumos",
-    "n": 69
+    "n": 43
    },
    {
     "nombre": "Fletes",
@@ -34,12 +34,12 @@
   ],
   "otros": [
    {
-    "nombre": "Sin proyecto",
-    "n": 31
+    "nombre": "Generales Agrosys",
+    "n": 30
    },
    {
-    "nombre": "Generales Agrosys",
-    "n": 31
+    "nombre": "Sin proyecto",
+    "n": 26
    },
    {
     "nombre": "Seguridad",
@@ -89,9 +89,9 @@
    "total": 58,
    "todo": 58,
    "en_curso": 0,
-   "en_development": 40,
+   "en_development": 41,
    "bugs": 16,
-   "revision": 104,
+   "revision": 134,
    "prs": 2,
    "borradores": 0
   },
@@ -99,26 +99,26 @@
    "nombre": "Matías Martín",
    "ini": "MM",
    "backlog": 7,
-   "total": 60,
+   "total": 30,
    "todo": 19,
-   "en_curso": 41,
+   "en_curso": 11,
    "en_development": 0,
-   "bugs": 53,
+   "bugs": 27,
    "revision": 0,
-   "prs": 4,
+   "prs": 33,
    "borradores": 0
   },
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
    "backlog": 15,
-   "total": 92,
+   "total": 88,
    "todo": 36,
-   "en_curso": 56,
+   "en_curso": 52,
    "en_development": 0,
-   "bugs": 65,
-   "revision": 1,
-   "prs": 8,
+   "bugs": 63,
+   "revision": 4,
+   "prs": 11,
    "borradores": 0
   },
   {
@@ -136,13 +136,13 @@
   }
  ],
  "prs": {
-  "abiertos": 28,
+  "abiertos": 60,
   "borradores": 12,
-  "sin_revisar": 21,
+  "sin_revisar": 53,
   "con_comentarios": 4,
   "aprobados": 3,
-  "pendientes_staging": 7,
-  "mergeados_7d": 907,
+  "pendientes_staging": 9,
+  "mergeados_7d": 909,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-09",
@@ -202,7 +202,7 @@
    },
    {
     "dia": "2026-12-23",
-    "n": 5
+    "n": 7
    }
   ],
   "a_staging_7d": 57
@@ -217,7 +217,7 @@
    "ini": "LM",
    "listo": 102,
    "en_qa": 0,
-   "por_entrar": 40,
+   "por_entrar": 41,
    "pendientes": 0,
    "bloqueados": 19
   }
