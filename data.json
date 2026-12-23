@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T14:18:54+00:00",
+ "actualizado": "2026-12-23T14:27:33+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 97,
@@ -51,6 +51,10 @@
    },
    {
     "nombre": "Actualizaciones",
+    "n": 1
+   },
+   {
+    "nombre": "Reglas UI",
     "n": 1
    }
   ]
@@ -112,9 +116,9 @@
    "nombre": "Pablo Muller",
    "ini": "PM",
    "backlog": 15,
-   "total": 87,
-   "todo": 35,
-   "en_curso": 52,
+   "total": 88,
+   "todo": 29,
+   "en_curso": 59,
    "en_development": 0,
    "bugs": 67,
    "revision": 1,
@@ -208,14 +212,14 @@
   "a_staging_7d": 60
  },
  "qa_total": {
-  "listo": 99,
+  "listo": 88,
   "en_qa": 1
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 71,
+   "listo": 59,
    "en_qa": 0,
    "por_entrar": 40,
    "pendientes": 0,
