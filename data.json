@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-23T15:10:47+00:00",
+ "actualizado": "2026-12-23T15:18:10+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 94,
   "bloqueados": 46,
-  "en_development": 20,
-  "sin_dev": 1,
+  "en_development": 14,
+  "sin_dev": 3,
   "modulos": [
    {
     "nombre": "Granos",
@@ -93,9 +93,9 @@
    "total": 57,
    "todo": 57,
    "en_curso": 0,
-   "en_development": 43,
+   "en_development": 32,
    "bugs": 16,
-   "revision": 115,
+   "revision": 119,
    "prs": 1,
    "borradores": 0
   },
@@ -121,7 +121,7 @@
    "en_curso": 53,
    "en_development": 0,
    "bugs": 64,
-   "revision": 5,
+   "revision": 0,
    "prs": 14,
    "borradores": 0
   },
@@ -212,16 +212,16 @@
   "a_staging_7d": 61
  },
  "qa_total": {
-  "listo": 78,
+  "listo": 85,
   "en_qa": 1
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 49,
+   "listo": 54,
    "en_qa": 0,
-   "por_entrar": 43,
+   "por_entrar": 32,
    "pendientes": 0,
    "bloqueados": 19
   }
@@ -229,7 +229,7 @@
  "fuera": [
   {
    "nombre": "lucia.martin",
-   "n": 5
+   "n": 7
   },
   {
    "nombre": "capacitacion",
