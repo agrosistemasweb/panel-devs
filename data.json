@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T19:36:46+00:00",
+ "actualizado": "2026-12-23T19:44:38+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 102,
@@ -76,10 +76,10 @@
   {
    "nombre": "Ignacio Martín",
    "ini": "IM",
-   "backlog": 8,
-   "total": 3,
+   "backlog": 7,
+   "total": 4,
    "todo": 3,
-   "en_curso": 0,
+   "en_curso": 1,
    "en_development": 0,
    "bugs": 0,
    "revision": 0,
