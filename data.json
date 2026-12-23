@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-23T04:13:08+00:00",
+ "actualizado": "2026-12-23T04:22:46+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 108,
+  "total": 100,
   "bloqueados": 44,
-  "en_development": 13,
+  "en_development": 15,
   "sin_dev": 1,
   "modulos": [
    {
@@ -13,11 +13,11 @@
    },
    {
     "nombre": "Contable",
-    "n": 36
+    "n": 35
    },
    {
     "nombre": "Insumos",
-    "n": 43
+    "n": 36
    },
    {
     "nombre": "Fletes",
@@ -35,11 +35,11 @@
   "otros": [
    {
     "nombre": "Generales Agrosys",
-    "n": 30
+    "n": 31
    },
    {
     "nombre": "Sin proyecto",
-    "n": 26
+    "n": 24
    },
    {
     "nombre": "Seguridad",
@@ -86,12 +86,12 @@
    "nombre": "Matías Gummá",
    "ini": "MG",
    "backlog": 1,
-   "total": 58,
+   "total": 59,
    "todo": 58,
-   "en_curso": 0,
-   "en_development": 41,
+   "en_curso": 1,
+   "en_development": 43,
    "bugs": 16,
-   "revision": 134,
+   "revision": 145,
    "prs": 2,
    "borradores": 0
   },
@@ -99,27 +99,27 @@
    "nombre": "Matías Martín",
    "ini": "MM",
    "backlog": 7,
-   "total": 30,
-   "todo": 19,
-   "en_curso": 11,
+   "total": 13,
+   "todo": 11,
+   "en_curso": 2,
    "en_development": 0,
-   "bugs": 27,
+   "bugs": 12,
    "revision": 0,
-   "prs": 33,
+   "prs": 39,
    "borradores": 0
   },
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
    "backlog": 15,
-   "total": 88,
-   "todo": 36,
-   "en_curso": 52,
+   "total": 95,
+   "todo": 44,
+   "en_curso": 51,
    "en_development": 0,
-   "bugs": 63,
-   "revision": 4,
+   "bugs": 70,
+   "revision": 0,
    "prs": 11,
-   "borradores": 0
+   "borradores": 1
   },
   {
    "nombre": "Tiago Roccatagliata",
@@ -136,13 +136,13 @@
   }
  ],
  "prs": {
-  "abiertos": 60,
-  "borradores": 12,
-  "sin_revisar": 53,
+  "abiertos": 66,
+  "borradores": 13,
+  "sin_revisar": 59,
   "con_comentarios": 4,
   "aprobados": 3,
-  "pendientes_staging": 9,
-  "mergeados_7d": 909,
+  "pendientes_staging": 10,
+  "mergeados_7d": 910,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-09",
@@ -202,7 +202,7 @@
    },
    {
     "dia": "2026-12-23",
-    "n": 7
+    "n": 8
    }
   ],
   "a_staging_7d": 57
@@ -217,7 +217,7 @@
    "ini": "LM",
    "listo": 102,
    "en_qa": 0,
-   "por_entrar": 41,
+   "por_entrar": 43,
    "pendientes": 0,
    "bloqueados": 19
   }
