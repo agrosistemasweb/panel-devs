@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T22:11:15+00:00",
+ "actualizado": "2026-12-23T22:17:38+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 98,
@@ -70,8 +70,8 @@
   }
  },
  "prs": {
-  "total": 25,
-  "sin_revisar": 18,
+  "total": 28,
+  "sin_revisar": 21,
   "con_comentarios": 6,
   "aprobados": 1,
   "mergeados": [
@@ -230,13 +230,29 @@
    "madre": "AS-254",
    "etapas": {
     "por_hacer": 1,
-    "en_curso": 0,
+    "en_curso": 4,
     "hecho": 19
    },
    "faltan": [
     {
      "id": "AS-368",
      "etapa": "por_hacer"
+    },
+    {
+     "id": "AS-756",
+     "etapa": "en_curso"
+    },
+    {
+     "id": "AS-755",
+     "etapa": "en_curso"
+    },
+    {
+     "id": "AS-753",
+     "etapa": "en_curso"
+    },
+    {
+     "id": "AS-752",
+     "etapa": "en_curso"
     }
    ]
   },
