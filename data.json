@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-23T00:55:59+00:00",
+ "actualizado": "2026-12-23T01:12:21+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 138,
+  "total": 136,
   "bloqueados": 44,
-  "en_development": 18,
+  "en_development": 12,
   "sin_dev": 1,
   "modulos": [
    {
@@ -17,7 +17,7 @@
    },
    {
     "nombre": "Insumos",
-    "n": 71
+    "n": 69
    },
    {
     "nombre": "Fletes",
@@ -39,7 +39,7 @@
    },
    {
     "nombre": "Sin proyecto",
-    "n": 33
+    "n": 32
    },
    {
     "nombre": "Seguridad",
@@ -89,9 +89,9 @@
    "total": 58,
    "todo": 58,
    "en_curso": 0,
-   "en_development": 37,
+   "en_development": 28,
    "bugs": 16,
-   "revision": 113,
+   "revision": 112,
    "prs": 2,
    "borradores": 0
   },
@@ -112,13 +112,13 @@
    "nombre": "Pablo Muller",
    "ini": "PM",
    "backlog": 15,
-   "total": 101,
-   "todo": 50,
-   "en_curso": 51,
+   "total": 98,
+   "todo": 36,
+   "en_curso": 62,
    "en_development": 0,
-   "bugs": 68,
-   "revision": 0,
-   "prs": 7,
+   "bugs": 66,
+   "revision": 3,
+   "prs": 10,
    "borradores": 0
   },
   {
@@ -136,10 +136,10 @@
   }
  ],
  "prs": {
-  "abiertos": 27,
+  "abiertos": 30,
   "borradores": 14,
-  "sin_revisar": 20,
-  "con_comentarios": 4,
+  "sin_revisar": 22,
+  "con_comentarios": 5,
   "aprobados": 3,
   "pendientes_staging": 3,
   "mergeados_7d": 1000,
@@ -208,16 +208,16 @@
   "a_staging_7d": 56
  },
  "qa_total": {
-  "listo": 81,
+  "listo": 91,
   "en_qa": 1
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 77,
+   "listo": 86,
    "en_qa": 0,
-   "por_entrar": 37,
+   "por_entrar": 28,
    "pendientes": 0,
    "bloqueados": 19
   }
