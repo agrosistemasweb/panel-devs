@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-23T01:19:38+00:00",
+ "actualizado": "2026-12-23T01:26:38+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 136,
+  "total": 137,
   "bloqueados": 44,
   "en_development": 14,
-  "sin_dev": 2,
+  "sin_dev": 1,
   "modulos": [
    {
     "nombre": "Granos",
@@ -13,7 +13,7 @@
    },
    {
     "nombre": "Contable",
-    "n": 38
+    "n": 39
    },
    {
     "nombre": "Insumos",
@@ -59,15 +59,15 @@
   {
    "nombre": "Facundo Martín",
    "ini": "FM",
-   "backlog": 35,
-   "total": 20,
+   "backlog": 36,
+   "total": 21,
    "todo": 17,
-   "en_curso": 3,
+   "en_curso": 4,
    "en_development": 0,
-   "bugs": 1,
-   "revision": 1,
-   "prs": 2,
-   "borradores": 14
+   "bugs": 2,
+   "revision": 2,
+   "prs": 4,
+   "borradores": 12
   },
   {
    "nombre": "Ignacio Martín",
@@ -89,7 +89,7 @@
    "total": 58,
    "todo": 58,
    "en_curso": 0,
-   "en_development": 32,
+   "en_development": 31,
    "bugs": 16,
    "revision": 112,
    "prs": 2,
@@ -136,12 +136,12 @@
   }
  ],
  "prs": {
-  "abiertos": 29,
-  "borradores": 14,
-  "sin_revisar": 22,
-  "con_comentarios": 4,
+  "abiertos": 31,
+  "borradores": 12,
+  "sin_revisar": 23,
+  "con_comentarios": 5,
   "aprobados": 3,
-  "pendientes_staging": 6,
+  "pendientes_staging": 8,
   "mergeados_7d": 1000,
   "mergeados_por_dia": [
    {
@@ -202,7 +202,7 @@
    },
    {
     "dia": "2026-12-22",
-    "n": 92
+    "n": 94
    }
   ],
   "a_staging_7d": 56
@@ -217,7 +217,7 @@
    "ini": "LM",
    "listo": 87,
    "en_qa": 0,
-   "por_entrar": 32,
+   "por_entrar": 31,
    "pendientes": 0,
    "bloqueados": 19
   }
@@ -230,10 +230,6 @@
   {
    "nombre": "capacitacion",
    "n": 3
-  },
-  {
-   "nombre": "Sin asignar",
-   "n": 1
   }
  ]
 }
