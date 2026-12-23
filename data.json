@@ -1,23 +1,23 @@
 {
- "actualizado": "2026-12-23T15:54:24+00:00",
+ "actualizado": "2026-12-23T16:12:43+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 98,
+  "total": 94,
   "bloqueados": 46,
-  "en_development": 19,
-  "sin_dev": 3,
+  "en_development": 20,
+  "sin_dev": 2,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 17
+    "n": 19
    },
    {
     "nombre": "Contable",
-    "n": 35
+    "n": 34
    },
    {
     "nombre": "Insumos",
-    "n": 37
+    "n": 32
    },
    {
     "nombre": "Fletes",
@@ -64,13 +64,13 @@
    "nombre": "Facundo Martín",
    "ini": "FM",
    "backlog": 35,
-   "total": 16,
-   "todo": 11,
+   "total": 15,
+   "todo": 10,
    "en_curso": 5,
    "en_development": 0,
    "bugs": 2,
-   "revision": 0,
-   "prs": 0,
+   "revision": 1,
+   "prs": 1,
    "borradores": 23
   },
   {
@@ -93,7 +93,7 @@
    "total": 57,
    "todo": 57,
    "en_curso": 0,
-   "en_development": 38,
+   "en_development": 39,
    "bugs": 16,
    "revision": 113,
    "prs": 1,
@@ -104,8 +104,8 @@
    "ini": "MM",
    "backlog": 7,
    "total": 13,
-   "todo": 7,
-   "en_curso": 6,
+   "todo": 5,
+   "en_curso": 8,
    "en_development": 0,
    "bugs": 12,
    "revision": 0,
@@ -116,13 +116,13 @@
    "nombre": "Pablo Muller",
    "ini": "PM",
    "backlog": 15,
-   "total": 88,
-   "todo": 35,
-   "en_curso": 53,
+   "total": 84,
+   "todo": 37,
+   "en_curso": 47,
    "en_development": 0,
-   "bugs": 68,
-   "revision": 0,
-   "prs": 10,
+   "bugs": 64,
+   "revision": 5,
+   "prs": 14,
    "borradores": 0
   },
   {
@@ -140,13 +140,13 @@
   }
  ],
  "prs": {
-  "abiertos": 28,
+  "abiertos": 33,
   "borradores": 24,
-  "sin_revisar": 22,
+  "sin_revisar": 27,
   "con_comentarios": 4,
   "aprobados": 2,
-  "pendientes_staging": 13,
-  "mergeados_7d": 988,
+  "pendientes_staging": 15,
+  "mergeados_7d": 990,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-09",
@@ -206,7 +206,7 @@
    },
    {
     "dia": "2026-12-23",
-    "n": 86
+    "n": 88
    }
   ],
   "a_staging_7d": 61
@@ -221,7 +221,7 @@
    "ini": "LM",
    "listo": 45,
    "en_qa": 0,
-   "por_entrar": 38,
+   "por_entrar": 39,
    "pendientes": 0,
    "bloqueados": 19
   }
@@ -229,7 +229,7 @@
  "fuera": [
   {
    "nombre": "lucia.martin",
-   "n": 7
+   "n": 6
   },
   {
    "nombre": "capacitacion",
