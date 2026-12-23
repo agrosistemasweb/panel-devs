@@ -14,8 +14,8 @@ from generar_datos import ARGENTINA, EQUIPOS, ESTADOS_DEV, ESTADOS_PROMOCION, ES
 
 # Ocho días con hoy incluido: de una weekly a la siguiente (viernes a viernes).
 DIAS = 8
-# El resumen de devueltos mira los últimos días, con hoy incluido.
-DIAS_DEVUELTOS = 3
+# Los resúmenes de devueltos y de los que ya habían vuelto miran los últimos días, con hoy incluido.
+DIAS_RESUMEN = 3
 # Antes de esta fecha los estados se pasaban de ClickUp en tandas: no miden trabajo de ese día.
 INICIO_LINEAR = "2026-12-14"
 # Aprobar y devolver cuenta sólo si lo movió QA; lo demás es reordenar estados.
@@ -73,7 +73,7 @@ def movimientos(clave, desde):
 def series(issues):
     """Por día, los tickets que cambiaron de estado. Un ticket cuenta una vez por día en cada serie.
 
-    Reabierto: un arreglado que ya había estado en «reabierta» o que QA ya había devuelto antes.
+    Reabierto: un arreglado que QA ya había devuelto antes.
     Devuelto por error: si QA lo pasa a Done desde un estado de dev sin que vuelva a pasar por QA,
     la devolución anterior no cuenta.
     """
@@ -91,18 +91,18 @@ def series(issues):
             movio_qa = (h["actor"] or {}).get("displayName") in PERSONAS_QA
             if modulo(i) and antes in ESTADOS_DEV and despues in ARREGLADO:
                 dias["arreglados"][dia].add(i["identifier"])
-                if volvio or antes == "reabierta":
+                if volvio:
                     dias["reabiertos"][dia].add(i["identifier"])
             if movio_qa and antes in ESTADOS_QA and despues == "done":
                 dias["aprobados"][dia].add(i["identifier"])
             if movio_qa and antes in ESTADOS_QA and despues in ESTADOS_DEV:
                 dias["devueltos"][dia].add(i["identifier"])
                 devuelto_el = dia
+                volvio = True
             if movio_qa and antes in ESTADOS_DEV and despues == "done" and devuelto_el:
                 dias["devueltos"][devuelto_el].discard(i["identifier"])
             if despues in ESTADOS_QA:
                 devuelto_el = None
-            volvio = volvio or despues == "reabierta" or (antes in ESTADOS_QA and despues in ESTADOS_DEV)
     return dias
 
 
@@ -115,6 +115,12 @@ def resumen_devueltos(s, dias):
     revisados = set(veces).union(*(s["aprobados"][d] for d in dias))
     return {"dias": len(dias), "tickets": len(veces), "varias_veces": sum(n > 1 for n in veces.values()),
             "revisados": len(revisados)}
+
+
+def resumen_reabiertos(s, dias):
+    """Tickets distintos arreglados en esos días, y cuántos de ellos ya había devuelto QA."""
+    distintos = lambda serie: len(set().union(*(s[serie][d] for d in dias)))
+    return {"dias": len(dias), "tickets": distintos("reabiertos"), "arreglados": distintos("arreglados")}
 
 
 def objetivo(clave_linear, o):
@@ -137,13 +143,13 @@ def generar(clave_linear, datos, ahora):
         "actualizado": ahora.isoformat(timespec="seconds"),
         "linear": datos["linear"],
         "bugs": {"total": datos["bugs"]["total"], "modulos": datos["bugs"]["modulos"], "arreglados": por_dia("arreglados"),
-                 "reabiertos": por_dia("reabiertos")},
+                 "reabiertos_resumen": resumen_reabiertos(s, dias[-DIAS_RESUMEN:])},
         "prs": {"total": p["abiertos"], "sin_revisar": p["sin_revisar"], "con_comentarios": p["con_comentarios"],
                 "aprobados": p["aprobados"], "mergeados": p["mergeados_por_dia"][-DIAS:]},
         "qa": {"total": qa["listo"] + qa["en_qa"], "listo": qa["listo"], "en_qa": qa["en_qa"],
                "pendientes_staging": p["pendientes_staging"],
                "aprobados": por_dia("aprobados"), "devueltos": por_dia("devueltos"),
-               "devueltos_resumen": resumen_devueltos(s, dias[-DIAS_DEVUELTOS:])},
+               "devueltos_resumen": resumen_devueltos(s, dias[-DIAS_RESUMEN:])},
         "objetivos": [objetivo(clave_linear, o) for o in OBJETIVOS],
     }
 
