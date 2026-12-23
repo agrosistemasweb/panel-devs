@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T10:54:47+00:00",
+ "actualizado": "2026-12-23T11:10:36+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 100,
@@ -35,7 +35,7 @@
   "otros": [
    {
     "nombre": "Generales Agrosys",
-    "n": 30
+    "n": 29
    },
    {
     "nombre": "Sin proyecto",
@@ -89,9 +89,9 @@
    "total": 59,
    "todo": 58,
    "en_curso": 1,
-   "en_development": 28,
+   "en_development": 27,
    "bugs": 16,
-   "revision": 112,
+   "revision": 113,
    "prs": 2,
    "borradores": 0
   },
@@ -112,13 +112,13 @@
    "nombre": "Pablo Muller",
    "ini": "PM",
    "backlog": 15,
-   "total": 94,
+   "total": 93,
    "todo": 44,
-   "en_curso": 50,
+   "en_curso": 49,
    "en_development": 0,
    "bugs": 70,
-   "revision": 0,
-   "prs": 7,
+   "revision": 1,
+   "prs": 8,
    "borradores": 1
   },
   {
@@ -136,13 +136,13 @@
   }
  ],
  "prs": {
-  "abiertos": 27,
+  "abiertos": 28,
   "borradores": 24,
-  "sin_revisar": 20,
+  "sin_revisar": 21,
   "con_comentarios": 4,
   "aprobados": 3,
-  "pendientes_staging": 0,
-  "mergeados_7d": 952,
+  "pendientes_staging": 1,
+  "mergeados_7d": 953,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-09",
@@ -202,7 +202,7 @@
    },
    {
     "dia": "2026-12-23",
-    "n": 50
+    "n": 51
    }
   ],
   "a_staging_7d": 59
@@ -217,7 +217,7 @@
    "ini": "LM",
    "listo": 153,
    "en_qa": 0,
-   "por_entrar": 28,
+   "por_entrar": 27,
    "pendientes": 0,
    "bloqueados": 19
   }
