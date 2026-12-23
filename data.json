@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-23T13:36:42+00:00",
+ "actualizado": "2026-12-23T13:44:34+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 92,
+  "total": 91,
   "bloqueados": 46,
   "en_development": 17,
   "sin_dev": 1,
@@ -17,7 +17,7 @@
    },
    {
     "nombre": "Insumos",
-    "n": 34
+    "n": 33
    },
    {
     "nombre": "Fletes",
@@ -79,7 +79,7 @@
    "en_development": 0,
    "bugs": 0,
    "revision": 0,
-   "prs": 12,
+   "prs": 13,
    "borradores": 0
   },
   {
@@ -89,10 +89,10 @@
    "total": 57,
    "todo": 57,
    "en_curso": 0,
-   "en_development": 37,
+   "en_development": 38,
    "bugs": 16,
    "revision": 115,
-   "prs": 2,
+   "prs": 1,
    "borradores": 0
   },
   {
@@ -112,13 +112,13 @@
    "nombre": "Pablo Muller",
    "ini": "PM",
    "backlog": 15,
-   "total": 82,
+   "total": 81,
    "todo": 27,
-   "en_curso": 55,
+   "en_curso": 54,
    "en_development": 0,
-   "bugs": 62,
-   "revision": 0,
-   "prs": 9,
+   "bugs": 61,
+   "revision": 1,
+   "prs": 10,
    "borradores": 0
   },
   {
@@ -136,13 +136,13 @@
   }
  ],
  "prs": {
-  "abiertos": 29,
+  "abiertos": 30,
   "borradores": 23,
-  "sin_revisar": 21,
+  "sin_revisar": 22,
   "con_comentarios": 5,
   "aprobados": 3,
-  "pendientes_staging": 10,
-  "mergeados_7d": 970,
+  "pendientes_staging": 11,
+  "mergeados_7d": 971,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-09",
@@ -202,22 +202,22 @@
    },
    {
     "dia": "2026-12-23",
-    "n": 68
+    "n": 69
    }
   ],
   "a_staging_7d": 60
  },
  "qa_total": {
-  "listo": 112,
+  "listo": 106,
   "en_qa": 1
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 82,
+   "listo": 76,
    "en_qa": 0,
-   "por_entrar": 37,
+   "por_entrar": 38,
    "pendientes": 0,
    "bloqueados": 19
   }
