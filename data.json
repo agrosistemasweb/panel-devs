@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T03:31:15+00:00",
+ "actualizado": "2026-12-23T03:38:15+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 136,
@@ -60,8 +60,8 @@
    "nombre": "Facundo Martín",
    "ini": "FM",
    "backlog": 35,
-   "total": 18,
-   "todo": 14,
+   "total": 15,
+   "todo": 11,
    "en_curso": 4,
    "en_development": 0,
    "bugs": 2,
@@ -89,7 +89,7 @@
    "total": 58,
    "todo": 58,
    "en_curso": 0,
-   "en_development": 35,
+   "en_development": 38,
    "bugs": 16,
    "revision": 104,
    "prs": 2,
@@ -119,7 +119,7 @@
    "bugs": 65,
    "revision": 1,
    "prs": 8,
-   "borradores": 0
+   "borradores": 1
   },
   {
    "nombre": "Tiago Roccatagliata",
@@ -137,9 +137,9 @@
  ],
  "prs": {
   "abiertos": 28,
-  "borradores": 12,
-  "sin_revisar": 21,
-  "con_comentarios": 4,
+  "borradores": 13,
+  "sin_revisar": 20,
+  "con_comentarios": 5,
   "aprobados": 3,
   "pendientes_staging": 5,
   "mergeados_7d": 905,
@@ -217,7 +217,7 @@
    "ini": "LM",
    "listo": 102,
    "en_qa": 0,
-   "por_entrar": 35,
+   "por_entrar": 38,
    "pendientes": 0,
    "bloqueados": 19
   }
