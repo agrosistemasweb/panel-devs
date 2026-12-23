@@ -14,6 +14,8 @@ from generar_datos import ARGENTINA, EQUIPOS, ESTADOS_DEV, ESTADOS_PROMOCION, ES
 
 # Ocho días con hoy incluido: de una weekly a la siguiente (viernes a viernes).
 DIAS = 8
+# El resumen de devueltos mira los últimos días, con hoy incluido.
+DIAS_DEVUELTOS = 3
 # Antes de esta fecha los estados se pasaban de ClickUp en tandas: no miden trabajo de ese día.
 INICIO_LINEAR = "2026-12-14"
 # Aprobar y devolver cuenta sólo si lo movió QA; lo demás es reordenar estados.
@@ -104,6 +106,17 @@ def series(issues):
     return dias
 
 
+def resumen_devueltos(s, dias):
+    """Tickets distintos en esos días: uno que rebota varias veces cuenta una sola.
+
+    De varias veces: QA lo devolvió en más de uno de esos días.
+    """
+    veces = Counter(t for d in dias for t in s["devueltos"][d])
+    revisados = set(veces).union(*(s["aprobados"][d] for d in dias))
+    return {"dias": len(dias), "tickets": len(veces), "varias_veces": sum(n > 1 for n in veces.values()),
+            "revisados": len(revisados)}
+
+
 def objetivo(clave_linear, o):
     hijos = post("https://api.linear.app/graphql", clave_linear, Q_HIJOS, {"id": o["madre"]})["issue"]["children"]["nodes"]
     tickets = [{"id": h["identifier"], "etapa": ETAPAS.get(h["state"]["name"].lower())}
@@ -129,7 +142,8 @@ def generar(clave_linear, datos, ahora):
                 "aprobados": p["aprobados"], "mergeados": p["mergeados_por_dia"][-DIAS:]},
         "qa": {"total": qa["listo"] + qa["en_qa"], "listo": qa["listo"], "en_qa": qa["en_qa"],
                "pendientes_staging": p["pendientes_staging"],
-               "aprobados": por_dia("aprobados"), "devueltos": por_dia("devueltos")},
+               "aprobados": por_dia("aprobados"), "devueltos": por_dia("devueltos"),
+               "devueltos_resumen": resumen_devueltos(s, dias[-DIAS_DEVUELTOS:])},
         "objetivos": [objetivo(clave_linear, o) for o in OBJETIVOS],
     }
 
