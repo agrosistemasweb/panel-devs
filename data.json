@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-23T12:16:02+00:00",
+ "actualizado": "2026-12-23T12:30:32+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 98,
+  "total": 97,
   "bloqueados": 44,
   "en_development": 12,
   "sin_dev": 1,
@@ -13,7 +13,7 @@
    },
    {
     "nombre": "Contable",
-    "n": 36
+    "n": 35
    },
    {
     "nombre": "Insumos",
@@ -35,7 +35,7 @@
   "otros": [
    {
     "nombre": "Generales Agrosys",
-    "n": 29
+    "n": 28
    },
    {
     "nombre": "Sin proyecto",
@@ -65,7 +65,7 @@
    "en_curso": 4,
    "en_development": 0,
    "bugs": 2,
-   "revision": 2,
+   "revision": 0,
    "prs": 0,
    "borradores": 23
   },
@@ -86,13 +86,13 @@
    "nombre": "Matías Gummá",
    "ini": "MG",
    "backlog": 1,
-   "total": 59,
+   "total": 58,
    "todo": 58,
-   "en_curso": 1,
+   "en_curso": 0,
    "en_development": 28,
    "bugs": 16,
-   "revision": 113,
-   "prs": 3,
+   "revision": 122,
+   "prs": 1,
    "borradores": 0
   },
   {
@@ -112,14 +112,14 @@
    "nombre": "Pablo Muller",
    "ini": "PM",
    "backlog": 15,
-   "total": 88,
+   "total": 87,
    "todo": 45,
-   "en_curso": 43,
+   "en_curso": 42,
    "en_development": 0,
-   "bugs": 68,
-   "revision": 6,
-   "prs": 13,
-   "borradores": 1
+   "bugs": 67,
+   "revision": 1,
+   "prs": 15,
+   "borradores": 0
   },
   {
    "nombre": "Tiago Roccatagliata",
@@ -137,12 +137,12 @@
  ],
  "prs": {
   "abiertos": 34,
-  "borradores": 24,
+  "borradores": 23,
   "sin_revisar": 27,
   "con_comentarios": 4,
   "aprobados": 3,
-  "pendientes_staging": 6,
-  "mergeados_7d": 958,
+  "pendientes_staging": 7,
+  "mergeados_7d": 960,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-09",
@@ -202,20 +202,20 @@
    },
    {
     "dia": "2026-12-23",
-    "n": 56
+    "n": 58
    }
   ],
   "a_staging_7d": 59
  },
  "qa_total": {
-  "listo": 145,
+  "listo": 137,
   "en_qa": 1
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 141,
+   "listo": 107,
    "en_qa": 0,
    "por_entrar": 28,
    "pendientes": 0,
