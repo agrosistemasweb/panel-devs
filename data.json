@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T05:12:03+00:00",
+ "actualizado": "2026-12-24T05:19:15+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 87,
@@ -70,7 +70,7 @@
    "en_development": 0,
    "bugs": 1,
    "revision": 0,
-   "prs": 17,
+   "prs": 18,
    "borradores": 4
   },
   {
@@ -140,9 +140,9 @@
   }
  ],
  "prs": {
-  "abiertos": 43,
+  "abiertos": 44,
   "borradores": 4,
-  "sin_revisar": 35,
+  "sin_revisar": 36,
   "con_comentarios": 7,
   "aprobados": 1,
   "pendientes_staging": 1,
@@ -234,6 +234,10 @@
   {
    "nombre": "capacitacion",
    "n": 3
+  },
+  {
+   "nombre": "Sin asignar",
+   "n": 1
   }
  ]
 }
