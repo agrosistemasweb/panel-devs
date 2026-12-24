@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-24T04:30:45+00:00",
+ "actualizado": "2026-12-24T04:38:11+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 88,
+  "total": 87,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 31
+    "n": 30
    },
    {
     "nombre": "Contable",
@@ -70,8 +70,8 @@
   }
  },
  "prs": {
-  "total": 44,
-  "sin_revisar": 37,
+  "total": 43,
+  "sin_revisar": 36,
   "con_comentarios": 6,
   "aprobados": 1,
   "mergeados": [
@@ -105,7 +105,7 @@
    },
    {
     "dia": "2026-12-24",
-    "n": 2
+    "n": 3
    }
   ]
  },
@@ -113,7 +113,7 @@
   "total": 109,
   "listo": 108,
   "en_qa": 1,
-  "pendientes_staging": 0,
+  "pendientes_staging": 1,
   "aprobados": [
    {
     "dia": "2026-12-17",
