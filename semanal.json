@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-24T01:13:13+00:00",
+ "actualizado": "2026-12-24T01:21:00+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 94,
+  "total": 93,
   "modulos": [
    {
     "nombre": "Granos",
@@ -10,7 +10,7 @@
    },
    {
     "nombre": "Contable",
-    "n": 30
+    "n": 29
    },
    {
     "nombre": "Insumos",
@@ -60,18 +60,18 @@
    },
    {
     "dia": "2026-12-23",
-    "n": 78
+    "n": 79
    }
   ],
   "reabiertos_resumen": {
    "dias": 3,
    "tickets": 15,
-   "arreglados": 160
+   "arreglados": 161
   }
  },
  "prs": {
-  "total": 25,
-  "sin_revisar": 18,
+  "total": 26,
+  "sin_revisar": 19,
   "con_comentarios": 6,
   "aprobados": 1,
   "mergeados": [
