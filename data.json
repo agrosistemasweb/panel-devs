@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T23:36:18+00:00",
+ "actualizado": "2026-12-24T23:44:38+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 61,
@@ -35,7 +35,7 @@
   "otros": [
    {
     "nombre": "Generales Agrosys",
-    "n": 29
+    "n": 27
    },
    {
     "nombre": "Sin proyecto",
@@ -63,15 +63,15 @@
   {
    "nombre": "Facundo Martín",
    "ini": "FM",
-   "backlog": 35,
+   "backlog": 36,
    "total": 15,
    "todo": 11,
    "en_curso": 4,
    "en_development": 0,
    "bugs": 1,
    "revision": 0,
-   "prs": 0,
-   "borradores": 5
+   "prs": 3,
+   "borradores": 3
   },
   {
    "nombre": "Ignacio Martín",
@@ -93,9 +93,9 @@
    "total": 56,
    "todo": 56,
    "en_curso": 0,
-   "en_development": 32,
+   "en_development": 33,
    "bugs": 16,
-   "revision": 93,
+   "revision": 94,
    "prs": 0,
    "borradores": 0
   },
@@ -103,13 +103,13 @@
    "nombre": "Matías Martín",
    "ini": "MM",
    "backlog": 7,
-   "total": 7,
+   "total": 5,
    "todo": 3,
-   "en_curso": 4,
+   "en_curso": 2,
    "en_development": 0,
    "bugs": 2,
    "revision": 0,
-   "prs": 6,
+   "prs": 4,
    "borradores": 0
   },
   {
@@ -140,13 +140,13 @@
   }
  ],
  "prs": {
-  "abiertos": 15,
-  "borradores": 5,
-  "sin_revisar": 9,
+  "abiertos": 16,
+  "borradores": 3,
+  "sin_revisar": 10,
   "con_comentarios": 6,
   "aprobados": 0,
-  "pendientes_staging": 7,
-  "mergeados_7d": 803,
+  "pendientes_staging": 9,
+  "mergeados_7d": 805,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-10",
@@ -206,7 +206,7 @@
    },
    {
     "dia": "2026-12-24",
-    "n": 92
+    "n": 94
    }
   ],
   "a_staging_7d": 73
@@ -221,7 +221,7 @@
    "ini": "LM",
    "listo": 142,
    "en_qa": 0,
-   "por_entrar": 32,
+   "por_entrar": 33,
    "pendientes": 0,
    "bloqueados": 19
   }
