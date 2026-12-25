@@ -1,35 +1,35 @@
 {
- "actualizado": "2026-12-25T22:16:21+00:00",
+ "actualizado": "2026-12-25T22:25:39+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 177,
+  "total": 149,
   "bloqueados": 46,
   "en_development": 19,
   "sin_dev": 2,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 32
+    "n": 28
    },
    {
     "nombre": "Contable",
-    "n": 61
+    "n": 52
    },
    {
     "nombre": "Insumos",
-    "n": 45
+    "n": 39
    },
    {
     "nombre": "Fletes",
-    "n": 17
+    "n": 15
    },
    {
     "nombre": "Sueldos",
-    "n": 14
+    "n": 10
    },
    {
     "nombre": "Negocios y Cupos",
-    "n": 8
+    "n": 5
    }
   ],
   "otros": [
@@ -39,7 +39,7 @@
    },
    {
     "nombre": "Sin proyecto",
-    "n": 22
+    "n": 23
    },
    {
     "nombre": "Seguridad",
@@ -71,7 +71,7 @@
    "bugs": 4,
    "revision": 0,
    "prs": 0,
-   "borradores": 21
+   "borradores": 22
   },
   {
    "nombre": "Ignacio Martín",
@@ -93,9 +93,9 @@
    "total": 56,
    "todo": 56,
    "en_curso": 0,
-   "en_development": 38,
+   "en_development": 37,
    "bugs": 16,
-   "revision": 108,
+   "revision": 137,
    "prs": 0,
    "borradores": 0
   },
@@ -103,24 +103,24 @@
    "nombre": "Matías Martín",
    "ini": "MM",
    "backlog": 7,
-   "total": 56,
+   "total": 27,
    "todo": 3,
-   "en_curso": 53,
+   "en_curso": 24,
    "en_development": 0,
-   "bugs": 55,
+   "bugs": 26,
    "revision": 0,
-   "prs": 4,
+   "prs": 32,
    "borradores": 0
   },
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
    "backlog": 14,
-   "total": 148,
-   "todo": 96,
+   "total": 149,
+   "todo": 97,
    "en_curso": 52,
    "en_development": 0,
-   "bugs": 102,
+   "bugs": 103,
    "revision": 0,
    "prs": 9,
    "borradores": 0
@@ -129,8 +129,8 @@
    "nombre": "Tiago Roccatagliata",
    "ini": "TR",
    "backlog": 6,
-   "total": 3,
-   "todo": 2,
+   "total": 4,
+   "todo": 3,
    "en_curso": 1,
    "en_development": 0,
    "bugs": 0,
@@ -140,9 +140,9 @@
   }
  ],
  "prs": {
-  "abiertos": 14,
-  "borradores": 21,
-  "sin_revisar": 8,
+  "abiertos": 42,
+  "borradores": 22,
+  "sin_revisar": 36,
   "con_comentarios": 6,
   "aprobados": 0,
   "pendientes_staging": 8,
@@ -221,7 +221,7 @@
    "ini": "LM",
    "listo": 13,
    "en_qa": 0,
-   "por_entrar": 38,
+   "por_entrar": 37,
    "pendientes": 0,
    "bloqueados": 19
   }
