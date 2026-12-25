@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T02:55:12+00:00",
+ "actualizado": "2026-12-25T03:13:41+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 61,
@@ -31,10 +31,6 @@
   ],
   "arreglados": [
    {
-    "dia": "2026-12-17",
-    "n": 107
-   },
-   {
     "dia": "2026-12-18",
     "n": 57
    },
@@ -61,24 +57,24 @@
    {
     "dia": "2026-12-24",
     "n": 28
+   },
+   {
+    "dia": "2026-12-25",
+    "n": 0
    }
   ],
   "reabiertos_resumen": {
    "dias": 3,
-   "tickets": 5,
-   "arreglados": 146
+   "tickets": 3,
+   "arreglados": 112
   }
  },
  "prs": {
-  "total": 19,
-  "sin_revisar": 13,
+  "total": 16,
+  "sin_revisar": 8,
   "con_comentarios": 6,
-  "aprobados": 0,
+  "aprobados": 2,
   "mergeados": [
-   {
-    "dia": "2026-12-17",
-    "n": 330
-   },
    {
     "dia": "2026-12-18",
     "n": 143
@@ -106,6 +102,10 @@
    {
     "dia": "2026-12-24",
     "n": 98
+   },
+   {
+    "dia": "2026-12-25",
+    "n": 3
    }
   ]
  },
@@ -113,12 +113,8 @@
   "total": 185,
   "listo": 184,
   "en_qa": 1,
-  "pendientes_staging": 0,
+  "pendientes_staging": 3,
   "aprobados": [
-   {
-    "dia": "2026-12-17",
-    "n": 414
-   },
    {
     "dia": "2026-12-18",
     "n": 161
@@ -146,13 +142,13 @@
    {
     "dia": "2026-12-24",
     "n": 0
+   },
+   {
+    "dia": "2026-12-25",
+    "n": 0
    }
   ],
   "devueltos": [
-   {
-    "dia": "2026-12-17",
-    "n": 75
-   },
    {
     "dia": "2026-12-18",
     "n": 30
@@ -180,13 +176,17 @@
    {
     "dia": "2026-12-24",
     "n": 0
+   },
+   {
+    "dia": "2026-12-25",
+    "n": 0
    }
   ],
   "devueltos_resumen": {
    "dias": 3,
-   "tickets": 16,
-   "varias_veces": 2,
-   "revisados": 179
+   "tickets": 4,
+   "varias_veces": 0,
+   "revisados": 116
   }
  },
  "objetivos": [
