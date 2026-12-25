@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-25T23:16:08+00:00",
+ "actualizado": "2026-12-25T23:25:08+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 149,
+  "total": 148,
   "bloqueados": 46,
-  "en_development": 14,
+  "en_development": 26,
   "sin_dev": 2,
   "modulos": [
    {
@@ -29,7 +29,7 @@
    },
    {
     "nombre": "Negocios y Cupos",
-    "n": 5
+    "n": 4
    }
   ],
   "otros": [
@@ -69,9 +69,9 @@
    "en_curso": 8,
    "en_development": 0,
    "bugs": 4,
-   "revision": 0,
+   "revision": 1,
    "prs": 0,
-   "borradores": 22
+   "borradores": 24
   },
   {
    "nombre": "Ignacio Martín",
@@ -93,9 +93,9 @@
    "total": 56,
    "todo": 56,
    "en_curso": 0,
-   "en_development": 32,
+   "en_development": 44,
    "bugs": 16,
-   "revision": 136,
+   "revision": 125,
    "prs": 0,
    "borradores": 0
   },
@@ -103,13 +103,13 @@
    "nombre": "Matías Martín",
    "ini": "MM",
    "backlog": 7,
-   "total": 35,
+   "total": 34,
    "todo": 3,
-   "en_curso": 32,
+   "en_curso": 31,
    "en_development": 0,
-   "bugs": 32,
+   "bugs": 31,
    "revision": 0,
-   "prs": 30,
+   "prs": 19,
    "borradores": 0
   },
   {
@@ -140,13 +140,13 @@
   }
  ],
  "prs": {
-  "abiertos": 40,
-  "borradores": 22,
-  "sin_revisar": 22,
-  "con_comentarios": 6,
-  "aprobados": 12,
-  "pendientes_staging": 2,
-  "mergeados_7d": 716,
+  "abiertos": 29,
+  "borradores": 24,
+  "sin_revisar": 18,
+  "con_comentarios": 7,
+  "aprobados": 4,
+  "pendientes_staging": 14,
+  "mergeados_7d": 728,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-11",
@@ -206,7 +206,7 @@
    },
    {
     "dia": "2026-12-25",
-    "n": 50
+    "n": 62
    }
   ],
   "a_staging_7d": 69
@@ -221,7 +221,7 @@
    "ini": "LM",
    "listo": 21,
    "en_qa": 0,
-   "por_entrar": 32,
+   "por_entrar": 44,
    "pendientes": 0,
    "bloqueados": 19
   }
