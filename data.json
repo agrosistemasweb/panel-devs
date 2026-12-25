@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T16:44:47+00:00",
+ "actualizado": "2026-12-25T16:54:51+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 64,
@@ -64,9 +64,9 @@
    "nombre": "Facundo Martín",
    "ini": "FM",
    "backlog": 36,
-   "total": 15,
+   "total": 16,
    "todo": 11,
-   "en_curso": 4,
+   "en_curso": 5,
    "en_development": 0,
    "bugs": 1,
    "revision": 0,
