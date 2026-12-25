@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-25T23:25:08+00:00",
+ "actualizado": "2026-12-25T23:36:04+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 148,
   "bloqueados": 46,
-  "en_development": 26,
+  "en_development": 34,
   "sin_dev": 2,
   "modulos": [
    {
@@ -69,9 +69,9 @@
    "en_curso": 8,
    "en_development": 0,
    "bugs": 4,
-   "revision": 1,
+   "revision": 2,
    "prs": 0,
-   "borradores": 24
+   "borradores": 25
   },
   {
    "nombre": "Ignacio Martín",
@@ -93,9 +93,9 @@
    "total": 56,
    "todo": 56,
    "en_curso": 0,
-   "en_development": 44,
+   "en_development": 51,
    "bugs": 16,
-   "revision": 125,
+   "revision": 117,
    "prs": 0,
    "borradores": 0
   },
@@ -103,24 +103,24 @@
    "nombre": "Matías Martín",
    "ini": "MM",
    "backlog": 7,
-   "total": 34,
+   "total": 40,
    "todo": 3,
-   "en_curso": 31,
+   "en_curso": 37,
    "en_development": 0,
-   "bugs": 31,
+   "bugs": 36,
    "revision": 0,
-   "prs": 19,
+   "prs": 10,
    "borradores": 0
   },
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
    "backlog": 14,
-   "total": 141,
-   "todo": 89,
+   "total": 135,
+   "todo": 83,
    "en_curso": 52,
    "en_development": 0,
-   "bugs": 97,
+   "bugs": 92,
    "revision": 0,
    "prs": 9,
    "borradores": 0
@@ -140,13 +140,13 @@
   }
  ],
  "prs": {
-  "abiertos": 29,
-  "borradores": 24,
-  "sin_revisar": 18,
+  "abiertos": 20,
+  "borradores": 25,
+  "sin_revisar": 9,
   "con_comentarios": 7,
   "aprobados": 4,
-  "pendientes_staging": 14,
-  "mergeados_7d": 728,
+  "pendientes_staging": 25,
+  "mergeados_7d": 739,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-11",
@@ -206,7 +206,7 @@
    },
    {
     "dia": "2026-12-25",
-    "n": 62
+    "n": 73
    }
   ],
   "a_staging_7d": 69
@@ -221,7 +221,7 @@
    "ini": "LM",
    "listo": 21,
    "en_qa": 0,
-   "por_entrar": 44,
+   "por_entrar": 51,
    "pendientes": 0,
    "bloqueados": 19
   }
