@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T15:36:14+00:00",
+ "actualizado": "2026-12-25T15:44:29+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 63,
@@ -43,7 +43,7 @@
    },
    {
     "nombre": "Seguridad",
-    "n": 11
+    "n": 10
    },
    {
     "nombre": "Backlog de bugs",
@@ -77,9 +77,9 @@
    "nombre": "Ignacio Martín",
    "ini": "IM",
    "backlog": 6,
-   "total": 3,
+   "total": 2,
    "todo": 1,
-   "en_curso": 2,
+   "en_curso": 1,
    "en_development": 0,
    "bugs": 0,
    "revision": 0,
@@ -95,7 +95,7 @@
    "en_curso": 0,
    "en_development": 29,
    "bugs": 16,
-   "revision": 110,
+   "revision": 111,
    "prs": 0,
    "borradores": 0
   },
@@ -145,8 +145,8 @@
   "sin_revisar": 8,
   "con_comentarios": 6,
   "aprobados": 0,
-  "pendientes_staging": 7,
-  "mergeados_7d": 696,
+  "pendientes_staging": 8,
+  "mergeados_7d": 697,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-11",
@@ -206,7 +206,7 @@
    },
    {
     "dia": "2026-12-25",
-    "n": 30
+    "n": 31
    }
   ],
   "a_staging_7d": 66
