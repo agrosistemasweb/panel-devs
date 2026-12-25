@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T23:54:28+00:00",
+ "actualizado": "2026-12-25T00:28:17+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 61,
@@ -35,7 +35,7 @@
   "otros": [
    {
     "nombre": "Generales Agrosys",
-    "n": 27
+    "n": 26
    },
    {
     "nombre": "Sin proyecto",
@@ -77,9 +77,9 @@
    "nombre": "Ignacio Martín",
    "ini": "IM",
    "backlog": 7,
-   "total": 2,
+   "total": 1,
    "todo": 1,
-   "en_curso": 1,
+   "en_curso": 0,
    "en_development": 0,
    "bugs": 0,
    "revision": 0,
@@ -93,9 +93,9 @@
    "total": 56,
    "todo": 56,
    "en_curso": 0,
-   "en_development": 33,
+   "en_development": 34,
    "bugs": 16,
-   "revision": 94,
+   "revision": 95,
    "prs": 0,
    "borradores": 0
   },
@@ -145,8 +145,8 @@
   "sin_revisar": 10,
   "con_comentarios": 6,
   "aprobados": 0,
-  "pendientes_staging": 9,
-  "mergeados_7d": 805,
+  "pendientes_staging": 10,
+  "mergeados_7d": 806,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-10",
@@ -206,7 +206,7 @@
    },
    {
     "dia": "2026-12-24",
-    "n": 94
+    "n": 95
    }
   ],
   "a_staging_7d": 73
@@ -221,7 +221,7 @@
    "ini": "LM",
    "listo": 142,
    "en_qa": 0,
-   "por_entrar": 33,
+   "por_entrar": 34,
    "pendientes": 0,
    "bloqueados": 19
   }
