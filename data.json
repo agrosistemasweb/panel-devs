@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T02:44:52+00:00",
+ "actualizado": "2026-12-25T02:54:42+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 61,
@@ -35,7 +35,7 @@
   "otros": [
    {
     "nombre": "Generales Agrosys",
-    "n": 25
+    "n": 24
    },
    {
     "nombre": "Sin proyecto",
@@ -95,7 +95,7 @@
    "en_curso": 0,
    "en_development": 30,
    "bugs": 16,
-   "revision": 95,
+   "revision": 97,
    "prs": 0,
    "borradores": 0
   },
@@ -103,13 +103,13 @@
    "nombre": "Matías Martín",
    "ini": "MM",
    "backlog": 7,
-   "total": 5,
+   "total": 4,
    "todo": 3,
-   "en_curso": 2,
+   "en_curso": 1,
    "en_development": 0,
    "bugs": 2,
    "revision": 0,
-   "prs": 4,
+   "prs": 6,
    "borradores": 0
   },
   {
@@ -140,9 +140,9 @@
   }
  ],
  "prs": {
-  "abiertos": 17,
+  "abiertos": 19,
   "borradores": 4,
-  "sin_revisar": 11,
+  "sin_revisar": 13,
   "con_comentarios": 6,
   "aprobados": 0,
   "pendientes_staging": 0,
