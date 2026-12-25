@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T15:10:48+00:00",
+ "actualizado": "2026-12-25T15:17:45+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 63,
@@ -70,10 +70,10 @@
   }
  },
  "prs": {
-  "total": 15,
-  "sin_revisar": 7,
+  "total": 16,
+  "sin_revisar": 9,
   "con_comentarios": 7,
-  "aprobados": 1,
+  "aprobados": 0,
   "mergeados": [
    {
     "dia": "2026-12-18",
@@ -105,7 +105,7 @@
    },
    {
     "dia": "2026-12-25",
-    "n": 26
+    "n": 27
    }
   ]
  },
@@ -113,7 +113,7 @@
   "total": 28,
   "listo": 27,
   "en_qa": 1,
-  "pendientes_staging": 3,
+  "pendientes_staging": 4,
   "aprobados": [
    {
     "dia": "2026-12-18",
@@ -229,21 +229,13 @@
    "nombre": "Carga de comprobantes automática",
    "madre": "AS-254",
    "etapas": {
-    "por_hacer": 3,
+    "por_hacer": 1,
     "en_curso": 0,
-    "hecho": 22
+    "hecho": 24
    },
    "faltan": [
     {
      "id": "AS-368",
-     "etapa": "por_hacer"
-    },
-    {
-     "id": "AS-366",
-     "etapa": "por_hacer"
-    },
-    {
-     "id": "AS-351",
      "etapa": "por_hacer"
     }
    ]
