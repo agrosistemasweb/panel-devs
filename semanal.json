@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-25T05:54:59+00:00",
+ "actualizado": "2026-12-25T06:19:26+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 61,
+  "total": 62,
   "modulos": [
    {
     "nombre": "Granos",
@@ -18,7 +18,7 @@
    },
    {
     "nombre": "Fletes",
-    "n": 4
+    "n": 5
    },
    {
     "nombre": "Sueldos",
@@ -70,10 +70,10 @@
   }
  },
  "prs": {
-  "total": 14,
+  "total": 13,
   "sin_revisar": 7,
   "con_comentarios": 6,
-  "aprobados": 1,
+  "aprobados": 0,
   "mergeados": [
    {
     "dia": "2026-12-18",
@@ -105,15 +105,15 @@
    },
    {
     "dia": "2026-12-25",
-    "n": 21
+    "n": 22
    }
   ]
  },
  "qa": {
-  "total": 194,
-  "listo": 193,
+  "total": 69,
+  "listo": 68,
   "en_qa": 1,
-  "pendientes_staging": 11,
+  "pendientes_staging": 12,
   "aprobados": [
    {
     "dia": "2026-12-18",
@@ -145,7 +145,7 @@
    },
    {
     "dia": "2026-12-25",
-    "n": 0
+    "n": 109
    }
   ],
   "devueltos": [
@@ -179,14 +179,14 @@
    },
    {
     "dia": "2026-12-25",
-    "n": 0
+    "n": 17
    }
   ],
   "devueltos_resumen": {
    "dias": 3,
-   "tickets": 4,
-   "varias_veces": 0,
-   "revisados": 116
+   "tickets": 20,
+   "varias_veces": 1,
+   "revisados": 239
   }
  },
  "objetivos": [
@@ -229,13 +229,37 @@
    "nombre": "Carga de comprobantes automática",
    "madre": "AS-254",
    "etapas": {
-    "por_hacer": 1,
+    "por_hacer": 7,
     "en_curso": 0,
-    "hecho": 24
+    "hecho": 18
    },
    "faltan": [
     {
+     "id": "AS-755",
+     "etapa": "por_hacer"
+    },
+    {
      "id": "AS-368",
+     "etapa": "por_hacer"
+    },
+    {
+     "id": "AS-366",
+     "etapa": "por_hacer"
+    },
+    {
+     "id": "AS-362",
+     "etapa": "por_hacer"
+    },
+    {
+     "id": "AS-357",
+     "etapa": "por_hacer"
+    },
+    {
+     "id": "AS-356",
+     "etapa": "por_hacer"
+    },
+    {
+     "id": "AS-351",
      "etapa": "por_hacer"
     }
    ]
