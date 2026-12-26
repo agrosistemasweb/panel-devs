@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-26T20:35:55+00:00",
+ "actualizado": "2026-12-26T20:44:31+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 130,
   "bloqueados": 46,
-  "en_development": 32,
+  "en_development": 33,
   "sin_dev": 2,
   "modulos": [
    {
@@ -93,9 +93,9 @@
    "total": 56,
    "todo": 56,
    "en_curso": 0,
-   "en_development": 57,
+   "en_development": 58,
    "bugs": 16,
-   "revision": 158,
+   "revision": 157,
    "prs": 0,
    "borradores": 0
   },
@@ -109,7 +109,7 @@
    "en_development": 0,
    "bugs": 73,
    "revision": 0,
-   "prs": 39,
+   "prs": 38,
    "borradores": 0
   },
   {
@@ -140,11 +140,11 @@
   }
  ],
  "prs": {
-  "abiertos": 59,
+  "abiertos": 58,
   "borradores": 24,
-  "sin_revisar": 49,
-  "con_comentarios": 9,
-  "aprobados": 1,
+  "sin_revisar": 47,
+  "con_comentarios": 7,
+  "aprobados": 4,
   "pendientes_staging": 31,
   "mergeados_7d": 837,
   "mergeados_por_dia": [
@@ -221,7 +221,7 @@
    "ini": "LM",
    "listo": 38,
    "en_qa": 0,
-   "por_entrar": 57,
+   "por_entrar": 58,
    "pendientes": 0,
    "bloqueados": 19
   }
