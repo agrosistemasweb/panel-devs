@@ -1,15 +1,15 @@
 {
- "actualizado": "2026-12-26T13:35:55+00:00",
+ "actualizado": "2026-12-26T13:44:44+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 65,
+  "total": 61,
   "bloqueados": 46,
   "en_development": 12,
   "sin_dev": 2,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 16
+    "n": 13
    },
    {
     "nombre": "Contable",
@@ -17,7 +17,7 @@
    },
    {
     "nombre": "Insumos",
-    "n": 17
+    "n": 16
    },
    {
     "nombre": "Fletes",
@@ -35,7 +35,7 @@
   "otros": [
    {
     "nombre": "Generales Agrosys",
-    "n": 26
+    "n": 24
    },
    {
     "nombre": "Sin proyecto",
@@ -95,7 +95,7 @@
    "en_curso": 0,
    "en_development": 31,
    "bugs": 16,
-   "revision": 116,
+   "revision": 122,
    "prs": 0,
    "borradores": 0
   },
@@ -103,13 +103,13 @@
    "nombre": "Matías Martín",
    "ini": "MM",
    "backlog": 7,
-   "total": 10,
+   "total": 4,
    "todo": 3,
-   "en_curso": 7,
+   "en_curso": 1,
    "en_development": 0,
-   "bugs": 6,
+   "bugs": 2,
    "revision": 0,
-   "prs": 4,
+   "prs": 8,
    "borradores": 0
   },
   {
@@ -140,9 +140,9 @@
   }
  ],
  "prs": {
-  "abiertos": 22,
+  "abiertos": 26,
   "borradores": 23,
-  "sin_revisar": 16,
+  "sin_revisar": 20,
   "con_comentarios": 6,
   "aprobados": 0,
   "pendientes_staging": 2,
@@ -212,15 +212,15 @@
   "a_staging_7d": 66
  },
  "qa_total": {
-  "listo": 135,
-  "en_qa": 1
+  "listo": 35,
+  "en_qa": 101
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 128,
-   "en_qa": 0,
+   "listo": 28,
+   "en_qa": 100,
    "por_entrar": 31,
    "pendientes": 0,
    "bloqueados": 19
