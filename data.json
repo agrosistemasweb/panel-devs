@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T14:24:38+00:00",
+ "actualizado": "2026-12-26T14:36:13+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 70,
@@ -71,7 +71,7 @@
    "bugs": 4,
    "revision": 0,
    "prs": 11,
-   "borradores": 21
+   "borradores": 22
   },
   {
    "nombre": "Ignacio Martín",
@@ -93,9 +93,9 @@
    "total": 56,
    "todo": 56,
    "en_curso": 0,
-   "en_development": 38,
+   "en_development": 36,
    "bugs": 16,
-   "revision": 118,
+   "revision": 121,
    "prs": 0,
    "borradores": 0
   },
@@ -141,12 +141,12 @@
  ],
  "prs": {
   "abiertos": 24,
-  "borradores": 21,
+  "borradores": 22,
   "sin_revisar": 18,
   "con_comentarios": 6,
   "aprobados": 0,
-  "pendientes_staging": 6,
-  "mergeados_7d": 791,
+  "pendientes_staging": 0,
+  "mergeados_7d": 792,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-12",
@@ -206,22 +206,22 @@
    },
    {
     "dia": "2026-12-26",
-    "n": 95
+    "n": 96
    }
   ],
-  "a_staging_7d": 66
+  "a_staging_7d": 67
  },
  "qa_total": {
-  "listo": 52,
-  "en_qa": 8
+  "listo": 53,
+  "en_qa": 1
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 45,
-   "en_qa": 7,
-   "por_entrar": 38,
+   "listo": 46,
+   "en_qa": 0,
+   "por_entrar": 36,
    "pendientes": 0,
    "bloqueados": 19
   }
