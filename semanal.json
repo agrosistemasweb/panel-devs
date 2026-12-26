@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-26T02:55:36+00:00",
+ "actualizado": "2026-12-26T03:13:03+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 103,
+  "total": 96,
   "modulos": [
    {
     "nombre": "Granos",
@@ -10,11 +10,11 @@
    },
    {
     "nombre": "Contable",
-    "n": 33
+    "n": 30
    },
    {
     "nombre": "Insumos",
-    "n": 27
+    "n": 23
    },
    {
     "nombre": "Fletes",
@@ -30,10 +30,6 @@
    }
   ],
   "arreglados": [
-   {
-    "dia": "2026-12-18",
-    "n": 57
-   },
    {
     "dia": "2026-12-19",
     "n": 36
@@ -60,25 +56,25 @@
    },
    {
     "dia": "2026-12-25",
-    "n": 81
+    "n": 83
+   },
+   {
+    "dia": "2026-12-26",
+    "n": 4
    }
   ],
   "reabiertos_resumen": {
    "dias": 3,
-   "tickets": 3,
-   "arreglados": 193
+   "tickets": 2,
+   "arreglados": 115
   }
  },
  "prs": {
-  "total": 60,
-  "sin_revisar": 53,
-  "con_comentarios": 7,
+  "total": 63,
+  "sin_revisar": 55,
+  "con_comentarios": 8,
   "aprobados": 0,
   "mergeados": [
-   {
-    "dia": "2026-12-18",
-    "n": 143
-   },
    {
     "dia": "2026-12-19",
     "n": 75
@@ -106,6 +102,10 @@
    {
     "dia": "2026-12-25",
     "n": 105
+   },
+   {
+    "dia": "2026-12-26",
+    "n": 5
    }
   ]
  },
@@ -113,12 +113,8 @@
   "total": 29,
   "listo": 27,
   "en_qa": 2,
-  "pendientes_staging": 25,
+  "pendientes_staging": 12,
   "aprobados": [
-   {
-    "dia": "2026-12-18",
-    "n": 161
-   },
    {
     "dia": "2026-12-19",
     "n": 196
@@ -146,13 +142,13 @@
    {
     "dia": "2026-12-25",
     "n": 169
+   },
+   {
+    "dia": "2026-12-26",
+    "n": 0
    }
   ],
   "devueltos": [
-   {
-    "dia": "2026-12-18",
-    "n": 30
-   },
    {
     "dia": "2026-12-19",
     "n": 55
@@ -180,13 +176,17 @@
    {
     "dia": "2026-12-25",
     "n": 20
+   },
+   {
+    "dia": "2026-12-26",
+    "n": 0
    }
   ],
   "devueltos_resumen": {
    "dias": 3,
-   "tickets": 23,
-   "varias_veces": 1,
-   "revisados": 294
+   "tickets": 20,
+   "varias_veces": 0,
+   "revisados": 181
   }
  },
  "objetivos": [
