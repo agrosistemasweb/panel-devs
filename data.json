@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-26T11:15:04+00:00",
+ "actualizado": "2026-12-26T11:24:58+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 67,
+  "total": 66,
   "bloqueados": 46,
-  "en_development": 12,
+  "en_development": 13,
   "sin_dev": 2,
   "modulos": [
    {
@@ -17,7 +17,7 @@
    },
    {
     "nombre": "Insumos",
-    "n": 18
+    "n": 17
    },
    {
     "nombre": "Fletes",
@@ -93,9 +93,9 @@
    "total": 56,
    "todo": 56,
    "en_curso": 0,
-   "en_development": 30,
+   "en_development": 31,
    "bugs": 16,
-   "revision": 118,
+   "revision": 117,
    "prs": 0,
    "borradores": 0
   },
@@ -116,12 +116,12 @@
    "nombre": "Pablo Muller",
    "ini": "PM",
    "backlog": 17,
-   "total": 50,
+   "total": 49,
    "todo": 5,
-   "en_curso": 45,
+   "en_curso": 44,
    "en_development": 0,
-   "bugs": 41,
-   "revision": 0,
+   "bugs": 40,
+   "revision": 1,
    "prs": 11,
    "borradores": 0
   },
@@ -142,11 +142,11 @@
  "prs": {
   "abiertos": 24,
   "borradores": 20,
-  "sin_revisar": 16,
-  "con_comentarios": 8,
+  "sin_revisar": 17,
+  "con_comentarios": 7,
   "aprobados": 0,
-  "pendientes_staging": 0,
-  "mergeados_7d": 781,
+  "pendientes_staging": 1,
+  "mergeados_7d": 782,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-12",
@@ -206,7 +206,7 @@
    },
    {
     "dia": "2026-12-26",
-    "n": 85
+    "n": 86
    }
   ],
   "a_staging_7d": 65
@@ -221,7 +221,7 @@
    "ini": "LM",
    "listo": 125,
    "en_qa": 0,
-   "por_entrar": 30,
+   "por_entrar": 31,
    "pendientes": 0,
    "bloqueados": 19
   }
