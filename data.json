@@ -1,45 +1,45 @@
 {
- "actualizado": "2026-12-26T15:09:15+00:00",
+ "actualizado": "2026-12-26T15:15:26+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 70,
+  "total": 115,
   "bloqueados": 46,
   "en_development": 12,
   "sin_dev": 2,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 15
-   },
-   {
-    "nombre": "Contable",
-    "n": 25
-   },
-   {
-    "nombre": "Insumos",
     "n": 20
    },
    {
+    "nombre": "Contable",
+    "n": 42
+   },
+   {
+    "nombre": "Insumos",
+    "n": 37
+   },
+   {
     "nombre": "Fletes",
-    "n": 7
+    "n": 10
    },
    {
     "nombre": "Sueldos",
-    "n": 2
+    "n": 4
    },
    {
     "nombre": "Negocios y Cupos",
-    "n": 1
+    "n": 2
    }
   ],
   "otros": [
    {
-    "nombre": "Sin proyecto",
-    "n": 31
+    "nombre": "Generales Agrosys",
+    "n": 37
    },
    {
-    "nombre": "Generales Agrosys",
-    "n": 23
+    "nombre": "Sin proyecto",
+    "n": 31
    },
    {
     "nombre": "Seguridad",
@@ -71,7 +71,7 @@
    "bugs": 4,
    "revision": 0,
    "prs": 9,
-   "borradores": 22
+   "borradores": 23
   },
   {
    "nombre": "Ignacio Martín",
@@ -103,13 +103,13 @@
    "nombre": "Matías Martín",
    "ini": "MM",
    "backlog": 7,
-   "total": 13,
-   "todo": 13,
+   "total": 72,
+   "todo": 72,
    "en_curso": 0,
    "en_development": 0,
-   "bugs": 10,
+   "bugs": 55,
    "revision": 0,
-   "prs": 5,
+   "prs": 4,
    "borradores": 0
   },
   {
@@ -140,13 +140,13 @@
   }
  ],
  "prs": {
-  "abiertos": 23,
-  "borradores": 22,
-  "sin_revisar": 17,
+  "abiertos": 22,
+  "borradores": 23,
+  "sin_revisar": 16,
   "con_comentarios": 6,
   "aprobados": 0,
-  "pendientes_staging": 2,
-  "mergeados_7d": 794,
+  "pendientes_staging": 3,
+  "mergeados_7d": 795,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-12",
@@ -206,7 +206,7 @@
    },
    {
     "dia": "2026-12-26",
-    "n": 98
+    "n": 99
    }
   ],
   "a_staging_7d": 67
