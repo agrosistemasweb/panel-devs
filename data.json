@@ -1,41 +1,41 @@
 {
- "actualizado": "2026-12-26T17:54:53+00:00",
+ "actualizado": "2026-12-26T18:12:19+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 118,
+  "total": 175,
   "bloqueados": 46,
   "en_development": 17,
   "sin_dev": 2,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 20
+    "n": 29
    },
    {
     "nombre": "Contable",
-    "n": 44
+    "n": 57
    },
    {
     "nombre": "Insumos",
-    "n": 39
+    "n": 66
    },
    {
     "nombre": "Fletes",
-    "n": 9
+    "n": 12
    },
    {
     "nombre": "Sueldos",
-    "n": 4
+    "n": 6
    },
    {
     "nombre": "Negocios y Cupos",
-    "n": 2
+    "n": 5
    }
   ],
   "otros": [
    {
     "nombre": "Generales Agrosys",
-    "n": 39
+    "n": 44
    },
    {
     "nombre": "Sin proyecto",
@@ -103,11 +103,11 @@
    "nombre": "Matías Martín",
    "ini": "MM",
    "backlog": 7,
-   "total": 82,
-   "todo": 38,
-   "en_curso": 44,
+   "total": 144,
+   "todo": 88,
+   "en_curso": 56,
    "en_development": 0,
-   "bugs": 62,
+   "bugs": 119,
    "revision": 0,
    "prs": 4,
    "borradores": 0

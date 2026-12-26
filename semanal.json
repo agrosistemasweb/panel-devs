@@ -1,32 +1,32 @@
 {
- "actualizado": "2026-12-26T17:55:24+00:00",
+ "actualizado": "2026-12-26T18:12:53+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 118,
+  "total": 175,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 20
+    "n": 29
    },
    {
     "nombre": "Contable",
-    "n": 44
+    "n": 57
    },
    {
     "nombre": "Insumos",
-    "n": 39
+    "n": 66
    },
    {
     "nombre": "Fletes",
-    "n": 9
+    "n": 12
    },
    {
     "nombre": "Sueldos",
-    "n": 4
+    "n": 6
    },
    {
     "nombre": "Negocios y Cupos",
-    "n": 2
+    "n": 5
    }
   ],
   "arreglados": [
