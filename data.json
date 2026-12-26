@@ -1,23 +1,23 @@
 {
- "actualizado": "2026-12-26T03:20:48+00:00",
+ "actualizado": "2026-12-26T03:28:44+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 95,
+  "total": 79,
   "bloqueados": 46,
   "en_development": 64,
   "sin_dev": 2,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 27
+    "n": 16
    },
    {
     "nombre": "Contable",
-    "n": 30
+    "n": 27
    },
    {
     "nombre": "Insumos",
-    "n": 22
+    "n": 20
    },
    {
     "nombre": "Fletes",
@@ -35,7 +35,7 @@
   "otros": [
    {
     "nombre": "Generales Agrosys",
-    "n": 33
+    "n": 27
    },
    {
     "nombre": "Sin proyecto",
@@ -95,7 +95,7 @@
    "en_curso": 0,
    "en_development": 87,
    "bugs": 16,
-   "revision": 159,
+   "revision": 178,
    "prs": 0,
    "borradores": 0
   },
@@ -103,26 +103,26 @@
    "nombre": "Matías Martín",
    "ini": "MM",
    "backlog": 7,
-   "total": 38,
+   "total": 24,
    "todo": 3,
-   "en_curso": 35,
+   "en_curso": 21,
    "en_development": 0,
-   "bugs": 28,
+   "bugs": 17,
    "revision": 0,
-   "prs": 44,
+   "prs": 60,
    "borradores": 0
   },
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
    "backlog": 17,
-   "total": 60,
-   "todo": 8,
-   "en_curso": 52,
+   "total": 52,
+   "todo": 2,
+   "en_curso": 50,
    "en_development": 0,
-   "bugs": 47,
-   "revision": 0,
-   "prs": 10,
+   "bugs": 42,
+   "revision": 3,
+   "prs": 14,
    "borradores": 0
   },
   {
@@ -140,11 +140,11 @@
   }
  ],
  "prs": {
-  "abiertos": 63,
+  "abiertos": 83,
   "borradores": 20,
-  "sin_revisar": 55,
-  "con_comentarios": 7,
-  "aprobados": 1,
+  "sin_revisar": 72,
+  "con_comentarios": 8,
+  "aprobados": 3,
   "pendientes_staging": 14,
   "mergeados_7d": 703,
   "mergeados_por_dia": [
