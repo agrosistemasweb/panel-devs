@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T15:25:10+00:00",
+ "actualizado": "2026-12-26T15:36:17+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 115,
@@ -9,7 +9,7 @@
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 20
+    "n": 19
    },
    {
     "nombre": "Contable",
@@ -17,7 +17,7 @@
    },
    {
     "nombre": "Insumos",
-    "n": 37
+    "n": 38
    },
    {
     "nombre": "Fletes",
@@ -35,7 +35,7 @@
   "otros": [
    {
     "nombre": "Generales Agrosys",
-    "n": 37
+    "n": 38
    },
    {
     "nombre": "Sin proyecto",
@@ -95,7 +95,7 @@
    "en_curso": 0,
    "en_development": 29,
    "bugs": 16,
-   "revision": 124,
+   "revision": 122,
    "prs": 0,
    "borradores": 0
   },
@@ -103,11 +103,11 @@
    "nombre": "Matías Martín",
    "ini": "MM",
    "backlog": 7,
-   "total": 72,
+   "total": 74,
    "todo": 71,
-   "en_curso": 1,
+   "en_curso": 3,
    "en_development": 0,
-   "bugs": 55,
+   "bugs": 56,
    "revision": 0,
    "prs": 4,
    "borradores": 0
@@ -116,13 +116,13 @@
    "nombre": "Pablo Muller",
    "ini": "PM",
    "backlog": 17,
-   "total": 48,
+   "total": 47,
    "todo": 0,
-   "en_curso": 48,
+   "en_curso": 47,
    "en_development": 0,
-   "bugs": 40,
-   "revision": 0,
-   "prs": 9,
+   "bugs": 39,
+   "revision": 1,
+   "prs": 10,
    "borradores": 0
   },
   {
@@ -140,9 +140,9 @@
   }
  ],
  "prs": {
-  "abiertos": 22,
+  "abiertos": 23,
   "borradores": 23,
-  "sin_revisar": 16,
+  "sin_revisar": 17,
   "con_comentarios": 6,
   "aprobados": 0,
   "pendientes_staging": 3,
