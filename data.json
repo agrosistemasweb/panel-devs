@@ -1,23 +1,23 @@
 {
- "actualizado": "2026-12-26T19:45:04+00:00",
+ "actualizado": "2026-12-26T19:54:53+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 142,
+  "total": 137,
   "bloqueados": 46,
   "en_development": 17,
   "sin_dev": 2,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 26
+    "n": 25
    },
    {
     "nombre": "Contable",
-    "n": 43
+    "n": 42
    },
    {
     "nombre": "Insumos",
-    "n": 55
+    "n": 52
    },
    {
     "nombre": "Fletes",
@@ -34,12 +34,12 @@
   ],
   "otros": [
    {
-    "nombre": "Generales Agrosys",
+    "nombre": "Sin proyecto",
     "n": 32
    },
    {
-    "nombre": "Sin proyecto",
-    "n": 32
+    "nombre": "Generales Agrosys",
+    "n": 30
    },
    {
     "nombre": "Seguridad",
@@ -95,7 +95,7 @@
    "en_curso": 0,
    "en_development": 36,
    "bugs": 16,
-   "revision": 164,
+   "revision": 171,
    "prs": 0,
    "borradores": 0
   },
@@ -103,13 +103,13 @@
    "nombre": "Matías Martín",
    "ini": "MM",
    "backlog": 7,
-   "total": 97,
+   "total": 90,
    "todo": 63,
-   "en_curso": 34,
+   "en_curso": 27,
    "en_development": 0,
-   "bugs": 86,
+   "bugs": 81,
    "revision": 0,
-   "prs": 45,
+   "prs": 52,
    "borradores": 0
   },
   {
@@ -140,11 +140,11 @@
   }
  ],
  "prs": {
-  "abiertos": 65,
+  "abiertos": 72,
   "borradores": 22,
-  "sin_revisar": 58,
-  "con_comentarios": 7,
-  "aprobados": 0,
+  "sin_revisar": 59,
+  "con_comentarios": 6,
+  "aprobados": 7,
   "pendientes_staging": 8,
   "mergeados_7d": 814,
   "mergeados_por_dia": [
@@ -213,14 +213,14 @@
  },
  "qa_total": {
   "listo": 45,
-  "en_qa": 6
+  "en_qa": 3
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
    "listo": 38,
-   "en_qa": 5,
+   "en_qa": 2,
    "por_entrar": 36,
    "pendientes": 0,
    "bloqueados": 19
