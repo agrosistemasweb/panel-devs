@@ -1,27 +1,27 @@
 {
- "actualizado": "2026-12-26T16:54:42+00:00",
+ "actualizado": "2026-12-26T17:09:03+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 111,
+  "total": 119,
   "bloqueados": 46,
-  "en_development": 13,
+  "en_development": 16,
   "sin_dev": 2,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 18
+    "n": 21
    },
    {
     "nombre": "Contable",
-    "n": 42
+    "n": 44
    },
    {
     "nombre": "Insumos",
-    "n": 37
+    "n": 39
    },
    {
     "nombre": "Fletes",
-    "n": 8
+    "n": 9
    },
    {
     "nombre": "Sueldos",
@@ -39,7 +39,7 @@
    },
    {
     "nombre": "Sin proyecto",
-    "n": 31
+    "n": 32
    },
    {
     "nombre": "Seguridad",
@@ -83,7 +83,7 @@
    "en_development": 0,
    "bugs": 0,
    "revision": 0,
-   "prs": 0,
+   "prs": 1,
    "borradores": 0
   },
   {
@@ -93,7 +93,7 @@
    "total": 56,
    "todo": 56,
    "en_curso": 0,
-   "en_development": 29,
+   "en_development": 32,
    "bugs": 16,
    "revision": 120,
    "prs": 0,
@@ -103,11 +103,11 @@
    "nombre": "Matías Martín",
    "ini": "MM",
    "backlog": 7,
-   "total": 72,
-   "todo": 70,
+   "total": 80,
+   "todo": 78,
    "en_curso": 2,
    "en_development": 0,
-   "bugs": 54,
+   "bugs": 62,
    "revision": 0,
    "prs": 4,
    "borradores": 0
@@ -117,20 +117,20 @@
    "ini": "PM",
    "backlog": 17,
    "total": 45,
-   "todo": 0,
-   "en_curso": 45,
+   "todo": 1,
+   "en_curso": 44,
    "en_development": 0,
    "bugs": 37,
-   "revision": 2,
-   "prs": 11,
+   "revision": 0,
+   "prs": 9,
    "borradores": 0
   },
   {
    "nombre": "Tiago Roccatagliata",
    "ini": "TR",
    "backlog": 7,
-   "total": 19,
-   "todo": 18,
+   "total": 20,
+   "todo": 19,
    "en_curso": 1,
    "en_development": 0,
    "bugs": 0,
@@ -140,13 +140,13 @@
   }
  ],
  "prs": {
-  "abiertos": 26,
+  "abiertos": 25,
   "borradores": 21,
-  "sin_revisar": 19,
+  "sin_revisar": 18,
   "con_comentarios": 7,
   "aprobados": 0,
-  "pendientes_staging": 1,
-  "mergeados_7d": 800,
+  "pendientes_staging": 4,
+  "mergeados_7d": 803,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-12",
@@ -206,22 +206,22 @@
    },
    {
     "dia": "2026-12-26",
-    "n": 104
+    "n": 107
    }
   ],
   "a_staging_7d": 68
  },
  "qa_total": {
-  "listo": 50,
-  "en_qa": 4
+  "listo": 45,
+  "en_qa": 7
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 41,
-   "en_qa": 3,
-   "por_entrar": 29,
+   "listo": 38,
+   "en_qa": 4,
+   "por_entrar": 32,
    "pendientes": 0,
    "bloqueados": 19
   }
