@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-26T04:29:20+00:00",
+ "actualizado": "2026-12-26T04:37:20+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 75,
+  "total": 74,
   "modulos": [
    {
     "nombre": "Granos",
@@ -10,7 +10,7 @@
    },
    {
     "nombre": "Contable",
-    "n": 27
+    "n": 26
    },
    {
     "nombre": "Insumos",
@@ -70,10 +70,10 @@
   }
  },
  "prs": {
-  "total": 69,
-  "sin_revisar": 51,
+  "total": 57,
+  "sin_revisar": 50,
   "con_comentarios": 7,
-  "aprobados": 11,
+  "aprobados": 0,
   "mergeados": [
    {
     "dia": "2026-12-19",
@@ -105,15 +105,15 @@
    },
    {
     "dia": "2026-12-26",
-    "n": 27
+    "n": 39
    }
   ]
  },
  "qa": {
-  "total": 66,
-  "listo": 32,
-  "en_qa": 34,
-  "pendientes_staging": 34,
+  "total": 56,
+  "listo": 33,
+  "en_qa": 23,
+  "pendientes_staging": 46,
   "aprobados": [
    {
     "dia": "2026-12-19",
@@ -145,7 +145,7 @@
    },
    {
     "dia": "2026-12-26",
-    "n": 12
+    "n": 21
    }
   ],
   "devueltos": [
@@ -179,14 +179,14 @@
    },
    {
     "dia": "2026-12-26",
-    "n": 0
+    "n": 1
    }
   ],
   "devueltos_resumen": {
    "dias": 3,
-   "tickets": 20,
+   "tickets": 21,
    "varias_veces": 0,
-   "revisados": 193
+   "revisados": 203
   }
  },
  "objetivos": [
