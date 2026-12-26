@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-26T03:54:59+00:00",
+ "actualizado": "2026-12-26T04:12:42+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 77,
+  "total": 75,
   "bloqueados": 46,
-  "en_development": 22,
+  "en_development": 27,
   "sin_dev": 2,
   "modulos": [
    {
@@ -17,11 +17,11 @@
    },
    {
     "nombre": "Insumos",
-    "n": 20
+    "n": 19
    },
    {
     "nombre": "Fletes",
-    "n": 8
+    "n": 7
    },
    {
     "nombre": "Sueldos",
@@ -39,7 +39,7 @@
    },
    {
     "nombre": "Sin proyecto",
-    "n": 19
+    "n": 16
    },
    {
     "nombre": "Seguridad",
@@ -93,9 +93,9 @@
    "total": 56,
    "todo": 56,
    "en_curso": 0,
-   "en_development": 49,
+   "en_development": 56,
    "bugs": 16,
-   "revision": 170,
+   "revision": 166,
    "prs": 0,
    "borradores": 0
   },
@@ -103,26 +103,26 @@
    "nombre": "Matías Martín",
    "ini": "MM",
    "backlog": 7,
-   "total": 24,
+   "total": 21,
    "todo": 3,
-   "en_curso": 21,
+   "en_curso": 18,
    "en_development": 0,
-   "bugs": 17,
+   "bugs": 16,
    "revision": 0,
-   "prs": 52,
+   "prs": 48,
    "borradores": 0
   },
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
    "backlog": 17,
-   "total": 50,
-   "todo": 2,
-   "en_curso": 48,
+   "total": 48,
+   "todo": 1,
+   "en_curso": 47,
    "en_development": 0,
-   "bugs": 40,
-   "revision": 5,
-   "prs": 14,
+   "bugs": 39,
+   "revision": 6,
+   "prs": 15,
    "borradores": 0
   },
   {
@@ -140,13 +140,13 @@
   }
  ],
  "prs": {
-  "abiertos": 75,
+  "abiertos": 72,
   "borradores": 20,
-  "sin_revisar": 62,
-  "con_comentarios": 10,
-  "aprobados": 3,
-  "pendientes_staging": 25,
-  "mergeados_7d": 714,
+  "sin_revisar": 59,
+  "con_comentarios": 8,
+  "aprobados": 5,
+  "pendientes_staging": 32,
+  "mergeados_7d": 720,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-12",
@@ -206,22 +206,22 @@
    },
    {
     "dia": "2026-12-26",
-    "n": 18
+    "n": 25
    }
   ],
   "a_staging_7d": 62
  },
  "qa_total": {
-  "listo": 77,
-  "en_qa": 1
+  "listo": 24,
+  "en_qa": 54
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 67,
-   "en_qa": 0,
-   "por_entrar": 49,
+   "listo": 17,
+   "en_qa": 50,
+   "por_entrar": 56,
    "pendientes": 0,
    "bloqueados": 19
   }
