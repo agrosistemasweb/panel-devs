@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-26T14:44:54+00:00",
+ "actualizado": "2026-12-26T14:54:37+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 70,
+  "total": 71,
   "bloqueados": 46,
-  "en_development": 16,
+  "en_development": 12,
   "sin_dev": 2,
   "modulos": [
    {
@@ -21,7 +21,7 @@
    },
    {
     "nombre": "Fletes",
-    "n": 6
+    "n": 7
    },
    {
     "nombre": "Sueldos",
@@ -70,15 +70,15 @@
    "en_development": 0,
    "bugs": 4,
    "revision": 0,
-   "prs": 11,
+   "prs": 9,
    "borradores": 22
   },
   {
    "nombre": "Ignacio Martín",
    "ini": "IM",
    "backlog": 6,
-   "total": 5,
-   "todo": 5,
+   "total": 4,
+   "todo": 4,
    "en_curso": 0,
    "en_development": 0,
    "bugs": 0,
@@ -93,7 +93,7 @@
    "total": 56,
    "todo": 56,
    "en_curso": 0,
-   "en_development": 36,
+   "en_development": 29,
    "bugs": 16,
    "revision": 121,
    "prs": 0,
@@ -103,11 +103,11 @@
    "nombre": "Matías Martín",
    "ini": "MM",
    "backlog": 7,
-   "total": 13,
-   "todo": 12,
+   "total": 16,
+   "todo": 15,
    "en_curso": 1,
    "en_development": 0,
-   "bugs": 10,
+   "bugs": 11,
    "revision": 0,
    "prs": 4,
    "borradores": 0
@@ -140,13 +140,13 @@
   }
  ],
  "prs": {
-  "abiertos": 24,
+  "abiertos": 22,
   "borradores": 22,
-  "sin_revisar": 17,
-  "con_comentarios": 7,
+  "sin_revisar": 16,
+  "con_comentarios": 6,
   "aprobados": 0,
-  "pendientes_staging": 0,
-  "mergeados_7d": 792,
+  "pendientes_staging": 2,
+  "mergeados_7d": 794,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-12",
@@ -206,22 +206,22 @@
    },
    {
     "dia": "2026-12-26",
-    "n": 96
+    "n": 98
    }
   ],
   "a_staging_7d": 67
  },
  "qa_total": {
-  "listo": 53,
+  "listo": 60,
   "en_qa": 1
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 46,
+   "listo": 53,
    "en_qa": 0,
-   "por_entrar": 36,
+   "por_entrar": 29,
    "pendientes": 0,
    "bloqueados": 19
   }
