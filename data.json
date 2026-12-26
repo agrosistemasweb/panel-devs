@@ -1,15 +1,15 @@
 {
- "actualizado": "2026-12-26T14:09:44+00:00",
+ "actualizado": "2026-12-26T14:16:32+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 68,
+  "total": 70,
   "bloqueados": 46,
   "en_development": 16,
   "sin_dev": 2,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 14
+    "n": 15
    },
    {
     "nombre": "Contable",
@@ -17,7 +17,7 @@
    },
    {
     "nombre": "Insumos",
-    "n": 20
+    "n": 21
    },
    {
     "nombre": "Fletes",
@@ -69,7 +69,7 @@
    "en_curso": 8,
    "en_development": 0,
    "bugs": 4,
-   "revision": 2,
+   "revision": 0,
    "prs": 9,
    "borradores": 23
   },
@@ -95,7 +95,7 @@
    "en_curso": 0,
    "en_development": 38,
    "bugs": 16,
-   "revision": 116,
+   "revision": 118,
    "prs": 0,
    "borradores": 0
   },
@@ -103,11 +103,11 @@
    "nombre": "Matías Martín",
    "ini": "MM",
    "backlog": 7,
-   "total": 10,
-   "todo": 9,
+   "total": 12,
+   "todo": 11,
    "en_curso": 1,
    "en_development": 0,
-   "bugs": 8,
+   "bugs": 10,
    "revision": 0,
    "prs": 4,
    "borradores": 0
@@ -212,15 +212,15 @@
   "a_staging_7d": 66
  },
  "qa_total": {
-  "listo": 45,
-  "en_qa": 70
+  "listo": 50,
+  "en_qa": 39
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 38,
-   "en_qa": 69,
+   "listo": 43,
+   "en_qa": 38,
    "por_entrar": 38,
    "pendientes": 0,
    "bloqueados": 19
