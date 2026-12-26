@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-26T23:45:00+00:00",
+ "actualizado": "2026-12-26T23:54:28+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 127,
+  "total": 134,
   "bloqueados": 46,
   "en_development": 24,
   "sin_dev": 2,
@@ -13,15 +13,15 @@
    },
    {
     "nombre": "Contable",
-    "n": 39
+    "n": 41
    },
    {
     "nombre": "Insumos",
-    "n": 46
+    "n": 49
    },
    {
     "nombre": "Fletes",
-    "n": 9
+    "n": 10
    },
    {
     "nombre": "Sueldos",
@@ -29,7 +29,7 @@
    },
    {
     "nombre": "Negocios y Cupos",
-    "n": 4
+    "n": 5
    }
   ],
   "otros": [
@@ -103,11 +103,11 @@
    "nombre": "Matías Martín",
    "ini": "MM",
    "backlog": 7,
-   "total": 79,
-   "todo": 43,
-   "en_curso": 36,
+   "total": 86,
+   "todo": 47,
+   "en_curso": 39,
    "en_development": 0,
-   "bugs": 70,
+   "bugs": 77,
    "revision": 0,
    "prs": 4,
    "borradores": 0
@@ -212,15 +212,15 @@
   "a_staging_7d": 71
  },
  "qa_total": {
-  "listo": 51,
-  "en_qa": 44
+  "listo": 54,
+  "en_qa": 33
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 44,
-   "en_qa": 43,
+   "listo": 47,
+   "en_qa": 32,
    "por_entrar": 44,
    "pendientes": 0,
    "bloqueados": 19
