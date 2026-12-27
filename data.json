@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-27T02:28:22+00:00",
+ "actualizado": "2026-12-27T02:36:33+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 119,
+  "total": 116,
   "bloqueados": 46,
   "en_development": 31,
   "sin_dev": 2,
@@ -13,11 +13,11 @@
    },
    {
     "nombre": "Contable",
-    "n": 38
+    "n": 36
    },
    {
     "nombre": "Insumos",
-    "n": 45
+    "n": 44
    },
    {
     "nombre": "Fletes",
@@ -95,7 +95,7 @@
    "en_curso": 0,
    "en_development": 49,
    "bugs": 16,
-   "revision": 130,
+   "revision": 133,
    "prs": 0,
    "borradores": 0
   },
@@ -103,13 +103,13 @@
    "nombre": "Matías Martín",
    "ini": "MM",
    "backlog": 7,
-   "total": 68,
-   "todo": 31,
-   "en_curso": 37,
+   "total": 65,
+   "todo": 30,
+   "en_curso": 35,
    "en_development": 0,
-   "bugs": 59,
+   "bugs": 56,
    "revision": 0,
-   "prs": 9,
+   "prs": 11,
    "borradores": 0
   },
   {
@@ -140,13 +140,13 @@
   }
  ],
  "prs": {
-  "abiertos": 29,
+  "abiertos": 31,
   "borradores": 28,
-  "sin_revisar": 23,
+  "sin_revisar": 25,
   "con_comentarios": 6,
   "aprobados": 0,
-  "pendientes_staging": 24,
-  "mergeados_7d": 908,
+  "pendientes_staging": 2,
+  "mergeados_7d": 910,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-12",
@@ -206,10 +206,10 @@
    },
    {
     "dia": "2026-12-26",
-    "n": 212
+    "n": 214
    }
   ],
-  "a_staging_7d": 72
+  "a_staging_7d": 73
  },
  "qa_total": {
   "listo": 53,
