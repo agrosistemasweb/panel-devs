@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-27T21:54:37+00:00",
+ "actualizado": "2026-12-27T22:09:57+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 82,
+  "total": 81,
   "bloqueados": 46,
-  "en_development": 29,
+  "en_development": 30,
   "sin_dev": 2,
   "modulos": [
    {
@@ -13,7 +13,7 @@
    },
    {
     "nombre": "Contable",
-    "n": 29
+    "n": 28
    },
    {
     "nombre": "Insumos",
@@ -93,7 +93,7 @@
    "total": 56,
    "todo": 56,
    "en_curso": 0,
-   "en_development": 49,
+   "en_development": 50,
    "bugs": 16,
    "revision": 128,
    "prs": 0,
@@ -103,11 +103,11 @@
    "nombre": "Matías Martín",
    "ini": "MM",
    "backlog": 7,
-   "total": 32,
-   "todo": 9,
-   "en_curso": 23,
+   "total": 31,
+   "todo": 7,
+   "en_curso": 24,
    "en_development": 0,
-   "bugs": 23,
+   "bugs": 22,
    "revision": 0,
    "prs": 5,
    "borradores": 0
@@ -142,11 +142,11 @@
  "prs": {
   "abiertos": 25,
   "borradores": 18,
-  "sin_revisar": 19,
+  "sin_revisar": 18,
   "con_comentarios": 6,
-  "aprobados": 0,
-  "pendientes_staging": 31,
-  "mergeados_7d": 837,
+  "aprobados": 1,
+  "pendientes_staging": 32,
+  "mergeados_7d": 838,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-13",
@@ -206,7 +206,7 @@
    },
    {
     "dia": "2026-12-27",
-    "n": 56
+    "n": 57
    }
   ],
   "a_staging_7d": 65
@@ -221,7 +221,7 @@
    "ini": "LM",
    "listo": 59,
    "en_qa": 0,
-   "por_entrar": 49,
+   "por_entrar": 50,
    "pendientes": 0,
    "bloqueados": 19
   }
