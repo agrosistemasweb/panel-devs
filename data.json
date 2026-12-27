@@ -1,19 +1,19 @@
 {
- "actualizado": "2026-12-27T02:15:43+00:00",
+ "actualizado": "2026-12-27T02:28:22+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 122,
+  "total": 119,
   "bloqueados": 46,
-  "en_development": 30,
+  "en_development": 31,
   "sin_dev": 2,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 22
+    "n": 20
    },
    {
     "nombre": "Contable",
-    "n": 39
+    "n": 38
    },
    {
     "nombre": "Insumos",
@@ -34,12 +34,12 @@
   ],
   "otros": [
    {
-    "nombre": "Generales Agrosys",
+    "nombre": "Sin proyecto",
     "n": 32
    },
    {
-    "nombre": "Sin proyecto",
-    "n": 32
+    "nombre": "Generales Agrosys",
+    "n": 31
    },
    {
     "nombre": "Seguridad",
@@ -71,7 +71,7 @@
    "bugs": 7,
    "revision": 0,
    "prs": 11,
-   "borradores": 27
+   "borradores": 28
   },
   {
    "nombre": "Ignacio Martín",
@@ -95,7 +95,7 @@
    "en_curso": 0,
    "en_development": 49,
    "bugs": 16,
-   "revision": 125,
+   "revision": 130,
    "prs": 0,
    "borradores": 0
   },
@@ -103,13 +103,13 @@
    "nombre": "Matías Martín",
    "ini": "MM",
    "backlog": 7,
-   "total": 73,
-   "todo": 38,
-   "en_curso": 35,
+   "total": 68,
+   "todo": 31,
+   "en_curso": 37,
    "en_development": 0,
-   "bugs": 62,
+   "bugs": 59,
    "revision": 0,
-   "prs": 5,
+   "prs": 9,
    "borradores": 0
   },
   {
@@ -140,13 +140,13 @@
   }
  ],
  "prs": {
-  "abiertos": 25,
-  "borradores": 27,
-  "sin_revisar": 18,
+  "abiertos": 29,
+  "borradores": 28,
+  "sin_revisar": 23,
   "con_comentarios": 6,
-  "aprobados": 1,
-  "pendientes_staging": 23,
-  "mergeados_7d": 907,
+  "aprobados": 0,
+  "pendientes_staging": 24,
+  "mergeados_7d": 908,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-12",
@@ -206,7 +206,7 @@
    },
    {
     "dia": "2026-12-26",
-    "n": 211
+    "n": 212
    }
   ],
   "a_staging_7d": 72
@@ -219,7 +219,7 @@
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 45,
+   "listo": 46,
    "en_qa": 0,
    "por_entrar": 49,
    "pendientes": 0,
