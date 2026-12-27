@@ -1,15 +1,15 @@
 {
- "actualizado": "2026-12-27T03:14:07+00:00",
+ "actualizado": "2026-12-27T03:29:08+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 106,
+  "total": 108,
   "bloqueados": 46,
-  "en_development": 21,
+  "en_development": 28,
   "sin_dev": 2,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 16
+    "n": 17
    },
    {
     "nombre": "Contable",
@@ -17,7 +17,7 @@
    },
    {
     "nombre": "Insumos",
-    "n": 41
+    "n": 42
    },
    {
     "nombre": "Fletes",
@@ -34,12 +34,12 @@
   ],
   "otros": [
    {
-    "nombre": "Sin proyecto",
-    "n": 32
+    "nombre": "Generales Agrosys",
+    "n": 34
    },
    {
-    "nombre": "Generales Agrosys",
-    "n": 31
+    "nombre": "Sin proyecto",
+    "n": 32
    },
    {
     "nombre": "Seguridad",
@@ -64,12 +64,12 @@
    "nombre": "Facundo Martín",
    "ini": "FM",
    "backlog": 36,
-   "total": 48,
-   "todo": 41,
+   "total": 47,
+   "todo": 40,
    "en_curso": 7,
    "en_development": 0,
    "bugs": 7,
-   "revision": 1,
+   "revision": 0,
    "prs": 11,
    "borradores": 28
   },
@@ -93,9 +93,9 @@
    "total": 56,
    "todo": 56,
    "en_curso": 0,
-   "en_development": 39,
+   "en_development": 46,
    "bugs": 16,
-   "revision": 134,
+   "revision": 130,
    "prs": 0,
    "borradores": 0
   },
@@ -103,13 +103,13 @@
    "nombre": "Matías Martín",
    "ini": "MM",
    "backlog": 7,
-   "total": 55,
-   "todo": 28,
-   "en_curso": 27,
+   "total": 61,
+   "todo": 36,
+   "en_curso": 25,
    "en_development": 0,
-   "bugs": 46,
+   "bugs": 48,
    "revision": 0,
-   "prs": 12,
+   "prs": 7,
    "borradores": 0
   },
   {
@@ -140,13 +140,13 @@
   }
  ],
  "prs": {
-  "abiertos": 32,
+  "abiertos": 27,
   "borradores": 28,
-  "sin_revisar": 22,
+  "sin_revisar": 19,
   "con_comentarios": 7,
-  "aprobados": 3,
-  "pendientes_staging": 11,
-  "mergeados_7d": 782,
+  "aprobados": 1,
+  "pendientes_staging": 18,
+  "mergeados_7d": 789,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-13",
@@ -206,7 +206,7 @@
    },
    {
     "dia": "2026-12-27",
-    "n": 1
+    "n": 8
    }
   ],
   "a_staging_7d": 61
@@ -221,7 +221,7 @@
    "ini": "LM",
    "listo": 66,
    "en_qa": 0,
-   "por_entrar": 39,
+   "por_entrar": 46,
    "pendientes": 0,
    "bloqueados": 19
   }
