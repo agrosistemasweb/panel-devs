@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-27T22:09:57+00:00",
+ "actualizado": "2026-12-27T22:16:35+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 81,
+  "total": 80,
   "bloqueados": 46,
-  "en_development": 30,
+  "en_development": 31,
   "sin_dev": 2,
   "modulos": [
    {
@@ -17,7 +17,7 @@
    },
    {
     "nombre": "Insumos",
-    "n": 31
+    "n": 30
    },
    {
     "nombre": "Fletes",
@@ -39,7 +39,7 @@
    },
    {
     "nombre": "Generales Agrosys",
-    "n": 30
+    "n": 29
    },
    {
     "nombre": "Seguridad",
@@ -93,9 +93,9 @@
    "total": 56,
    "todo": 56,
    "en_curso": 0,
-   "en_development": 50,
+   "en_development": 51,
    "bugs": 16,
-   "revision": 128,
+   "revision": 129,
    "prs": 0,
    "borradores": 0
   },
@@ -103,13 +103,13 @@
    "nombre": "Matías Martín",
    "ini": "MM",
    "backlog": 7,
-   "total": 31,
-   "todo": 7,
-   "en_curso": 24,
+   "total": 29,
+   "todo": 6,
+   "en_curso": 23,
    "en_development": 0,
-   "bugs": 22,
+   "bugs": 21,
    "revision": 0,
-   "prs": 5,
+   "prs": 6,
    "borradores": 0
   },
   {
@@ -140,13 +140,13 @@
   }
  ],
  "prs": {
-  "abiertos": 25,
+  "abiertos": 26,
   "borradores": 18,
-  "sin_revisar": 18,
+  "sin_revisar": 20,
   "con_comentarios": 6,
-  "aprobados": 1,
-  "pendientes_staging": 32,
-  "mergeados_7d": 838,
+  "aprobados": 0,
+  "pendientes_staging": 33,
+  "mergeados_7d": 839,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-13",
@@ -206,7 +206,7 @@
    },
    {
     "dia": "2026-12-27",
-    "n": 57
+    "n": 58
    }
   ],
   "a_staging_7d": 65
@@ -221,7 +221,7 @@
    "ini": "LM",
    "listo": 59,
    "en_qa": 0,
-   "por_entrar": 50,
+   "por_entrar": 51,
    "pendientes": 0,
    "bloqueados": 19
   }
