@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-27T23:09:27+00:00",
+ "actualizado": "2026-12-27T23:16:12+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 81,
   "bloqueados": 46,
-  "en_development": 14,
+  "en_development": 15,
   "sin_dev": 2,
   "modulos": [
    {
@@ -39,7 +39,7 @@
    },
    {
     "nombre": "Generales Agrosys",
-    "n": 29
+    "n": 28
    },
    {
     "nombre": "Seguridad",
@@ -70,8 +70,8 @@
    "en_development": 0,
    "bugs": 7,
    "revision": 0,
-   "prs": 14,
-   "borradores": 17
+   "prs": 13,
+   "borradores": 18
   },
   {
    "nombre": "Ignacio Martín",
@@ -83,7 +83,7 @@
    "en_development": 0,
    "bugs": 0,
    "revision": 0,
-   "prs": 0,
+   "prs": 1,
    "borradores": 0
   },
   {
@@ -93,7 +93,7 @@
    "total": 56,
    "todo": 56,
    "en_curso": 0,
-   "en_development": 31,
+   "en_development": 32,
    "bugs": 16,
    "revision": 124,
    "prs": 0,
@@ -103,9 +103,9 @@
    "nombre": "Matías Martín",
    "ini": "MM",
    "backlog": 7,
-   "total": 27,
+   "total": 26,
    "todo": 5,
-   "en_curso": 22,
+   "en_curso": 21,
    "en_development": 0,
    "bugs": 19,
    "revision": 0,
@@ -141,12 +141,12 @@
  ],
  "prs": {
   "abiertos": 29,
-  "borradores": 17,
-  "sin_revisar": 21,
+  "borradores": 18,
+  "sin_revisar": 22,
   "con_comentarios": 6,
-  "aprobados": 2,
-  "pendientes_staging": 5,
-  "mergeados_7d": 844,
+  "aprobados": 1,
+  "pendientes_staging": 7,
+  "mergeados_7d": 846,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-13",
@@ -206,7 +206,7 @@
    },
    {
     "dia": "2026-12-27",
-    "n": 63
+    "n": 65
    }
   ],
   "a_staging_7d": 66
@@ -219,9 +219,9 @@
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 79,
+   "listo": 87,
    "en_qa": 0,
-   "por_entrar": 31,
+   "por_entrar": 32,
    "pendientes": 0,
    "bloqueados": 19
   }
