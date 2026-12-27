@@ -1,15 +1,15 @@
 {
- "actualizado": "2026-12-27T01:54:25+00:00",
+ "actualizado": "2026-12-27T02:15:43+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 125,
+  "total": 122,
   "bloqueados": 46,
-  "en_development": 28,
+  "en_development": 30,
   "sin_dev": 2,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 23
+    "n": 22
    },
    {
     "nombre": "Contable",
@@ -17,7 +17,7 @@
    },
    {
     "nombre": "Insumos",
-    "n": 47
+    "n": 45
    },
    {
     "nombre": "Fletes",
@@ -64,8 +64,8 @@
    "nombre": "Facundo Martín",
    "ini": "FM",
    "backlog": 36,
-   "total": 48,
-   "todo": 41,
+   "total": 49,
+   "todo": 42,
    "en_curso": 7,
    "en_development": 0,
    "bugs": 7,
@@ -93,9 +93,9 @@
    "total": 56,
    "todo": 56,
    "en_curso": 0,
-   "en_development": 46,
+   "en_development": 49,
    "bugs": 16,
-   "revision": 124,
+   "revision": 125,
    "prs": 0,
    "borradores": 0
   },
@@ -103,13 +103,13 @@
    "nombre": "Matías Martín",
    "ini": "MM",
    "backlog": 7,
-   "total": 76,
-   "todo": 41,
+   "total": 73,
+   "todo": 38,
    "en_curso": 35,
    "en_development": 0,
-   "bugs": 65,
+   "bugs": 62,
    "revision": 0,
-   "prs": 4,
+   "prs": 5,
    "borradores": 0
   },
   {
@@ -140,13 +140,13 @@
   }
  ],
  "prs": {
-  "abiertos": 24,
+  "abiertos": 25,
   "borradores": 27,
   "sin_revisar": 18,
   "con_comentarios": 6,
-  "aprobados": 0,
-  "pendientes_staging": 21,
-  "mergeados_7d": 905,
+  "aprobados": 1,
+  "pendientes_staging": 23,
+  "mergeados_7d": 907,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-12",
@@ -206,22 +206,22 @@
    },
    {
     "dia": "2026-12-26",
-    "n": 209
+    "n": 211
    }
   ],
   "a_staging_7d": 72
  },
  "qa_total": {
-  "listo": 52,
-  "en_qa": 4
+  "listo": 53,
+  "en_qa": 1
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 44,
-   "en_qa": 3,
-   "por_entrar": 46,
+   "listo": 45,
+   "en_qa": 0,
+   "por_entrar": 49,
    "pendientes": 0,
    "bloqueados": 19
   }
