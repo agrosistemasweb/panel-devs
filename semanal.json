@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T22:17:09+00:00",
+ "actualizado": "2026-12-27T22:25:15+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 80,
@@ -111,8 +111,8 @@
  },
  "qa": {
   "total": 67,
-  "listo": 66,
-  "en_qa": 1,
+  "listo": 65,
+  "en_qa": 2,
   "pendientes_staging": 33,
   "aprobados": [
    {
