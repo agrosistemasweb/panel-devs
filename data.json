@@ -1,15 +1,15 @@
 {
- "actualizado": "2026-12-27T18:27:32+00:00",
+ "actualizado": "2026-12-27T18:35:58+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 99,
+  "total": 98,
   "bloqueados": 46,
   "en_development": 14,
   "sin_dev": 2,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 15
+    "n": 14
    },
    {
     "nombre": "Contable",
@@ -116,13 +116,13 @@
    "nombre": "Pablo Muller",
    "ini": "PM",
    "backlog": 17,
-   "total": 44,
+   "total": 43,
    "todo": 0,
-   "en_curso": 44,
+   "en_curso": 43,
    "en_development": 0,
-   "bugs": 36,
-   "revision": 0,
-   "prs": 9,
+   "bugs": 35,
+   "revision": 1,
+   "prs": 10,
    "borradores": 0
   },
   {
@@ -140,13 +140,13 @@
   }
  ],
  "prs": {
-  "abiertos": 24,
+  "abiertos": 25,
   "borradores": 30,
-  "sin_revisar": 18,
+  "sin_revisar": 19,
   "con_comentarios": 6,
   "aprobados": 0,
-  "pendientes_staging": 2,
-  "mergeados_7d": 803,
+  "pendientes_staging": 0,
+  "mergeados_7d": 804,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-13",
@@ -206,10 +206,10 @@
    },
    {
     "dia": "2026-12-27",
-    "n": 22
+    "n": 23
    }
   ],
-  "a_staging_7d": 63
+  "a_staging_7d": 64
  },
  "qa_total": {
   "listo": 103,
