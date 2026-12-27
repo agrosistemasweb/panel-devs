@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-27T01:39:25+00:00",
+ "actualizado": "2026-12-27T01:45:48+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 126,
+  "total": 125,
   "bloqueados": 46,
-  "en_development": 26,
+  "en_development": 27,
   "sin_dev": 2,
   "modulos": [
    {
@@ -29,7 +29,7 @@
    },
    {
     "nombre": "Negocios y Cupos",
-    "n": 5
+    "n": 4
    }
   ],
   "otros": [
@@ -93,7 +93,7 @@
    "total": 56,
    "todo": 56,
    "en_curso": 0,
-   "en_development": 44,
+   "en_development": 45,
    "bugs": 16,
    "revision": 125,
    "prs": 0,
@@ -103,13 +103,13 @@
    "nombre": "Matías Martín",
    "ini": "MM",
    "backlog": 7,
-   "total": 77,
-   "todo": 46,
+   "total": 76,
+   "todo": 45,
    "en_curso": 31,
    "en_development": 0,
-   "bugs": 66,
+   "bugs": 65,
    "revision": 0,
-   "prs": 4,
+   "prs": 5,
    "borradores": 0
   },
   {
@@ -140,9 +140,9 @@
   }
  ],
  "prs": {
-  "abiertos": 24,
+  "abiertos": 25,
   "borradores": 27,
-  "sin_revisar": 18,
+  "sin_revisar": 19,
   "con_comentarios": 6,
   "aprobados": 0,
   "pendientes_staging": 20,
@@ -221,7 +221,7 @@
    "ini": "LM",
    "listo": 39,
    "en_qa": 14,
-   "por_entrar": 44,
+   "por_entrar": 45,
    "pendientes": 0,
    "bloqueados": 19
   }
