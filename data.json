@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-28T18:30:58+00:00",
+ "actualizado": "2026-12-28T18:38:30+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 91,
   "bloqueados": 46,
-  "en_development": 17,
+  "en_development": 18,
   "sin_dev": 1,
   "modulos": [
    {
@@ -70,8 +70,8 @@
    "en_development": 0,
    "bugs": 8,
    "revision": 1,
-   "prs": 15,
-   "borradores": 26
+   "prs": 16,
+   "borradores": 25
   },
   {
    "nombre": "Ignacio Martín",
@@ -93,9 +93,9 @@
    "total": 56,
    "todo": 56,
    "en_curso": 0,
-   "en_development": 36,
+   "en_development": 37,
    "bugs": 16,
-   "revision": 127,
+   "revision": 126,
    "prs": 0,
    "borradores": 0
   },
@@ -122,7 +122,7 @@
    "en_development": 0,
    "bugs": 60,
    "revision": 1,
-   "prs": 12,
+   "prs": 11,
    "borradores": 0
   },
   {
@@ -141,12 +141,12 @@
  ],
  "prs": {
   "abiertos": 32,
-  "borradores": 26,
-  "sin_revisar": 22,
+  "borradores": 25,
+  "sin_revisar": 23,
   "con_comentarios": 9,
-  "aprobados": 1,
-  "pendientes_staging": 10,
-  "mergeados_7d": 830,
+  "aprobados": 0,
+  "pendientes_staging": 11,
+  "mergeados_7d": 831,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-14",
@@ -206,7 +206,7 @@
    },
    {
     "dia": "2026-12-28",
-    "n": 74
+    "n": 75
    }
   ],
   "a_staging_7d": 62
@@ -221,7 +221,7 @@
    "ini": "LM",
    "listo": 14,
    "en_qa": 0,
-   "por_entrar": 36,
+   "por_entrar": 37,
    "pendientes": 0,
    "bloqueados": 19
   }
