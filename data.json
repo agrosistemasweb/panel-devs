@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T14:21:31+00:00",
+ "actualizado": "2026-12-28T14:29:21+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 79,
@@ -39,7 +39,7 @@
    },
    {
     "nombre": "Sin proyecto",
-    "n": 18
+    "n": 17
    },
    {
     "nombre": "Seguridad",
@@ -70,7 +70,7 @@
    "en_development": 0,
    "bugs": 8,
    "revision": 0,
-   "prs": 14,
+   "prs": 13,
    "borradores": 23
   },
   {
@@ -95,7 +95,7 @@
    "en_curso": 0,
    "en_development": 41,
    "bugs": 16,
-   "revision": 122,
+   "revision": 123,
    "prs": 0,
    "borradores": 0
   },
@@ -103,13 +103,13 @@
    "nombre": "Matías Martín",
    "ini": "MM",
    "backlog": 7,
-   "total": 16,
+   "total": 15,
    "todo": 7,
-   "en_curso": 9,
+   "en_curso": 8,
    "en_development": 0,
    "bugs": 9,
    "revision": 0,
-   "prs": 4,
+   "prs": 5,
    "borradores": 0
   },
   {
@@ -142,11 +142,11 @@
  "prs": {
   "abiertos": 27,
   "borradores": 23,
-  "sin_revisar": 19,
+  "sin_revisar": 20,
   "con_comentarios": 7,
-  "aprobados": 1,
-  "pendientes_staging": 13,
-  "mergeados_7d": 806,
+  "aprobados": 0,
+  "pendientes_staging": 14,
+  "mergeados_7d": 807,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-14",
@@ -206,20 +206,20 @@
    },
    {
     "dia": "2026-12-28",
-    "n": 50
+    "n": 51
    }
   ],
   "a_staging_7d": 60
  },
  "qa_total": {
-  "listo": 72,
+  "listo": 64,
   "en_qa": 1
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 65,
+   "listo": 57,
    "en_qa": 0,
    "por_entrar": 41,
    "pendientes": 0,
