@@ -1,16 +1,16 @@
 {
- "actualizado": "2026-12-28T18:45:51+00:00",
+ "actualizado": "2026-12-28T18:55:01+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 92,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 20
+    "n": 22
    },
    {
     "nombre": "Contable",
-    "n": 34
+    "n": 33
    },
    {
     "nombre": "Insumos",
@@ -22,7 +22,7 @@
    },
    {
     "nombre": "Sueldos",
-    "n": 5
+    "n": 4
    },
    {
     "nombre": "Negocios y Cupos",
@@ -60,18 +60,18 @@
    },
    {
     "dia": "2026-12-28",
-    "n": 33
+    "n": 35
    }
   ],
   "reabiertos_resumen": {
    "dias": 3,
-   "tickets": 11,
-   "arreglados": 213
+   "tickets": 12,
+   "arreglados": 215
   }
  },
  "prs": {
-  "total": 32,
-  "sin_revisar": 23,
+  "total": 34,
+  "sin_revisar": 25,
   "con_comentarios": 9,
   "aprobados": 0,
   "mergeados": [
@@ -105,15 +105,15 @@
    },
    {
     "dia": "2026-12-28",
-    "n": 75
+    "n": 76
    }
   ]
  },
  "qa": {
-  "total": 41,
-  "listo": 40,
+  "total": 40,
+  "listo": 39,
   "en_qa": 1,
-  "pendientes_staging": 11,
+  "pendientes_staging": 12,
   "aprobados": [
    {
     "dia": "2026-12-21",
@@ -145,7 +145,7 @@
    },
    {
     "dia": "2026-12-28",
-    "n": 99
+    "n": 100
    }
   ],
   "devueltos": [
@@ -186,7 +186,7 @@
    "dias": 3,
    "tickets": 22,
    "varias_veces": 1,
-   "revisados": 382
+   "revisados": 383
   }
  },
  "objetivos": [

@@ -1,19 +1,19 @@
 {
- "actualizado": "2026-12-28T18:45:14+00:00",
+ "actualizado": "2026-12-28T18:54:25+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 92,
   "bloqueados": 46,
-  "en_development": 18,
+  "en_development": 19,
   "sin_dev": 1,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 20
+    "n": 22
    },
    {
     "nombre": "Contable",
-    "n": 34
+    "n": 33
    },
    {
     "nombre": "Insumos",
@@ -25,7 +25,7 @@
    },
    {
     "nombre": "Sueldos",
-    "n": 5
+    "n": 4
    },
    {
     "nombre": "Negocios y Cupos",
@@ -64,8 +64,8 @@
    "nombre": "Facundo Martín",
    "ini": "FM",
    "backlog": 36,
-   "total": 63,
-   "todo": 55,
+   "total": 69,
+   "todo": 61,
    "en_curso": 8,
    "en_development": 0,
    "bugs": 8,
@@ -93,7 +93,7 @@
    "total": 56,
    "todo": 56,
    "en_curso": 0,
-   "en_development": 37,
+   "en_development": 38,
    "bugs": 16,
    "revision": 126,
    "prs": 0,
@@ -117,12 +117,12 @@
    "ini": "PM",
    "backlog": 17,
    "total": 73,
-   "todo": 16,
-   "en_curso": 57,
+   "todo": 18,
+   "en_curso": 55,
    "en_development": 0,
    "bugs": 60,
-   "revision": 1,
-   "prs": 11,
+   "revision": 2,
+   "prs": 13,
    "borradores": 0
   },
   {
@@ -140,13 +140,13 @@
   }
  ],
  "prs": {
-  "abiertos": 32,
+  "abiertos": 34,
   "borradores": 25,
-  "sin_revisar": 23,
+  "sin_revisar": 25,
   "con_comentarios": 9,
   "aprobados": 0,
-  "pendientes_staging": 11,
-  "mergeados_7d": 831,
+  "pendientes_staging": 12,
+  "mergeados_7d": 832,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-14",
@@ -206,22 +206,22 @@
    },
    {
     "dia": "2026-12-28",
-    "n": 75
+    "n": 76
    }
   ],
   "a_staging_7d": 62
  },
  "qa_total": {
-  "listo": 40,
+  "listo": 39,
   "en_qa": 1
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 14,
+   "listo": 13,
    "en_qa": 0,
-   "por_entrar": 37,
+   "por_entrar": 38,
    "pendientes": 0,
    "bloqueados": 19
   }
