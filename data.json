@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-28T13:22:05+00:00",
+ "actualizado": "2026-12-28T13:29:22+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 82,
+  "total": 81,
   "bloqueados": 46,
   "en_development": 15,
   "sin_dev": 2,
@@ -13,7 +13,7 @@
    },
    {
     "nombre": "Contable",
-    "n": 31
+    "n": 30
    },
    {
     "nombre": "Insumos",
@@ -39,7 +39,7 @@
    },
    {
     "nombre": "Generales Agrosys",
-    "n": 28
+    "n": 29
    },
    {
     "nombre": "Seguridad",
@@ -95,7 +95,7 @@
    "en_curso": 0,
    "en_development": 32,
    "bugs": 16,
-   "revision": 122,
+   "revision": 123,
    "prs": 0,
    "borradores": 0
   },
@@ -103,21 +103,21 @@
    "nombre": "Matías Martín",
    "ini": "MM",
    "backlog": 7,
-   "total": 21,
+   "total": 20,
    "todo": 7,
-   "en_curso": 14,
+   "en_curso": 13,
    "en_development": 0,
-   "bugs": 14,
+   "bugs": 13,
    "revision": 0,
-   "prs": 4,
+   "prs": 5,
    "borradores": 0
   },
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
    "backlog": 17,
-   "total": 53,
-   "todo": 5,
+   "total": 54,
+   "todo": 6,
    "en_curso": 48,
    "en_development": 0,
    "bugs": 44,
@@ -140,9 +140,9 @@
   }
  ],
  "prs": {
-  "abiertos": 26,
+  "abiertos": 27,
   "borradores": 24,
-  "sin_revisar": 19,
+  "sin_revisar": 20,
   "con_comentarios": 7,
   "aprobados": 0,
   "pendientes_staging": 5,
@@ -212,14 +212,14 @@
   "a_staging_7d": 60
  },
  "qa_total": {
-  "listo": 101,
+  "listo": 94,
   "en_qa": 1
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 92,
+   "listo": 85,
    "en_qa": 0,
    "por_entrar": 32,
    "pendientes": 0,
