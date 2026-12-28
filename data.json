@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T17:44:42+00:00",
+ "actualizado": "2026-12-28T17:54:37+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 93,
@@ -17,7 +17,7 @@
    },
    {
     "nombre": "Insumos",
-    "n": 26
+    "n": 27
    },
    {
     "nombre": "Fletes",
@@ -29,7 +29,7 @@
    },
    {
     "nombre": "Negocios y Cupos",
-    "n": 3
+    "n": 2
    }
   ],
   "otros": [
@@ -77,13 +77,13 @@
    "nombre": "Ignacio Martín",
    "ini": "IM",
    "backlog": 6,
-   "total": 3,
+   "total": 2,
    "todo": 1,
-   "en_curso": 2,
+   "en_curso": 1,
    "en_development": 0,
-   "bugs": 2,
+   "bugs": 1,
    "revision": 0,
-   "prs": 0,
+   "prs": 1,
    "borradores": 0
   },
   {
@@ -95,7 +95,7 @@
    "en_curso": 0,
    "en_development": 31,
    "bugs": 16,
-   "revision": 125,
+   "revision": 126,
    "prs": 0,
    "borradores": 0
   },
@@ -116,11 +116,11 @@
    "nombre": "Pablo Muller",
    "ini": "PM",
    "backlog": 17,
-   "total": 73,
-   "todo": 16,
+   "total": 74,
+   "todo": 17,
    "en_curso": 57,
    "en_development": 0,
-   "bugs": 60,
+   "bugs": 61,
    "revision": 0,
    "prs": 9,
    "borradores": 0
@@ -140,10 +140,10 @@
   }
  ],
  "prs": {
-  "abiertos": 32,
+  "abiertos": 33,
   "borradores": 24,
   "sin_revisar": 24,
-  "con_comentarios": 7,
+  "con_comentarios": 8,
   "aprobados": 1,
   "pendientes_staging": 5,
   "mergeados_7d": 825,
@@ -212,14 +212,14 @@
   "a_staging_7d": 62
  },
  "qa_total": {
-  "listo": 49,
+  "listo": 47,
   "en_qa": 1
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 30,
+   "listo": 28,
    "en_qa": 0,
    "por_entrar": 31,
    "pendientes": 0,
