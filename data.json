@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T16:36:48+00:00",
+ "actualizado": "2026-12-28T16:45:03+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 91,
@@ -13,11 +13,11 @@
    },
    {
     "nombre": "Contable",
-    "n": 32
+    "n": 31
    },
    {
     "nombre": "Insumos",
-    "n": 25
+    "n": 26
    },
    {
     "nombre": "Fletes",
@@ -83,7 +83,7 @@
    "en_development": 0,
    "bugs": 2,
    "revision": 0,
-   "prs": 0,
+   "prs": 1,
    "borradores": 0
   },
   {
@@ -95,7 +95,7 @@
    "en_curso": 0,
    "en_development": 40,
    "bugs": 16,
-   "revision": 122,
+   "revision": 123,
    "prs": 2,
    "borradores": 0
   },
@@ -117,32 +117,32 @@
    "ini": "PM",
    "backlog": 17,
    "total": 70,
-   "todo": 26,
-   "en_curso": 44,
+   "todo": 27,
+   "en_curso": 43,
    "en_development": 0,
    "bugs": 58,
-   "revision": 0,
-   "prs": 9,
+   "revision": 1,
+   "prs": 10,
    "borradores": 0
   },
   {
    "nombre": "Tiago Roccatagliata",
    "ini": "TR",
-   "backlog": 22,
+   "backlog": 19,
    "total": 2,
    "todo": 1,
    "en_curso": 1,
    "en_development": 0,
    "bugs": 0,
-   "revision": 0,
-   "prs": 0,
+   "revision": 1,
+   "prs": 1,
    "borradores": 0
   }
  ],
  "prs": {
-  "abiertos": 33,
+  "abiertos": 36,
   "borradores": 21,
-  "sin_revisar": 26,
+  "sin_revisar": 29,
   "con_comentarios": 7,
   "aprobados": 0,
   "pendientes_staging": 11,
@@ -212,14 +212,14 @@
   "a_staging_7d": 61
  },
  "qa_total": {
-  "listo": 50,
+  "listo": 46,
   "en_qa": 1
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 43,
+   "listo": 39,
    "en_qa": 0,
    "por_entrar": 40,
    "pendientes": 0,
