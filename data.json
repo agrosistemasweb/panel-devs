@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-28T21:16:37+00:00",
+ "actualizado": "2026-12-28T21:24:34+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 81,
+  "total": 80,
   "bloqueados": 46,
   "en_development": 24,
   "sin_dev": 1,
@@ -13,7 +13,7 @@
    },
    {
     "nombre": "Contable",
-    "n": 29
+    "n": 28
    },
    {
     "nombre": "Insumos",
@@ -64,8 +64,8 @@
    "nombre": "Facundo Martín",
    "ini": "FM",
    "backlog": 36,
-   "total": 69,
-   "todo": 61,
+   "total": 70,
+   "todo": 62,
    "en_curso": 8,
    "en_development": 0,
    "bugs": 8,
@@ -78,8 +78,8 @@
    "ini": "IM",
    "backlog": 6,
    "total": 2,
-   "todo": 2,
-   "en_curso": 0,
+   "todo": 1,
+   "en_curso": 1,
    "en_development": 0,
    "bugs": 1,
    "revision": 0,
@@ -116,13 +116,13 @@
    "nombre": "Pablo Muller",
    "ini": "PM",
    "backlog": 17,
-   "total": 61,
+   "total": 60,
    "todo": 12,
-   "en_curso": 49,
+   "en_curso": 48,
    "en_development": 0,
-   "bugs": 49,
-   "revision": 0,
-   "prs": 16,
+   "bugs": 48,
+   "revision": 1,
+   "prs": 17,
    "borradores": 0
   },
   {
@@ -140,11 +140,11 @@
   }
  ],
  "prs": {
-  "abiertos": 40,
+  "abiertos": 41,
   "borradores": 23,
-  "sin_revisar": 32,
+  "sin_revisar": 29,
   "con_comentarios": 8,
-  "aprobados": 0,
+  "aprobados": 4,
   "pendientes_staging": 17,
   "mergeados_7d": 847,
   "mergeados_por_dia": [
