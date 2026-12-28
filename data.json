@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T01:46:11+00:00",
+ "actualizado": "2026-12-28T01:55:06+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 78,
@@ -35,7 +35,7 @@
   "otros": [
    {
     "nombre": "Sin proyecto",
-    "n": 48
+    "n": 47
    },
    {
     "nombre": "Generales Agrosys",
@@ -90,12 +90,12 @@
    "nombre": "Matías Gummá",
    "ini": "MG",
    "backlog": 1,
-   "total": 58,
+   "total": 57,
    "todo": 56,
-   "en_curso": 2,
+   "en_curso": 1,
    "en_development": 51,
    "bugs": 16,
-   "revision": 132,
+   "revision": 133,
    "prs": 0,
    "borradores": 0
   },
@@ -109,7 +109,7 @@
    "en_development": 0,
    "bugs": 10,
    "revision": 0,
-   "prs": 8,
+   "prs": 9,
    "borradores": 0
   },
   {
@@ -140,11 +140,11 @@
   }
  ],
  "prs": {
-  "abiertos": 28,
+  "abiertos": 29,
   "borradores": 21,
-  "sin_revisar": 22,
+  "sin_revisar": 20,
   "con_comentarios": 6,
-  "aprobados": 0,
+  "aprobados": 3,
   "pendientes_staging": 8,
   "mergeados_7d": 862,
   "mergeados_por_dia": [
@@ -213,14 +213,14 @@
  },
  "qa_total": {
   "listo": 57,
-  "en_qa": 5
+  "en_qa": 1
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
    "listo": 50,
-   "en_qa": 4,
+   "en_qa": 0,
    "por_entrar": 51,
    "pendientes": 0,
    "bloqueados": 19
