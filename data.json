@@ -1,15 +1,15 @@
 {
- "actualizado": "2026-12-28T14:55:09+00:00",
+ "actualizado": "2026-12-28T15:11:10+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 78,
+  "total": 83,
   "bloqueados": 46,
-  "en_development": 21,
+  "en_development": 16,
   "sin_dev": 2,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 14
+    "n": 19
    },
    {
     "nombre": "Contable",
@@ -71,7 +71,7 @@
    "bugs": 8,
    "revision": 0,
    "prs": 13,
-   "borradores": 23
+   "borradores": 24
   },
   {
    "nombre": "Ignacio Martín",
@@ -93,11 +93,11 @@
    "total": 56,
    "todo": 56,
    "en_curso": 0,
-   "en_development": 42,
+   "en_development": 36,
    "bugs": 16,
-   "revision": 126,
+   "revision": 121,
    "prs": 0,
-   "borradores": 0
+   "borradores": 1
   },
   {
    "nombre": "Matías Martín",
@@ -109,20 +109,20 @@
    "en_development": 0,
    "bugs": 7,
    "revision": 0,
-   "prs": 8,
+   "prs": 4,
    "borradores": 0
   },
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
    "backlog": 17,
-   "total": 58,
-   "todo": 14,
+   "total": 63,
+   "todo": 19,
    "en_curso": 44,
    "en_development": 0,
-   "bugs": 47,
-   "revision": 2,
-   "prs": 11,
+   "bugs": 52,
+   "revision": 0,
+   "prs": 9,
    "borradores": 0
   },
   {
@@ -140,13 +140,13 @@
   }
  ],
  "prs": {
-  "abiertos": 32,
-  "borradores": 23,
-  "sin_revisar": 24,
+  "abiertos": 26,
+  "borradores": 25,
+  "sin_revisar": 19,
   "con_comentarios": 7,
-  "aprobados": 1,
-  "pendientes_staging": 2,
-  "mergeados_7d": 809,
+  "aprobados": 0,
+  "pendientes_staging": 8,
+  "mergeados_7d": 815,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-14",
@@ -206,22 +206,22 @@
    },
    {
     "dia": "2026-12-28",
-    "n": 53
+    "n": 59
    }
   ],
   "a_staging_7d": 61
  },
  "qa_total": {
-  "listo": 51,
+  "listo": 61,
   "en_qa": 1
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 44,
+   "listo": 52,
    "en_qa": 0,
-   "por_entrar": 42,
+   "por_entrar": 36,
    "pendientes": 0,
    "bloqueados": 19
   }
