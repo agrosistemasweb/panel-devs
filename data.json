@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-28T13:54:39+00:00",
+ "actualizado": "2026-12-28T14:12:46+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 79,
   "bloqueados": 46,
-  "en_development": 18,
+  "en_development": 20,
   "sin_dev": 2,
   "modulos": [
    {
@@ -34,12 +34,12 @@
   ],
   "otros": [
    {
-    "nombre": "Sin proyecto",
-    "n": 33
-   },
-   {
     "nombre": "Generales Agrosys",
     "n": 29
+   },
+   {
+    "nombre": "Sin proyecto",
+    "n": 18
    },
    {
     "nombre": "Seguridad",
@@ -69,7 +69,7 @@
    "en_curso": 8,
    "en_development": 0,
    "bugs": 8,
-   "revision": 1,
+   "revision": 0,
    "prs": 14,
    "borradores": 23
   },
@@ -77,8 +77,8 @@
    "nombre": "Ignacio Martín",
    "ini": "IM",
    "backlog": 6,
-   "total": 1,
-   "todo": 1,
+   "total": 2,
+   "todo": 2,
    "en_curso": 0,
    "en_development": 0,
    "bugs": 0,
@@ -93,9 +93,9 @@
    "total": 56,
    "todo": 56,
    "en_curso": 0,
-   "en_development": 34,
+   "en_development": 41,
    "bugs": 16,
-   "revision": 124,
+   "revision": 122,
    "prs": 0,
    "borradores": 0
   },
@@ -109,7 +109,7 @@
    "en_development": 0,
    "bugs": 9,
    "revision": 0,
-   "prs": 6,
+   "prs": 4,
    "borradores": 0
   },
   {
@@ -128,25 +128,25 @@
   {
    "nombre": "Tiago Roccatagliata",
    "ini": "TR",
-   "backlog": 7,
-   "total": 17,
-   "todo": 16,
+   "backlog": 22,
+   "total": 2,
+   "todo": 1,
    "en_curso": 1,
    "en_development": 0,
    "bugs": 0,
-   "revision": 3,
-   "prs": 3,
+   "revision": 0,
+   "prs": 0,
    "borradores": 0
   }
  ],
  "prs": {
-  "abiertos": 32,
+  "abiertos": 27,
   "borradores": 23,
-  "sin_revisar": 23,
-  "con_comentarios": 9,
-  "aprobados": 0,
-  "pendientes_staging": 8,
-  "mergeados_7d": 801,
+  "sin_revisar": 19,
+  "con_comentarios": 7,
+  "aprobados": 1,
+  "pendientes_staging": 13,
+  "mergeados_7d": 806,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-14",
@@ -206,22 +206,22 @@
    },
    {
     "dia": "2026-12-28",
-    "n": 45
+    "n": 50
    }
   ],
   "a_staging_7d": 60
  },
  "qa_total": {
-  "listo": 86,
+  "listo": 75,
   "en_qa": 1
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 77,
+   "listo": 66,
    "en_qa": 0,
-   "por_entrar": 34,
+   "por_entrar": 41,
    "pendientes": 0,
    "bloqueados": 19
   }
@@ -229,7 +229,7 @@
  "fuera": [
   {
    "nombre": "lucia.martin",
-   "n": 6
+   "n": 5
   },
   {
    "nombre": "capacitacion",
