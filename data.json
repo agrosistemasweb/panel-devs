@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-28T13:37:49+00:00",
+ "actualizado": "2026-12-28T13:45:01+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 80,
+  "total": 77,
   "bloqueados": 46,
   "en_development": 16,
   "sin_dev": 2,
@@ -13,11 +13,11 @@
    },
    {
     "nombre": "Contable",
-    "n": 30
+    "n": 28
    },
    {
     "nombre": "Insumos",
-    "n": 26
+    "n": 25
    },
    {
     "nombre": "Fletes",
@@ -35,7 +35,7 @@
   "otros": [
    {
     "nombre": "Sin proyecto",
-    "n": 36
+    "n": 33
    },
    {
     "nombre": "Generales Agrosys",
@@ -95,7 +95,7 @@
    "en_curso": 0,
    "en_development": 33,
    "bugs": 16,
-   "revision": 122,
+   "revision": 125,
    "prs": 0,
    "borradores": 0
   },
@@ -103,13 +103,13 @@
    "nombre": "Matías Martín",
    "ini": "MM",
    "backlog": 7,
-   "total": 20,
+   "total": 17,
    "todo": 7,
-   "en_curso": 13,
+   "en_curso": 10,
    "en_development": 0,
-   "bugs": 13,
+   "bugs": 10,
    "revision": 0,
-   "prs": 4,
+   "prs": 7,
    "borradores": 0
   },
   {
@@ -129,20 +129,20 @@
    "nombre": "Tiago Roccatagliata",
    "ini": "TR",
    "backlog": 7,
-   "total": 20,
+   "total": 17,
    "todo": 16,
-   "en_curso": 4,
+   "en_curso": 1,
    "en_development": 0,
    "bugs": 0,
-   "revision": 0,
-   "prs": 0,
+   "revision": 3,
+   "prs": 3,
    "borradores": 0
   }
  ],
  "prs": {
-  "abiertos": 26,
+  "abiertos": 32,
   "borradores": 24,
-  "sin_revisar": 19,
+  "sin_revisar": 25,
   "con_comentarios": 7,
   "aprobados": 0,
   "pendientes_staging": 6,
@@ -212,14 +212,14 @@
   "a_staging_7d": 60
  },
  "qa_total": {
-  "listo": 92,
+  "listo": 88,
   "en_qa": 1
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 83,
+   "listo": 79,
    "en_qa": 0,
    "por_entrar": 33,
    "pendientes": 0,

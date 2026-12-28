@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-28T13:38:23+00:00",
+ "actualizado": "2026-12-28T13:45:39+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 80,
+  "total": 77,
   "modulos": [
    {
     "nombre": "Granos",
@@ -10,11 +10,11 @@
    },
    {
     "nombre": "Contable",
-    "n": 30
+    "n": 28
    },
    {
     "nombre": "Insumos",
-    "n": 26
+    "n": 25
    },
    {
     "nombre": "Fletes",
@@ -60,18 +60,18 @@
    },
    {
     "dia": "2026-12-28",
-    "n": 16
+    "n": 19
    }
   ],
   "reabiertos_resumen": {
    "dias": 3,
-   "tickets": 9,
-   "arreglados": 198
+   "tickets": 10,
+   "arreglados": 200
   }
  },
  "prs": {
-  "total": 26,
-  "sin_revisar": 19,
+  "total": 32,
+  "sin_revisar": 25,
   "con_comentarios": 7,
   "aprobados": 0,
   "mergeados": [
@@ -110,8 +110,8 @@
   ]
  },
  "qa": {
-  "total": 93,
-  "listo": 92,
+  "total": 89,
+  "listo": 88,
   "en_qa": 1,
   "pendientes_staging": 6,
   "aprobados": [
@@ -145,7 +145,7 @@
    },
    {
     "dia": "2026-12-28",
-    "n": 29
+    "n": 33
    }
   ],
   "devueltos": [
@@ -186,7 +186,7 @@
    "dias": 3,
    "tickets": 18,
    "varias_veces": 0,
-   "revisados": 311
+   "revisados": 315
   }
  },
  "objetivos": [
