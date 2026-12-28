@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-28T18:54:25+00:00",
+ "actualizado": "2026-12-28T19:09:20+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 92,
+  "total": 89,
   "bloqueados": 46,
   "en_development": 19,
   "sin_dev": 1,
@@ -13,7 +13,7 @@
    },
    {
     "nombre": "Contable",
-    "n": 33
+    "n": 31
    },
    {
     "nombre": "Insumos",
@@ -25,7 +25,7 @@
    },
    {
     "nombre": "Sueldos",
-    "n": 4
+    "n": 3
    },
    {
     "nombre": "Negocios y Cupos",
@@ -116,13 +116,13 @@
    "nombre": "Pablo Muller",
    "ini": "PM",
    "backlog": 17,
-   "total": 73,
+   "total": 70,
    "todo": 18,
-   "en_curso": 55,
+   "en_curso": 52,
    "en_development": 0,
-   "bugs": 60,
-   "revision": 2,
-   "prs": 13,
+   "bugs": 57,
+   "revision": 5,
+   "prs": 15,
    "borradores": 0
   },
   {
@@ -140,9 +140,9 @@
   }
  ],
  "prs": {
-  "abiertos": 34,
+  "abiertos": 36,
   "borradores": 25,
-  "sin_revisar": 25,
+  "sin_revisar": 27,
   "con_comentarios": 9,
   "aprobados": 0,
   "pendientes_staging": 12,
@@ -212,14 +212,14 @@
   "a_staging_7d": 62
  },
  "qa_total": {
-  "listo": 39,
+  "listo": 37,
   "en_qa": 1
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 13,
+   "listo": 11,
    "en_qa": 0,
    "por_entrar": 38,
    "pendientes": 0,
