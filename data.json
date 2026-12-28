@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-28T21:54:32+00:00",
+ "actualizado": "2026-12-28T22:11:07+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 80,
+  "total": 79,
   "bloqueados": 46,
-  "en_development": 29,
+  "en_development": 30,
   "sin_dev": 1,
   "modulos": [
    {
@@ -17,7 +17,7 @@
    },
    {
     "nombre": "Insumos",
-    "n": 26
+    "n": 25
    },
    {
     "nombre": "Fletes",
@@ -35,7 +35,7 @@
   "otros": [
    {
     "nombre": "Generales Agrosys",
-    "n": 28
+    "n": 29
    },
    {
     "nombre": "Sin proyecto",
@@ -70,7 +70,7 @@
    "en_development": 0,
    "bugs": 8,
    "revision": 0,
-   "prs": 19,
+   "prs": 18,
    "borradores": 22
   },
   {
@@ -93,9 +93,9 @@
    "total": 56,
    "todo": 56,
    "en_curso": 0,
-   "en_development": 50,
+   "en_development": 51,
    "bugs": 16,
-   "revision": 125,
+   "revision": 124,
    "prs": 0,
    "borradores": 0
   },
@@ -117,11 +117,11 @@
    "ini": "PM",
    "backlog": 17,
    "total": 60,
-   "todo": 12,
-   "en_curso": 48,
+   "todo": 11,
+   "en_curso": 49,
    "en_development": 0,
-   "bugs": 48,
-   "revision": 3,
+   "bugs": 47,
+   "revision": 4,
    "prs": 14,
    "borradores": 0
   },
@@ -140,13 +140,13 @@
   }
  ],
  "prs": {
-  "abiertos": 38,
+  "abiertos": 37,
   "borradores": 22,
   "sin_revisar": 29,
-  "con_comentarios": 7,
-  "aprobados": 2,
-  "pendientes_staging": 23,
-  "mergeados_7d": 853,
+  "con_comentarios": 8,
+  "aprobados": 0,
+  "pendientes_staging": 17,
+  "mergeados_7d": 856,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-14",
@@ -206,10 +206,10 @@
    },
    {
     "dia": "2026-12-28",
-    "n": 97
+    "n": 100
    }
   ],
-  "a_staging_7d": 63
+  "a_staging_7d": 64
  },
  "qa_total": {
   "listo": 41,
@@ -221,7 +221,7 @@
    "ini": "LM",
    "listo": 14,
    "en_qa": 0,
-   "por_entrar": 50,
+   "por_entrar": 51,
    "pendientes": 0,
    "bloqueados": 19
   }
