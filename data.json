@@ -1,15 +1,15 @@
 {
- "actualizado": "2026-12-28T01:13:48+00:00",
+ "actualizado": "2026-12-28T01:25:45+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 79,
+  "total": 78,
   "bloqueados": 46,
   "en_development": 25,
   "sin_dev": 2,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 19
+    "n": 18
    },
    {
     "nombre": "Contable",
@@ -65,20 +65,20 @@
    "ini": "FM",
    "backlog": 36,
    "total": 51,
-   "todo": 44,
-   "en_curso": 7,
+   "todo": 43,
+   "en_curso": 8,
    "en_development": 0,
    "bugs": 8,
-   "revision": 2,
+   "revision": 0,
    "prs": 11,
-   "borradores": 20
+   "borradores": 21
   },
   {
    "nombre": "Ignacio Martín",
    "ini": "IM",
    "backlog": 6,
-   "total": 2,
-   "todo": 2,
+   "total": 3,
+   "todo": 3,
    "en_curso": 0,
    "en_development": 0,
    "bugs": 0,
@@ -95,7 +95,7 @@
    "en_curso": 2,
    "en_development": 46,
    "bugs": 16,
-   "revision": 125,
+   "revision": 128,
    "prs": 0,
    "borradores": 0
   },
@@ -103,13 +103,13 @@
    "nombre": "Matías Martín",
    "ini": "MM",
    "backlog": 7,
-   "total": 37,
+   "total": 36,
    "todo": 15,
-   "en_curso": 22,
+   "en_curso": 21,
    "en_development": 0,
-   "bugs": 12,
+   "bugs": 11,
    "revision": 0,
-   "prs": 4,
+   "prs": 5,
    "borradores": 0
   },
   {
@@ -140,9 +140,9 @@
   }
  ],
  "prs": {
-  "abiertos": 24,
-  "borradores": 20,
-  "sin_revisar": 18,
+  "abiertos": 25,
+  "borradores": 21,
+  "sin_revisar": 19,
   "con_comentarios": 6,
   "aprobados": 0,
   "pendientes_staging": 4,
