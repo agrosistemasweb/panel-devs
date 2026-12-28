@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-27T23:55:49+00:00",
+ "actualizado": "2026-12-28T00:30:59+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 74,
+  "total": 72,
   "modulos": [
    {
     "nombre": "Granos",
@@ -14,7 +14,7 @@
    },
    {
     "nombre": "Insumos",
-    "n": 22
+    "n": 20
    },
    {
     "nombre": "Fletes",
@@ -60,20 +60,20 @@
    },
    {
     "dia": "2026-12-27",
-    "n": 50
+    "n": 52
    }
   ],
   "reabiertos_resumen": {
    "dias": 3,
    "tickets": 7,
-   "arreglados": 256
+   "arreglados": 258
   }
  },
  "prs": {
-  "total": 28,
+  "total": 25,
   "sin_revisar": 19,
-  "con_comentarios": 8,
-  "aprobados": 1,
+  "con_comentarios": 6,
+  "aprobados": 0,
   "mergeados": [
    {
     "dia": "2026-12-20",
@@ -105,15 +105,15 @@
    },
    {
     "dia": "2026-12-27",
-    "n": 68
+    "n": 72
    }
   ]
  },
  "qa": {
-  "total": 86,
-  "listo": 73,
-  "en_qa": 13,
-  "pendientes_staging": 10,
+  "total": 78,
+  "listo": 74,
+  "en_qa": 4,
+  "pendientes_staging": 14,
   "aprobados": [
    {
     "dia": "2026-12-20",
@@ -145,7 +145,7 @@
    },
    {
     "dia": "2026-12-27",
-    "n": 48
+    "n": 52
    }
   ],
   "devueltos": [
@@ -179,14 +179,14 @@
    },
    {
     "dia": "2026-12-27",
-    "n": 2
+    "n": 6
    }
   ],
   "devueltos_resumen": {
    "dias": 3,
-   "tickets": 29,
-   "varias_veces": 0,
-   "revisados": 429
+   "tickets": 30,
+   "varias_veces": 3,
+   "revisados": 433
   }
  },
  "objetivos": [
