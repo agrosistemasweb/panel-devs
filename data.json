@@ -1,15 +1,15 @@
 {
- "actualizado": "2026-12-28T13:29:22+00:00",
+ "actualizado": "2026-12-28T13:37:49+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 81,
+  "total": 80,
   "bloqueados": 46,
-  "en_development": 15,
+  "en_development": 16,
   "sin_dev": 2,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 16
+    "n": 15
    },
    {
     "nombre": "Contable",
@@ -93,9 +93,9 @@
    "total": 56,
    "todo": 56,
    "en_curso": 0,
-   "en_development": 32,
+   "en_development": 33,
    "bugs": 16,
-   "revision": 123,
+   "revision": 122,
    "prs": 0,
    "borradores": 0
   },
@@ -109,18 +109,18 @@
    "en_development": 0,
    "bugs": 13,
    "revision": 0,
-   "prs": 5,
+   "prs": 4,
    "borradores": 0
   },
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
    "backlog": 17,
-   "total": 54,
+   "total": 53,
    "todo": 6,
-   "en_curso": 48,
+   "en_curso": 47,
    "en_development": 0,
-   "bugs": 44,
+   "bugs": 43,
    "revision": 0,
    "prs": 9,
    "borradores": 0
@@ -130,8 +130,8 @@
    "ini": "TR",
    "backlog": 7,
    "total": 20,
-   "todo": 19,
-   "en_curso": 1,
+   "todo": 16,
+   "en_curso": 4,
    "en_development": 0,
    "bugs": 0,
    "revision": 0,
@@ -140,13 +140,13 @@
   }
  ],
  "prs": {
-  "abiertos": 27,
+  "abiertos": 26,
   "borradores": 24,
-  "sin_revisar": 20,
+  "sin_revisar": 19,
   "con_comentarios": 7,
   "aprobados": 0,
-  "pendientes_staging": 5,
-  "mergeados_7d": 798,
+  "pendientes_staging": 6,
+  "mergeados_7d": 799,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-14",
@@ -206,22 +206,22 @@
    },
    {
     "dia": "2026-12-28",
-    "n": 42
+    "n": 43
    }
   ],
   "a_staging_7d": 60
  },
  "qa_total": {
-  "listo": 94,
+  "listo": 92,
   "en_qa": 1
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 85,
+   "listo": 83,
    "en_qa": 0,
-   "por_entrar": 32,
+   "por_entrar": 33,
    "pendientes": 0,
    "bloqueados": 19
   }
