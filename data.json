@@ -1,19 +1,19 @@
 {
- "actualizado": "2026-12-28T15:11:10+00:00",
+ "actualizado": "2026-12-28T15:17:59+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 83,
+  "total": 86,
   "bloqueados": 46,
   "en_development": 16,
-  "sin_dev": 2,
+  "sin_dev": 1,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 19
+    "n": 20
    },
    {
     "nombre": "Contable",
-    "n": 27
+    "n": 29
    },
    {
     "nombre": "Insumos",
@@ -35,7 +35,7 @@
   "otros": [
    {
     "nombre": "Generales Agrosys",
-    "n": 28
+    "n": 29
    },
    {
     "nombre": "Sin proyecto",
@@ -116,11 +116,11 @@
    "nombre": "Pablo Muller",
    "ini": "PM",
    "backlog": 17,
-   "total": 63,
-   "todo": 19,
+   "total": 67,
+   "todo": 23,
    "en_curso": 44,
    "en_development": 0,
-   "bugs": 52,
+   "bugs": 55,
    "revision": 0,
    "prs": 9,
    "borradores": 0
@@ -219,7 +219,7 @@
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 52,
+   "listo": 54,
    "en_qa": 0,
    "por_entrar": 36,
    "pendientes": 0,
@@ -229,7 +229,7 @@
  "fuera": [
   {
    "nombre": "lucia.martin",
-   "n": 5
+   "n": 4
   },
   {
    "nombre": "capacitacion",
