@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-28T17:25:10+00:00",
+ "actualizado": "2026-12-28T17:36:16+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 93,
   "bloqueados": 46,
-  "en_development": 18,
+  "en_development": 12,
   "sin_dev": 1,
   "modulos": [
    {
@@ -47,7 +47,7 @@
    },
    {
     "nombre": "Backlog de bugs",
-    "n": 2
+    "n": 3
    },
    {
     "nombre": "Actualizaciones",
@@ -93,10 +93,10 @@
    "total": 56,
    "todo": 56,
    "en_curso": 0,
-   "en_development": 37,
+   "en_development": 28,
    "bugs": 16,
-   "revision": 129,
-   "prs": 1,
+   "revision": 128,
+   "prs": 0,
    "borradores": 0
   },
   {
@@ -116,8 +116,8 @@
    "nombre": "Pablo Muller",
    "ini": "PM",
    "backlog": 17,
-   "total": 72,
-   "todo": 15,
+   "total": 73,
+   "todo": 16,
    "en_curso": 57,
    "en_development": 0,
    "bugs": 60,
@@ -135,18 +135,18 @@
    "en_development": 0,
    "bugs": 0,
    "revision": 0,
-   "prs": 1,
+   "prs": 0,
    "borradores": 0
   }
  ],
  "prs": {
-  "abiertos": 37,
+  "abiertos": 35,
   "borradores": 24,
-  "sin_revisar": 29,
-  "con_comentarios": 8,
-  "aprobados": 0,
-  "pendientes_staging": 1,
-  "mergeados_7d": 820,
+  "sin_revisar": 24,
+  "con_comentarios": 10,
+  "aprobados": 1,
+  "pendientes_staging": 2,
+  "mergeados_7d": 822,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-14",
@@ -206,22 +206,22 @@
    },
    {
     "dia": "2026-12-28",
-    "n": 64
+    "n": 66
    }
   ],
   "a_staging_7d": 62
  },
  "qa_total": {
-  "listo": 40,
+  "listo": 49,
   "en_qa": 1
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 22,
+   "listo": 30,
    "en_qa": 0,
-   "por_entrar": 37,
+   "por_entrar": 28,
    "pendientes": 0,
    "bloqueados": 19
   }
