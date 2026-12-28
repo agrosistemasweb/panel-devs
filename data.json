@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-28T20:25:54+00:00",
+ "actualizado": "2026-12-28T20:36:45+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 82,
+  "total": 81,
   "bloqueados": 46,
   "en_development": 22,
   "sin_dev": 1,
@@ -17,7 +17,7 @@
    },
    {
     "nombre": "Insumos",
-    "n": 26
+    "n": 25
    },
    {
     "nombre": "Fletes",
@@ -63,7 +63,7 @@
   {
    "nombre": "Facundo Martín",
    "ini": "FM",
-   "backlog": 37,
+   "backlog": 36,
    "total": 69,
    "todo": 61,
    "en_curso": 8,
@@ -93,7 +93,7 @@
    "total": 56,
    "todo": 56,
    "en_curso": 0,
-   "en_development": 39,
+   "en_development": 40,
    "bugs": 16,
    "revision": 131,
    "prs": 0,
@@ -116,13 +116,13 @@
    "nombre": "Pablo Muller",
    "ini": "PM",
    "backlog": 17,
-   "total": 62,
-   "todo": 14,
-   "en_curso": 48,
+   "total": 61,
+   "todo": 12,
+   "en_curso": 49,
    "en_development": 0,
-   "bugs": 50,
-   "revision": 1,
-   "prs": 18,
+   "bugs": 49,
+   "revision": 2,
+   "prs": 19,
    "borradores": 0
   },
   {
@@ -140,9 +140,9 @@
   }
  ],
  "prs": {
-  "abiertos": 43,
+  "abiertos": 44,
   "borradores": 21,
-  "sin_revisar": 33,
+  "sin_revisar": 34,
   "con_comentarios": 8,
   "aprobados": 2,
   "pendientes_staging": 12,
@@ -221,7 +221,7 @@
    "ini": "LM",
    "listo": 14,
    "en_qa": 0,
-   "por_entrar": 39,
+   "por_entrar": 40,
    "pendientes": 0,
    "bloqueados": 19
   }
