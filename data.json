@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-28T04:30:34+00:00",
+ "actualizado": "2026-12-28T04:40:49+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 84,
+  "total": 83,
   "bloqueados": 46,
   "en_development": 17,
   "sin_dev": 2,
@@ -21,7 +21,7 @@
    },
    {
     "nombre": "Fletes",
-    "n": 7
+    "n": 6
    },
    {
     "nombre": "Sueldos",
@@ -116,13 +116,13 @@
    "nombre": "Pablo Muller",
    "ini": "PM",
    "backlog": 17,
-   "total": 58,
+   "total": 57,
    "todo": 14,
-   "en_curso": 44,
+   "en_curso": 43,
    "en_development": 0,
-   "bugs": 49,
-   "revision": 0,
-   "prs": 9,
+   "bugs": 48,
+   "revision": 1,
+   "prs": 10,
    "borradores": 0
   },
   {
@@ -140,9 +140,9 @@
   }
  ],
  "prs": {
-  "abiertos": 29,
+  "abiertos": 30,
   "borradores": 19,
-  "sin_revisar": 21,
+  "sin_revisar": 22,
   "con_comentarios": 6,
   "aprobados": 2,
   "pendientes_staging": 19,
