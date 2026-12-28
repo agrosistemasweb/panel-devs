@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-28T12:55:12+00:00",
+ "actualizado": "2026-12-28T13:13:01+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 77,
+  "total": 79,
   "bloqueados": 46,
-  "en_development": 17,
+  "en_development": 19,
   "sin_dev": 2,
   "modulos": [
    {
@@ -13,7 +13,7 @@
    },
    {
     "nombre": "Contable",
-    "n": 30
+    "n": 31
    },
    {
     "nombre": "Insumos",
@@ -25,7 +25,7 @@
    },
    {
     "nombre": "Sueldos",
-    "n": 2
+    "n": 3
    },
    {
     "nombre": "Negocios y Cupos",
@@ -93,7 +93,7 @@
    "total": 56,
    "todo": 56,
    "en_curso": 0,
-   "en_development": 35,
+   "en_development": 37,
    "bugs": 16,
    "revision": 124,
    "prs": 0,
@@ -104,8 +104,8 @@
    "ini": "MM",
    "backlog": 7,
    "total": 21,
-   "todo": 19,
-   "en_curso": 2,
+   "todo": 7,
+   "en_curso": 14,
    "en_development": 0,
    "bugs": 14,
    "revision": 0,
@@ -116,13 +116,13 @@
    "nombre": "Pablo Muller",
    "ini": "PM",
    "backlog": 17,
-   "total": 48,
-   "todo": 6,
-   "en_curso": 42,
+   "total": 50,
+   "todo": 2,
+   "en_curso": 48,
    "en_development": 0,
-   "bugs": 39,
-   "revision": 2,
-   "prs": 11,
+   "bugs": 41,
+   "revision": 0,
+   "prs": 9,
    "borradores": 0
   },
   {
@@ -140,13 +140,13 @@
   }
  ],
  "prs": {
-  "abiertos": 29,
+  "abiertos": 27,
   "borradores": 24,
-  "sin_revisar": 22,
+  "sin_revisar": 19,
   "con_comentarios": 7,
-  "aprobados": 0,
-  "pendientes_staging": 2,
-  "mergeados_7d": 795,
+  "aprobados": 1,
+  "pendientes_staging": 4,
+  "mergeados_7d": 797,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-14",
@@ -206,22 +206,22 @@
    },
    {
     "dia": "2026-12-28",
-    "n": 39
+    "n": 41
    }
   ],
   "a_staging_7d": 60
  },
  "qa_total": {
-  "listo": 115,
-  "en_qa": 1
+  "listo": 50,
+  "en_qa": 52
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 108,
+   "listo": 43,
    "en_qa": 0,
-   "por_entrar": 35,
+   "por_entrar": 37,
    "pendientes": 0,
    "bloqueados": 19
   }
