@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-28T14:37:23+00:00",
+ "actualizado": "2026-12-28T14:45:16+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 78,
+  "total": 77,
   "bloqueados": 46,
-  "en_development": 20,
+  "en_development": 21,
   "sin_dev": 2,
   "modulos": [
    {
@@ -17,7 +17,7 @@
    },
    {
     "nombre": "Insumos",
-    "n": 24
+    "n": 23
    },
    {
     "nombre": "Fletes",
@@ -93,9 +93,9 @@
    "total": 56,
    "todo": 56,
    "en_curso": 0,
-   "en_development": 41,
+   "en_development": 42,
    "bugs": 16,
-   "revision": 123,
+   "revision": 124,
    "prs": 0,
    "borradores": 0
   },
@@ -103,13 +103,13 @@
    "nombre": "Matías Martín",
    "ini": "MM",
    "backlog": 7,
-   "total": 15,
+   "total": 14,
    "todo": 7,
-   "en_curso": 8,
+   "en_curso": 7,
    "en_development": 0,
-   "bugs": 9,
+   "bugs": 8,
    "revision": 0,
-   "prs": 5,
+   "prs": 6,
    "borradores": 0
   },
   {
@@ -121,8 +121,8 @@
    "en_curso": 46,
    "en_development": 0,
    "bugs": 45,
-   "revision": 1,
-   "prs": 10,
+   "revision": 0,
+   "prs": 9,
    "borradores": 0
   },
   {
@@ -145,8 +145,8 @@
   "sin_revisar": 21,
   "con_comentarios": 7,
   "aprobados": 0,
-  "pendientes_staging": 14,
-  "mergeados_7d": 807,
+  "pendientes_staging": 2,
+  "mergeados_7d": 809,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-14",
@@ -206,22 +206,22 @@
    },
    {
     "dia": "2026-12-28",
-    "n": 51
+    "n": 53
    }
   ],
-  "a_staging_7d": 60
+  "a_staging_7d": 61
  },
  "qa_total": {
-  "listo": 55,
+  "listo": 51,
   "en_qa": 1
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 48,
+   "listo": 44,
    "en_qa": 0,
-   "por_entrar": 41,
+   "por_entrar": 42,
    "pendientes": 0,
    "bloqueados": 19
   }
