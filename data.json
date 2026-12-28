@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T21:24:34+00:00",
+ "actualizado": "2026-12-28T21:36:11+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 80,
@@ -9,15 +9,15 @@
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 18
+    "n": 16
    },
    {
     "nombre": "Contable",
-    "n": 28
+    "n": 29
    },
    {
     "nombre": "Insumos",
-    "n": 25
+    "n": 26
    },
    {
     "nombre": "Fletes",
@@ -64,8 +64,8 @@
    "nombre": "Facundo Martín",
    "ini": "FM",
    "backlog": 36,
-   "total": 70,
-   "todo": 62,
+   "total": 74,
+   "todo": 66,
    "en_curso": 8,
    "en_development": 0,
    "bugs": 8,
@@ -121,8 +121,8 @@
    "en_curso": 48,
    "en_development": 0,
    "bugs": 48,
-   "revision": 1,
-   "prs": 17,
+   "revision": 3,
+   "prs": 19,
    "borradores": 0
   },
   {
@@ -140,11 +140,11 @@
   }
  ],
  "prs": {
-  "abiertos": 41,
+  "abiertos": 43,
   "borradores": 23,
-  "sin_revisar": 29,
+  "sin_revisar": 28,
   "con_comentarios": 8,
-  "aprobados": 4,
+  "aprobados": 7,
   "pendientes_staging": 17,
   "mergeados_7d": 847,
   "mergeados_por_dia": [
