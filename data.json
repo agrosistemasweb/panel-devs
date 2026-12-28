@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T18:12:52+00:00",
+ "actualizado": "2026-12-28T18:22:47+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 93,
@@ -35,7 +35,7 @@
   "otros": [
    {
     "nombre": "Generales Agrosys",
-    "n": 30
+    "n": 29
    },
    {
     "nombre": "Sin proyecto",
@@ -71,7 +71,7 @@
    "bugs": 8,
    "revision": 0,
    "prs": 15,
-   "borradores": 24
+   "borradores": 25
   },
   {
    "nombre": "Ignacio Martín",
@@ -93,9 +93,9 @@
    "total": 56,
    "todo": 56,
    "en_curso": 0,
-   "en_development": 31,
+   "en_development": 32,
    "bugs": 16,
-   "revision": 126,
+   "revision": 128,
    "prs": 0,
    "borradores": 0
   },
@@ -103,13 +103,13 @@
    "nombre": "Matías Martín",
    "ini": "MM",
    "backlog": 7,
-   "total": 13,
+   "total": 12,
    "todo": 7,
-   "en_curso": 6,
+   "en_curso": 5,
    "en_development": 0,
    "bugs": 7,
    "revision": 0,
-   "prs": 4,
+   "prs": 5,
    "borradores": 0
   },
   {
@@ -117,12 +117,12 @@
    "ini": "PM",
    "backlog": 17,
    "total": 74,
-   "todo": 18,
-   "en_curso": 56,
+   "todo": 16,
+   "en_curso": 58,
    "en_development": 0,
    "bugs": 61,
-   "revision": 1,
-   "prs": 10,
+   "revision": 0,
+   "prs": 11,
    "borradores": 0
   },
   {
@@ -140,9 +140,9 @@
   }
  ],
  "prs": {
-  "abiertos": 30,
-  "borradores": 24,
-  "sin_revisar": 20,
+  "abiertos": 32,
+  "borradores": 25,
+  "sin_revisar": 22,
   "con_comentarios": 9,
   "aprobados": 1,
   "pendientes_staging": 9,
@@ -212,16 +212,16 @@
   "a_staging_7d": 62
  },
  "qa_total": {
-  "listo": 41,
+  "listo": 40,
   "en_qa": 1
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 13,
+   "listo": 14,
    "en_qa": 0,
-   "por_entrar": 31,
+   "por_entrar": 32,
    "pendientes": 0,
    "bloqueados": 19
   }
