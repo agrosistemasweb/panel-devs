@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-29T14:37:18+00:00",
+ "actualizado": "2026-12-29T14:46:04+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 75,
+  "total": 76,
   "modulos": [
    {
     "nombre": "Granos",
@@ -26,7 +26,7 @@
    },
    {
     "nombre": "Negocios y Cupos",
-    "n": 4
+    "n": 5
    }
   ],
   "arreglados": [
@@ -70,8 +70,8 @@
   }
  },
  "prs": {
-  "total": 29,
-  "sin_revisar": 21,
+  "total": 30,
+  "sin_revisar": 22,
   "con_comentarios": 7,
   "aprobados": 1,
   "mergeados": [
