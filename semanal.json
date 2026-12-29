@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T19:09:48+00:00",
+ "actualizado": "2026-12-29T19:16:56+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 62,
@@ -71,9 +71,9 @@
  },
  "prs": {
   "total": 60,
-  "sin_revisar": 49,
+  "sin_revisar": 47,
   "con_comentarios": 8,
-  "aprobados": 3,
+  "aprobados": 5,
   "mergeados": [
    {
     "dia": "2026-12-22",
@@ -105,7 +105,7 @@
    },
    {
     "dia": "2026-12-29",
-    "n": 63
+    "n": 64
    }
   ]
  },
@@ -221,16 +221,11 @@
    "nombre": "Carga de comprobantes automática",
    "madre": "AS-254",
    "etapas": {
-    "por_hacer": 1,
+    "por_hacer": 0,
     "en_curso": 0,
-    "hecho": 27
+    "hecho": 28
    },
-   "faltan": [
-    {
-     "id": "AS-368",
-     "etapa": "por_hacer"
-    }
-   ]
+   "faltan": []
   },
   {
    "nombre": "Migración Aplicación web",
