@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T20:36:36+00:00",
+ "actualizado": "2026-12-29T20:44:57+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 52,
@@ -64,13 +64,13 @@
    "nombre": "Facundo Martín",
    "ini": "FM",
    "backlog": 57,
-   "total": 58,
+   "total": 59,
    "todo": 37,
-   "en_curso": 21,
+   "en_curso": 22,
    "en_development": 0,
    "bugs": 9,
    "revision": 1,
-   "prs": 37,
+   "prs": 38,
    "borradores": 16
   },
   {
@@ -93,9 +93,9 @@
    "total": 38,
    "todo": 38,
    "en_curso": 0,
-   "en_development": 98,
+   "en_development": 97,
    "bugs": 9,
-   "revision": 132,
+   "revision": 133,
    "prs": 4,
    "borradores": 1
   },
@@ -140,11 +140,11 @@
   }
  ],
  "prs": {
-  "abiertos": 70,
+  "abiertos": 71,
   "borradores": 17,
   "sin_revisar": 62,
   "con_comentarios": 8,
-  "aprobados": 0,
+  "aprobados": 1,
   "pendientes_staging": 16,
   "mergeados_7d": 870,
   "mergeados_por_dia": [
@@ -221,7 +221,7 @@
    "ini": "LM",
    "listo": 14,
    "en_qa": 0,
-   "por_entrar": 98,
+   "por_entrar": 97,
    "pendientes": 1,
    "bloqueados": 19
   }
