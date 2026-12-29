@@ -1,15 +1,15 @@
 {
- "actualizado": "2026-12-29T23:24:49+00:00",
+ "actualizado": "2026-12-29T23:36:51+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 54,
+  "total": 51,
   "bloqueados": 48,
   "en_development": 31,
   "sin_dev": 4,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 7
+    "n": 5
    },
    {
     "nombre": "Contable",
@@ -17,7 +17,7 @@
    },
    {
     "nombre": "Insumos",
-    "n": 14
+    "n": 13
    },
    {
     "nombre": "Fletes",
@@ -39,7 +39,7 @@
    },
    {
     "nombre": "Sin proyecto",
-    "n": 14
+    "n": 13
    },
    {
     "nombre": "Seguridad",
@@ -64,14 +64,14 @@
    "nombre": "Facundo Martín",
    "ini": "FM",
    "backlog": 57,
-   "total": 62,
+   "total": 58,
    "todo": 37,
-   "en_curso": 25,
+   "en_curso": 21,
    "en_development": 0,
    "bugs": 9,
-   "revision": 0,
+   "revision": 4,
    "prs": 36,
-   "borradores": 23
+   "borradores": 27
   },
   {
    "nombre": "Ignacio Martín",
@@ -116,13 +116,13 @@
    "nombre": "Pablo Muller",
    "ini": "PM",
    "backlog": 18,
-   "total": 42,
+   "total": 38,
    "todo": 8,
-   "en_curso": 34,
+   "en_curso": 30,
    "en_development": 0,
-   "bugs": 31,
-   "revision": 0,
-   "prs": 17,
+   "bugs": 28,
+   "revision": 4,
+   "prs": 20,
    "borradores": 0
   },
   {
@@ -140,9 +140,9 @@
   }
  ],
  "prs": {
-  "abiertos": 66,
-  "borradores": 25,
-  "sin_revisar": 54,
+  "abiertos": 69,
+  "borradores": 29,
+  "sin_revisar": 57,
   "con_comentarios": 10,
   "aprobados": 2,
   "pendientes_staging": 29,
