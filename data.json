@@ -1,15 +1,15 @@
 {
- "actualizado": "2026-12-29T19:44:56+00:00",
+ "actualizado": "2026-12-29T19:55:11+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 59,
-  "bloqueados": 47,
+  "total": 55,
+  "bloqueados": 48,
   "en_development": 31,
   "sin_dev": 4,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 9
+    "n": 8
    },
    {
     "nombre": "Contable",
@@ -25,11 +25,11 @@
    },
    {
     "nombre": "Sueldos",
-    "n": 2
+    "n": 1
    },
    {
     "nombre": "Negocios y Cupos",
-    "n": 4
+    "n": 2
    }
   ],
   "otros": [
@@ -70,20 +70,20 @@
    "en_development": 0,
    "bugs": 9,
    "revision": 0,
-   "prs": 32,
-   "borradores": 19
+   "prs": 37,
+   "borradores": 15
   },
   {
    "nombre": "Ignacio Martín",
    "ini": "IM",
    "backlog": 0,
-   "total": 11,
-   "todo": 2,
-   "en_curso": 9,
+   "total": 8,
+   "todo": 1,
+   "en_curso": 7,
    "en_development": 0,
-   "bugs": 2,
+   "bugs": 0,
    "revision": 0,
-   "prs": 5,
+   "prs": 6,
    "borradores": 0
   },
   {
@@ -95,7 +95,7 @@
    "en_curso": 0,
    "en_development": 93,
    "bugs": 9,
-   "revision": 125,
+   "revision": 127,
    "prs": 4,
    "borradores": 1
   },
@@ -116,13 +116,13 @@
    "nombre": "Pablo Muller",
    "ini": "PM",
    "backlog": 17,
-   "total": 46,
+   "total": 44,
    "todo": 1,
-   "en_curso": 45,
+   "en_curso": 43,
    "en_development": 0,
-   "bugs": 34,
-   "revision": 2,
-   "prs": 14,
+   "bugs": 32,
+   "revision": 4,
+   "prs": 16,
    "borradores": 0
   },
   {
@@ -140,13 +140,13 @@
   }
  ],
  "prs": {
-  "abiertos": 59,
-  "borradores": 20,
-  "sin_revisar": 51,
-  "con_comentarios": 7,
+  "abiertos": 67,
+  "borradores": 16,
+  "sin_revisar": 57,
+  "con_comentarios": 9,
   "aprobados": 1,
-  "pendientes_staging": 24,
-  "mergeados_7d": 862,
+  "pendientes_staging": 26,
+  "mergeados_7d": 864,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-15",
@@ -206,7 +206,7 @@
    },
    {
     "dia": "2026-12-29",
-    "n": 67
+    "n": 69
    }
   ],
   "a_staging_7d": 63
