@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T17:10:42+00:00",
+ "actualizado": "2026-12-29T17:17:35+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 68,
@@ -60,20 +60,20 @@
    },
    {
     "dia": "2026-12-29",
-    "n": 22
+    "n": 23
    }
   ],
   "reabiertos_resumen": {
    "dias": 3,
    "tickets": 6,
-   "arreglados": 145
+   "arreglados": 146
   }
  },
  "prs": {
   "total": 33,
-  "sin_revisar": 25,
+  "sin_revisar": 24,
   "con_comentarios": 8,
-  "aprobados": 0,
+  "aprobados": 1,
   "mergeados": [
    {
     "dia": "2026-12-22",
@@ -105,15 +105,15 @@
    },
    {
     "dia": "2026-12-29",
-    "n": 50
+    "n": 51
    }
   ]
  },
  "qa": {
-  "total": 50,
-  "listo": 49,
+  "total": 49,
+  "listo": 48,
   "en_qa": 1,
-  "pendientes_staging": 22,
+  "pendientes_staging": 23,
   "aprobados": [
    {
     "dia": "2026-12-22",
@@ -179,14 +179,14 @@
    },
    {
     "dia": "2026-12-29",
-    "n": 3
+    "n": 4
    }
   ],
   "devueltos_resumen": {
    "dias": 3,
-   "tickets": 18,
+   "tickets": 19,
    "varias_veces": 1,
-   "revisados": 251
+   "revisados": 252
   }
  },
  "objetivos": [
@@ -194,11 +194,15 @@
    "nombre": "Conciliación bancaria automática",
    "madre": "AS-316",
    "etapas": {
-    "por_hacer": 1,
+    "por_hacer": 2,
     "en_curso": 3,
-    "hecho": 10
+    "hecho": 9
    },
    "faltan": [
+    {
+     "id": "AS-342",
+     "etapa": "por_hacer"
+    },
     {
      "id": "AS-341",
      "etapa": "por_hacer"

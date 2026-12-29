@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T17:10:03+00:00",
+ "actualizado": "2026-12-29T17:16:56+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 68,
@@ -70,8 +70,8 @@
    "en_development": 0,
    "bugs": 9,
    "revision": 0,
-   "prs": 5,
-   "borradores": 33
+   "prs": 6,
+   "borradores": 35
   },
   {
    "nombre": "Ignacio Martín",
@@ -95,8 +95,8 @@
    "en_curso": 0,
    "en_development": 50,
    "bugs": 9,
-   "revision": 118,
-   "prs": 5,
+   "revision": 123,
+   "prs": 4,
    "borradores": 1
   },
   {
@@ -116,12 +116,12 @@
    "nombre": "Pablo Muller",
    "ini": "PM",
    "backlog": 17,
-   "total": 53,
-   "todo": 1,
+   "total": 54,
+   "todo": 2,
    "en_curso": 52,
    "en_development": 0,
    "bugs": 41,
-   "revision": 5,
+   "revision": 0,
    "prs": 14,
    "borradores": 0
   },
@@ -141,12 +141,12 @@
  ],
  "prs": {
   "abiertos": 33,
-  "borradores": 34,
-  "sin_revisar": 25,
+  "borradores": 36,
+  "sin_revisar": 24,
   "con_comentarios": 8,
-  "aprobados": 0,
-  "pendientes_staging": 22,
-  "mergeados_7d": 845,
+  "aprobados": 1,
+  "pendientes_staging": 23,
+  "mergeados_7d": 846,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-15",
@@ -206,20 +206,20 @@
    },
    {
     "dia": "2026-12-29",
-    "n": 50
+    "n": 51
    }
   ],
   "a_staging_7d": 62
  },
  "qa_total": {
-  "listo": 49,
+  "listo": 48,
   "en_qa": 1
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 10,
+   "listo": 9,
    "en_qa": 0,
    "por_entrar": 50,
    "pendientes": 1,
