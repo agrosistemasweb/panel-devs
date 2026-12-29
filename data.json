@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-29T20:54:44+00:00",
+ "actualizado": "2026-12-29T21:10:09+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 50,
+  "total": 49,
   "bloqueados": 48,
-  "en_development": 33,
+  "en_development": 27,
   "sin_dev": 4,
   "modulos": [
    {
@@ -13,7 +13,7 @@
    },
    {
     "nombre": "Contable",
-    "n": 26
+    "n": 25
    },
    {
     "nombre": "Insumos",
@@ -64,14 +64,14 @@
    "nombre": "Facundo Martín",
    "ini": "FM",
    "backlog": 57,
-   "total": 59,
+   "total": 62,
    "todo": 37,
-   "en_curso": 22,
+   "en_curso": 25,
    "en_development": 0,
    "bugs": 9,
-   "revision": 1,
+   "revision": 2,
    "prs": 39,
-   "borradores": 16
+   "borradores": 17
   },
   {
    "nombre": "Ignacio Martín",
@@ -93,9 +93,9 @@
    "total": 38,
    "todo": 38,
    "en_curso": 0,
-   "en_development": 95,
+   "en_development": 90,
    "bugs": 9,
-   "revision": 135,
+   "revision": 134,
    "prs": 4,
    "borradores": 2
   },
@@ -116,12 +116,12 @@
    "nombre": "Pablo Muller",
    "ini": "PM",
    "backlog": 17,
-   "total": 37,
+   "total": 36,
    "todo": 1,
-   "en_curso": 36,
+   "en_curso": 35,
    "en_development": 0,
-   "bugs": 27,
-   "revision": 5,
+   "bugs": 26,
+   "revision": 6,
    "prs": 20,
    "borradores": 0
   },
@@ -141,12 +141,12 @@
  ],
  "prs": {
   "abiertos": 74,
-  "borradores": 18,
+  "borradores": 19,
   "sin_revisar": 66,
   "con_comentarios": 8,
   "aprobados": 0,
-  "pendientes_staging": 17,
-  "mergeados_7d": 871,
+  "pendientes_staging": 18,
+  "mergeados_7d": 872,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-15",
@@ -206,22 +206,22 @@
    },
    {
     "dia": "2026-12-29",
-    "n": 76
+    "n": 77
    }
   ],
   "a_staging_7d": 64
  },
  "qa_total": {
-  "listo": 56,
+  "listo": 63,
   "en_qa": 1
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 14,
+   "listo": 21,
    "en_qa": 0,
-   "por_entrar": 95,
+   "por_entrar": 90,
    "pendientes": 1,
    "bloqueados": 19
   }
