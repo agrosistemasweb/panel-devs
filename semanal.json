@@ -1,16 +1,16 @@
 {
- "actualizado": "2026-12-29T12:47:34+00:00",
+ "actualizado": "2026-12-29T12:55:07+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 70,
+  "total": 76,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 13
+    "n": 15
    },
    {
     "nombre": "Contable",
-    "n": 26
+    "n": 30
    },
    {
     "nombre": "Insumos",
@@ -110,8 +110,8 @@
   ]
  },
  "qa": {
-  "total": 58,
-  "listo": 57,
+  "total": 54,
+  "listo": 53,
   "en_qa": 1,
   "pendientes_staging": 7,
   "aprobados": [
@@ -145,7 +145,7 @@
    },
    {
     "dia": "2026-12-29",
-    "n": 48
+    "n": 49
    }
   ],
   "devueltos": [
@@ -179,14 +179,14 @@
    },
    {
     "dia": "2026-12-29",
-    "n": 1
+    "n": 2
    }
   ],
   "devueltos_resumen": {
    "dias": 3,
-   "tickets": 16,
+   "tickets": 17,
    "varias_veces": 1,
-   "revisados": 233
+   "revisados": 235
   }
  },
  "objetivos": [
@@ -194,18 +194,18 @@
    "nombre": "Conciliación bancaria automática",
    "madre": "AS-316",
    "etapas": {
-    "por_hacer": 2,
-    "en_curso": 3,
+    "por_hacer": 1,
+    "en_curso": 4,
     "hecho": 9
    },
    "faltan": [
     {
-     "id": "AS-342",
+     "id": "AS-341",
      "etapa": "por_hacer"
     },
     {
-     "id": "AS-341",
-     "etapa": "por_hacer"
+     "id": "AS-342",
+     "etapa": "en_curso"
     },
     {
      "id": "AS-340",
