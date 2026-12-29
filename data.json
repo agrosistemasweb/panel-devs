@@ -1,15 +1,15 @@
 {
- "actualizado": "2026-12-29T17:44:56+00:00",
+ "actualizado": "2026-12-29T17:54:53+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 65,
+  "total": 61,
   "bloqueados": 46,
-  "en_development": 25,
+  "en_development": 26,
   "sin_dev": 4,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 9
+    "n": 6
    },
    {
     "nombre": "Contable",
@@ -25,7 +25,7 @@
    },
    {
     "nombre": "Sueldos",
-    "n": 2
+    "n": 1
    },
    {
     "nombre": "Negocios y Cupos",
@@ -71,7 +71,7 @@
    "bugs": 9,
    "revision": 0,
    "prs": 6,
-   "borradores": 35
+   "borradores": 36
   },
   {
    "nombre": "Ignacio Martín",
@@ -93,9 +93,9 @@
    "total": 38,
    "todo": 38,
    "en_curso": 0,
-   "en_development": 52,
+   "en_development": 53,
    "bugs": 9,
-   "revision": 121,
+   "revision": 120,
    "prs": 4,
    "borradores": 1
   },
@@ -116,13 +116,13 @@
    "nombre": "Pablo Muller",
    "ini": "PM",
    "backlog": 17,
-   "total": 51,
+   "total": 47,
    "todo": 2,
-   "en_curso": 49,
+   "en_curso": 45,
    "en_development": 0,
-   "bugs": 38,
-   "revision": 4,
-   "prs": 16,
+   "bugs": 34,
+   "revision": 7,
+   "prs": 18,
    "borradores": 0
   },
   {
@@ -140,13 +140,13 @@
   }
  ],
  "prs": {
-  "abiertos": 34,
-  "borradores": 36,
-  "sin_revisar": 24,
+  "abiertos": 36,
+  "borradores": 37,
+  "sin_revisar": 25,
   "con_comentarios": 10,
-  "aprobados": 0,
-  "pendientes_staging": 26,
-  "mergeados_7d": 849,
+  "aprobados": 1,
+  "pendientes_staging": 13,
+  "mergeados_7d": 851,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-15",
@@ -206,10 +206,10 @@
    },
    {
     "dia": "2026-12-29",
-    "n": 54
+    "n": 56
    }
   ],
-  "a_staging_7d": 62
+  "a_staging_7d": 63
  },
  "qa_total": {
   "listo": 48,
@@ -221,7 +221,7 @@
    "ini": "LM",
    "listo": 6,
    "en_qa": 0,
-   "por_entrar": 52,
+   "por_entrar": 53,
    "pendientes": 1,
    "bloqueados": 19
   }
