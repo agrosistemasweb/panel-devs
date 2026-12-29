@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-29T19:55:11+00:00",
+ "actualizado": "2026-12-29T20:11:40+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 55,
+  "total": 54,
   "bloqueados": 48,
-  "en_development": 31,
+  "en_development": 32,
   "sin_dev": 4,
   "modulos": [
    {
@@ -13,7 +13,7 @@
    },
    {
     "nombre": "Contable",
-    "n": 27
+    "n": 26
    },
    {
     "nombre": "Insumos",
@@ -35,7 +35,7 @@
   "otros": [
    {
     "nombre": "Generales Agrosys",
-    "n": 23
+    "n": 22
    },
    {
     "nombre": "Sin proyecto",
@@ -70,20 +70,20 @@
    "en_development": 0,
    "bugs": 9,
    "revision": 0,
-   "prs": 37,
-   "borradores": 15
+   "prs": 38,
+   "borradores": 16
   },
   {
    "nombre": "Ignacio Martín",
    "ini": "IM",
    "backlog": 0,
-   "total": 8,
+   "total": 6,
    "todo": 1,
-   "en_curso": 7,
+   "en_curso": 5,
    "en_development": 0,
    "bugs": 0,
    "revision": 0,
-   "prs": 6,
+   "prs": 7,
    "borradores": 0
   },
   {
@@ -93,9 +93,9 @@
    "total": 38,
    "todo": 38,
    "en_curso": 0,
-   "en_development": 93,
+   "en_development": 94,
    "bugs": 9,
-   "revision": 127,
+   "revision": 128,
    "prs": 4,
    "borradores": 1
   },
@@ -116,13 +116,13 @@
    "nombre": "Pablo Muller",
    "ini": "PM",
    "backlog": 17,
-   "total": 44,
+   "total": 42,
    "todo": 1,
-   "en_curso": 43,
+   "en_curso": 41,
    "en_development": 0,
-   "bugs": 32,
-   "revision": 4,
-   "prs": 16,
+   "bugs": 31,
+   "revision": 6,
+   "prs": 17,
    "borradores": 0
   },
   {
@@ -140,11 +140,11 @@
   }
  ],
  "prs": {
-  "abiertos": 67,
-  "borradores": 16,
-  "sin_revisar": 57,
-  "con_comentarios": 9,
-  "aprobados": 1,
+  "abiertos": 70,
+  "borradores": 17,
+  "sin_revisar": 58,
+  "con_comentarios": 8,
+  "aprobados": 4,
   "pendientes_staging": 26,
   "mergeados_7d": 864,
   "mergeados_por_dia": [
@@ -221,7 +221,7 @@
    "ini": "LM",
    "listo": 14,
    "en_qa": 0,
-   "por_entrar": 93,
+   "por_entrar": 94,
    "pendientes": 1,
    "bloqueados": 19
   }
