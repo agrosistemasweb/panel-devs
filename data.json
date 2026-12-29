@@ -1,19 +1,19 @@
 {
- "actualizado": "2026-12-29T17:36:17+00:00",
+ "actualizado": "2026-12-29T17:44:56+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 66,
+  "total": 65,
   "bloqueados": 46,
   "en_development": 25,
-  "sin_dev": 5,
+  "sin_dev": 4,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 11
+    "n": 9
    },
    {
     "nombre": "Contable",
-    "n": 28
+    "n": 29
    },
    {
     "nombre": "Insumos",
@@ -35,7 +35,7 @@
   "otros": [
    {
     "nombre": "Generales Agrosys",
-    "n": 23
+    "n": 24
    },
    {
     "nombre": "Sin proyecto",
@@ -116,13 +116,13 @@
    "nombre": "Pablo Muller",
    "ini": "PM",
    "backlog": 17,
-   "total": 52,
-   "todo": 1,
-   "en_curso": 51,
+   "total": 51,
+   "todo": 2,
+   "en_curso": 49,
    "en_development": 0,
-   "bugs": 39,
-   "revision": 2,
-   "prs": 14,
+   "bugs": 38,
+   "revision": 4,
+   "prs": 16,
    "borradores": 0
   },
   {
@@ -140,9 +140,9 @@
   }
  ],
  "prs": {
-  "abiertos": 32,
+  "abiertos": 34,
   "borradores": 36,
-  "sin_revisar": 22,
+  "sin_revisar": 24,
   "con_comentarios": 10,
   "aprobados": 0,
   "pendientes_staging": 26,
