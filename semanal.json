@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-29T12:40:38+00:00",
+ "actualizado": "2026-12-29T12:47:34+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 69,
+  "total": 70,
   "modulos": [
    {
     "nombre": "Granos",
@@ -10,7 +10,7 @@
    },
    {
     "nombre": "Contable",
-    "n": 25
+    "n": 26
    },
    {
     "nombre": "Insumos",
@@ -70,9 +70,9 @@
   }
  },
  "prs": {
-  "total": 28,
+  "total": 27,
   "sin_revisar": 20,
-  "con_comentarios": 8,
+  "con_comentarios": 7,
   "aprobados": 0,
   "mergeados": [
    {
@@ -105,15 +105,15 @@
    },
    {
     "dia": "2026-12-29",
-    "n": 10
+    "n": 11
    }
   ]
  },
  "qa": {
-  "total": 62,
-  "listo": 61,
+  "total": 58,
+  "listo": 57,
   "en_qa": 1,
-  "pendientes_staging": 6,
+  "pendientes_staging": 7,
   "aprobados": [
    {
     "dia": "2026-12-22",
@@ -145,7 +145,7 @@
    },
    {
     "dia": "2026-12-29",
-    "n": 47
+    "n": 48
    }
   ],
   "devueltos": [
@@ -186,7 +186,7 @@
    "dias": 3,
    "tickets": 16,
    "varias_veces": 1,
-   "revisados": 232
+   "revisados": 233
   }
  },
  "objetivos": [
@@ -225,15 +225,11 @@
    "nombre": "Carga de comprobantes automática",
    "madre": "AS-254",
    "etapas": {
-    "por_hacer": 2,
+    "por_hacer": 1,
     "en_curso": 0,
-    "hecho": 26
+    "hecho": 27
    },
    "faltan": [
-    {
-     "id": "AS-847",
-     "etapa": "por_hacer"
-    },
     {
      "id": "AS-368",
      "etapa": "por_hacer"

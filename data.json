@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-29T12:40:00+00:00",
+ "actualizado": "2026-12-29T12:47:00+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 69,
+  "total": 70,
   "bloqueados": 46,
   "en_development": 12,
-  "sin_dev": 2,
+  "sin_dev": 5,
   "modulos": [
    {
     "nombre": "Granos",
@@ -13,7 +13,7 @@
    },
    {
     "nombre": "Contable",
-    "n": 25
+    "n": 26
    },
    {
     "nombre": "Insumos",
@@ -35,7 +35,7 @@
   "otros": [
    {
     "nombre": "Generales Agrosys",
-    "n": 28
+    "n": 29
    },
    {
     "nombre": "Sin proyecto",
@@ -64,12 +64,12 @@
    "nombre": "Facundo Martín",
    "ini": "FM",
    "backlog": 58,
-   "total": 94,
-   "todo": 86,
-   "en_curso": 8,
+   "total": 90,
+   "todo": 80,
+   "en_curso": 10,
    "en_development": 0,
    "bugs": 9,
-   "revision": 1,
+   "revision": 4,
    "prs": 5,
    "borradores": 29
   },
@@ -93,9 +93,9 @@
    "total": 52,
    "todo": 52,
    "en_curso": 0,
-   "en_development": 33,
+   "en_development": 36,
    "bugs": 15,
-   "revision": 119,
+   "revision": 117,
    "prs": 7,
    "borradores": 0
   },
@@ -103,11 +103,11 @@
    "nombre": "Matías Martín",
    "ini": "MM",
    "backlog": 7,
-   "total": 7,
-   "todo": 3,
-   "en_curso": 4,
+   "total": 9,
+   "todo": 4,
+   "en_curso": 5,
    "en_development": 0,
-   "bugs": 2,
+   "bugs": 3,
    "revision": 0,
    "prs": 4,
    "borradores": 0
@@ -122,7 +122,7 @@
    "en_development": 0,
    "bugs": 43,
    "revision": 0,
-   "prs": 11,
+   "prs": 10,
    "borradores": 0
   },
   {
@@ -140,13 +140,13 @@
   }
  ],
  "prs": {
-  "abiertos": 28,
+  "abiertos": 27,
   "borradores": 29,
   "sin_revisar": 20,
-  "con_comentarios": 8,
+  "con_comentarios": 7,
   "aprobados": 0,
-  "pendientes_staging": 6,
-  "mergeados_7d": 805,
+  "pendientes_staging": 7,
+  "mergeados_7d": 806,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-15",
@@ -206,23 +206,23 @@
    },
    {
     "dia": "2026-12-29",
-    "n": 10
+    "n": 11
    }
   ],
   "a_staging_7d": 60
  },
  "qa_total": {
-  "listo": 61,
+  "listo": 57,
   "en_qa": 1
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 32,
+   "listo": 27,
    "en_qa": 0,
-   "por_entrar": 33,
-   "pendientes": 1,
+   "por_entrar": 36,
+   "pendientes": 4,
    "bloqueados": 19
   }
  ],
