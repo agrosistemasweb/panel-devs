@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-29T18:45:07+00:00",
+ "actualizado": "2026-12-29T18:54:34+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 59,
+  "total": 60,
   "bloqueados": 46,
   "en_development": 25,
   "sin_dev": 4,
@@ -25,7 +25,7 @@
    },
    {
     "nombre": "Sueldos",
-    "n": 1
+    "n": 2
    },
    {
     "nombre": "Negocios y Cupos",
@@ -70,8 +70,8 @@
    "en_development": 0,
    "bugs": 9,
    "revision": 0,
-   "prs": 6,
-   "borradores": 37
+   "prs": 25,
+   "borradores": 19
   },
   {
    "nombre": "Ignacio Martín",
@@ -116,11 +116,11 @@
    "nombre": "Pablo Muller",
    "ini": "PM",
    "backlog": 17,
-   "total": 44,
-   "todo": 1,
+   "total": 45,
+   "todo": 2,
    "en_curso": 43,
    "en_development": 0,
-   "bugs": 32,
+   "bugs": 33,
    "revision": 1,
    "prs": 18,
    "borradores": 0
@@ -140,13 +140,13 @@
   }
  ],
  "prs": {
-  "abiertos": 36,
-  "borradores": 38,
-  "sin_revisar": 25,
-  "con_comentarios": 9,
+  "abiertos": 55,
+  "borradores": 20,
+  "sin_revisar": 43,
+  "con_comentarios": 10,
   "aprobados": 2,
-  "pendientes_staging": 18,
-  "mergeados_7d": 856,
+  "pendientes_staging": 20,
+  "mergeados_7d": 858,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-15",
@@ -206,10 +206,10 @@
    },
    {
     "dia": "2026-12-29",
-    "n": 61
+    "n": 63
    }
   ],
-  "a_staging_7d": 63
+  "a_staging_7d": 64
  },
  "qa_total": {
   "listo": 56,

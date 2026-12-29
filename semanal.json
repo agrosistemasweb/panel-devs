@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-29T18:45:48+00:00",
+ "actualizado": "2026-12-29T18:55:15+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 59,
+  "total": 60,
   "modulos": [
    {
     "nombre": "Granos",
@@ -22,7 +22,7 @@
    },
    {
     "nombre": "Sueldos",
-    "n": 1
+    "n": 2
    },
    {
     "nombre": "Negocios y Cupos",
@@ -70,9 +70,9 @@
   }
  },
  "prs": {
-  "total": 36,
-  "sin_revisar": 25,
-  "con_comentarios": 9,
+  "total": 55,
+  "sin_revisar": 43,
+  "con_comentarios": 10,
   "aprobados": 2,
   "mergeados": [
    {
@@ -105,7 +105,7 @@
    },
    {
     "dia": "2026-12-29",
-    "n": 61
+    "n": 63
    }
   ]
  },
@@ -113,7 +113,7 @@
   "total": 57,
   "listo": 56,
   "en_qa": 1,
-  "pendientes_staging": 18,
+  "pendientes_staging": 20,
   "aprobados": [
    {
     "dia": "2026-12-22",
