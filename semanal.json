@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-29T19:25:38+00:00",
+ "actualizado": "2026-12-29T19:36:54+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 61,
+  "total": 59,
   "modulos": [
    {
     "nombre": "Granos",
@@ -14,7 +14,7 @@
    },
    {
     "nombre": "Insumos",
-    "n": 14
+    "n": 13
    },
    {
     "nombre": "Fletes",
@@ -26,7 +26,7 @@
    },
    {
     "nombre": "Negocios y Cupos",
-    "n": 5
+    "n": 4
    }
   ],
   "arreglados": [
@@ -60,20 +60,20 @@
    },
    {
     "dia": "2026-12-29",
-    "n": 33
+    "n": 35
    }
   ],
   "reabiertos_resumen": {
    "dias": 3,
    "tickets": 7,
-   "arreglados": 155
+   "arreglados": 157
   }
  },
  "prs": {
-  "total": 56,
-  "sin_revisar": 48,
-  "con_comentarios": 8,
-  "aprobados": 0,
+  "total": 58,
+  "sin_revisar": 50,
+  "con_comentarios": 7,
+  "aprobados": 1,
   "mergeados": [
    {
     "dia": "2026-12-22",
@@ -195,14 +195,10 @@
    "madre": "AS-316",
    "etapas": {
     "por_hacer": 0,
-    "en_curso": 4,
-    "hecho": 9
+    "en_curso": 3,
+    "hecho": 10
    },
    "faltan": [
-    {
-     "id": "AS-342",
-     "etapa": "en_curso"
-    },
     {
      "id": "AS-340",
      "etapa": "en_curso"
