@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T11:44:52+00:00",
+ "actualizado": "2026-12-29T11:55:12+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 69,
@@ -64,9 +64,9 @@
    "nombre": "Facundo Martín",
    "ini": "FM",
    "backlog": 55,
-   "total": 96,
-   "todo": 87,
-   "en_curso": 9,
+   "total": 98,
+   "todo": 88,
+   "en_curso": 10,
    "en_development": 0,
    "bugs": 9,
    "revision": 0,
@@ -129,20 +129,20 @@
    "nombre": "Tiago Roccatagliata",
    "ini": "TR",
    "backlog": 19,
-   "total": 2,
-   "todo": 1,
+   "total": 1,
+   "todo": 0,
    "en_curso": 1,
    "en_development": 0,
    "bugs": 0,
-   "revision": 0,
-   "prs": 0,
+   "revision": 1,
+   "prs": 1,
    "borradores": 0
   }
  ],
  "prs": {
-  "abiertos": 24,
+  "abiertos": 25,
   "borradores": 27,
-  "sin_revisar": 17,
+  "sin_revisar": 18,
   "con_comentarios": 7,
   "aprobados": 0,
   "pendientes_staging": 1,
@@ -212,14 +212,14 @@
   "a_staging_7d": 60
  },
  "qa_total": {
-  "listo": 99,
+  "listo": 94,
   "en_qa": 1
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 70,
+   "listo": 65,
    "en_qa": 0,
    "por_entrar": 29,
    "pendientes": 1,
