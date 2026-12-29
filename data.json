@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-29T11:36:40+00:00",
+ "actualizado": "2026-12-29T11:44:52+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 69,
   "bloqueados": 46,
   "en_development": 12,
-  "sin_dev": 1,
+  "sin_dev": 2,
   "modulos": [
    {
     "nombre": "Granos",
@@ -35,7 +35,7 @@
   "otros": [
    {
     "nombre": "Generales Agrosys",
-    "n": 30
+    "n": 29
    },
    {
     "nombre": "Sin proyecto",
@@ -43,7 +43,7 @@
    },
    {
     "nombre": "Seguridad",
-    "n": 10
+    "n": 9
    },
    {
     "nombre": "Backlog de bugs",
@@ -90,11 +90,11 @@
    "nombre": "Matías Gummá",
    "ini": "MG",
    "backlog": 1,
-   "total": 56,
-   "todo": 56,
+   "total": 53,
+   "todo": 53,
    "en_curso": 0,
    "en_development": 29,
-   "bugs": 16,
+   "bugs": 15,
    "revision": 116,
    "prs": 0,
    "borradores": 0
@@ -116,11 +116,11 @@
    "nombre": "Pablo Muller",
    "ini": "PM",
    "backlog": 17,
-   "total": 54,
+   "total": 55,
    "todo": 4,
-   "en_curso": 50,
+   "en_curso": 51,
    "en_development": 0,
-   "bugs": 42,
+   "bugs": 43,
    "revision": 0,
    "prs": 10,
    "borradores": 0
@@ -212,17 +212,17 @@
   "a_staging_7d": 60
  },
  "qa_total": {
-  "listo": 102,
+  "listo": 99,
   "en_qa": 1
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 73,
+   "listo": 70,
    "en_qa": 0,
    "por_entrar": 29,
-   "pendientes": 0,
+   "pendientes": 1,
    "bloqueados": 19
   }
  ],
