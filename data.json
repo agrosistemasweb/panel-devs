@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-29T19:16:18+00:00",
+ "actualizado": "2026-12-29T19:25:04+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 62,
+  "total": 61,
   "bloqueados": 46,
-  "en_development": 27,
+  "en_development": 31,
   "sin_dev": 4,
   "modulos": [
    {
@@ -17,7 +17,7 @@
    },
    {
     "nombre": "Insumos",
-    "n": 15
+    "n": 14
    },
    {
     "nombre": "Fletes",
@@ -77,13 +77,13 @@
    "nombre": "Ignacio Martín",
    "ini": "IM",
    "backlog": 0,
-   "total": 17,
-   "todo": 12,
+   "total": 14,
+   "todo": 9,
    "en_curso": 5,
    "en_development": 0,
-   "bugs": 7,
+   "bugs": 4,
    "revision": 0,
-   "prs": 4,
+   "prs": 3,
    "borradores": 0
   },
   {
@@ -93,9 +93,9 @@
    "total": 38,
    "todo": 38,
    "en_curso": 0,
-   "en_development": 89,
+   "en_development": 93,
    "bugs": 9,
-   "revision": 127,
+   "revision": 123,
    "prs": 4,
    "borradores": 1
   },
@@ -103,11 +103,11 @@
    "nombre": "Matías Martín",
    "ini": "MM",
    "backlog": 7,
-   "total": 5,
-   "todo": 3,
+   "total": 8,
+   "todo": 6,
    "en_curso": 2,
    "en_development": 0,
-   "bugs": 2,
+   "bugs": 5,
    "revision": 0,
    "prs": 4,
    "borradores": 0
@@ -116,13 +116,13 @@
    "nombre": "Pablo Muller",
    "ini": "PM",
    "backlog": 17,
-   "total": 47,
-   "todo": 4,
-   "en_curso": 43,
+   "total": 46,
+   "todo": 0,
+   "en_curso": 46,
    "en_development": 0,
-   "bugs": 35,
-   "revision": 0,
-   "prs": 16,
+   "bugs": 34,
+   "revision": 1,
+   "prs": 13,
    "borradores": 0
   },
   {
@@ -140,13 +140,13 @@
   }
  ],
  "prs": {
-  "abiertos": 60,
+  "abiertos": 56,
   "borradores": 16,
-  "sin_revisar": 47,
+  "sin_revisar": 48,
   "con_comentarios": 8,
-  "aprobados": 5,
-  "pendientes_staging": 20,
-  "mergeados_7d": 858,
+  "aprobados": 0,
+  "pendientes_staging": 24,
+  "mergeados_7d": 862,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-15",
@@ -206,7 +206,7 @@
    },
    {
     "dia": "2026-12-29",
-    "n": 64
+    "n": 67
    }
   ],
   "a_staging_7d": 63
@@ -221,7 +221,7 @@
    "ini": "LM",
    "listo": 14,
    "en_qa": 0,
-   "por_entrar": 89,
+   "por_entrar": 93,
    "pendientes": 1,
    "bloqueados": 19
   }
