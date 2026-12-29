@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-29T12:54:31+00:00",
+ "actualizado": "2026-12-29T13:10:58+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 76,
+  "total": 73,
   "bloqueados": 46,
-  "en_development": 12,
-  "sin_dev": 2,
+  "en_development": 14,
+  "sin_dev": 1,
   "modulos": [
    {
     "nombre": "Granos",
@@ -17,11 +17,11 @@
    },
    {
     "nombre": "Insumos",
-    "n": 22
+    "n": 20
    },
    {
     "nombre": "Fletes",
-    "n": 5
+    "n": 4
    },
    {
     "nombre": "Sueldos",
@@ -35,7 +35,7 @@
   "otros": [
    {
     "nombre": "Generales Agrosys",
-    "n": 29
+    "n": 26
    },
    {
     "nombre": "Sin proyecto",
@@ -70,8 +70,8 @@
    "en_development": 0,
    "bugs": 9,
    "revision": 4,
-   "prs": 5,
-   "borradores": 30
+   "prs": 6,
+   "borradores": 29
   },
   {
    "nombre": "Ignacio Martín",
@@ -90,13 +90,13 @@
    "nombre": "Matías Gummá",
    "ini": "MG",
    "backlog": 1,
-   "total": 52,
-   "todo": 52,
+   "total": 45,
+   "todo": 45,
    "en_curso": 0,
-   "en_development": 36,
-   "bugs": 15,
+   "en_development": 39,
+   "bugs": 11,
    "revision": 117,
-   "prs": 7,
+   "prs": 0,
    "borradores": 0
   },
   {
@@ -116,13 +116,13 @@
    "nombre": "Pablo Muller",
    "ini": "PM",
    "backlog": 17,
-   "total": 60,
-   "todo": 11,
+   "total": 61,
+   "todo": 12,
    "en_curso": 49,
    "en_development": 0,
-   "bugs": 49,
+   "bugs": 50,
    "revision": 0,
-   "prs": 10,
+   "prs": 9,
    "borradores": 0
   },
   {
@@ -140,13 +140,13 @@
   }
  ],
  "prs": {
-  "abiertos": 27,
-  "borradores": 30,
-  "sin_revisar": 20,
+  "abiertos": 20,
+  "borradores": 29,
+  "sin_revisar": 13,
   "con_comentarios": 7,
   "aprobados": 0,
-  "pendientes_staging": 7,
-  "mergeados_7d": 806,
+  "pendientes_staging": 10,
+  "mergeados_7d": 815,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-15",
@@ -206,10 +206,10 @@
    },
    {
     "dia": "2026-12-29",
-    "n": 11
+    "n": 20
    }
   ],
-  "a_staging_7d": 60
+  "a_staging_7d": 61
  },
  "qa_total": {
   "listo": 53,
@@ -221,7 +221,7 @@
    "ini": "LM",
    "listo": 23,
    "en_qa": 0,
-   "por_entrar": 36,
+   "por_entrar": 39,
    "pendientes": 1,
    "bloqueados": 19
   }
@@ -233,7 +233,7 @@
   },
   {
    "nombre": "capacitacion",
-   "n": 2
+   "n": 1
   }
  ]
 }
