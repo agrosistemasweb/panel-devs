@@ -1,15 +1,15 @@
 {
- "actualizado": "2026-12-29T17:16:56+00:00",
+ "actualizado": "2026-12-29T17:25:48+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 68,
+  "total": 66,
   "bloqueados": 46,
-  "en_development": 23,
+  "en_development": 24,
   "sin_dev": 5,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 12
+    "n": 11
    },
    {
     "nombre": "Contable",
@@ -17,7 +17,7 @@
    },
    {
     "nombre": "Insumos",
-    "n": 17
+    "n": 16
    },
    {
     "nombre": "Fletes",
@@ -77,8 +77,8 @@
    "nombre": "Ignacio Martín",
    "ini": "IM",
    "backlog": 2,
-   "total": 11,
-   "todo": 7,
+   "total": 16,
+   "todo": 12,
    "en_curso": 4,
    "en_development": 0,
    "bugs": 7,
@@ -93,9 +93,9 @@
    "total": 38,
    "todo": 38,
    "en_curso": 0,
-   "en_development": 50,
+   "en_development": 51,
    "bugs": 9,
-   "revision": 123,
+   "revision": 122,
    "prs": 4,
    "borradores": 1
   },
@@ -103,8 +103,8 @@
    "nombre": "Matías Martín",
    "ini": "MM",
    "backlog": 7,
-   "total": 6,
-   "todo": 5,
+   "total": 5,
+   "todo": 4,
    "en_curso": 1,
    "en_development": 0,
    "bugs": 2,
@@ -116,13 +116,13 @@
    "nombre": "Pablo Muller",
    "ini": "PM",
    "backlog": 17,
-   "total": 54,
-   "todo": 2,
-   "en_curso": 52,
+   "total": 52,
+   "todo": 1,
+   "en_curso": 51,
    "en_development": 0,
-   "bugs": 41,
-   "revision": 0,
-   "prs": 14,
+   "bugs": 39,
+   "revision": 2,
+   "prs": 15,
    "borradores": 0
   },
   {
@@ -140,13 +140,13 @@
   }
  ],
  "prs": {
-  "abiertos": 33,
+  "abiertos": 34,
   "borradores": 36,
   "sin_revisar": 24,
-  "con_comentarios": 8,
+  "con_comentarios": 9,
   "aprobados": 1,
-  "pendientes_staging": 23,
-  "mergeados_7d": 846,
+  "pendientes_staging": 24,
+  "mergeados_7d": 847,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-15",
@@ -206,7 +206,7 @@
    },
    {
     "dia": "2026-12-29",
-    "n": 51
+    "n": 52
    }
   ],
   "a_staging_7d": 62
@@ -219,9 +219,9 @@
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 9,
+   "listo": 6,
    "en_qa": 0,
-   "por_entrar": 50,
+   "por_entrar": 51,
    "pendientes": 1,
    "bloqueados": 19
   }
