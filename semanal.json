@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T19:36:54+00:00",
+ "actualizado": "2026-12-29T19:45:32+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 59,
@@ -70,8 +70,8 @@
   }
  },
  "prs": {
-  "total": 58,
-  "sin_revisar": 50,
+  "total": 59,
+  "sin_revisar": 51,
   "con_comentarios": 7,
   "aprobados": 1,
   "mergeados": [

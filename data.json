@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-29T19:36:14+00:00",
+ "actualizado": "2026-12-29T19:44:56+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 59,
-  "bloqueados": 46,
+  "bloqueados": 47,
   "en_development": 31,
   "sin_dev": 4,
   "modulos": [
@@ -71,19 +71,19 @@
    "bugs": 9,
    "revision": 0,
    "prs": 32,
-   "borradores": 16
+   "borradores": 19
   },
   {
    "nombre": "Ignacio Martín",
    "ini": "IM",
    "backlog": 0,
-   "total": 12,
+   "total": 11,
    "todo": 2,
-   "en_curso": 10,
+   "en_curso": 9,
    "en_development": 0,
-   "bugs": 3,
+   "bugs": 2,
    "revision": 0,
-   "prs": 4,
+   "prs": 5,
    "borradores": 0
   },
   {
@@ -116,11 +116,11 @@
    "nombre": "Pablo Muller",
    "ini": "PM",
    "backlog": 17,
-   "total": 45,
-   "todo": 0,
+   "total": 46,
+   "todo": 1,
    "en_curso": 45,
    "en_development": 0,
-   "bugs": 33,
+   "bugs": 34,
    "revision": 2,
    "prs": 14,
    "borradores": 0
@@ -140,9 +140,9 @@
   }
  ],
  "prs": {
-  "abiertos": 58,
-  "borradores": 17,
-  "sin_revisar": 50,
+  "abiertos": 59,
+  "borradores": 20,
+  "sin_revisar": 51,
   "con_comentarios": 7,
   "aprobados": 1,
   "pendientes_staging": 24,
