@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T22:16:17+00:00",
+ "actualizado": "2026-12-29T22:25:28+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 49,
@@ -64,14 +64,14 @@
    "nombre": "Facundo Martín",
    "ini": "FM",
    "backlog": 57,
-   "total": 61,
+   "total": 60,
    "todo": 37,
-   "en_curso": 24,
+   "en_curso": 23,
    "en_development": 0,
    "bugs": 9,
-   "revision": 1,
+   "revision": 2,
    "prs": 39,
-   "borradores": 21
+   "borradores": 22
   },
   {
    "nombre": "Ignacio Martín",
@@ -141,7 +141,7 @@
  ],
  "prs": {
   "abiertos": 73,
-  "borradores": 23,
+  "borradores": 24,
   "sin_revisar": 60,
   "con_comentarios": 10,
   "aprobados": 3,
