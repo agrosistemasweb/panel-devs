@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-29T13:45:21+00:00",
+ "actualizado": "2026-12-29T13:55:01+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 75,
+  "total": 77,
   "modulos": [
    {
     "nombre": "Granos",
@@ -26,7 +26,7 @@
    },
    {
     "nombre": "Negocios y Cupos",
-    "n": 2
+    "n": 4
    }
   ],
   "arreglados": [
@@ -70,10 +70,10 @@
   }
  },
  "prs": {
-  "total": 25,
-  "sin_revisar": 18,
+  "total": 24,
+  "sin_revisar": 16,
   "con_comentarios": 7,
-  "aprobados": 0,
+  "aprobados": 1,
   "mergeados": [
    {
     "dia": "2026-12-22",
@@ -105,15 +105,15 @@
    },
    {
     "dia": "2026-12-29",
-    "n": 23
+    "n": 24
    }
   ]
  },
  "qa": {
-  "total": 50,
-  "listo": 49,
+  "total": 49,
+  "listo": 48,
   "en_qa": 1,
-  "pendientes_staging": 13,
+  "pendientes_staging": 14,
   "aprobados": [
    {
     "dia": "2026-12-22",
@@ -145,7 +145,7 @@
    },
    {
     "dia": "2026-12-29",
-    "n": 55
+    "n": 57
    }
   ],
   "devueltos": [
@@ -186,7 +186,7 @@
    "dias": 3,
    "tickets": 18,
    "varias_veces": 1,
-   "revisados": 242
+   "revisados": 244
   }
  },
  "objetivos": [
