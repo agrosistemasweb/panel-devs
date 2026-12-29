@@ -1,16 +1,16 @@
 {
- "actualizado": "2026-12-29T15:45:46+00:00",
+ "actualizado": "2026-12-29T15:55:38+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 77,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 12
+    "n": 13
    },
    {
     "nombre": "Contable",
-    "n": 32
+    "n": 31
    },
    {
     "nombre": "Insumos",
@@ -60,20 +60,20 @@
    },
    {
     "dia": "2026-12-29",
-    "n": 13
+    "n": 14
    }
   ],
   "reabiertos_resumen": {
    "dias": 3,
    "tickets": 6,
-   "arreglados": 136
+   "arreglados": 137
   }
  },
  "prs": {
-  "total": 30,
+  "total": 31,
   "sin_revisar": 23,
   "con_comentarios": 7,
-  "aprobados": 0,
+  "aprobados": 1,
   "mergeados": [
    {
     "dia": "2026-12-22",
@@ -105,15 +105,15 @@
    },
    {
     "dia": "2026-12-29",
-    "n": 34
+    "n": 37
    }
   ]
  },
  "qa": {
-  "total": 46,
-  "listo": 45,
+  "total": 55,
+  "listo": 54,
   "en_qa": 1,
-  "pendientes_staging": 6,
+  "pendientes_staging": 9,
   "aprobados": [
    {
     "dia": "2026-12-22",
@@ -195,17 +195,13 @@
    "madre": "AS-316",
    "etapas": {
     "por_hacer": 1,
-    "en_curso": 4,
-    "hecho": 9
+    "en_curso": 3,
+    "hecho": 10
    },
    "faltan": [
     {
      "id": "AS-341",
      "etapa": "por_hacer"
-    },
-    {
-     "id": "AS-342",
-     "etapa": "en_curso"
     },
     {
      "id": "AS-340",
