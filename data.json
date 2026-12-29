@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-29T17:54:53+00:00",
+ "actualizado": "2026-12-29T18:13:48+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 61,
+  "total": 58,
   "bloqueados": 46,
-  "en_development": 26,
+  "en_development": 28,
   "sin_dev": 4,
   "modulos": [
    {
@@ -13,11 +13,11 @@
    },
    {
     "nombre": "Contable",
-    "n": 29
+    "n": 27
    },
    {
     "nombre": "Insumos",
-    "n": 16
+    "n": 15
    },
    {
     "nombre": "Fletes",
@@ -64,9 +64,9 @@
    "nombre": "Facundo Martín",
    "ini": "FM",
    "backlog": 57,
-   "total": 91,
+   "total": 94,
    "todo": 81,
-   "en_curso": 10,
+   "en_curso": 13,
    "en_development": 0,
    "bugs": 9,
    "revision": 0,
@@ -93,9 +93,9 @@
    "total": 38,
    "todo": 38,
    "en_curso": 0,
-   "en_development": 53,
+   "en_development": 55,
    "bugs": 9,
-   "revision": 120,
+   "revision": 118,
    "prs": 4,
    "borradores": 1
   },
@@ -109,20 +109,20 @@
    "en_development": 0,
    "bugs": 2,
    "revision": 0,
-   "prs": 5,
+   "prs": 4,
    "borradores": 0
   },
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
    "backlog": 17,
-   "total": 47,
-   "todo": 2,
-   "en_curso": 45,
+   "total": 45,
+   "todo": 1,
+   "en_curso": 44,
    "en_development": 0,
-   "bugs": 34,
-   "revision": 7,
-   "prs": 18,
+   "bugs": 31,
+   "revision": 10,
+   "prs": 20,
    "borradores": 0
   },
   {
@@ -140,13 +140,13 @@
   }
  ],
  "prs": {
-  "abiertos": 36,
+  "abiertos": 37,
   "borradores": 37,
-  "sin_revisar": 25,
-  "con_comentarios": 10,
+  "sin_revisar": 27,
+  "con_comentarios": 9,
   "aprobados": 1,
-  "pendientes_staging": 13,
-  "mergeados_7d": 851,
+  "pendientes_staging": 15,
+  "mergeados_7d": 853,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-15",
@@ -206,7 +206,7 @@
    },
    {
     "dia": "2026-12-29",
-    "n": 56
+    "n": 58
    }
   ],
   "a_staging_7d": 63
@@ -221,7 +221,7 @@
    "ini": "LM",
    "listo": 6,
    "en_qa": 0,
-   "por_entrar": 53,
+   "por_entrar": 55,
    "pendientes": 1,
    "bloqueados": 19
   }
@@ -238,10 +238,6 @@
   {
    "nombre": "capacitacion",
    "n": 2
-  },
-  {
-   "nombre": "Sin asignar",
-   "n": 1
   }
  ]
 }
