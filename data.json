@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-29T12:15:58+00:00",
+ "actualizado": "2026-12-29T12:30:57+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 70,
+  "total": 69,
   "bloqueados": 46,
   "en_development": 12,
   "sin_dev": 2,
@@ -13,7 +13,7 @@
    },
    {
     "nombre": "Contable",
-    "n": 26
+    "n": 25
    },
    {
     "nombre": "Insumos",
@@ -64,14 +64,14 @@
    "nombre": "Facundo Martín",
    "ini": "FM",
    "backlog": 58,
-   "total": 97,
+   "total": 95,
    "todo": 87,
-   "en_curso": 10,
+   "en_curso": 8,
    "en_development": 0,
    "bugs": 9,
-   "revision": 0,
-   "prs": 7,
-   "borradores": 27
+   "revision": 1,
+   "prs": 5,
+   "borradores": 29
   },
   {
    "nombre": "Ignacio Martín",
@@ -93,9 +93,9 @@
    "total": 52,
    "todo": 52,
    "en_curso": 0,
-   "en_development": 31,
+   "en_development": 32,
    "bugs": 15,
-   "revision": 116,
+   "revision": 119,
    "prs": 7,
    "borradores": 0
   },
@@ -121,32 +121,32 @@
    "en_curso": 49,
    "en_development": 0,
    "bugs": 43,
-   "revision": 1,
+   "revision": 0,
    "prs": 11,
    "borradores": 0
   },
   {
    "nombre": "Tiago Roccatagliata",
    "ini": "TR",
-   "backlog": 19,
-   "total": 2,
+   "backlog": 20,
+   "total": 1,
    "todo": 0,
-   "en_curso": 2,
+   "en_curso": 1,
    "en_development": 0,
-   "bugs": 1,
-   "revision": 1,
+   "bugs": 0,
+   "revision": 0,
    "prs": 0,
    "borradores": 0
   }
  ],
  "prs": {
-  "abiertos": 30,
-  "borradores": 27,
-  "sin_revisar": 22,
+  "abiertos": 28,
+  "borradores": 29,
+  "sin_revisar": 21,
   "con_comentarios": 7,
-  "aprobados": 1,
-  "pendientes_staging": 4,
-  "mergeados_7d": 803,
+  "aprobados": 0,
+  "pendientes_staging": 6,
+  "mergeados_7d": 805,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-15",
@@ -206,22 +206,22 @@
    },
    {
     "dia": "2026-12-29",
-    "n": 8
+    "n": 10
    }
   ],
   "a_staging_7d": 60
  },
  "qa_total": {
-  "listo": 83,
+  "listo": 72,
   "en_qa": 1
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 54,
+   "listo": 43,
    "en_qa": 0,
-   "por_entrar": 31,
+   "por_entrar": 32,
    "pendientes": 1,
    "bloqueados": 19
   }
