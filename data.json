@@ -1,15 +1,15 @@
 {
- "actualizado": "2026-12-29T20:44:57+00:00",
+ "actualizado": "2026-12-29T20:54:44+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 52,
+  "total": 50,
   "bloqueados": 48,
   "en_development": 33,
   "sin_dev": 4,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 6
+    "n": 5
    },
    {
     "nombre": "Contable",
@@ -29,7 +29,7 @@
    },
    {
     "nombre": "Negocios y Cupos",
-    "n": 2
+    "n": 1
    }
   ],
   "otros": [
@@ -70,7 +70,7 @@
    "en_development": 0,
    "bugs": 9,
    "revision": 1,
-   "prs": 38,
+   "prs": 39,
    "borradores": 16
   },
   {
@@ -93,11 +93,11 @@
    "total": 38,
    "todo": 38,
    "en_curso": 0,
-   "en_development": 97,
+   "en_development": 95,
    "bugs": 9,
-   "revision": 133,
+   "revision": 135,
    "prs": 4,
-   "borradores": 1
+   "borradores": 2
   },
   {
    "nombre": "Matías Martín",
@@ -116,13 +116,13 @@
    "nombre": "Pablo Muller",
    "ini": "PM",
    "backlog": 17,
-   "total": 39,
+   "total": 37,
    "todo": 1,
-   "en_curso": 38,
+   "en_curso": 36,
    "en_development": 0,
-   "bugs": 29,
-   "revision": 3,
-   "prs": 18,
+   "bugs": 27,
+   "revision": 5,
+   "prs": 20,
    "borradores": 0
   },
   {
@@ -140,13 +140,13 @@
   }
  ],
  "prs": {
-  "abiertos": 71,
-  "borradores": 17,
-  "sin_revisar": 62,
+  "abiertos": 74,
+  "borradores": 18,
+  "sin_revisar": 66,
   "con_comentarios": 8,
-  "aprobados": 1,
-  "pendientes_staging": 16,
-  "mergeados_7d": 870,
+  "aprobados": 0,
+  "pendientes_staging": 17,
+  "mergeados_7d": 871,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-15",
@@ -206,7 +206,7 @@
    },
    {
     "dia": "2026-12-29",
-    "n": 75
+    "n": 76
    }
   ],
   "a_staging_7d": 64
@@ -221,7 +221,7 @@
    "ini": "LM",
    "listo": 14,
    "en_qa": 0,
-   "por_entrar": 97,
+   "por_entrar": 95,
    "pendientes": 1,
    "bloqueados": 19
   }
