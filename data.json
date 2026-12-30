@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T19:25:22+00:00",
+ "actualizado": "2026-12-30T19:36:14+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 51,
@@ -35,7 +35,7 @@
   "otros": [
    {
     "nombre": "Generales Agrosys",
-    "n": 19
+    "n": 17
    },
    {
     "nombre": "Sin proyecto",
@@ -116,13 +116,13 @@
    "nombre": "Pablo Muller",
    "ini": "PM",
    "backlog": 22,
-   "total": 35,
-   "todo": 13,
-   "en_curso": 22,
+   "total": 33,
+   "todo": 14,
+   "en_curso": 19,
    "en_development": 0,
    "bugs": 27,
-   "revision": 1,
-   "prs": 27,
+   "revision": 4,
+   "prs": 30,
    "borradores": 0
   },
   {
@@ -140,11 +140,11 @@
   }
  ],
  "prs": {
-  "abiertos": 108,
+  "abiertos": 111,
   "borradores": 38,
-  "sin_revisar": 32,
-  "con_comentarios": 43,
-  "aprobados": 33,
+  "sin_revisar": 33,
+  "con_comentarios": 44,
+  "aprobados": 34,
   "pendientes_staging": 24,
   "mergeados_7d": 783,
   "mergeados_por_dia": [
