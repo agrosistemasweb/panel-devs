@@ -1,15 +1,15 @@
 {
- "actualizado": "2026-12-30T16:37:03+00:00",
+ "actualizado": "2026-12-30T16:44:38+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 43,
+  "total": 39,
   "bloqueados": 48,
   "en_development": 32,
   "sin_dev": 3,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 6
+    "n": 3
    },
    {
     "nombre": "Contable",
@@ -17,7 +17,7 @@
    },
    {
     "nombre": "Insumos",
-    "n": 12
+    "n": 11
    },
    {
     "nombre": "Fletes",
@@ -116,13 +116,13 @@
    "nombre": "Pablo Muller",
    "ini": "PM",
    "backlog": 22,
-   "total": 31,
+   "total": 27,
    "todo": 4,
-   "en_curso": 27,
+   "en_curso": 23,
    "en_development": 0,
-   "bugs": 21,
-   "revision": 5,
-   "prs": 30,
+   "bugs": 17,
+   "revision": 9,
+   "prs": 31,
    "borradores": 0
   },
   {
@@ -140,11 +140,11 @@
   }
  ],
  "prs": {
-  "abiertos": 122,
+  "abiertos": 123,
   "borradores": 38,
-  "sin_revisar": 58,
+  "sin_revisar": 57,
   "con_comentarios": 51,
-  "aprobados": 13,
+  "aprobados": 15,
   "pendientes_staging": 10,
   "mergeados_7d": 761,
   "mergeados_por_dia": [
