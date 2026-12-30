@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-30T11:54:36+00:00",
+ "actualizado": "2026-12-30T12:15:55+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 47,
+  "total": 48,
   "bloqueados": 48,
   "en_development": 31,
-  "sin_dev": 4,
+  "sin_dev": 3,
   "modulos": [
    {
     "nombre": "Granos",
@@ -13,7 +13,7 @@
    },
    {
     "nombre": "Contable",
-    "n": 25
+    "n": 26
    },
    {
     "nombre": "Insumos",
@@ -116,13 +116,13 @@
    "nombre": "Pablo Muller",
    "ini": "PM",
    "backlog": 22,
-   "total": 34,
-   "todo": 2,
-   "en_curso": 32,
+   "total": 35,
+   "todo": 6,
+   "en_curso": 29,
    "en_development": 0,
-   "bugs": 24,
-   "revision": 9,
-   "prs": 21,
+   "bugs": 25,
+   "revision": 12,
+   "prs": 23,
    "borradores": 0
   },
   {
@@ -140,9 +140,9 @@
   }
  ],
  "prs": {
-  "abiertos": 76,
+  "abiertos": 78,
   "borradores": 37,
-  "sin_revisar": 46,
+  "sin_revisar": 48,
   "con_comentarios": 30,
   "aprobados": 0,
   "pendientes_staging": 35,
@@ -237,7 +237,7 @@
   },
   {
    "nombre": "capacitacion",
-   "n": 2
+   "n": 1
   }
  ]
 }
