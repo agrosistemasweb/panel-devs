@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-30T13:26:18+00:00",
+ "actualizado": "2026-12-30T13:36:28+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 45,
+  "total": 44,
   "bloqueados": 48,
   "en_development": 31,
   "sin_dev": 3,
@@ -13,7 +13,7 @@
    },
    {
     "nombre": "Contable",
-    "n": 26
+    "n": 25
    },
    {
     "nombre": "Insumos",
@@ -35,7 +35,7 @@
   "otros": [
    {
     "nombre": "Generales Agrosys",
-    "n": 20
+    "n": 22
    },
    {
     "nombre": "Sin proyecto",
@@ -64,14 +64,14 @@
    "nombre": "Facundo Martín",
    "ini": "FM",
    "backlog": 57,
-   "total": 34,
-   "todo": 23,
+   "total": 31,
+   "todo": 20,
    "en_curso": 11,
    "en_development": 0,
    "bugs": 7,
    "revision": 0,
-   "prs": 57,
-   "borradores": 34
+   "prs": 71,
+   "borradores": 36
   },
   {
    "nombre": "Ignacio Martín",
@@ -93,10 +93,10 @@
    "total": 38,
    "todo": 38,
    "en_curso": 0,
-   "en_development": 68,
+   "en_development": 56,
    "bugs": 9,
-   "revision": 220,
-   "prs": 0,
+   "revision": 239,
+   "prs": 1,
    "borradores": 0
   },
   {
@@ -116,12 +116,12 @@
    "nombre": "Pablo Muller",
    "ini": "PM",
    "backlog": 22,
-   "total": 33,
+   "total": 34,
    "todo": 3,
-   "en_curso": 30,
+   "en_curso": 31,
    "en_development": 0,
-   "bugs": 24,
-   "revision": 3,
+   "bugs": 23,
+   "revision": 0,
    "prs": 26,
    "borradores": 0
   },
@@ -140,13 +140,13 @@
   }
  ],
  "prs": {
-  "abiertos": 94,
-  "borradores": 34,
-  "sin_revisar": 63,
-  "con_comentarios": 30,
-  "aprobados": 1,
-  "pendientes_staging": 41,
-  "mergeados_7d": 756,
+  "abiertos": 109,
+  "borradores": 36,
+  "sin_revisar": 78,
+  "con_comentarios": 31,
+  "aprobados": 0,
+  "pendientes_staging": 42,
+  "mergeados_7d": 757,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-16",
@@ -206,7 +206,7 @@
    },
    {
     "dia": "2026-12-30",
-    "n": 7
+    "n": 8
    }
   ],
   "a_staging_7d": 54
@@ -221,7 +221,7 @@
    "ini": "LM",
    "listo": 5,
    "en_qa": 0,
-   "por_entrar": 68,
+   "por_entrar": 56,
    "pendientes": 1,
    "bloqueados": 19
   }
