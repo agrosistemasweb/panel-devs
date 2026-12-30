@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-30T14:12:14+00:00",
+ "actualizado": "2026-12-30T14:21:14+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 43,
   "bloqueados": 48,
-  "en_development": 31,
+  "en_development": 32,
   "sin_dev": 3,
   "modulos": [
    {
@@ -93,9 +93,9 @@
    "total": 38,
    "todo": 38,
    "en_curso": 0,
-   "en_development": 51,
+   "en_development": 52,
    "bugs": 9,
-   "revision": 249,
+   "revision": 248,
    "prs": 1,
    "borradores": 0
   },
@@ -221,7 +221,7 @@
    "ini": "LM",
    "listo": 5,
    "en_qa": 0,
-   "por_entrar": 51,
+   "por_entrar": 52,
    "pendientes": 1,
    "bloqueados": 19
   }
