@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-30T12:30:56+00:00",
+ "actualizado": "2026-12-30T12:39:41+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 46,
+  "total": 45,
   "bloqueados": 48,
   "en_development": 31,
   "sin_dev": 3,
@@ -17,7 +17,7 @@
    },
    {
     "nombre": "Insumos",
-    "n": 13
+    "n": 12
    },
    {
     "nombre": "Fletes",
@@ -35,7 +35,7 @@
   "otros": [
    {
     "nombre": "Generales Agrosys",
-    "n": 21
+    "n": 20
    },
    {
     "nombre": "Sin proyecto",
@@ -64,9 +64,9 @@
    "nombre": "Facundo Martín",
    "ini": "FM",
    "backlog": 57,
-   "total": 48,
+   "total": 49,
    "todo": 37,
-   "en_curso": 11,
+   "en_curso": 12,
    "en_development": 0,
    "bugs": 7,
    "revision": 0,
@@ -97,7 +97,7 @@
    "bugs": 9,
    "revision": 220,
    "prs": 4,
-   "borradores": 3
+   "borradores": 2
   },
   {
    "nombre": "Matías Martín",
@@ -116,13 +116,13 @@
    "nombre": "Pablo Muller",
    "ini": "PM",
    "backlog": 22,
-   "total": 35,
+   "total": 33,
    "todo": 3,
-   "en_curso": 32,
+   "en_curso": 30,
    "en_development": 0,
-   "bugs": 25,
-   "revision": 1,
-   "prs": 25,
+   "bugs": 24,
+   "revision": 3,
+   "prs": 26,
    "borradores": 0
   },
   {
@@ -140,13 +140,13 @@
   }
  ],
  "prs": {
-  "abiertos": 97,
-  "borradores": 37,
-  "sin_revisar": 67,
+  "abiertos": 98,
+  "borradores": 36,
+  "sin_revisar": 68,
   "con_comentarios": 30,
   "aprobados": 0,
-  "pendientes_staging": 35,
-  "mergeados_7d": 750,
+  "pendientes_staging": 36,
+  "mergeados_7d": 751,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-16",
@@ -206,7 +206,7 @@
    },
    {
     "dia": "2026-12-30",
-    "n": 1
+    "n": 2
    }
   ],
   "a_staging_7d": 54
