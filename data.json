@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T17:16:39+00:00",
+ "actualizado": "2026-12-30T17:25:29+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 39,
@@ -39,7 +39,7 @@
    },
    {
     "nombre": "Sin proyecto",
-    "n": 13
+    "n": 12
    },
    {
     "nombre": "Seguridad",
@@ -116,13 +116,13 @@
    "nombre": "Pablo Muller",
    "ini": "PM",
    "backlog": 22,
-   "total": 25,
+   "total": 24,
    "todo": 4,
-   "en_curso": 21,
+   "en_curso": 20,
    "en_development": 0,
    "bugs": 17,
-   "revision": 10,
-   "prs": 32,
+   "revision": 11,
+   "prs": 33,
    "borradores": 0
   },
   {
@@ -140,11 +140,11 @@
   }
  ],
  "prs": {
-  "abiertos": 122,
+  "abiertos": 123,
   "borradores": 38,
-  "sin_revisar": 58,
-  "con_comentarios": 50,
-  "aprobados": 14,
+  "sin_revisar": 59,
+  "con_comentarios": 49,
+  "aprobados": 15,
   "pendientes_staging": 12,
   "mergeados_7d": 763,
   "mergeados_por_dia": [
