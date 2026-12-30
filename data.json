@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-30T18:31:34+00:00",
+ "actualizado": "2026-12-30T18:38:41+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 44,
+  "total": 46,
   "bloqueados": 48,
   "en_development": 33,
   "sin_dev": 3,
@@ -13,7 +13,7 @@
    },
    {
     "nombre": "Contable",
-    "n": 22
+    "n": 23
    },
    {
     "nombre": "Insumos",
@@ -29,7 +29,7 @@
    },
    {
     "nombre": "Negocios y Cupos",
-    "n": 0
+    "n": 1
    }
   ],
   "otros": [
@@ -77,11 +77,11 @@
    "nombre": "Ignacio Martín",
    "ini": "IM",
    "backlog": 0,
-   "total": 5,
-   "todo": 0,
+   "total": 6,
+   "todo": 1,
    "en_curso": 5,
    "en_development": 0,
-   "bugs": 0,
+   "bugs": 1,
    "revision": 0,
    "prs": 2,
    "borradores": 0
@@ -116,11 +116,11 @@
    "nombre": "Pablo Muller",
    "ini": "PM",
    "backlog": 22,
-   "total": 30,
-   "todo": 8,
+   "total": 31,
+   "todo": 9,
    "en_curso": 22,
    "en_development": 0,
-   "bugs": 22,
+   "bugs": 23,
    "revision": 1,
    "prs": 26,
    "borradores": 0
@@ -142,9 +142,9 @@
  "prs": {
   "abiertos": 107,
   "borradores": 38,
-  "sin_revisar": 48,
-  "con_comentarios": 43,
-  "aprobados": 16,
+  "sin_revisar": 46,
+  "con_comentarios": 46,
+  "aprobados": 15,
   "pendientes_staging": 23,
   "mergeados_7d": 782,
   "mergeados_por_dia": [
