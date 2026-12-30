@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-30T19:09:26+00:00",
+ "actualizado": "2026-12-30T19:15:52+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 50,
-  "bloqueados": 48,
-  "en_development": 33,
+  "total": 51,
+  "bloqueados": 46,
+  "en_development": 17,
   "sin_dev": 3,
   "modulos": [
    {
@@ -29,7 +29,7 @@
    },
    {
     "nombre": "Negocios y Cupos",
-    "n": 1
+    "n": 2
    }
   ],
   "otros": [
@@ -77,11 +77,11 @@
    "nombre": "Ignacio Martín",
    "ini": "IM",
    "backlog": 0,
-   "total": 6,
-   "todo": 1,
+   "total": 7,
+   "todo": 2,
    "en_curso": 5,
    "en_development": 0,
-   "bugs": 1,
+   "bugs": 2,
    "revision": 0,
    "prs": 2,
    "borradores": 0
@@ -93,9 +93,9 @@
    "total": 38,
    "todo": 38,
    "en_curso": 0,
-   "en_development": 53,
+   "en_development": 35,
    "bugs": 9,
-   "revision": 262,
+   "revision": 249,
    "prs": 0,
    "borradores": 2
   },
@@ -143,8 +143,8 @@
   "abiertos": 108,
   "borradores": 38,
   "sin_revisar": 32,
-  "con_comentarios": 44,
-  "aprobados": 32,
+  "con_comentarios": 43,
+  "aprobados": 33,
   "pendientes_staging": 23,
   "mergeados_7d": 782,
   "mergeados_por_dia": [
@@ -212,16 +212,16 @@
   "a_staging_7d": 56
  },
  "qa_total": {
-  "listo": 47,
+  "listo": 79,
   "en_qa": 1
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 5,
+   "listo": 28,
    "en_qa": 0,
-   "por_entrar": 53,
+   "por_entrar": 35,
    "pendientes": 1,
    "bloqueados": 19
   }
