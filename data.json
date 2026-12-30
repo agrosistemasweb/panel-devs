@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T15:36:10+00:00",
+ "actualizado": "2026-12-30T15:45:18+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 48,
@@ -97,7 +97,7 @@
    "bugs": 9,
    "revision": 248,
    "prs": 1,
-   "borradores": 0
+   "borradores": 1
   },
   {
    "nombre": "Matías Martín",
@@ -141,10 +141,10 @@
  ],
  "prs": {
   "abiertos": 122,
-  "borradores": 36,
-  "sin_revisar": 61,
+  "borradores": 37,
+  "sin_revisar": 60,
   "con_comentarios": 50,
-  "aprobados": 11,
+  "aprobados": 12,
   "pendientes_staging": 7,
   "mergeados_7d": 758,
   "mergeados_por_dia": [
