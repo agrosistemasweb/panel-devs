@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T11:44:26+00:00",
+ "actualizado": "2026-12-30T11:54:36+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 47,
@@ -39,7 +39,7 @@
    },
    {
     "nombre": "Sin proyecto",
-    "n": 16
+    "n": 13
    },
    {
     "nombre": "Seguridad",
@@ -97,7 +97,7 @@
    "bugs": 9,
    "revision": 147,
    "prs": 4,
-   "borradores": 4
+   "borradores": 3
   },
   {
    "nombre": "Matías Martín",
@@ -117,8 +117,8 @@
    "ini": "PM",
    "backlog": 22,
    "total": 34,
-   "todo": 3,
-   "en_curso": 31,
+   "todo": 2,
+   "en_curso": 32,
    "en_development": 0,
    "bugs": 24,
    "revision": 9,
@@ -129,24 +129,24 @@
    "nombre": "Tiago Roccatagliata",
    "ini": "TR",
    "backlog": 17,
-   "total": 4,
+   "total": 1,
    "todo": 0,
-   "en_curso": 4,
+   "en_curso": 1,
    "en_development": 0,
    "bugs": 0,
-   "revision": 0,
-   "prs": 0,
+   "revision": 3,
+   "prs": 3,
    "borradores": 0
   }
  ],
  "prs": {
-  "abiertos": 73,
-  "borradores": 38,
-  "sin_revisar": 43,
+  "abiertos": 76,
+  "borradores": 37,
+  "sin_revisar": 46,
   "con_comentarios": 30,
   "aprobados": 0,
-  "pendientes_staging": 34,
-  "mergeados_7d": 749,
+  "pendientes_staging": 35,
+  "mergeados_7d": 750,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-16",
@@ -206,7 +206,7 @@
    },
    {
     "dia": "2026-12-30",
-    "n": 0
+    "n": 1
    }
   ],
   "a_staging_7d": 54
