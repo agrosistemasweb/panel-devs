@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-30T12:15:55+00:00",
+ "actualizado": "2026-12-30T12:30:56+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 48,
+  "total": 46,
   "bloqueados": 48,
   "en_development": 31,
   "sin_dev": 3,
@@ -17,11 +17,11 @@
    },
    {
     "nombre": "Insumos",
-    "n": 14
+    "n": 13
    },
    {
     "nombre": "Fletes",
-    "n": 4
+    "n": 3
    },
    {
     "nombre": "Sueldos",
@@ -64,13 +64,13 @@
    "nombre": "Facundo Martín",
    "ini": "FM",
    "backlog": 57,
-   "total": 50,
+   "total": 48,
    "todo": 37,
-   "en_curso": 13,
+   "en_curso": 11,
    "en_development": 0,
-   "bugs": 9,
-   "revision": 15,
-   "prs": 40,
+   "bugs": 7,
+   "revision": 0,
+   "prs": 57,
    "borradores": 34
   },
   {
@@ -93,9 +93,9 @@
    "total": 38,
    "todo": 38,
    "en_curso": 0,
-   "en_development": 92,
+   "en_development": 51,
    "bugs": 9,
-   "revision": 147,
+   "revision": 220,
    "prs": 4,
    "borradores": 3
   },
@@ -117,12 +117,12 @@
    "ini": "PM",
    "backlog": 22,
    "total": 35,
-   "todo": 6,
-   "en_curso": 29,
+   "todo": 3,
+   "en_curso": 32,
    "en_development": 0,
    "bugs": 25,
-   "revision": 12,
-   "prs": 23,
+   "revision": 1,
+   "prs": 25,
    "borradores": 0
   },
   {
@@ -134,15 +134,15 @@
    "en_curso": 1,
    "en_development": 0,
    "bugs": 0,
-   "revision": 3,
+   "revision": 0,
    "prs": 3,
    "borradores": 0
   }
  ],
  "prs": {
-  "abiertos": 78,
+  "abiertos": 97,
   "borradores": 37,
-  "sin_revisar": 48,
+  "sin_revisar": 67,
   "con_comentarios": 30,
   "aprobados": 0,
   "pendientes_staging": 35,
@@ -221,7 +221,7 @@
    "ini": "LM",
    "listo": 5,
    "en_qa": 0,
-   "por_entrar": 92,
+   "por_entrar": 51,
    "pendientes": 1,
    "bloqueados": 19
   }
