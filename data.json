@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T17:17:01+00:00",
+ "actualizado": "2026-12-31T17:25:23+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 49,
@@ -93,9 +93,9 @@
    "total": 38,
    "todo": 38,
    "en_curso": 0,
-   "en_development": 39,
+   "en_development": 38,
    "bugs": 9,
-   "revision": 150,
+   "revision": 147,
    "prs": 0,
    "borradores": 2
   },
@@ -212,16 +212,16 @@
   "a_staging_7d": 51
  },
  "qa_total": {
-  "listo": 174,
+  "listo": 178,
   "en_qa": 1
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 134,
+   "listo": 135,
    "en_qa": 0,
-   "por_entrar": 39,
+   "por_entrar": 38,
    "pendientes": 1,
    "bloqueados": 19
   }
