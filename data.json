@@ -1,8 +1,8 @@
 {
- "actualizado": "2027-01-01T23:35:53+00:00",
+ "actualizado": "2027-01-01T23:45:11+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 57,
+  "total": 58,
   "bloqueados": 46,
   "en_development": 15,
   "sin_dev": 3,
@@ -17,7 +17,7 @@
    },
    {
     "nombre": "Insumos",
-    "n": 20
+    "n": 21
    },
    {
     "nombre": "Fletes",
@@ -103,13 +103,13 @@
    "nombre": "Matías Martín",
    "ini": "MM",
    "backlog": 7,
-   "total": 1,
+   "total": 2,
    "todo": 1,
-   "en_curso": 0,
+   "en_curso": 1,
    "en_development": 0,
-   "bugs": 0,
+   "bugs": 1,
    "revision": 0,
-   "prs": 5,
+   "prs": 6,
    "borradores": 0
   },
   {
@@ -140,10 +140,10 @@
   }
  ],
  "prs": {
-  "abiertos": 31,
+  "abiertos": 32,
   "borradores": 19,
   "sin_revisar": 21,
-  "con_comentarios": 10,
+  "con_comentarios": 11,
   "aprobados": 0,
   "pendientes_staging": 0,
   "mergeados_7d": 713,
