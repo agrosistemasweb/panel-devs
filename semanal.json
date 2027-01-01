@@ -1,8 +1,8 @@
 {
- "actualizado": "2027-01-01T20:55:22+00:00",
+ "actualizado": "2027-01-01T21:09:50+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 53,
+  "total": 58,
   "modulos": [
    {
     "nombre": "Granos",
@@ -10,11 +10,11 @@
    },
    {
     "nombre": "Contable",
-    "n": 16
+    "n": 18
    },
    {
     "nombre": "Insumos",
-    "n": 18
+    "n": 20
    },
    {
     "nombre": "Fletes",
@@ -22,7 +22,7 @@
    },
    {
     "nombre": "Sueldos",
-    "n": 1
+    "n": 2
    },
    {
     "nombre": "Negocios y Cupos",
@@ -70,10 +70,10 @@
   }
  },
  "prs": {
-  "total": 32,
+  "total": 31,
   "sin_revisar": 21,
   "con_comentarios": 10,
-  "aprobados": 1,
+  "aprobados": 0,
   "mergeados": [
    {
     "dia": "2026-12-25",
@@ -105,15 +105,15 @@
    },
    {
     "dia": "2027-01-01",
-    "n": 19
+    "n": 20
    }
   ]
  },
  "qa": {
-  "total": 96,
-  "listo": 61,
-  "en_qa": 35,
-  "pendientes_staging": 4,
+  "total": 88,
+  "listo": 82,
+  "en_qa": 6,
+  "pendientes_staging": 5,
   "aprobados": [
    {
     "dia": "2026-12-25",
@@ -145,7 +145,7 @@
    },
    {
     "dia": "2027-01-01",
-    "n": 75
+    "n": 90
    }
   ],
   "devueltos": [
@@ -179,14 +179,14 @@
    },
    {
     "dia": "2027-01-01",
-    "n": 25
+    "n": 27
    }
   ],
   "devueltos_resumen": {
    "dias": 3,
-   "tickets": 27,
+   "tickets": 29,
    "varias_veces": 1,
-   "revisados": 140
+   "revisados": 156
   }
  },
  "objetivos": [
@@ -194,11 +194,15 @@
    "nombre": "Conciliación bancaria automática",
    "madre": "AS-316",
    "etapas": {
-    "por_hacer": 0,
+    "por_hacer": 1,
     "en_curso": 3,
-    "hecho": 10
+    "hecho": 9
    },
    "faltan": [
+    {
+     "id": "AS-342",
+     "etapa": "por_hacer"
+    },
     {
      "id": "AS-340",
      "etapa": "en_curso"
@@ -217,11 +221,16 @@
    "nombre": "Carga de comprobantes automática",
    "madre": "AS-254",
    "etapas": {
-    "por_hacer": 0,
+    "por_hacer": 1,
     "en_curso": 0,
-    "hecho": 28
+    "hecho": 27
    },
-   "faltan": []
+   "faltan": [
+    {
+     "id": "AS-847",
+     "etapa": "por_hacer"
+    }
+   ]
   },
   {
    "nombre": "Migración Aplicación web",
