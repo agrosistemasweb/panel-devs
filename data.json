@@ -1,8 +1,8 @@
 {
- "actualizado": "2027-01-01T21:44:53+00:00",
+ "actualizado": "2027-01-01T21:54:39+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 58,
+  "total": 57,
   "bloqueados": 46,
   "en_development": 19,
   "sin_dev": 3,
@@ -25,7 +25,7 @@
    },
    {
     "nombre": "Sueldos",
-    "n": 2
+    "n": 1
    },
    {
     "nombre": "Negocios y Cupos",
@@ -116,13 +116,13 @@
    "nombre": "Pablo Muller",
    "ini": "PM",
    "backlog": 22,
-   "total": 54,
+   "total": 53,
    "todo": 30,
-   "en_curso": 24,
+   "en_curso": 23,
    "en_development": 0,
-   "bugs": 43,
-   "revision": 0,
-   "prs": 9,
+   "bugs": 42,
+   "revision": 1,
+   "prs": 10,
    "borradores": 0
   },
   {
@@ -140,12 +140,12 @@
   }
  ],
  "prs": {
-  "abiertos": 32,
+  "abiertos": 33,
   "borradores": 19,
-  "sin_revisar": 22,
-  "con_comentarios": 10,
-  "aprobados": 0,
-  "pendientes_staging": 5,
+  "sin_revisar": 21,
+  "con_comentarios": 11,
+  "aprobados": 1,
+  "pendientes_staging": 6,
   "mergeados_7d": 710,
   "mergeados_por_dia": [
    {
@@ -206,7 +206,7 @@
    },
    {
     "dia": "2027-01-01",
-    "n": 20
+    "n": 21
    }
   ],
   "a_staging_7d": 48
