@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T05:54:55+00:00",
+ "actualizado": "2027-01-01T06:19:51+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 49,
@@ -71,7 +71,7 @@
    "bugs": 2,
    "revision": 0,
    "prs": 10,
-   "borradores": 20
+   "borradores": 22
   },
   {
    "nombre": "Ignacio Martín",
@@ -90,12 +90,12 @@
    "nombre": "Matías Gummá",
    "ini": "MG",
    "backlog": 1,
-   "total": 38,
-   "todo": 38,
+   "total": 39,
+   "todo": 39,
    "en_curso": 0,
-   "en_development": 36,
+   "en_development": 33,
    "bugs": 9,
-   "revision": 143,
+   "revision": 146,
    "prs": 0,
    "borradores": 2
   },
@@ -141,7 +141,7 @@
  ],
  "prs": {
   "abiertos": 29,
-  "borradores": 22,
+  "borradores": 24,
   "sin_revisar": 19,
   "con_comentarios": 10,
   "aprobados": 0,
@@ -221,7 +221,7 @@
    "ini": "LM",
    "listo": 149,
    "en_qa": 0,
-   "por_entrar": 36,
+   "por_entrar": 33,
    "pendientes": 1,
    "bloqueados": 19
   }
