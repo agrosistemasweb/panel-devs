@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T20:36:41+00:00",
+ "actualizado": "2027-01-01T20:45:12+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 53,
@@ -145,7 +145,7 @@
    },
    {
     "dia": "2027-01-01",
-    "n": 68
+    "n": 70
    }
   ],
   "devueltos": [
@@ -179,14 +179,14 @@
    },
    {
     "dia": "2027-01-01",
-    "n": 23
+    "n": 24
    }
   ],
   "devueltos_resumen": {
    "dias": 3,
-   "tickets": 25,
+   "tickets": 26,
    "varias_veces": 1,
-   "revisados": 131
+   "revisados": 134
   }
  },
  "objetivos": [
