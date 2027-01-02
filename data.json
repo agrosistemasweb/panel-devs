@@ -1,8 +1,8 @@
 {
- "actualizado": "2027-01-02T01:38:56+00:00",
+ "actualizado": "2027-01-02T01:45:43+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 61,
+  "total": 63,
   "bloqueados": 46,
   "en_development": 18,
   "sin_dev": 3,
@@ -17,7 +17,7 @@
    },
    {
     "nombre": "Insumos",
-    "n": 21
+    "n": 23
    },
    {
     "nombre": "Fletes",
@@ -116,11 +116,11 @@
    "nombre": "Pablo Muller",
    "ini": "PM",
    "backlog": 22,
-   "total": 50,
+   "total": 52,
    "todo": 30,
-   "en_curso": 20,
+   "en_curso": 22,
    "en_development": 0,
-   "bugs": 40,
+   "bugs": 42,
    "revision": 1,
    "prs": 13,
    "borradores": 0
@@ -209,7 +209,7 @@
     "n": 31
    }
   ],
-  "a_staging_7d": 49
+  "a_staging_7d": 50
  },
  "qa_total": {
   "listo": 76,
