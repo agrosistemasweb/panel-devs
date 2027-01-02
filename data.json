@@ -1,10 +1,10 @@
 {
- "actualizado": "2027-01-02T01:11:10+00:00",
+ "actualizado": "2027-01-02T01:18:01+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 64,
+  "total": 62,
   "bloqueados": 46,
-  "en_development": 15,
+  "en_development": 17,
   "sin_dev": 3,
   "modulos": [
    {
@@ -13,7 +13,7 @@
    },
    {
     "nombre": "Contable",
-    "n": 21
+    "n": 19
    },
    {
     "nombre": "Insumos",
@@ -93,7 +93,7 @@
    "total": 39,
    "todo": 39,
    "en_curso": 0,
-   "en_development": 34,
+   "en_development": 36,
    "bugs": 9,
    "revision": 156,
    "prs": 0,
@@ -103,13 +103,13 @@
    "nombre": "Matías Martín",
    "ini": "MM",
    "backlog": 7,
-   "total": 9,
+   "total": 7,
    "todo": 3,
-   "en_curso": 6,
+   "en_curso": 4,
    "en_development": 0,
-   "bugs": 8,
+   "bugs": 6,
    "revision": 0,
-   "prs": 13,
+   "prs": 14,
    "borradores": 0
   },
   {
@@ -122,7 +122,7 @@
    "en_development": 0,
    "bugs": 41,
    "revision": 1,
-   "prs": 14,
+   "prs": 12,
    "borradores": 0
   },
   {
@@ -140,13 +140,13 @@
   }
  ],
  "prs": {
-  "abiertos": 44,
+  "abiertos": 43,
   "borradores": 20,
-  "sin_revisar": 31,
+  "sin_revisar": 33,
   "con_comentarios": 10,
-  "aprobados": 3,
-  "pendientes_staging": 4,
-  "mergeados_7d": 717,
+  "aprobados": 0,
+  "pendientes_staging": 7,
+  "mergeados_7d": 720,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-18",
@@ -206,22 +206,22 @@
    },
    {
     "dia": "2027-01-01",
-    "n": 27
+    "n": 30
    }
   ],
   "a_staging_7d": 49
  },
  "qa_total": {
-  "listo": 64,
-  "en_qa": 15
+  "listo": 75,
+  "en_qa": 2
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 38,
-   "en_qa": 5,
-   "por_entrar": 34,
+   "listo": 49,
+   "en_qa": 0,
+   "por_entrar": 36,
    "pendientes": 1,
    "bloqueados": 19
   }
