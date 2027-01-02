@@ -1,15 +1,15 @@
 {
- "actualizado": "2027-01-02T02:28:29+00:00",
+ "actualizado": "2027-01-02T02:36:17+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 64,
+  "total": 63,
   "bloqueados": 46,
   "en_development": 25,
   "sin_dev": 3,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 16
+    "n": 15
    },
    {
     "nombre": "Contable",
@@ -93,9 +93,9 @@
    "total": 39,
    "todo": 39,
    "en_curso": 0,
-   "en_development": 45,
+   "en_development": 44,
    "bugs": 9,
-   "revision": 152,
+   "revision": 153,
    "prs": 0,
    "borradores": 2
   },
@@ -109,20 +109,20 @@
    "en_development": 0,
    "bugs": 6,
    "revision": 0,
-   "prs": 12,
+   "prs": 10,
    "borradores": 0
   },
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
    "backlog": 22,
-   "total": 53,
+   "total": 52,
    "todo": 30,
-   "en_curso": 23,
+   "en_curso": 22,
    "en_development": 0,
-   "bugs": 43,
-   "revision": 0,
-   "prs": 13,
+   "bugs": 42,
+   "revision": 1,
+   "prs": 12,
    "borradores": 0
   },
   {
@@ -140,13 +140,13 @@
   }
  ],
  "prs": {
-  "abiertos": 42,
+  "abiertos": 39,
   "borradores": 20,
-  "sin_revisar": 25,
-  "con_comentarios": 14,
-  "aprobados": 3,
-  "pendientes_staging": 10,
-  "mergeados_7d": 726,
+  "sin_revisar": 24,
+  "con_comentarios": 15,
+  "aprobados": 0,
+  "pendientes_staging": 13,
+  "mergeados_7d": 729,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-18",
@@ -206,7 +206,7 @@
    },
    {
     "dia": "2027-01-01",
-    "n": 36
+    "n": 39
    }
   ],
   "a_staging_7d": 50
@@ -221,7 +221,7 @@
    "ini": "LM",
    "listo": 50,
    "en_qa": 0,
-   "por_entrar": 45,
+   "por_entrar": 44,
    "pendientes": 1,
    "bloqueados": 19
   }
