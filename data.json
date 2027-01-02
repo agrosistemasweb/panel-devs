@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02T04:54:51+00:00",
+ "actualizado": "2027-01-02T05:10:38+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
   "total": 62,
@@ -35,7 +35,7 @@
   "otros": [
    {
     "nombre": "Generales Agrosys",
-    "n": 16
+    "n": 17
    },
    {
     "nombre": "Sin proyecto",
@@ -64,12 +64,12 @@
    "nombre": "Facundo Martín",
    "ini": "FM",
    "backlog": 57,
-   "total": 39,
-   "todo": 36,
+   "total": 41,
+   "todo": 38,
    "en_curso": 3,
    "en_development": 0,
    "bugs": 4,
-   "revision": 1,
+   "revision": 0,
    "prs": 14,
    "borradores": 19
   },
@@ -95,7 +95,7 @@
    "en_curso": 0,
    "en_development": 34,
    "bugs": 9,
-   "revision": 146,
+   "revision": 147,
    "prs": 0,
    "borradores": 2
   },
@@ -116,8 +116,8 @@
    "nombre": "Pablo Muller",
    "ini": "PM",
    "backlog": 22,
-   "total": 51,
-   "todo": 30,
+   "total": 52,
+   "todo": 31,
    "en_curso": 21,
    "en_development": 0,
    "bugs": 41,
@@ -212,14 +212,14 @@
   "a_staging_7d": 40
  },
  "qa_total": {
-  "listo": 99,
+  "listo": 96,
   "en_qa": 1
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 72,
+   "listo": 69,
    "en_qa": 0,
    "por_entrar": 34,
    "pendientes": 1,
