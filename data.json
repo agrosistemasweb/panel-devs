@@ -1,23 +1,23 @@
 {
- "actualizado": "2027-01-02T00:26:15+00:00",
+ "actualizado": "2027-01-02T00:45:18+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 73,
+  "total": 70,
   "bloqueados": 46,
   "en_development": 15,
   "sin_dev": 3,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 17
+    "n": 15
    },
    {
     "nombre": "Contable",
-    "n": 24
+    "n": 21
    },
    {
     "nombre": "Insumos",
-    "n": 24
+    "n": 26
    },
    {
     "nombre": "Fletes",
@@ -77,8 +77,8 @@
    "nombre": "Ignacio Martín",
    "ini": "IM",
    "backlog": 0,
-   "total": 7,
-   "todo": 3,
+   "total": 8,
+   "todo": 4,
    "en_curso": 4,
    "en_development": 0,
    "bugs": 2,
@@ -95,7 +95,7 @@
    "en_curso": 0,
    "en_development": 35,
    "bugs": 9,
-   "revision": 143,
+   "revision": 149,
    "prs": 0,
    "borradores": 2
   },
@@ -103,26 +103,26 @@
    "nombre": "Matías Martín",
    "ini": "MM",
    "backlog": 7,
-   "total": 17,
+   "total": 13,
    "todo": 3,
-   "en_curso": 14,
+   "en_curso": 10,
    "en_development": 0,
-   "bugs": 15,
+   "bugs": 11,
    "revision": 0,
-   "prs": 6,
+   "prs": 10,
    "borradores": 0
   },
   {
    "nombre": "Pablo Muller",
    "ini": "PM",
    "backlog": 22,
-   "total": 53,
-   "todo": 28,
-   "en_curso": 25,
+   "total": 54,
+   "todo": 30,
+   "en_curso": 24,
    "en_development": 0,
-   "bugs": 43,
-   "revision": 1,
-   "prs": 11,
+   "bugs": 44,
+   "revision": 0,
+   "prs": 12,
    "borradores": 0
   },
   {
@@ -140,9 +140,9 @@
   }
  ],
  "prs": {
-  "abiertos": 34,
+  "abiertos": 39,
   "borradores": 19,
-  "sin_revisar": 24,
+  "sin_revisar": 29,
   "con_comentarios": 10,
   "aprobados": 0,
   "pendientes_staging": 2,
@@ -212,15 +212,15 @@
   "a_staging_7d": 49
  },
  "qa_total": {
-  "listo": 78,
-  "en_qa": 11
+  "listo": 77,
+  "en_qa": 5
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 43,
-   "en_qa": 0,
+   "listo": 42,
+   "en_qa": 3,
    "por_entrar": 35,
    "pendientes": 1,
    "bloqueados": 19
