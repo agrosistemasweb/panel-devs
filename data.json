@@ -1,15 +1,15 @@
 {
- "actualizado": "2027-01-02T15:15:13+00:00",
+ "actualizado": "2027-01-02T15:24:30+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 61,
+  "total": 58,
   "bloqueados": 46,
   "en_development": 17,
   "sin_dev": 3,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 14
+    "n": 13
    },
    {
     "nombre": "Contable",
@@ -17,11 +17,11 @@
    },
    {
     "nombre": "Insumos",
-    "n": 20
+    "n": 19
    },
    {
     "nombre": "Fletes",
-    "n": 5
+    "n": 4
    },
    {
     "nombre": "Sueldos",
@@ -95,7 +95,7 @@
    "en_curso": 0,
    "en_development": 36,
    "bugs": 9,
-   "revision": 145,
+   "revision": 148,
    "prs": 0,
    "borradores": 2
   },
@@ -103,13 +103,13 @@
    "nombre": "Matías Martín",
    "ini": "MM",
    "backlog": 7,
-   "total": 7,
-   "todo": 3,
-   "en_curso": 4,
+   "total": 4,
+   "todo": 2,
+   "en_curso": 2,
    "en_development": 0,
-   "bugs": 6,
+   "bugs": 3,
    "revision": 0,
-   "prs": 4,
+   "prs": 7,
    "borradores": 0
   },
   {
@@ -140,9 +140,9 @@
   }
  ],
  "prs": {
-  "abiertos": 31,
+  "abiertos": 34,
   "borradores": 19,
-  "sin_revisar": 21,
+  "sin_revisar": 24,
   "con_comentarios": 10,
   "aprobados": 0,
   "pendientes_staging": 2,
