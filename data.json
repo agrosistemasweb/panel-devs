@@ -1,23 +1,23 @@
 {
- "actualizado": "2027-01-02T15:24:30+00:00",
+ "actualizado": "2027-01-02T15:35:47+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 58,
+  "total": 64,
   "bloqueados": 46,
-  "en_development": 17,
+  "en_development": 18,
   "sin_dev": 3,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 13
+    "n": 14
    },
    {
     "nombre": "Contable",
-    "n": 19
+    "n": 21
    },
    {
     "nombre": "Insumos",
-    "n": 19
+    "n": 22
    },
    {
     "nombre": "Fletes",
@@ -35,7 +35,7 @@
   "otros": [
    {
     "nombre": "Generales Agrosys",
-    "n": 17
+    "n": 19
    },
    {
     "nombre": "Sin proyecto",
@@ -64,8 +64,8 @@
    "nombre": "Facundo Martín",
    "ini": "FM",
    "backlog": 57,
-   "total": 41,
-   "todo": 38,
+   "total": 42,
+   "todo": 39,
    "en_curso": 3,
    "en_development": 0,
    "bugs": 4,
@@ -93,9 +93,9 @@
    "total": 39,
    "todo": 39,
    "en_curso": 0,
-   "en_development": 36,
+   "en_development": 37,
    "bugs": 9,
-   "revision": 148,
+   "revision": 147,
    "prs": 0,
    "borradores": 2
   },
@@ -103,13 +103,13 @@
    "nombre": "Matías Martín",
    "ini": "MM",
    "backlog": 7,
-   "total": 4,
+   "total": 12,
    "todo": 2,
-   "en_curso": 2,
+   "en_curso": 10,
    "en_development": 0,
-   "bugs": 3,
+   "bugs": 9,
    "revision": 0,
-   "prs": 7,
+   "prs": 6,
    "borradores": 0
   },
   {
@@ -140,13 +140,13 @@
   }
  ],
  "prs": {
-  "abiertos": 34,
+  "abiertos": 33,
   "borradores": 19,
-  "sin_revisar": 24,
+  "sin_revisar": 21,
   "con_comentarios": 10,
-  "aprobados": 0,
-  "pendientes_staging": 2,
-  "mergeados_7d": 522,
+  "aprobados": 2,
+  "pendientes_staging": 3,
+  "mergeados_7d": 523,
   "mergeados_por_dia": [
    {
     "dia": "2026-12-19",
@@ -206,22 +206,22 @@
    },
    {
     "dia": "2027-01-02",
-    "n": 15
+    "n": 16
    }
   ],
   "a_staging_7d": 41
  },
  "qa_total": {
-  "listo": 53,
-  "en_qa": 45
+  "listo": 57,
+  "en_qa": 21
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
-   "listo": 41,
-   "en_qa": 29,
-   "por_entrar": 36,
+   "listo": 44,
+   "en_qa": 20,
+   "por_entrar": 37,
    "pendientes": 1,
    "bloqueados": 19
   }
