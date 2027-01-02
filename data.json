@@ -1,15 +1,15 @@
 {
- "actualizado": "2027-01-02T15:44:53+00:00",
+ "actualizado": "2027-01-02T15:54:33+00:00",
  "linear": "https://linear.app/agrosys/issue/",
  "bugs": {
-  "total": 75,
+  "total": 76,
   "bloqueados": 46,
   "en_development": 18,
   "sin_dev": 3,
   "modulos": [
    {
     "nombre": "Granos",
-    "n": 16
+    "n": 17
    },
    {
     "nombre": "Contable",
@@ -103,11 +103,11 @@
    "nombre": "Matías Martín",
    "ini": "MM",
    "backlog": 7,
-   "total": 23,
+   "total": 24,
    "todo": 2,
-   "en_curso": 21,
+   "en_curso": 22,
    "en_development": 0,
-   "bugs": 20,
+   "bugs": 21,
    "revision": 0,
    "prs": 6,
    "borradores": 0
@@ -213,14 +213,14 @@
  },
  "qa_total": {
   "listo": 57,
-  "en_qa": 21
+  "en_qa": 17
  },
  "qa": [
   {
    "nombre": "Laura Mignanelli",
    "ini": "LM",
    "listo": 44,
-   "en_qa": 20,
+   "en_qa": 16,
    "por_entrar": 37,
    "pendientes": 1,
    "bloqueados": 19
